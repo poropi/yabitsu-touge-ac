@@ -162,18 +162,23 @@ def test_optional_kn5s_preserve_all_current_model_inis(tmp_path):
         pytest.skip("正式版のモデル INI がありません")
     for name in ("yabitsu_trees_light.kn5", "yabitsu_nagoki_start.kn5"):
         (tmp_path / name).touch()
+    without_roadside = {}
     for name in names:
-        before = (formal / f"models_{name}.ini").read_bytes()
-        path = tmp_path / f"models_{name}.ini"
+        formal_ini = formal / f"models_{name}.ini"
+        path = tmp_path / formal_ini.name
         acdata.write_models_ini(path, layouts.kn5_files(name, track_dir=tmp_path))
-        assert path.read_bytes() == before
+        before = formal_ini.read_bytes()
+        without_roadside[name] = path.read_bytes()
+        if roadside.FILENAME in roadside.model_files(before):
+            assert roadside.add_model(without_roadside[name]) == before
+        else:
+            assert without_roadside[name] == before
 
     (tmp_path / roadside.FILENAME).touch()
     for name in names:
-        before = (formal / f"models_{name}.ini").read_bytes()
         path = tmp_path / f"models_{name}.ini"
         acdata.write_models_ini(path, layouts.kn5_files(name, track_dir=tmp_path))
-        assert path.read_bytes() == roadside.add_model(before)
+        assert path.read_bytes() == roadside.add_model(without_roadside[name])
     (tmp_path / "yabitsu_nagoki_start.kn5").unlink()
     assert "yabitsu_nagoki_start.kn5" not in layouts.kn5_files(names[0], track_dir=tmp_path)
 

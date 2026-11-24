@@ -225,9 +225,15 @@ def write_from_manifest(manifest_path, group, out_path) -> Path:
     g = m["groups"][group]
     mat_names = list(dict.fromkeys(m["meshes"][n]["material"] for n in g["meshes"]))
 
-    textures, tex_of, source_of = {}, {}, {}
+    textures, tex_of, source_of, normal_of = {}, {}, {}, {}
     for name in mat_names:
         spec = m["materials"][name]
+        if spec.get("normal_texture"):
+            normal = Path(spec["normal_texture"])
+            normal_of[name] = normal.name
+            if normal.name not in textures:
+                textures[normal.name] = (root / normal).read_bytes()
+                source_of[normal.name] = str(normal)
         source = spec.get("texture")
         tex_name = (Path(source).stem if source else name) + ".dds"
         tex_of[name] = tex_name
@@ -243,7 +249,7 @@ def write_from_manifest(manifest_path, group, out_path) -> Path:
                 textures[tex_name] = dds_bytes(img)
         else:
             rgb = tuple(int(round(c * 255)) for c in (spec.get("color") or (1.0, 0.0, 1.0)))
-            textures[tex_name] = dds_bytes(Image.new("RGBA", (4, 4), (*rgb, 255)))
+            textures[tex_name] = dds_bytes(Image.new("RGBA", (4, 4), (*rgb, round(spec.get("opacity", 1.) * 255))))
 
     o = _Out()
     o.raw(b"sc6969"); o.pack("i", VERSION)
@@ -253,13 +259,17 @@ def write_from_manifest(manifest_path, group, out_path) -> Path:
     o.pack("i", len(mat_names))
     for name in mat_names:
         spec = m["materials"][name]; alpha = bool(spec.get("alpha"))
-        o.string(name); o.string("ksPerPixelAT" if alpha else "ksPerPixel")
-        o.pack("B?i", 0, alpha, 0)  # ブレンド=不透明、アルファテスト、深度=通常
+        blend = spec.get("opacity", 1.) < 1.
+        shader = "ksPerPixelNM" if name in normal_of else "ksPerPixelAT" if alpha else "ksPerPixel"
+        o.string(name); o.string(shader)
+        o.pack("B?i", int(blend), alpha, 0)
         props = {**MATERIAL_PROPS, **({"ksAlphaRef": spec.get("alpha_ref", ALPHA_REF)} if alpha else {})}
         o.pack("i", len(props))
         for pname, val in props.items():
             o.string(pname); o.pack("10f", val, *([0.0] * 9))
-        o.pack("i", 1); o.string("txDiffuse"); o.pack("i", 0); o.string(tex_of[name])
+        o.pack("i", 1 + (name in normal_of)); o.string("txDiffuse"); o.pack("i", 0); o.string(tex_of[name])
+        if name in normal_of:
+            o.string("txNormal"); o.pack("i", 1); o.string(normal_of[name])
 
     children = []
     for name in g["meshes"]:

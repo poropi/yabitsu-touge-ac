@@ -24,7 +24,7 @@ PHASES = {
 GROUPS = ("main", "side", "cross_main", "cross_side")
 
 
-def scene_meshes(source, overlay, files, center, scratch, radius):
+def scene_meshes(source, overlay, files, center, scratch, radius, *, radius_for=None):
     parts, textures, materials = [], {}, {}
     for file in files:
         path = overlay / file
@@ -36,13 +36,14 @@ def scene_meshes(source, overlay, files, center, scratch, radius):
                     continue
                 if node.name.startswith(("env_city", "env_signal", "env_window")):
                     continue
+                limit = radius if radius_for is None else radius_for(file, node.name)
                 x, _, neg_y, bound = node.sphere
-                if np.linalg.norm(center - [x, -neg_y]) > bound + radius * 1.42:
+                if np.linalg.norm(center - [x, -neg_y]) > bound + limit * 1.42:
                     continue
                 vertices, faces = node.mesh(flat.data)
                 xyz = kn5_patch.world_vertices(vertices).astype(np.float32)
                 xy = xyz[faces, :2]
-                clip = ((xy.max(1) >= center - radius) & (xy.min(1) <= center + radius)).all(1)
+                clip = ((xy.max(1) >= center - limit) & (xy.min(1) <= center + limit)).all(1)
                 if not clip.any():
                     continue
                 n = node.material

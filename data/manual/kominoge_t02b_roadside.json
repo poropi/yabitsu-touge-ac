@@ -1,0 +1,26 @@
+{
+  "source": "2025年7月のストリートビュー。座標はT02の位置合わせと写真の足元を基にした推定。東・北の順、メートル。",
+  "supports": {
+    "entry_south": {"xy": [1038.99, -2295.35], "bearing": 178, "photo": "up_near.png"},
+    "entry_north": {"xy": [1044.05, -2261.82], "bearing": 8, "photo": "north_near.png"},
+    "route": {"xy": [1044.68, -2262.07], "bearing": 15, "photo": "north_near.png"},
+    "slow": {"xy": [1045.52, -2263.04], "bearing": 15, "photo": "north_near.png"},
+    "mirror": {"xy": [1043.48, -2262.66], "bearing": 35, "photo": "north_near.png"},
+    "curves": {"xy": [1047.66, -2226.9], "bearing": 5, "photo": "down_far.png"},
+    "entry_east": {"xy": [1048.87, -2246.82], "bearing": 5, "photo": "down_mid.png"},
+    "utility_east_north": {"xy": [1050.73, -2253.30], "photo": "down_mid.png"},
+    "utility_east_south": {"xy": [1051.77, -2279.86], "photo": "up_near.png"},
+    "utility_south": {"xy": [1038.44, -2315.38], "photo": "up_mid.png"},
+    "utility_west": {"xy": [1038.12, -2228.9], "photo": "down_far.png"}
+  },
+  "paint": {
+    "down_far.png": {
+      "forward_bent": {"northings": [-2227.5, -2238.6], "width": 2.12},
+      "forward_edge": {"northings": [-2219.1, -2227.0], "width": 0.3}
+    },
+    "down_mid.png": {
+      "速": [-2261.1, 2.15], "度": [-2257.8, 2.65], "お": [-2253.25, 3.45],
+      "と": [-2247.9, 4.6], "せ": [-2242.9, 3.65]
+    }
+  }
+}

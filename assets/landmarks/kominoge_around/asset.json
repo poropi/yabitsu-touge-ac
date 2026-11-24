@@ -1,0 +1,78 @@
+{
+  "id": "kominoge_around",
+  "title": "小蓑毛の鳥居周辺の家、祠、石垣・植生と畑",
+  "source": "kominoge_around.blend",
+  "layout": "layout.json",
+  "unit": "m",
+  "axes": "真東をX、真北をY、上をZとするメートル。headingはローカル+Y軸の真北から時計回りの角度。ground_mは鳥居地際から設置基準面まで。高さは写真推定。",
+  "generator": "blender_scripts/kominoge_around.py",
+  "build_command": "/opt/homebrew/bin/blender -b --factory-startup --python-exit-code 1 --python blender_scripts/kominoge_around.py",
+  "art": [
+    "textures/farm_cells.png",
+    "textures/farm_reed.png",
+    "textures/farm_shadecloth.png",
+    "textures/farm_vines.png",
+    "textures/house_block.png",
+    "textures/house_bluegreen.png",
+    "textures/house_board.png",
+    "textures/house_cream.png",
+    "textures/house_greenmetal.png",
+    "textures/house_ochre.png",
+    "textures/house_ochrewall.png",
+    "textures/house_plaster.png",
+    "textures/house_porchtile.png",
+    "textures/house_purple.png",
+    "textures/house_redtile.png",
+    "textures/house_rust.png",
+    "textures/house_sand.png",
+    "textures/house_shutter.png",
+    "textures/house_slate.png",
+    "textures/house_solar.png",
+    "textures/house_whiteboard.png",
+    "textures/house_zinc.png",
+    "textures/road_bamboo.png",
+    "textures/road_broadleaf.png",
+    "textures/road_clip.png",
+    "textures/road_copper.png",
+    "textures/road_crown.png",
+    "textures/road_crown_red.png",
+    "textures/road_east_stones.png",
+    "textures/road_east_stones_normal.png",
+    "textures/road_needles.png",
+    "textures/road_west_blocks.png",
+    "textures/road_west_blocks_normal.png"
+  ],
+  "counts": {
+    "groups": 62,
+    "mesh_objects": 79,
+    "triangles_by_group": {
+      "houses": 16498,
+      "roadside": 17139,
+      "farm": 5982
+    },
+    "wall_preview_triangles": 117,
+    "triangles_in_source": 39619,
+    "packed_images": 33
+  },
+  "geometry": "家と祠・草木・畑は立体。家の枠・雨戸・庇・塀を別部材として制作。自然石と谷積みは自作した色・法線画像。4つの石壁面は絵の縮尺と当て方を示す比較用。",
+  "references": {
+    "survey": "export/compare/kominoge_torii/around/objects_table.md",
+    "aerial": "export/compare/kominoge_torii/user_aerial.png",
+    "shots": "export/compare/kominoge_torii/around/work/t03_shots.json",
+    "tree_handoff": "export/compare/kominoge_torii/around/trees_table.json",
+    "measurement": "export/compare/kominoge_torii/around/work/t03_photo_dimensions.json",
+    "readback": "export/compare/kominoge_torii/around/work/check_t03.json"
+  },
+  "integration_notes": [
+    "collision は後で設定する当たり判定の意図。replaces は既存の輪郭または部品IDで、未対応は空配列。",
+    "preview_only の面は現場に重複配置せずT02の壁へ材質を渡す。林と畑の外周、道、島、鳥居・石灯籠はT01/T02の領域。",
+    "写真、地図、背景の道路、島、遠景は制作元.blendに含めていない。"
+  ],
+  "limitations": [
+    "祠の像・文字は見分けられず、内部は暗い段まで。脇の石状の物2つは外形のみ。",
+    "畑の発電板は航空写真からの推定。作物に隠れ、地上3地点から用途を識別できない。",
+    "見切れる家・屋根の奥、樹木の根元、園芸作物の品種は撮影範囲から推定。現地での実測なし。"
+  ],
+  "baked_for_game": false,
+  "integrated_in_game": false
+}

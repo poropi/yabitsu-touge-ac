@@ -1,0 +1,4528 @@
+{
+  "origin": {
+    "lat": 35.407314,
+    "lon": 139.2309668,
+    "ground_altitude_reference_m": 232.17
+  },
+  "axes": "真東をX、真北をY、上をZとするメートル。headingはローカル+Y軸の真北から時計回りの角度。ground_mは鳥居地際から設置基準面まで。高さは写真推定。",
+  "objects": [
+    {
+      "id": "house_purple",
+      "name": "東の紫壁の平屋（黒屋根）",
+      "label": "東の紫壁の平屋（黒屋根）",
+      "lat": 35.407188303,
+      "lon": 139.23113058,
+      "heading": 269.651,
+      "height_m": 5.5,
+      "ground_m": -0.95,
+      "collision": true,
+      "replaces": [
+        "g1057_m2296",
+        "g1053_m2290"
+      ],
+      "source_photos": [
+        "s08_e",
+        "mid_down",
+        "mid_e",
+        "n23_down",
+        "west_pass"
+      ],
+      "basis": "北側から橙屋根の西に紫の妻壁が見える。西側の同じ進入口から前後の妻屋根と車庫を確認。黒屋根の別棟として数えない。",
+      "parts": [
+        {
+          "name": "北向きの妻棟",
+          "pixel": [
+            691,
+            990
+          ],
+          "size_m": [
+            11.6,
+            7.45
+          ],
+          "bearing": 90,
+          "eave_m": 2.86,
+          "rise_m": 2.6,
+          "shape": "clipped",
+          "wall": "purple",
+          "cover": "slate",
+          "openings": {
+            "front": [
+              [
+                -0.23,
+                1.25,
+                0.8,
+                0.9,
+                "window"
+              ]
+            ],
+            "left": [
+              [
+                0.15,
+                1.15,
+                0.8,
+                0.85,
+                "window"
+              ]
+            ]
+          },
+          "trim": "rose",
+          "offset_m": [
+            0.6198,
+            -2.0974
+          ],
+          "yaw_local_deg": -180
+        },
+        {
+          "name": "西玄関の妻棟",
+          "pixel": [
+            648,
+            998
+          ],
+          "size_m": [
+            7.85,
+            6.1
+          ],
+          "bearing": 0,
+          "eave_m": 2.85,
+          "rise_m": 2.38,
+          "shape": "gable",
+          "wall": "purple",
+          "cover": "slate",
+          "openings": {
+            "left": [
+              [
+                0.17,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ]
+            ],
+            "back": [
+              [
+                0.22,
+                1.0,
+                1.69,
+                1.17,
+                "window"
+              ]
+            ]
+          },
+          "trim": "rose",
+          "recess": true,
+          "offset_m": [
+            -0.0885,
+            1.8238
+          ],
+          "yaw_local_deg": -270
+        },
+        {
+          "name": "南側の低い妻棟",
+          "pixel": [
+            644,
+            1032
+          ],
+          "size_m": [
+            7.15,
+            4.05
+          ],
+          "bearing": 0,
+          "eave_m": 2.65,
+          "rise_m": 1.32,
+          "shape": "clipped",
+          "wall": "purple",
+          "cover": "slate",
+          "openings": {
+            "left": [
+              [
+                0.02,
+                1.0,
+                0.7,
+                1.06,
+                "window"
+              ]
+            ],
+            "back": [
+              [
+                0.05,
+                1.0,
+                1.69,
+                1.17,
+                "window"
+              ]
+            ]
+          },
+          "trim": "rose",
+          "offset_m": [
+            -3.0992,
+            2.1885
+          ],
+          "yaw_local_deg": -270
+        },
+        {
+          "name": "畑沿いの弓形屋根の車庫",
+          "pixel": [
+            622,
+            942
+          ],
+          "size_m": [
+            5.22,
+            3.05
+          ],
+          "bearing": 0,
+          "eave_m": 2.06,
+          "rise_m": 0.3,
+          "shape": "bowcarport",
+          "wall": "steel",
+          "cover": "smoke",
+          "openings": {},
+          "offset_m": [
+            4.8701,
+            4.1947
+          ],
+          "yaw_local_deg": -270
+        },
+        {
+          "name": "玄関庇",
+          "pixel": [
+            612,
+            983
+          ],
+          "size_m": [
+            2.18,
+            3.25
+          ],
+          "bearing": 0,
+          "eave_m": 2.4,
+          "rise_m": 0.13,
+          "shape": "cantilever",
+          "wall": "steel",
+          "cover": "slate",
+          "openings": {},
+          "trim": "rose",
+          "offset_m": [
+            1.2397,
+            5.1066
+          ],
+          "yaw_local_deg": -270
+        }
+      ],
+      "pixel": [
+        668,
+        997
+      ],
+      "source_group": "houses",
+      "east_m": 14.87579,
+      "north_m": -13.94494
+    },
+    {
+      "id": "house_ochre",
+      "name": "南東奥の橙屋根の家",
+      "label": "南東奥の橙屋根の家",
+      "lat": 35.407170711,
+      "lon": 139.231284323,
+      "heading": 177.651,
+      "height_m": 7.91,
+      "ground_m": -1.64,
+      "collision": true,
+      "replaces": [
+        "g1069_m2298"
+      ],
+      "source_photos": [
+        "n23_down",
+        "mid_e",
+        "north_near"
+      ],
+      "basis": "深い軒の寄棟、薄いクリームの壁、暗色の縦枠と戸袋が北・西面に出る。庭の南側に近づく入口の正確な開きは植栽で見えない。",
+      "parts": [
+        {
+          "name": "寄棟の母屋",
+          "pixel": [
+            819,
+            1017
+          ],
+          "size_m": [
+            12.3,
+            10.15
+          ],
+          "bearing": 358,
+          "eave_m": 5.25,
+          "rise_m": 2.62,
+          "shape": "hip",
+          "wall": "cream",
+          "cover": "ochre",
+          "openings": {
+            "front": [
+              [
+                -0.29,
+                3.2,
+                1.45,
+                1.65,
+                "shutter"
+              ],
+              [
+                0.18,
+                3.35,
+                1.72,
+                1.42,
+                "shutter"
+              ]
+            ],
+            "left": [
+              [
+                -0.25,
+                3.15,
+                1.62,
+                1.68,
+                "shutter"
+              ],
+              [
+                0.13,
+                3.25,
+                0.82,
+                1.5,
+                "window"
+              ]
+            ],
+            "back": [
+              [
+                0.24,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ],
+              [
+                -0.23,
+                0.53,
+                1.8,
+                1.76,
+                "window"
+              ]
+            ]
+          },
+          "overhang": 0.68,
+          "offset_m": [
+            0.173,
+            -0.2718
+          ],
+          "yaw_local_deg": 180
+        },
+        {
+          "name": "南へ向く妻飾り",
+          "pixel": [
+            815,
+            1050
+          ],
+          "size_m": [
+            3.2,
+            3.65
+          ],
+          "bearing": 90,
+          "eave_m": 5.12,
+          "rise_m": 1.18,
+          "shape": "gable",
+          "wall": "cream",
+          "cover": "ochre",
+          "openings": {},
+          "overhang": 0.32,
+          "offset_m": [
+            0.6395,
+            2.6357
+          ],
+          "yaw_local_deg": -88
+        }
+      ],
+      "pixel": [
+        821,
+        1020
+      ],
+      "source_group": "houses",
+      "east_m": 28.83995,
+      "north_m": -15.89658
+    },
+    {
+      "id": "house_white_west",
+      "name": "南西の白い二階家（青緑屋根）",
+      "label": "南西の白い二階家（青緑屋根）",
+      "lat": 35.407134723,
+      "lon": 139.230629984,
+      "heading": 45.651,
+      "height_m": 7.17,
+      "ground_m": 0.69,
+      "collision": true,
+      "replaces": [
+        "g1011_m2302"
+      ],
+      "source_photos": [
+        "s33_w",
+        "s21_w",
+        "s08_w",
+        "east_side",
+        "up_far"
+      ],
+      "basis": "青緑屋根の区画と、石積み上で見える白壁・段違いの寄棟二階、南寄りの平屋の張り出し、南東の玄関を照合。",
+      "parts": [
+        {
+          "name": "二階主棟",
+          "pixel": [
+            147,
+            1042
+          ],
+          "size_m": [
+            10.4,
+            8.65
+          ],
+          "bearing": 46,
+          "eave_m": 5.73,
+          "rise_m": 1.4,
+          "shape": "hip",
+          "wall": "plaster",
+          "cover": "bluegreen",
+          "openings": {
+            "front": [
+              [
+                -0.22,
+                3.55,
+                1.68,
+                1.16,
+                "shutter"
+              ],
+              [
+                0.21,
+                3.55,
+                1.68,
+                1.16,
+                "shutter"
+              ]
+            ],
+            "right": [
+              [
+                -0.22,
+                3.6,
+                1.43,
+                1.15,
+                "shutter"
+              ],
+              [
+                0.18,
+                3.6,
+                1.35,
+                1.15,
+                "shutter"
+              ],
+              [
+                0.03,
+                1.1,
+                1.7,
+                1.17,
+                "window"
+              ]
+            ],
+            "back": [
+              [
+                -0.1,
+                3.6,
+                1.48,
+                1.1,
+                "window"
+              ]
+            ]
+          },
+          "overhang": 0.56,
+          "offset_m": [
+            -2.6038,
+            -0.2744
+          ],
+          "yaw_local_deg": 0
+        },
+        {
+          "name": "北東の二階張出し",
+          "pixel": [
+            177,
+            1022
+          ],
+          "size_m": [
+            6.55,
+            6.35
+          ],
+          "bearing": 46,
+          "eave_m": 5.69,
+          "rise_m": 1.08,
+          "shape": "hip",
+          "wall": "plaster",
+          "cover": "bluegreen",
+          "openings": {
+            "front": [
+              [
+                0.01,
+                3.64,
+                1.6,
+                1.15,
+                "shutter"
+              ]
+            ],
+            "right": [
+              [
+                -0.06,
+                3.64,
+                0.86,
+                1.13,
+                "shutter"
+              ]
+            ]
+          },
+          "offset_m": [
+            -1.9774,
+            2.9237
+          ],
+          "yaw_local_deg": 0
+        },
+        {
+          "name": "南側の平屋",
+          "pixel": [
+            196,
+            1111
+          ],
+          "size_m": [
+            7.5,
+            7.7
+          ],
+          "bearing": 136,
+          "eave_m": 2.93,
+          "rise_m": 1.31,
+          "shape": "gable",
+          "wall": "plaster",
+          "cover": "bluegreen",
+          "openings": {
+            "front": [
+              [
+                -0.2,
+                0.7,
+                1.7,
+                1.45,
+                "shutter"
+              ],
+              [
+                0.25,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ]
+            ],
+            "left": [
+              [
+                -0.1,
+                0.53,
+                1.6,
+                1.74,
+                "window"
+              ]
+            ],
+            "right": [
+              [
+                0.1,
+                0.7,
+                1.62,
+                1.5,
+                "window"
+              ]
+            ]
+          },
+          "offset_m": [
+            4.8951,
+            -1.3044
+          ],
+          "yaw_local_deg": 90
+        },
+        {
+          "name": "玄関前の庇",
+          "pixel": [
+            213,
+            1080
+          ],
+          "size_m": [
+            3.5,
+            2.6
+          ],
+          "bearing": 46,
+          "eave_m": 2.49,
+          "rise_m": 0.53,
+          "shape": "hipcanopy",
+          "wall": "steel",
+          "cover": "bluegreen",
+          "openings": {},
+          "offset_m": [
+            3.9974,
+            1.7175
+          ],
+          "yaw_local_deg": 0
+        }
+      ],
+      "pixel": [
+        169,
+        1061
+      ],
+      "source_group": "houses",
+      "east_m": -30.59231,
+      "north_m": -19.88913
+    },
+    {
+      "id": "house_white_siding",
+      "name": "南東手前の板張り二階家と平屋の続き",
+      "label": "南東手前の板張り二階家と平屋の続き",
+      "lat": 35.406906704,
+      "lon": 139.231001152,
+      "heading": 262.651,
+      "height_m": 6.85,
+      "ground_m": -3.02,
+      "collision": true,
+      "replaces": [
+        "g1047_m2326"
+      ],
+      "source_photos": [
+        "s52_up",
+        "s52_e",
+        "s33_down",
+        "s33_e",
+        "up_far"
+      ],
+      "basis": "街道に白い縦板。上階は引違い窓と茶の戸袋、北妻には広窓と小窓、南に格子の物干し。東の下屋は古い板金葺き、南に和風の玄関。",
+      "parts": [
+        {
+          "name": "道路沿いの妻棟",
+          "pixel": [
+            510,
+            1346
+          ],
+          "size_m": [
+            9.05,
+            6.15
+          ],
+          "bearing": 83,
+          "eave_m": 5.53,
+          "rise_m": 1.28,
+          "shape": "gable",
+          "wall": "whiteboard",
+          "cover": "zinc",
+          "openings": {
+            "back": [
+              [
+                -0.295,
+                1.04,
+                1.68,
+                1.37,
+                "shutter_right"
+              ],
+              [
+                0.126,
+                1.62,
+                1.71,
+                0.76,
+                "window"
+              ],
+              [
+                0.007,
+                4.4,
+                3.15,
+                0.99,
+                "both"
+              ]
+            ],
+            "left": [
+              [
+                0.1,
+                3.58,
+                2.03,
+                1.24,
+                "rail"
+              ],
+              [
+                -0.33,
+                4.08,
+                0.7,
+                0.75,
+                "window"
+              ],
+              [
+                0.14,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ]
+            ],
+            "right": [
+              [
+                0,
+                3.25,
+                2.2,
+                1.65,
+                "rail"
+              ],
+              [
+                0.07,
+                0.24,
+                2.3,
+                1.96,
+                "window"
+              ]
+            ]
+          },
+          "overhang": 0.33,
+          "utility": true,
+          "offset_m": [
+            0.5637,
+            2.4114
+          ],
+          "yaw_local_deg": -180
+        },
+        {
+          "name": "東側の低い下屋",
+          "pixel": [
+            579,
+            1342
+          ],
+          "size_m": [
+            9.8,
+            5.6
+          ],
+          "bearing": 83,
+          "eave_m": 2.77,
+          "rise_m": 0.8,
+          "shape": "gable",
+          "wall": "sand",
+          "cover": "rust",
+          "openings": {
+            "left": [
+              [
+                0.12,
+                0.67,
+                2.4,
+                1.63,
+                "shutter"
+              ]
+            ],
+            "right": [
+              [
+                0.18,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ]
+            ]
+          },
+          "overhang": 0.29,
+          "offset_m": [
+            0.1485,
+            -3.8769
+          ],
+          "yaw_local_deg": -180
+        },
+        {
+          "name": "北側一階の小庇",
+          "pixel": [
+            510,
+            1295
+          ],
+          "size_m": [
+            3.1,
+            0.88
+          ],
+          "bearing": 353,
+          "eave_m": 2.47,
+          "rise_m": 0.1,
+          "shape": "cantilever",
+          "wall": "steel",
+          "cover": "zinc",
+          "openings": {},
+          "offset_m": [
+            5.046,
+            1.861
+          ],
+          "yaw_local_deg": 90
+        },
+        {
+          "name": "南玄関の庇",
+          "pixel": [
+            558,
+            1402
+          ],
+          "size_m": [
+            3.2,
+            2.0
+          ],
+          "bearing": 353,
+          "eave_m": 2.54,
+          "rise_m": 0.61,
+          "shape": "gablecanopy",
+          "wall": "wood",
+          "cover": "slate",
+          "openings": {},
+          "offset_m": [
+            -4.8914,
+            -1.3288
+          ],
+          "yaw_local_deg": 90
+        }
+      ],
+      "pixel": [
+        537,
+        1349
+      ],
+      "source_group": "houses",
+      "east_m": 3.12013,
+      "north_m": -45.18584
+    },
+    {
+      "id": "house_white_rail",
+      "name": "板張りの家の北の枝道沿いの白い柵",
+      "label": "板張りの家の北の枝道沿いの白い柵",
+      "lat": 35.40698374,
+      "lon": 139.23108391,
+      "heading": 354.651,
+      "height_m": 1.11,
+      "ground_m": -2.79,
+      "collision": true,
+      "replaces": [],
+      "source_photos": [
+        "s33_e",
+        "s33_down",
+        "s52_up"
+      ],
+      "basis": "枝道の舗装と一段低い宅地の境に立つ白塗りの縦格子。県道との角から現代的な白い棟の手前までを側方・南向きの二視点で確認。",
+      "parts": [
+        {
+          "name": "白い鋼製の縦格子",
+          "pixel": [
+            620,
+            1253
+          ],
+          "size_m": [
+            27.9,
+            0.09
+          ],
+          "bearing": 355,
+          "eave_m": 1.07,
+          "rise_m": 0,
+          "shape": "rail",
+          "wall": "metal",
+          "cover": "metal",
+          "openings": {},
+          "offset_m": [
+            0.0,
+            0.0
+          ],
+          "yaw_local_deg": 0
+        }
+      ],
+      "pixel": [
+        620,
+        1253
+      ],
+      "source_group": "houses",
+      "east_m": 10.63688,
+      "north_m": -36.63938
+    },
+    {
+      "id": "house_solar",
+      "name": "板張りの東奥の白い棟と屋上のパネル",
+      "label": "板張りの東奥の白い棟と屋上のパネル",
+      "lat": 35.406925264,
+      "lon": 139.231201813,
+      "heading": 352.651,
+      "height_m": 6.31,
+      "ground_m": -2.87,
+      "collision": true,
+      "replaces": [
+        "g1063_m2329"
+      ],
+      "source_photos": [
+        "s33_e",
+        "s52_e",
+        "user_aerial"
+      ],
+      "basis": "枝道から白い外壁と小さな縦窓が並ぶ。航空写真では屋根の大半に濃紺の長方形が並ぶ。",
+      "parts": [
+        {
+          "name": "東の白い棟",
+          "pixel": [
+            739,
+            1326
+          ],
+          "size_m": [
+            15.55,
+            9.4
+          ],
+          "bearing": 353,
+          "eave_m": 5.42,
+          "rise_m": 0.85,
+          "shape": "shed",
+          "wall": "plaster",
+          "cover": "zinc",
+          "openings": {
+            "front": [
+              [
+                -0.36,
+                3.76,
+                0.76,
+                1.03,
+                "window"
+              ],
+              [
+                -0.23,
+                3.76,
+                0.76,
+                1.03,
+                "window"
+              ],
+              [
+                -0.1,
+                3.76,
+                0.76,
+                1.03,
+                "window"
+              ],
+              [
+                0.1,
+                3.76,
+                0.76,
+                1.03,
+                "window"
+              ],
+              [
+                0.29,
+                3.76,
+                0.76,
+                1.03,
+                "window"
+              ]
+            ],
+            "left": [
+              [
+                -0.25,
+                3.7,
+                0.67,
+                1.12,
+                "window"
+              ],
+              [
+                -0.08,
+                3.7,
+                0.67,
+                1.12,
+                "window"
+              ],
+              [
+                0.18,
+                3.7,
+                0.67,
+                1.12,
+                "window"
+              ],
+              [
+                0.32,
+                3.7,
+                0.67,
+                1.12,
+                "window"
+              ]
+            ],
+            "back": [
+              [
+                0.28,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ],
+              [
+                -0.2,
+                3.68,
+                1.2,
+                1.17,
+                "window"
+              ]
+            ]
+          },
+          "solar": true,
+          "overhang": 0.32,
+          "offset_m": [
+            0.1918,
+            0.0657
+          ],
+          "yaw_local_deg": 0
+        }
+      ],
+      "pixel": [
+        737,
+        1327
+      ],
+      "source_group": "houses",
+      "east_m": 21.34581,
+      "north_m": -43.12675
+    },
+    {
+      "id": "house_red",
+      "name": "南西の赤屋根の家",
+      "label": "南西の赤屋根の家",
+      "lat": 35.406868437,
+      "lon": 139.230690198,
+      "heading": 90.651,
+      "height_m": 6.95,
+      "ground_m": -2.62,
+      "collision": true,
+      "replaces": [
+        "g1016_m2330"
+      ],
+      "source_photos": [
+        "s52_w",
+        "s33_w",
+        "s21_down",
+        "east_side"
+      ],
+      "basis": "茶がかった灰色の壁、上階に赤紫の寄棟、正面の低い屋根に黒い板。東向きの庭へ出る玄関と広い下屋。",
+      "parts": [
+        {
+          "name": "主屋",
+          "pixel": [
+            216,
+            1374
+          ],
+          "size_m": [
+            13.0,
+            7.2
+          ],
+          "bearing": 1,
+          "eave_m": 5.51,
+          "rise_m": 1.4,
+          "shape": "hip",
+          "wall": "sand",
+          "cover": "redtile",
+          "openings": {
+            "front": [
+              [
+                -0.24,
+                3.74,
+                1.62,
+                1.12,
+                "window"
+              ],
+              [
+                0.19,
+                3.74,
+                1.62,
+                1.12,
+                "window"
+              ]
+            ],
+            "right": [
+              [
+                0.0,
+                3.74,
+                1.6,
+                1.16,
+                "window"
+              ]
+            ],
+            "back": [
+              [
+                0.18,
+                3.6,
+                1.63,
+                1.28,
+                "shutter"
+              ]
+            ]
+          },
+          "offset_m": [
+            -1.8417,
+            -1.0354
+          ],
+          "yaw_local_deg": -90
+        },
+        {
+          "name": "庭に向く下屋",
+          "pixel": [
+            274,
+            1404
+          ],
+          "size_m": [
+            7.5,
+            5.55
+          ],
+          "bearing": 91,
+          "eave_m": 2.91,
+          "rise_m": 1.12,
+          "shape": "hip",
+          "wall": "sand",
+          "cover": "redtile",
+          "openings": {
+            "front": [
+              [
+                0.22,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ],
+              [
+                -0.2,
+                0.38,
+                1.69,
+                1.81,
+                "window"
+              ]
+            ],
+            "right": [
+              [
+                0.05,
+                0.68,
+                1.67,
+                1.43,
+                "window"
+              ]
+            ]
+          },
+          "solar_strip": true,
+          "offset_m": [
+            0.722,
+            4.2992
+          ],
+          "yaw_local_deg": 0
+        },
+        {
+          "name": "南側の張り出し",
+          "pixel": [
+            194,
+            1421
+          ],
+          "size_m": [
+            10.0,
+            4.75
+          ],
+          "bearing": 1,
+          "eave_m": 2.87,
+          "rise_m": 1.0,
+          "shape": "hip",
+          "wall": "sand",
+          "cover": "redtile",
+          "openings": {
+            "back": [
+              [
+                -0.18,
+                0.53,
+                1.62,
+                1.74,
+                "window"
+              ],
+              [
+                0.15,
+                0.52,
+                1.65,
+                1.76,
+                "window"
+              ]
+            ]
+          },
+          "offset_m": [
+            2.3544,
+            -2.9686
+          ],
+          "yaw_local_deg": -90
+        }
+      ],
+      "pixel": [
+        227,
+        1395
+      ],
+      "source_group": "houses",
+      "east_m": -25.12328,
+      "north_m": -49.43119
+    },
+    {
+      "id": "house_wall_red",
+      "name": "赤屋根の家の道路沿いの塀",
+      "label": "赤屋根の家の道路沿いの塀",
+      "lat": 35.406880267,
+      "lon": 139.230821633,
+      "heading": 90.651,
+      "height_m": 1.4,
+      "ground_m": -3.17,
+      "collision": true,
+      "replaces": [],
+      "source_photos": [
+        "s52_w",
+        "s33_down",
+        "s21_down"
+      ],
+      "basis": "道路脇の化粧ブロック塀に金属縦格子入りの低い開口が三つ。南の出入口は空ける。細い庭木は別の部品。",
+      "parts": [
+        {
+          "name": "化粧ブロックと柵",
+          "pixel": [
+            356,
+            1394
+          ],
+          "size_m": [
+            11.8,
+            0.19
+          ],
+          "bearing": 91,
+          "eave_m": 1.36,
+          "rise_m": 0,
+          "shape": "fence",
+          "wall": "block",
+          "cover": "stone",
+          "openings": {},
+          "offset_m": [
+            1.1541,
+            -0.1623
+          ],
+          "yaw_local_deg": 0
+        }
+      ],
+      "pixel": [
+        358,
+        1381
+      ],
+      "source_group": "houses",
+      "east_m": -13.18526,
+      "north_m": -48.11878
+    },
+    {
+      "id": "house_carport_red",
+      "name": "赤屋根の家の道寄りの車庫",
+      "label": "赤屋根の家の道寄りの車庫",
+      "lat": 35.406800349,
+      "lon": 139.230801144,
+      "heading": 90.651,
+      "height_m": 2.32,
+      "ground_m": -3.77,
+      "collision": true,
+      "replaces": [
+        "g1026_m2338"
+      ],
+      "source_photos": [
+        "s52_w",
+        "s98_up",
+        "user_aerial"
+      ],
+      "basis": "低い片流れの金属屋根、赤茶の細い柱、南の出入口側の灰色の塀。",
+      "parts": [
+        {
+          "name": "矩形の開放車庫",
+          "pixel": [
+            337,
+            1481
+          ],
+          "size_m": [
+            5.65,
+            3.0
+          ],
+          "bearing": 1,
+          "eave_m": 2.05,
+          "rise_m": 0.23,
+          "shape": "carport",
+          "wall": "iron",
+          "cover": "slate",
+          "openings": {},
+          "offset_m": [
+            -0.0,
+            0.0
+          ],
+          "yaw_local_deg": -90
+        }
+      ],
+      "pixel": [
+        337,
+        1481
+      ],
+      "source_group": "houses",
+      "east_m": -15.04626,
+      "north_m": -56.98497
+    },
+    {
+      "id": "house_red_store",
+      "name": "赤屋根宅の奥の緑屋根の倉庫",
+      "label": "赤屋根宅の奥の緑屋根の倉庫",
+      "lat": 35.406886926,
+      "lon": 139.230556529,
+      "heading": 45.651,
+      "height_m": 3.46,
+      "ground_m": -2.89,
+      "collision": true,
+      "replaces": [
+        "g1005_m2329"
+      ],
+      "source_photos": [
+        "s52_w",
+        "user_aerial"
+      ],
+      "basis": "庭越しの小窓付きの淡い黄土色の壁、航空写真で緑屋根の方向を読んだ。物置の奥は簡略。",
+      "parts": [
+        {
+          "name": "物置",
+          "pixel": [
+            95,
+            1371
+          ],
+          "size_m": [
+            6.1,
+            4.45
+          ],
+          "bearing": 42,
+          "eave_m": 2.72,
+          "rise_m": 0.7,
+          "shape": "gable",
+          "wall": "ochrewall",
+          "cover": "greenmetal",
+          "openings": {
+            "front": [
+              [
+                0,
+                1.1,
+                1.38,
+                0.89,
+                "window"
+              ]
+            ],
+            "right": [
+              [
+                0.04,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ]
+            ]
+          },
+          "offset_m": [
+            0.0633,
+            0.0656
+          ],
+          "yaw_local_deg": -4
+        }
+      ],
+      "pixel": [
+        94,
+        1371
+      ],
+      "source_group": "houses",
+      "east_m": -37.26419,
+      "north_m": -47.37996
+    },
+    {
+      "id": "house_sw_gray",
+      "name": "南西端にかかる灰瓦屋根の家",
+      "label": "南西端にかかる灰瓦屋根の家",
+      "lat": 35.406798118,
+      "lon": 139.230514019,
+      "heading": 122.651,
+      "height_m": 5.46,
+      "ground_m": -3.39,
+      "collision": true,
+      "replaces": [
+        "g1000_m2338"
+      ],
+      "source_photos": [
+        "s52_w",
+        "s33_w",
+        "user_aerial"
+      ],
+      "basis": "南西端の寄棟。植栽・母屋に隠れ道からの外壁の確認は一部のみ。2段の屋根と見える壁を簡略。",
+      "parts": [
+        {
+          "name": "灰色の寄棟",
+          "pixel": [
+            46,
+            1470
+          ],
+          "size_m": [
+            11.8,
+            9.5
+          ],
+          "bearing": 33,
+          "eave_m": 3.28,
+          "rise_m": 2.14,
+          "shape": "hip",
+          "wall": "cream",
+          "cover": "slate",
+          "openings": {
+            "right": [
+              [
+                0.05,
+                1.03,
+                1.69,
+                1.17,
+                "shutter"
+              ]
+            ],
+            "back": [
+              [
+                0.19,
+                1.02,
+                1.69,
+                1.17,
+                "window"
+              ]
+            ]
+          },
+          "offset_m": [
+            -0.6428,
+            -0.9611
+          ],
+          "yaw_local_deg": -90
+        },
+        {
+          "name": "張出し",
+          "pixel": [
+            81,
+            1491
+          ],
+          "size_m": [
+            4.5,
+            4.7
+          ],
+          "bearing": 33,
+          "eave_m": 2.8,
+          "rise_m": 0.85,
+          "shape": "hip",
+          "wall": "cream",
+          "cover": "slate",
+          "openings": {},
+          "offset_m": [
+            -0.8216,
+            2.7284
+          ],
+          "yaw_local_deg": -90
+        }
+      ],
+      "pixel": [
+        51,
+        1482
+      ],
+      "source_group": "houses",
+      "east_m": -41.12535,
+      "north_m": -57.2324
+    },
+    {
+      "id": "house_west_white_shed",
+      "name": "南西端の明るい板金倉庫",
+      "label": "南西端の明るい板金倉庫",
+      "lat": 35.407054133,
+      "lon": 139.230474965,
+      "heading": 132.651,
+      "height_m": 3.61,
+      "ground_m": -1.64,
+      "collision": true,
+      "replaces": [
+        "g997_m2310"
+      ],
+      "source_photos": [
+        "s33_w",
+        "user_aerial"
+      ],
+      "basis": "西端で白い長方形の屋根の一部が見える。枝道奥の小屋と屋根の明度を照合。高さ・隠れた壁を簡略。",
+      "parts": [
+        {
+          "name": "板金の小屋",
+          "pixel": [
+            9,
+            1159
+          ],
+          "size_m": [
+            6.8,
+            5.35
+          ],
+          "bearing": 43,
+          "eave_m": 2.63,
+          "rise_m": 0.94,
+          "shape": "gable",
+          "wall": "board",
+          "cover": "zinc",
+          "openings": {
+            "right": [
+              [
+                0.0,
+                1.15,
+                1.2,
+                0.84,
+                "window"
+              ]
+            ]
+          },
+          "offset_m": [
+            0.1814,
+            -0.4542
+          ],
+          "yaw_local_deg": -90
+        }
+      ],
+      "pixel": [
+        14,
+        1161
+      ],
+      "source_group": "houses",
+      "east_m": -44.67242,
+      "north_m": -28.82981
+    },
+    {
+      "id": "house_east_store",
+      "name": "橙屋根の北東の物置",
+      "label": "橙屋根の北東の物置",
+      "lat": 35.407234169,
+      "lon": 139.231365175,
+      "heading": 179.651,
+      "height_m": 2.69,
+      "ground_m": -0.71,
+      "collision": true,
+      "replaces": [
+        "g1076_m2290"
+      ],
+      "source_photos": [
+        "mid_e",
+        "user_aerial"
+      ],
+      "basis": "庭の奥にある淡い長方形の屋根。壁と入口は道から植栽と住宅に隠れるため収納棟の輪郭だけ。",
+      "parts": [
+        {
+          "name": "奥の小屋",
+          "pixel": [
+            902,
+            941
+          ],
+          "size_m": [
+            5.65,
+            3.65
+          ],
+          "bearing": 0,
+          "eave_m": 2.35,
+          "rise_m": 0.3,
+          "shape": "shed",
+          "wall": "board",
+          "cover": "zinc",
+          "openings": {},
+          "offset_m": [
+            -0.0,
+            0.0
+          ],
+          "yaw_local_deg": -180
+        }
+      ],
+      "pixel": [
+        902,
+        941
+      ],
+      "source_group": "houses",
+      "east_m": 36.18355,
+      "north_m": -8.85646
+    },
+    {
+      "id": "house_garden_outbuildings",
+      "name": "東の二軒の南庭にある小屋根",
+      "label": "東の二軒の南庭にある小屋根",
+      "lat": 35.407073451,
+      "lon": 139.231147499,
+      "heading": 179.651,
+      "height_m": 2.49,
+      "ground_m": -0.72,
+      "collision": true,
+      "replaces": [
+        "g1057_m2306",
+        "g1057_m2310"
+      ],
+      "source_photos": [
+        "s33_e",
+        "s21_e",
+        "user_aerial"
+      ],
+      "basis": "航空写真で中庭に二つの小屋根を確認。南の枝道からは生け垣が遮り内部を同定できず、立上りを控えて簡略化。",
+      "parts": [
+        {
+          "name": "北の細い屋根",
+          "pixel": [
+            694,
+            1113
+          ],
+          "size_m": [
+            7.45,
+            2.34
+          ],
+          "bearing": 1,
+          "eave_m": 2.08,
+          "rise_m": 0.27,
+          "shape": "shed",
+          "wall": "board",
+          "cover": "zinc",
+          "openings": {},
+          "offset_m": [
+            -0.9119,
+            -2.4793
+          ],
+          "yaw_local_deg": -179
+        },
+        {
+          "name": "南の小屋根",
+          "pixel": [
+            677,
+            1163
+          ],
+          "size_m": [
+            6.2,
+            2.54
+          ],
+          "bearing": 0,
+          "eave_m": 2.08,
+          "rise_m": 0.37,
+          "shape": "carport",
+          "wall": "steel",
+          "cover": "rust",
+          "openings": {},
+          "offset_m": [
+            0.6383,
+            1.948
+          ],
+          "yaw_local_deg": -180
+        }
+      ],
+      "pixel": [
+        684,
+        1141
+      ],
+      "source_group": "houses",
+      "east_m": 16.41254,
+      "north_m": -26.68674
+    },
+    {
+      "id": "house_east_edge",
+      "name": "東端の二つの屋根",
+      "label": "東端の二つの屋根",
+      "lat": 35.407189241,
+      "lon": 139.231478961,
+      "heading": 269.651,
+      "height_m": 4.63,
+      "ground_m": -1.34,
+      "collision": true,
+      "replaces": [
+        "g1088_m2294",
+        "g1086_m2302"
+      ],
+      "source_photos": [
+        "west_pass",
+        "user_aerial"
+      ],
+      "basis": "航空写真の右端に明色と赤の切れた屋根。主屋・木が遮るため写る範囲の奥行き・外壁は簡略。",
+      "parts": [
+        {
+          "name": "明るい屋根",
+          "pixel": [
+            1024,
+            962
+          ],
+          "size_m": [
+            11.6,
+            7.2
+          ],
+          "bearing": 90,
+          "eave_m": 3.35,
+          "rise_m": 1.24,
+          "shape": "gable",
+          "wall": "cream",
+          "cover": "zinc",
+          "openings": {},
+          "offset_m": [
+            3.1877,
+            -0.8207
+          ],
+          "yaw_local_deg": -180
+        },
+        {
+          "name": "赤い小屋根",
+          "pixel": [
+            1016,
+            1066
+          ],
+          "size_m": [
+            5.2,
+            5.33
+          ],
+          "bearing": 0,
+          "eave_m": 2.8,
+          "rise_m": 0.74,
+          "shape": "gable",
+          "wall": "board",
+          "cover": "redtile",
+          "openings": {},
+          "offset_m": [
+            -6.0212,
+            -0.0912
+          ],
+          "yaw_local_deg": -270
+        }
+      ],
+      "pixel": [
+        1015,
+        998
+      ],
+      "source_group": "houses",
+      "east_m": 46.51851,
+      "north_m": -13.84077
+    },
+    {
+      "id": "house_se_long",
+      "name": "南東端の長い二階棟",
+      "label": "南東端の長い二階棟",
+      "lat": 35.406723677,
+      "lon": 139.231271583,
+      "heading": 345.651,
+      "height_m": 6.11,
+      "ground_m": -4.53,
+      "collision": true,
+      "replaces": [
+        "v1068_m2348"
+      ],
+      "source_photos": [
+        "s52_e",
+        "user_aerial"
+      ],
+      "basis": "砂利の奥側に長い外廊下と外階段。航空写真下端に明るい屋根がかかる。奥行きは地理院系の旧輪郭を補助に使用。",
+      "parts": [
+        {
+          "name": "外廊下の棟",
+          "pixel": [
+            791,
+            1585
+          ],
+          "size_m": [
+            40.8,
+            15.3
+          ],
+          "bearing": 348,
+          "eave_m": 5.75,
+          "rise_m": 0.32,
+          "shape": "flat",
+          "wall": "plaster",
+          "cover": "zinc",
+          "openings": {
+            "front": [
+              [
+                -0.4,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ],
+              [
+                -0.3,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ],
+              [
+                -0.19,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ],
+              [
+                -0.09,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ],
+              [
+                0.01,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ],
+              [
+                0.14,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ],
+              [
+                0.25,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ],
+              [
+                0.37,
+                3.2,
+                1.2,
+                1.68,
+                "window"
+              ]
+            ]
+          },
+          "gallery": true,
+          "offset_m": [
+            -1.3458,
+            -0.1207
+          ],
+          "yaw_local_deg": 2
+        }
+      ],
+      "pixel": [
+        805,
+        1580
+      ],
+      "source_group": "houses",
+      "east_m": 27.68296,
+      "north_m": -65.491
+    },
+    {
+      "id": "house_south_warehouse",
+      "name": "南の大きな銀色屋根の倉庫",
+      "label": "南の大きな銀色屋根の倉庫",
+      "lat": 35.406699604,
+      "lon": 139.23076575,
+      "heading": 87.651,
+      "height_m": 4.76,
+      "ground_m": -4.25,
+      "collision": true,
+      "replaces": [
+        "g1024_m2350"
+      ],
+      "source_photos": [
+        "s52_down",
+        "s33_down",
+        "s52_w",
+        "user_aerial"
+      ],
+      "basis": "南向きで赤屋根宅の車庫に続いて県道西に見える、金属板の大きな切妻。撮影点の違うs33_downも同じ稜線を示す。屋根北縁が航空写真南端にかかるため、地理院由来の旧輪郭で南半と方位を補った。道側の小さな青い庇を再現。",
+      "parts": [
+        {
+          "name": "銀板の切妻",
+          "pixel": [
+            301,
+            1606
+          ],
+          "size_m": [
+            14.15,
+            8.38
+          ],
+          "bearing": 358,
+          "eave_m": 3.05,
+          "rise_m": 1.67,
+          "shape": "gable",
+          "wall": "ochrewall",
+          "cover": "zinc",
+          "openings": {
+            "front": [
+              [
+                0.27,
+                1.22,
+                1.15,
+                0.8,
+                "window"
+              ]
+            ],
+            "right": [
+              [
+                -0.26,
+                0.92,
+                1.35,
+                1.15,
+                "window"
+              ],
+              [
+                0.04,
+                0.92,
+                1.35,
+                1.15,
+                "window"
+              ],
+              [
+                0.28,
+                0.15,
+                1.18,
+                2.12,
+                "door"
+              ]
+            ]
+          },
+          "overhang": 0.34,
+          "low_detail": true,
+          "offset_m": [
+            -0.0885,
+            0.0031
+          ],
+          "yaw_local_deg": 270
+        },
+        {
+          "name": "道側の青い小庇",
+          "pixel": [
+            379,
+            1608
+          ],
+          "size_m": [
+            0.93,
+            4.5
+          ],
+          "bearing": 358,
+          "eave_m": 2.22,
+          "rise_m": 0.11,
+          "shape": "cantilever",
+          "wall": "steel",
+          "cover": "bluegreen",
+          "openings": {},
+          "offset_m": [
+            0.3367,
+            7.1053
+          ],
+          "yaw_local_deg": 270
+        }
+      ],
+      "pixel": [
+        301,
+        1607
+      ],
+      "source_group": "houses",
+      "east_m": -18.26106,
+      "north_m": -68.16172
+    },
+    {
+      "id": "house_southwest_edge",
+      "name": "南西端で一部見える付属棟",
+      "label": "南西端で一部見える付属棟",
+      "lat": 35.406728433,
+      "lon": 139.230624977,
+      "heading": 0.651,
+      "height_m": 3.59,
+      "ground_m": -3.57,
+      "collision": true,
+      "replaces": [
+        "g1011_m2348"
+      ],
+      "source_photos": [
+        "user_aerial"
+      ],
+      "basis": "南端にかかる屋根の明るい端部のみ確認。道からは庭木・別棟に隠れ、窓や入口の形は省略。",
+      "parts": [
+        {
+          "name": "南端の屋根",
+          "pixel": [
+            176,
+            1602
+          ],
+          "size_m": [
+            7.8,
+            7.3
+          ],
+          "bearing": 5,
+          "eave_m": 2.7,
+          "rise_m": 0.85,
+          "shape": "gable",
+          "wall": "board",
+          "cover": "zinc",
+          "openings": {},
+          "offset_m": [
+            1.4171,
+            -2.8092
+          ],
+          "yaw_local_deg": 4
+        }
+      ],
+      "pixel": [
+        161,
+        1570
+      ],
+      "source_group": "houses",
+      "east_m": -31.04724,
+      "north_m": -64.96336
+    },
+    {
+      "id": "road_wall_west",
+      "label": "西の歩道に沿う谷積み",
+      "kind": "wall",
+      "lat": 35.407044722,
+      "lon": 139.230839415,
+      "heading": 0,
+      "height_m": 1.55,
+      "ground_m": -2.3915,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_up",
+        "n23_w",
+        "wall_west",
+        "n64_w"
+      ],
+      "aerial_px": [
+        376.93,
+        1175.07
+      ],
+      "basis": "T02の試験KN5の壁の上下の頂点を読み取り。資料は壁の見た目だけを引き継ぐ。",
+      "preview_only": true,
+      "side": "west",
+      "material_target": "1WALL_kominoge_west",
+      "section": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.6,
+            -0.0039,
+            0.2
+          ]
+        ],
+        [
+          [
+            0.0813,
+            2.5713,
+            0.1818
+          ],
+          [
+            -0.5185,
+            2.5809,
+            1.8201
+          ]
+        ],
+        [
+          [
+            0.2127,
+            5.141,
+            0.3633
+          ],
+          [
+            -0.3868,
+            5.1644,
+            2.1133
+          ]
+        ],
+        [
+          [
+            0.4038,
+            7.694,
+            0.5408
+          ],
+          [
+            -0.1952,
+            7.7287,
+            2.2908
+          ]
+        ],
+        [
+          [
+            0.6319,
+            10.2364,
+            0.7171
+          ],
+          [
+            0.0335,
+            10.2809,
+            2.4671
+          ]
+        ],
+        [
+          [
+            0.8264,
+            12.7892,
+            0.889
+          ],
+          [
+            0.2291,
+            12.8454,
+            2.639
+          ]
+        ],
+        [
+          [
+            1.0619,
+            15.3484,
+            1.0597
+          ],
+          [
+            0.466,
+            15.4181,
+            2.8097
+          ]
+        ],
+        [
+          [
+            1.3579,
+            17.8934,
+            1.2261
+          ],
+          [
+            0.7635,
+            17.9752,
+            2.9761
+          ]
+        ],
+        [
+          [
+            1.6674,
+            20.4131,
+            1.3912
+          ],
+          [
+            1.074,
+            20.5018,
+            3.1412
+          ]
+        ],
+        [
+          [
+            1.9685,
+            22.9111,
+            1.5532
+          ],
+          [
+            1.3753,
+            23.0012,
+            3.3032
+          ]
+        ],
+        [
+          [
+            2.3331,
+            25.387,
+            1.7138
+          ],
+          [
+            1.7397,
+            25.4762,
+            3.4638
+          ]
+        ],
+        [
+          [
+            2.6993,
+            27.8612,
+            1.873
+          ],
+          [
+            2.1058,
+            27.9491,
+            3.623
+          ]
+        ],
+        [
+          [
+            3.0685,
+            30.3379,
+            2.0307
+          ],
+          [
+            2.4749,
+            30.4253,
+            3.7807
+          ]
+        ],
+        [
+          [
+            3.4483,
+            32.8163,
+            2.1877
+          ],
+          [
+            2.8547,
+            32.9037,
+            3.9377
+          ]
+        ],
+        [
+          [
+            3.8494,
+            35.2936,
+            2.3443
+          ],
+          [
+            3.2558,
+            35.3816,
+            4.0943
+          ]
+        ],
+        [
+          [
+            4.2892,
+            37.7661,
+            2.5009
+          ],
+          [
+            3.6958,
+            37.8547,
+            4.2509
+          ]
+        ],
+        [
+          [
+            4.7988,
+            40.228,
+            2.6585
+          ],
+          [
+            4.2055,
+            40.3169,
+            4.4085
+          ]
+        ],
+        [
+          [
+            5.3558,
+            42.6811,
+            2.8168
+          ],
+          [
+            4.7625,
+            42.7708,
+            4.5668
+          ]
+        ],
+        [
+          [
+            5.9088,
+            45.134,
+            2.9749
+          ],
+          [
+            5.3154,
+            45.2236,
+            4.7249
+          ]
+        ],
+        [
+          [
+            6.4302,
+            47.5914,
+            3.1323
+          ],
+          [
+            5.8369,
+            47.6809,
+            4.8823
+          ]
+        ],
+        [
+          [
+            6.8887,
+            50.0578,
+            3.2881
+          ],
+          [
+            6.2955,
+            50.1475,
+            5.0381
+          ]
+        ],
+        [
+          [
+            7.3109,
+            52.5296,
+            3.4426
+          ],
+          [
+            6.7177,
+            52.6193,
+            5.1926
+          ]
+        ],
+        [
+          [
+            7.7004,
+            55.0064,
+            3.5957
+          ],
+          [
+            7.107,
+            55.0961,
+            5.3457
+          ]
+        ],
+        [
+          [
+            8.0765,
+            57.4851,
+            3.7476
+          ],
+          [
+            7.4831,
+            57.5748,
+            5.4976
+          ]
+        ],
+        [
+          [
+            8.328,
+            59.9817,
+            3.8956
+          ],
+          [
+            7.7347,
+            60.0711,
+            5.6456
+          ]
+        ],
+        [
+          [
+            8.5229,
+            62.485,
+            4.0411
+          ],
+          [
+            7.9295,
+            62.5737,
+            5.7911
+          ]
+        ],
+        [
+          [
+            8.6866,
+            64.9894,
+            4.1845
+          ],
+          [
+            8.093,
+            65.0766,
+            5.9345
+          ]
+        ],
+        [
+          [
+            8.8448,
+            67.4909,
+            4.3267
+          ],
+          [
+            8.2509,
+            67.5762,
+            6.0767
+          ]
+        ],
+        [
+          [
+            9.015,
+            69.9903,
+            4.4678
+          ],
+          [
+            8.4208,
+            70.0736,
+            6.2178
+          ]
+        ],
+        [
+          [
+            9.1491,
+            72.4968,
+            4.6072
+          ],
+          [
+            8.5548,
+            72.5791,
+            6.3572
+          ]
+        ],
+        [
+          [
+            9.2131,
+            75.0155,
+            4.7441
+          ],
+          [
+            8.6186,
+            75.0971,
+            6.4941
+          ]
+        ],
+        [
+          [
+            9.2501,
+            77.5368,
+            4.8799
+          ],
+          [
+            8.6556,
+            77.6179,
+            6.6299
+          ]
+        ],
+        [
+          [
+            9.2846,
+            80.0475,
+            5.0154
+          ],
+          [
+            8.6897,
+            80.1264,
+            6.7654
+          ]
+        ],
+        [
+          [
+            9.2675,
+            82.5304,
+            5.1511
+          ],
+          [
+            8.672,
+            82.603,
+            6.9011
+          ]
+        ],
+        [
+          [
+            9.2672,
+            84.9535,
+            5.2875
+          ],
+          [
+            8.6703,
+            85.0134,
+            7.0375
+          ]
+        ],
+        [
+          [
+            9.3467,
+            87.3167,
+            5.4317
+          ],
+          [
+            8.7482,
+            87.3589,
+            7.1817
+          ]
+        ],
+        [
+          [
+            9.4219,
+            89.6802,
+            5.5763
+          ],
+          [
+            8.8225,
+            89.7053,
+            7.3263
+          ]
+        ],
+        [
+          [
+            9.462,
+            92.0925,
+            5.7266
+          ],
+          [
+            8.8622,
+            92.1062,
+            7.4766
+          ]
+        ],
+        [
+          [
+            9.4791,
+            94.5551,
+            5.8776
+          ],
+          [
+            8.8792,
+            94.5636,
+            7.6276
+          ]
+        ],
+        [
+          [
+            9.4915,
+            97.0489,
+            6.0321
+          ],
+          [
+            8.8915,
+            97.0558,
+            7.7821
+          ]
+        ],
+        [
+          [
+            9.5146,
+            99.5527,
+            6.1889
+          ],
+          [
+            8.9146,
+            99.5593,
+            7.9389
+          ]
+        ],
+        [
+          [
+            9.7004,
+            102.0578,
+            6.3518
+          ],
+          [
+            9.1004,
+            102.0641,
+            7.7039
+          ]
+        ],
+        [
+          [
+            9.976,
+            104.0607,
+            6.4864
+          ],
+          [
+            9.3761,
+            104.0671,
+            6.6864
+          ]
+        ]
+      ],
+      "length_m": 104.78,
+      "status": "自作の絵を制作。面は比較表示専用。",
+      "name": "西の歩道に沿う谷積み",
+      "source_group": "roadside",
+      "east_m": -11.57013,
+      "north_m": -29.87398
+    },
+    {
+      "id": "road_east_wall_south",
+      "label": "東の枝道角から家の車両入口までの自然石",
+      "kind": "wall",
+      "lat": 35.40701248,
+      "lon": 139.230925065,
+      "heading": 0,
+      "height_m": 0.91,
+      "ground_m": -2.56,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_e",
+        "s21_down"
+      ],
+      "aerial_px": [
+        462,
+        1216
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "preview_only": true,
+      "side": "east",
+      "section": [
+        [
+          [
+            0.0,
+            0.0,
+            -0.04
+          ],
+          [
+            0.1432,
+            -0.1091,
+            0.65
+          ]
+        ],
+        [
+          [
+            1.0856,
+            1.4234,
+            0.061
+          ],
+          [
+            1.2365,
+            1.3252,
+            0.921
+          ]
+        ],
+        [
+          [
+            2.2586,
+            3.4671,
+            0.224
+          ],
+          [
+            2.4178,
+            3.3832,
+            1.174
+          ]
+        ],
+        [
+          [
+            3.4295,
+            5.8651,
+            0.3787
+          ],
+          [
+            3.5913,
+            5.7862,
+            1.1987
+          ]
+        ]
+      ],
+      "status": "自作の絵を制作。面は比較表示専用。",
+      "name": "東の枝道角から家の車両入口までの自然石",
+      "source_group": "roadside",
+      "east_m": -3.79071,
+      "north_m": -33.45094
+    },
+    {
+      "id": "road_east_wall_north",
+      "label": "東の家の車両入口から紫の家の手前までの自然石",
+      "kind": "wall",
+      "lat": 35.407093367,
+      "lon": 139.230979683,
+      "heading": 0,
+      "height_m": 1.02,
+      "ground_m": -1.939,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_e",
+        "wall_east",
+        "s08_down"
+      ],
+      "aerial_px": [
+        517,
+        1115
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "preview_only": true,
+      "side": "east",
+      "section": [
+        [
+          [
+            0.0,
+            0.0,
+            -0.04
+          ],
+          [
+            0.1658,
+            -0.07,
+            0.85
+          ]
+        ],
+        [
+          [
+            0.8989,
+            2.1306,
+            0.102
+          ],
+          [
+            1.0615,
+            2.0533,
+            1.092
+          ]
+        ],
+        [
+          [
+            2.0709,
+            4.3515,
+            0.232
+          ],
+          [
+            2.2327,
+            4.2728,
+            1.292
+          ]
+        ],
+        [
+          [
+            3.0604,
+            6.5713,
+            0.3915
+          ],
+          [
+            3.2264,
+            6.5013,
+            1.4015
+          ]
+        ],
+        [
+          [
+            3.8687,
+            8.6128,
+            0.5464
+          ],
+          [
+            4.038,
+            8.5516,
+            1.4664
+          ]
+        ],
+        [
+          [
+            4.7644,
+            11.2747,
+            0.7392
+          ],
+          [
+            4.9351,
+            11.2174,
+            1.6192
+          ]
+        ],
+        [
+          [
+            5.1227,
+            12.3395,
+            0.8033
+          ],
+          [
+            5.2933,
+            12.2821,
+            1.5233
+          ]
+        ]
+      ],
+      "status": "自作の絵を制作。面は比較表示専用。",
+      "name": "東の家の車両入口から紫の家の手前までの自然石",
+      "source_group": "roadside",
+      "east_m": 1.17014,
+      "north_m": -24.47726
+    },
+    {
+      "id": "road_shrine",
+      "label": "西の道端の祠",
+      "kind": "shrine",
+      "lat": 35.407035924,
+      "lon": 139.230811341,
+      "heading": 170.5,
+      "height_m": 2.02,
+      "ground_m": -1.095,
+      "collision": true,
+      "replaces": [],
+      "reference_views": [
+        "shrine_front",
+        "shrine_side",
+        "s33_w",
+        "s52_up"
+      ],
+      "aerial_px": [
+        348.9,
+        1185.92
+      ],
+      "basis": "二方向の屋根端と前後の柱脚を交会（t03_photo_dimensions.json）。軒幅1.98m、東柱間1.55m、柱脚から棟1.79m。台石高を含む総高は2.02m。",
+      "width_m": 1.99,
+      "depth_m": 2.0,
+      "status": "作った",
+      "name": "西の道端の祠",
+      "source_group": "roadside",
+      "east_m": -14.12004,
+      "north_m": -30.85003
+    },
+    {
+      "id": "road_shrine_stones",
+      "label": "祠の西脇の石状の物二つ",
+      "kind": "stone_pair",
+      "lat": 35.407029074,
+      "lon": 139.230801433,
+      "heading": 175,
+      "height_m": 0.57,
+      "ground_m": -1.101,
+      "collision": true,
+      "replaces": [],
+      "reference_views": [
+        "shrine_front",
+        "shrine_side"
+      ],
+      "aerial_px": [
+        338.98,
+        1194.44
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 0.68,
+      "depth_m": 0.32,
+      "status": "判別できた外形まで簡略化",
+      "name": "祠の西脇の石状の物二つ",
+      "source_group": "roadside",
+      "east_m": -15.01997,
+      "north_m": -31.60998
+    },
+    {
+      "id": "road_shrine_terrace",
+      "label": "祠前の石積みの折り返し",
+      "kind": "wall",
+      "lat": 35.407025327,
+      "lon": 139.230780394,
+      "heading": 0,
+      "height_m": 1.08,
+      "ground_m": -2.336,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "shrine_front",
+        "shrine_side",
+        "s33_w"
+      ],
+      "aerial_px": [
+        318,
+        1199
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "preview_only": true,
+      "side": "west",
+      "section": [
+        [
+          [
+            0.0,
+            0.0,
+            1.101
+          ],
+          [
+            0.0157,
+            0.2194,
+            1.241
+          ]
+        ],
+        [
+          [
+            2.2807,
+            -0.1632,
+            0.7210000000000001
+          ],
+          [
+            2.2968,
+            0.0562,
+            1.241
+          ]
+        ],
+        [
+          [
+            4.4704,
+            -0.327,
+            -0.0645
+          ],
+          [
+            4.3398,
+            -0.15,
+            1.241
+          ]
+        ],
+        [
+          [
+            4.8227,
+            1.7118,
+            0.0989
+          ],
+          [
+            4.6064,
+            1.7519,
+            1.241
+          ]
+        ],
+        [
+          [
+            5.1767,
+            3.4849,
+            0.2172
+          ],
+          [
+            4.9604,
+            3.5254,
+            1.241
+          ]
+        ],
+        [
+          [
+            5.3526,
+            4.5486,
+            0.2899
+          ],
+          [
+            5.1355,
+            4.5845,
+            1.241
+          ]
+        ]
+      ],
+      "plateau_px": [
+        [
+          317,
+          1172
+        ],
+        [
+          370,
+          1165
+        ],
+        [
+          367,
+          1201
+        ],
+        [
+          319,
+          1196
+        ]
+      ],
+      "plateau_xy": [
+        [
+          0.0157,
+          0.2194
+        ],
+        [
+          2.2968,
+          0.0562
+        ],
+        [
+          4.3398,
+          -0.15
+        ],
+        [
+          4.6064,
+          1.7519
+        ],
+        [
+          4.9604,
+          3.5254
+        ],
+        [
+          5.1355,
+          4.5845
+        ],
+        [
+          -1.4865,
+          4.5069
+        ]
+      ],
+      "plateau_z": 1.241,
+      "status": "自作の絵を制作。面は比較表示専用。",
+      "name": "祠前の石積みの折り返し",
+      "source_group": "roadside",
+      "east_m": -16.9309,
+      "north_m": -32.02567
+    },
+    {
+      "id": "road_hedge_corner",
+      "label": "枝道角のやや茶色い丸い生け垣",
+      "kind": "hedge",
+      "lat": 35.407026902,
+      "lon": 139.230936002,
+      "heading": 0,
+      "height_m": 1.6,
+      "ground_m": -1.679,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_up",
+        "s21_down"
+      ],
+      "aerial_px": [
+        473,
+        1198
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 2.23,
+      "depth_m": 2.03,
+      "status": "作った",
+      "name": "枝道角のやや茶色い丸い生け垣",
+      "source_group": "roadside",
+      "east_m": -2.79732,
+      "north_m": -31.85095
+    },
+    {
+      "id": "road_hedge_south",
+      "label": "枝道の北の葉の大きな生け垣",
+      "kind": "hedge",
+      "lat": 35.407043737,
+      "lon": 139.230950936,
+      "heading": 0,
+      "height_m": 1.6,
+      "ground_m": -1.446,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_down",
+        "s33_e"
+      ],
+      "aerial_px": [
+        488,
+        1177
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 2.62,
+      "depth_m": 3.26,
+      "status": "作った",
+      "name": "枝道の北の葉の大きな生け垣",
+      "source_group": "roadside",
+      "east_m": -1.4409,
+      "north_m": -29.98326
+    },
+    {
+      "id": "road_hedge_drive",
+      "label": "車両入口の南端の低木",
+      "kind": "hedge",
+      "lat": 35.407058977,
+      "lon": 139.230965883,
+      "heading": 0,
+      "height_m": 1.45,
+      "ground_m": -1.422,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_down"
+      ],
+      "aerial_px": [
+        503,
+        1158
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 1.88,
+      "depth_m": 2.3,
+      "status": "作った",
+      "name": "車両入口の南端の低木",
+      "source_group": "roadside",
+      "east_m": -0.08329,
+      "north_m": -28.29252
+    },
+    {
+      "id": "road_hedge_gate",
+      "label": "車両入口の北端の低木",
+      "kind": "hedge",
+      "lat": 35.407098984,
+      "lon": 139.230985665,
+      "heading": 0,
+      "height_m": 1.45,
+      "ground_m": -1.077,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_e",
+        "wall_east"
+      ],
+      "aerial_px": [
+        523,
+        1108
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 1.76,
+      "depth_m": 2.58,
+      "status": "作った",
+      "name": "車両入口の北端の低木",
+      "source_group": "roadside",
+      "east_m": 1.71347,
+      "north_m": -23.8541
+    },
+    {
+      "id": "road_hedge_center",
+      "label": "自然石中央の丈をそろえた生け垣",
+      "kind": "hedge",
+      "lat": 35.407119815,
+      "lon": 139.231001574,
+      "heading": 0,
+      "height_m": 1.49,
+      "ground_m": -0.818,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_e",
+        "wall_east"
+      ],
+      "aerial_px": [
+        539,
+        1082
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 2.16,
+      "depth_m": 3.35,
+      "status": "作った",
+      "name": "自然石中央の丈をそろえた生け垣",
+      "source_group": "roadside",
+      "east_m": 3.15845,
+      "north_m": -21.54309
+    },
+    {
+      "id": "road_hedge_copper",
+      "label": "石垣の奥の赤い葉の庭木",
+      "kind": "hedge",
+      "lat": 35.407142243,
+      "lon": 139.231017471,
+      "heading": 0,
+      "height_m": 2.43,
+      "ground_m": -0.671,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_e",
+        "s08_down"
+      ],
+      "aerial_px": [
+        555,
+        1054
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 2.2,
+      "depth_m": 2.22,
+      "status": "作った",
+      "name": "石垣の奥の赤い葉の庭木",
+      "source_group": "roadside",
+      "east_m": 4.60234,
+      "north_m": -19.0549
+    },
+    {
+      "id": "road_hedge_bright",
+      "label": "刈り込み南側の明るい低木",
+      "kind": "hedge",
+      "lat": 35.407158236,
+      "lon": 139.231023376,
+      "heading": 0,
+      "height_m": 1.68,
+      "ground_m": -0.573,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_up",
+        "s08_down"
+      ],
+      "aerial_px": [
+        561,
+        1034
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 1.85,
+      "depth_m": 2.2,
+      "status": "作った",
+      "name": "刈り込み南側の明るい低木",
+      "source_group": "roadside",
+      "east_m": 5.13868,
+      "north_m": -17.28062
+    },
+    {
+      "id": "road_hedge_tall",
+      "label": "道ぎわの背の高い卵形の刈り込み",
+      "kind": "hedge",
+      "lat": 35.407186984,
+      "lon": 139.231026174,
+      "heading": 0,
+      "height_m": 3.78,
+      "ground_m": -0.387,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_up",
+        "s08_down"
+      ],
+      "aerial_px": [
+        564,
+        998
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 2.21,
+      "depth_m": 2.43,
+      "status": "作った",
+      "name": "道ぎわの背の高い卵形の刈り込み",
+      "source_group": "roadside",
+      "east_m": 5.39282,
+      "north_m": -14.09129
+    },
+    {
+      "id": "road_hedge_small",
+      "label": "卵形の刈り込み北端の丸い低木",
+      "kind": "hedge",
+      "lat": 35.407202208,
+      "lon": 139.231038109,
+      "heading": 0,
+      "height_m": 0.72,
+      "ground_m": -0.409,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s08_down",
+        "s21_up"
+      ],
+      "aerial_px": [
+        576,
+        979
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 1.18,
+      "depth_m": 1.04,
+      "status": "作った",
+      "name": "卵形の刈り込み北端の丸い低木",
+      "source_group": "roadside",
+      "east_m": 6.47685,
+      "north_m": -12.40232
+    },
+    {
+      "id": "road_shrine_tree",
+      "label": "祠の西脇で枝が分かれる木",
+      "kind": "tree",
+      "lat": 35.407028082,
+      "lon": 139.230790643,
+      "heading": 0,
+      "height_m": 6.1,
+      "ground_m": -1.116,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "shrine_front",
+        "shrine_side",
+        "s52_up"
+      ],
+      "aerial_px": [
+        328.23,
+        1195.61
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 4.7,
+      "depth_m": 4.37,
+      "tree_shape": "open",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "祠の西脇で枝が分かれる木",
+      "source_group": "roadside",
+      "east_m": -16.0,
+      "north_m": -31.72003
+    },
+    {
+      "id": "road_pine_red",
+      "label": "赤屋根宅の段に仕立てた松形の庭木",
+      "kind": "tree",
+      "lat": 35.406836602,
+      "lon": 139.230708507,
+      "heading": 0,
+      "height_m": 3.35,
+      "ground_m": -3.229,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s52_w",
+        "s52_up"
+      ],
+      "aerial_px": [
+        245,
+        1435
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 3.45,
+      "depth_m": 3.21,
+      "tree_shape": "pine",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "赤屋根宅の段に仕立てた松形の庭木",
+      "source_group": "roadside",
+      "east_m": -23.46031,
+      "north_m": -52.963
+    },
+    {
+      "id": "road_weeping_red",
+      "label": "赤屋根宅の丸く垂れる庭木",
+      "kind": "tree",
+      "lat": 35.406898364,
+      "lon": 139.230769291,
+      "heading": 0,
+      "height_m": 4.2,
+      "ground_m": -2.89,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s52_w",
+        "s33_down"
+      ],
+      "aerial_px": [
+        306,
+        1358
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 3.52,
+      "depth_m": 3.27,
+      "tree_shape": "weeping",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "赤屋根宅の丸く垂れる庭木",
+      "source_group": "roadside",
+      "east_m": -17.93939,
+      "north_m": -46.11108
+    },
+    {
+      "id": "road_pine_slope",
+      "label": "西の斜面の住宅に沿う層状の庭木",
+      "kind": "tree",
+      "lat": 35.407025369,
+      "lon": 139.23062879,
+      "heading": 0,
+      "height_m": 3.0,
+      "ground_m": -1.123,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "shrine_side",
+        "s52_up"
+      ],
+      "aerial_px": [
+        167,
+        1198
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 2.85,
+      "depth_m": 2.65,
+      "tree_shape": "pine",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "西の斜面の住宅に沿う層状の庭木",
+      "source_group": "roadside",
+      "east_m": -30.7008,
+      "north_m": -32.02097
+    },
+    {
+      "id": "road_garden_pine_e",
+      "label": "東の刈り込み背後に見える段状の庭木",
+      "kind": "tree",
+      "lat": 35.407149557,
+      "lon": 139.231043521,
+      "heading": 0,
+      "height_m": 3.18,
+      "ground_m": -0.373,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s21_e",
+        "s08_down"
+      ],
+      "aerial_px": [
+        581,
+        1045
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 3.31,
+      "depth_m": 3.08,
+      "tree_shape": "pine",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "東の刈り込み背後に見える段状の庭木",
+      "source_group": "roadside",
+      "east_m": 6.96841,
+      "north_m": -18.24348
+    },
+    {
+      "id": "road_wood_cedar_south",
+      "label": "林の畑側で先端を見分けられる針葉樹",
+      "kind": "tree",
+      "lat": 35.407518542,
+      "lon": 139.231250612,
+      "heading": 0,
+      "height_m": 10.2,
+      "ground_m": 1.373,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "n23_e",
+        "mid_e",
+        "s21_up"
+      ],
+      "aerial_px": [
+        790,
+        584
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 3.9,
+      "depth_m": 3.63,
+      "tree_shape": "conifer",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "林の畑側で先端を見分けられる針葉樹",
+      "source_group": "roadside",
+      "east_m": 25.77794,
+      "north_m": 22.69214
+    },
+    {
+      "id": "road_wood_cedar_mid",
+      "label": "直立して並ぶ林内のもう一本の針葉樹",
+      "kind": "tree",
+      "lat": 35.4075471,
+      "lon": 139.23121526,
+      "heading": 0,
+      "height_m": 9.3,
+      "ground_m": 1.592,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "n23_e",
+        "mid_up"
+      ],
+      "aerial_px": [
+        755,
+        548
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 3.5,
+      "depth_m": 3.26,
+      "tree_shape": "conifer",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "直立して並ぶ林内のもう一本の針葉樹",
+      "source_group": "roadside",
+      "east_m": 22.567,
+      "north_m": 25.86039
+    },
+    {
+      "id": "road_wood_bare",
+      "label": "畑沿いの枝の白い落葉樹",
+      "kind": "tree",
+      "lat": 35.407498031,
+      "lon": 139.231298957,
+      "heading": 0,
+      "height_m": 8.2,
+      "ground_m": 1.082,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "n23_e",
+        "mid_e"
+      ],
+      "aerial_px": [
+        838,
+        610
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 3.8,
+      "depth_m": 3.53,
+      "tree_shape": "bare",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "畑沿いの枝の白い落葉樹",
+      "source_group": "roadside",
+      "east_m": 30.16901,
+      "north_m": 20.41664
+    },
+    {
+      "id": "road_wood_broadleaf_s",
+      "label": "温室の奥で張り出す広葉の樹冠",
+      "kind": "tree",
+      "lat": 35.407580371,
+      "lon": 139.231164812,
+      "heading": 0,
+      "height_m": 8.0,
+      "ground_m": 1.814,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "n23_e",
+        "n41_e"
+      ],
+      "aerial_px": [
+        705,
+        506
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 6.4,
+      "depth_m": 5.95,
+      "tree_shape": "open",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "温室の奥で張り出す広葉の樹冠",
+      "source_group": "roadside",
+      "east_m": 17.98493,
+      "north_m": 29.5515
+    },
+    {
+      "id": "road_wood_bamboo_s",
+      "label": "防護柵南端に垂れる竹の一群",
+      "kind": "tree",
+      "lat": 35.407635092,
+      "lon": 139.231094125,
+      "heading": 0,
+      "height_m": 5.7,
+      "ground_m": 2.008,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "n41_e",
+        "n41_up"
+      ],
+      "aerial_px": [
+        635,
+        437
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 5.6,
+      "depth_m": 5.21,
+      "tree_shape": "bamboo",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "防護柵南端に垂れる竹の一群",
+      "source_group": "roadside",
+      "east_m": 11.5646,
+      "north_m": 35.62229
+    },
+    {
+      "id": "road_wood_bamboo_mid",
+      "label": "屈曲標識付近で路側に垂れる竹の一群",
+      "kind": "tree",
+      "lat": 35.407820897,
+      "lon": 139.231060615,
+      "heading": 0,
+      "height_m": 6.1,
+      "ground_m": 3.3,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "n64_e",
+        "n64_down"
+      ],
+      "aerial_px": [
+        603,
+        204
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 5.3,
+      "depth_m": 4.93,
+      "tree_shape": "bamboo",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "屈曲標識付近で路側に垂れる竹の一群",
+      "source_group": "roadside",
+      "east_m": 8.52095,
+      "north_m": 56.23569
+    },
+    {
+      "id": "road_wood_broadleaf_n",
+      "label": "北の防護柵にかかる濃い広葉の樹冠",
+      "kind": "tree",
+      "lat": 35.407898466,
+      "lon": 139.231090158,
+      "heading": 0,
+      "height_m": 8.8,
+      "ground_m": 3.926,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "n64_e",
+        "n64_down"
+      ],
+      "aerial_px": [
+        633,
+        107
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 6.6,
+      "depth_m": 6.14,
+      "tree_shape": "open",
+      "status": "樹冠・枝ぶりを簡略化",
+      "name": "北の防護柵にかかる濃い広葉の樹冠",
+      "source_group": "roadside",
+      "east_m": 11.20425,
+      "north_m": 64.84128
+    },
+    {
+      "id": "road_grass_w1",
+      "label": "西石積み上の草 第1区間",
+      "kind": "grass",
+      "lat": 35.407044763,
+      "lon": 139.230836473,
+      "heading": 0,
+      "height_m": 0.54,
+      "ground_m": -0.738,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_up",
+        "wall_west",
+        "n41_w",
+        "n64_w"
+      ],
+      "aerial_px": [
+        374.0,
+        1175.0
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "path": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.2443,
+          4.8716,
+          0.363
+        ],
+        [
+          0.668,
+          10.1873,
+          0.729
+        ],
+        [
+          1.0023,
+          15.0594,
+          1.058
+        ],
+        [
+          1.5196,
+          19.9326,
+          1.377
+        ],
+        [
+          2.3082,
+          25.2505,
+          1.718
+        ]
+      ],
+      "status": "見える草丈のまとまりを簡略化",
+      "name": "西石積み上の草 第1区間",
+      "source_group": "roadside",
+      "east_m": -11.83735,
+      "north_m": -29.86943
+    },
+    {
+      "id": "road_grass_w2",
+      "label": "西石積み上の草 第2区間",
+      "kind": "grass",
+      "lat": 35.407272366,
+      "lon": 139.230861887,
+      "heading": 0,
+      "height_m": 0.54,
+      "ground_m": 0.98,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_up",
+        "wall_west",
+        "n41_w",
+        "n64_w"
+      ],
+      "aerial_px": [
+        401.0,
+        890.0
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "path": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7892,
+          5.2289,
+          0.338
+        ],
+        [
+          1.5789,
+          10.1928,
+          0.655
+        ],
+        [
+          2.6416,
+          15.5124,
+          1.001
+        ],
+        [
+          3.7048,
+          20.5659,
+          1.316
+        ],
+        [
+          4.676,
+          25.796,
+          1.631
+        ]
+      ],
+      "status": "見える草丈のまとまりを簡略化",
+      "name": "西石積み上の草 第2区間",
+      "source_group": "roadside",
+      "east_m": -9.52902,
+      "north_m": -4.61891
+    },
+    {
+      "id": "road_grass_w3",
+      "label": "西石積み上の草 第3区間",
+      "kind": "grass",
+      "lat": 35.407504888,
+      "lon": 139.230913369,
+      "heading": 0,
+      "height_m": 0.54,
+      "ground_m": 2.61,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_up",
+        "wall_west",
+        "n41_w",
+        "n64_w"
+      ],
+      "aerial_px": [
+        454.0,
+        599.0
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "path": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7892,
+          5.2289,
+          0.334
+        ],
+        [
+          1.2144,
+          10.2796,
+          0.638
+        ],
+        [
+          1.8211,
+          15.4184,
+          0.939
+        ],
+        [
+          2.3347,
+          20.9116,
+          1.253
+        ],
+        [
+          2.5801,
+          25.6062,
+          1.499
+        ]
+      ],
+      "status": "見える草丈のまとまりを簡略化",
+      "name": "西石積み上の草 第3区間",
+      "source_group": "roadside",
+      "east_m": -4.85301,
+      "north_m": 21.17732
+    },
+    {
+      "id": "road_grass_w4",
+      "label": "西石積み上の草 第4区間",
+      "kind": "grass",
+      "lat": 35.407735699,
+      "lon": 139.230941772,
+      "heading": 0,
+      "height_m": 0.54,
+      "ground_m": 4.109,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_up",
+        "wall_west",
+        "n41_w",
+        "n64_w"
+      ],
+      "aerial_px": [
+        484.0,
+        310.0
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "path": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.1523,
+          4.871,
+          0.265
+        ],
+        [
+          0.2184,
+          9.1215,
+          0.52
+        ],
+        [
+          0.4553,
+          15.0561,
+          0.868
+        ],
+        [
+          0.4148,
+          21.6969,
+          1.297
+        ],
+        [
+          0.4708,
+          27.4534,
+          1.652
+        ]
+      ],
+      "status": "見える草丈のまとまりを簡略化",
+      "name": "西石積み上の草 第4区間",
+      "source_group": "roadside",
+      "east_m": -2.27322,
+      "north_m": 46.78373
+    },
+    {
+      "id": "road_grass_field",
+      "label": "東の畑の路肩に沿う草",
+      "kind": "grass",
+      "lat": 35.407242255,
+      "lon": 139.231065923,
+      "heading": 0,
+      "height_m": 0.53,
+      "ground_m": -0.787,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s08_up",
+        "mid_e",
+        "n23_down"
+      ],
+      "aerial_px": [
+        604,
+        929
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "path": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.8791,
+          5.4065,
+          0.354
+        ],
+        [
+          1.2193,
+          9.4826,
+          0.621
+        ],
+        [
+          1.2757,
+          15.1501,
+          0.991
+        ],
+        [
+          1.1518,
+          20.5504,
+          1.36
+        ],
+        [
+          1.028,
+          25.7737,
+          1.701
+        ]
+      ],
+      "status": "見える草丈のまとまりを簡略化",
+      "name": "東の畑の路肩に沿う草",
+      "source_group": "roadside",
+      "east_m": 9.00313,
+      "north_m": -7.95946
+    },
+    {
+      "id": "road_east_low_n",
+      "label": "東の主石垣の植え込みの裾",
+      "kind": "hedge_strip",
+      "lat": 35.407139026,
+      "lon": 139.231012475,
+      "heading": 22.8,
+      "height_m": 1.02,
+      "ground_m": -0.803,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s08_down",
+        "s21_e",
+        "wall_east"
+      ],
+      "aerial_px": [
+        550,
+        1058
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 1.18,
+      "depth_m": 13.2,
+      "status": "作った",
+      "name": "東の主石垣の植え込みの裾",
+      "source_group": "roadside",
+      "east_m": 4.14857,
+      "north_m": -19.4118
+    },
+    {
+      "id": "road_east_low_s",
+      "label": "東の枝道寄りの生け垣の裾",
+      "kind": "hedge_strip",
+      "lat": 35.40703814,
+      "lon": 139.23094897,
+      "heading": 28,
+      "height_m": 1.18,
+      "ground_m": -1.557,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s33_e",
+        "s21_down"
+      ],
+      "aerial_px": [
+        486,
+        1184
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 1.35,
+      "depth_m": 6.1,
+      "status": "作った",
+      "name": "東の枝道寄りの生け垣の裾",
+      "source_group": "roadside",
+      "east_m": -1.61946,
+      "north_m": -30.6042
+    },
+    {
+      "id": "road_white_hedge",
+      "label": "白い板張りの家と緑の歩道の間の低い生け垣",
+      "kind": "hedge_strip",
+      "lat": 35.406904732,
+      "lon": 139.230925867,
+      "heading": 0,
+      "height_m": 0.69,
+      "ground_m": -3.312,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "s52_up",
+        "s33_down"
+      ],
+      "aerial_px": [
+        462,
+        1351
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "width_m": 0.57,
+      "depth_m": 9.2,
+      "status": "作った",
+      "name": "白い板張りの家と緑の歩道の間の低い生け垣",
+      "source_group": "roadside",
+      "east_m": -3.71787,
+      "north_m": -45.40462
+    },
+    {
+      "id": "road_east_leaves",
+      "label": "自然石の天端から道路側へ垂れる細葉",
+      "kind": "grass",
+      "lat": 35.407091766,
+      "lon": 139.230978691,
+      "heading": 0,
+      "height_m": 0.6,
+      "ground_m": -1.167,
+      "collision": false,
+      "replaces": [],
+      "reference_views": [
+        "wall_east",
+        "s21_e"
+      ],
+      "aerial_px": [
+        516,
+        1117
+      ],
+      "basis": "航空写真の対応点・道路からの見え方による推定",
+      "path": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7181,
+          1.9524,
+          0.1
+        ],
+        [
+          1.8885,
+          4.3506,
+          0.28
+        ],
+        [
+          2.8791,
+          6.3927,
+          0.409
+        ],
+        [
+          4.0494,
+          8.9678,
+          0.594
+        ]
+      ],
+      "overhang": true,
+      "status": "見える草丈のまとまりを簡略化",
+      "name": "自然石の天端から道路側へ垂れる細葉",
+      "source_group": "roadside",
+      "east_m": 1.08004,
+      "north_m": -24.65487
+    },
+    {
+      "id": "farm_tunnel",
+      "name": "北の網掛け温室",
+      "lat": 35.40759496,
+      "lon": 139.231088239,
+      "heading": 357,
+      "height_m": 1.94,
+      "ground_m": 2.45,
+      "width_m": 3.34,
+      "length_m": 3.89,
+      "collision": false,
+      "replaces": [],
+      "photos": [
+        "farm_ne",
+        "farm_side",
+        "farm_se",
+        "n23_up"
+      ],
+      "basis": "西側の南角と北角を別の2撮影点の方位で交会。南妻の扉・覆いの最高部を写真から推定。",
+      "source_group": "farm",
+      "east_m": 11.02999,
+      "north_m": 31.17
+    },
+    {
+      "id": "farm_hut",
+      "name": "すだれの農具小屋",
+      "lat": 35.407573597,
+      "lon": 139.23112259,
+      "heading": 353,
+      "height_m": 1.89,
+      "ground_m": 2.3,
+      "width_m": 2.68,
+      "length_m": 2.4,
+      "collision": false,
+      "replaces": [],
+      "photos": [
+        "farm_ne",
+        "n23_e",
+        "n23_up"
+      ],
+      "basis": "温室の南妻に接する東隣。低い片流れ屋根と前面のすだれ、右手の開口。",
+      "source_group": "farm",
+      "east_m": 14.15001,
+      "north_m": 28.79997
+    },
+    {
+      "id": "farm_hoop",
+      "name": "南の白いトンネル",
+      "lat": 35.407292817,
+      "lon": 139.231247551,
+      "heading": 79,
+      "height_m": 1.85,
+      "ground_m": 0.5309,
+      "width_m": 2.45,
+      "length_m": 5.1,
+      "collision": false,
+      "replaces": [],
+      "photos": [
+        "farm_beds",
+        "n23_down",
+        "mid_e"
+      ],
+      "basis": "白い妻と長側面を2視点から交会。周囲の作物に隠れた地際と長さは推定。",
+      "source_group": "farm",
+      "east_m": 25.49999,
+      "north_m": -2.35003
+    },
+    {
+      "id": "farm_rack",
+      "name": "畑南東の低い太陽光の板",
+      "lat": 35.40728916,
+      "lon": 139.231348702,
+      "heading": 357,
+      "height_m": 1.02,
+      "ground_m": -0.0396,
+      "width_m": 9.36,
+      "length_m": 3.95,
+      "collision": false,
+      "replaces": [],
+      "photos": [
+        "user_aerial",
+        "field_solar",
+        "mid_solar",
+        "n23_solar"
+      ],
+      "basis": "航空写真の青黒い長方形から仮定。地上からは作物の陰で区画の用途・枚数を判別できない。パネルと低い架台を近似。",
+      "source_group": "farm",
+      "east_m": 34.68731,
+      "north_m": -2.75571
+    },
+    {
+      "id": "farm_beds_dark",
+      "name": "東奥の黒い畝",
+      "lat": 35.407426632,
+      "lon": 139.231226196,
+      "heading": 335,
+      "height_m": 1.91,
+      "ground_m": 1.0011,
+      "width_m": 6.95,
+      "length_m": 12.25,
+      "collision": false,
+      "replaces": [
+        "t02_crops_east_0_0"
+      ],
+      "photos": [
+        "user_aerial",
+        "field_rows",
+        "mid_rows",
+        "n23_rows"
+      ],
+      "basis": "空撮の平行な黒い帯を9条、向きと列端に合わせた。地上3方向で見える支柱を追加。端の被覆と作物は季節による。",
+      "source_group": "farm",
+      "soil": {
+        "x": [
+          -3.8225000000000002,
+          -1.9112500000000001,
+          0.0,
+          1.9112500000000003,
+          3.8225000000000002
+        ],
+        "y": [
+          -6.737500000000001,
+          -5.390000000000001,
+          -4.0425,
+          -2.6950000000000003,
+          -1.3475000000000001,
+          0.0,
+          1.3475000000000001,
+          2.6950000000000003,
+          4.0425,
+          5.390000000000001,
+          6.737500000000001
+        ],
+        "z_rel": [
+          [
+            -0.06207,
+            -0.05391,
+            -0.05564,
+            -0.07269,
+            -0.1583
+          ],
+          [
+            -0.03492,
+            -0.02438,
+            -0.02723,
+            -0.05501,
+            -0.121
+          ],
+          [
+            -0.00428,
+            0.0053,
+            -0.00443,
+            -0.07668,
+            -0.22251
+          ],
+          [
+            0.02004,
+            0.03344,
+            -0.00324,
+            -0.11596,
+            -0.33
+          ],
+          [
+            0.03997,
+            0.04996,
+            0.00143,
+            -0.1273,
+            -0.42674
+          ],
+          [
+            0.05221,
+            0.07629,
+            1e-05,
+            -0.15508,
+            -0.53428
+          ],
+          [
+            0.07088,
+            0.09267,
+            0.01194,
+            -0.18808,
+            -0.58116
+          ],
+          [
+            0.09258,
+            0.11016,
+            0.03835,
+            -0.17808,
+            -0.52828
+          ],
+          [
+            0.1258,
+            0.13712,
+            0.06994,
+            -0.19037,
+            -0.47386
+          ],
+          [
+            0.16495,
+            0.15644,
+            0.07367,
+            -0.16948,
+            -0.42145
+          ],
+          [
+            0.18708,
+            0.19604,
+            0.07732,
+            -0.19237,
+            -0.35608
+          ]
+        ]
+      },
+      "east_m": 23.56033,
+      "north_m": 12.49554
+    },
+    {
+      "id": "farm_garden",
+      "name": "道路側の菜園と支柱",
+      "lat": 35.407379046,
+      "lon": 139.231127154,
+      "heading": 1,
+      "height_m": 2.05,
+      "ground_m": 0.613,
+      "width_m": 6.65,
+      "length_m": 16.8,
+      "collision": false,
+      "replaces": [
+        "t02_crops_east_1_0"
+      ],
+      "photos": [
+        "farm_beds",
+        "mid_e",
+        "s08_up",
+        "user_aerial"
+      ],
+      "basis": "写真で二方向へ交差する支柱と細い網、複数の葉菜列を確認。植付けは南北の区画内で近似。",
+      "source_group": "farm",
+      "soil": {
+        "x": [
+          -3.6575000000000006,
+          -1.8287500000000003,
+          0.0,
+          1.8287500000000003,
+          3.6575000000000006
+        ],
+        "y": [
+          -9.240000000000002,
+          -7.392000000000001,
+          -5.544000000000001,
+          -3.6960000000000015,
+          -1.8480000000000008,
+          0.0,
+          1.847999999999999,
+          3.6959999999999997,
+          5.5440000000000005,
+          7.3919999999999995,
+          9.240000000000002
+        ],
+        "z_rel": [
+          [
+            -0.6745,
+            -0.60176,
+            -0.46872,
+            -0.28832,
+            -0.10699
+          ],
+          [
+            -0.59572,
+            -0.50719,
+            -0.38125,
+            -0.19919,
+            -0.00578
+          ],
+          [
+            -0.47615,
+            -0.4021,
+            -0.29112,
+            -0.11174,
+            0.09016
+          ],
+          [
+            -0.35745,
+            -0.29222,
+            -0.19312,
+            -0.03568,
+            0.14987
+          ],
+          [
+            -0.24384,
+            -0.17943,
+            -0.09354,
+            0.05008,
+            0.20995
+          ],
+          [
+            -0.12644,
+            -0.07239,
+            -4e-05,
+            0.12575,
+            0.26942
+          ],
+          [
+            -0.00897,
+            0.03757,
+            0.09325,
+            0.19917,
+            0.32906
+          ],
+          [
+            0.10837,
+            0.15069,
+            0.19331,
+            0.2825,
+            0.39088
+          ],
+          [
+            0.22538,
+            0.26233,
+            0.29602,
+            0.36624,
+            0.45468
+          ],
+          [
+            0.34233,
+            0.37648,
+            0.40207,
+            0.45403,
+            0.51411
+          ],
+          [
+            0.45681,
+            0.48853,
+            0.50439,
+            0.53679,
+            0.57357
+          ]
+        ]
+      },
+      "east_m": 14.56458,
+      "north_m": 7.21628
+    },
+    {
+      "id": "farm_west_rows",
+      "name": "西の小さな畑",
+      "lat": 35.407137794,
+      "lon": 139.230765501,
+      "heading": 271,
+      "height_m": 0.27,
+      "ground_m": -0.1932,
+      "width_m": 5.35,
+      "length_m": 7.55,
+      "collision": false,
+      "replaces": [
+        "t02_crops_west_0_0"
+      ],
+      "photos": [
+        "user_aerial",
+        "s21_w"
+      ],
+      "basis": "西の小道の北にある畝。空撮で列端を読み、葉と土を簡略化。",
+      "source_group": "farm",
+      "soil": {
+        "x": [
+          -2.9425,
+          -1.47125,
+          0.0,
+          1.4712500000000004,
+          2.9425
+        ],
+        "y": [
+          -4.1525,
+          -3.322,
+          -2.4915,
+          -1.6609999999999996,
+          -0.8304999999999998,
+          0.0,
+          0.8305000000000007,
+          1.6610000000000005,
+          2.4915000000000003,
+          3.322,
+          4.1525
+        ],
+        "z_rel": [
+          [
+            0.33887,
+            0.44895,
+            0.55077,
+            0.64894,
+            0.74226
+          ],
+          [
+            0.29532,
+            0.3862,
+            0.47637,
+            0.55284,
+            0.64681
+          ],
+          [
+            0.18437,
+            0.26143,
+            0.33285,
+            0.40635,
+            0.4772
+          ],
+          [
+            -0.01319,
+            0.06117,
+            0.13194,
+            0.20411,
+            0.27465
+          ],
+          [
+            -0.14218,
+            -0.0553,
+            0.02433,
+            0.10171,
+            0.16886
+          ],
+          [
+            -0.18547,
+            -0.09038,
+            4e-05,
+            0.07907,
+            0.14892
+          ],
+          [
+            -0.11085,
+            0.00229,
+            0.11249,
+            0.20751,
+            0.29109
+          ],
+          [
+            0.08164,
+            0.19392,
+            0.29299,
+            0.38347,
+            0.46606
+          ],
+          [
+            0.27306,
+            0.37883,
+            0.47205,
+            0.55901,
+            0.6426
+          ],
+          [
+            0.44179,
+            0.53121,
+            0.61819,
+            0.70608,
+            0.79762
+          ],
+          [
+            0.4653,
+            0.54246,
+            0.62746,
+            0.72815,
+            0.83659
+          ]
+        ]
+      },
+      "east_m": -18.28358,
+      "north_m": -19.54846
+    },
+    {
+      "id": "farm_wire",
+      "name": "畑の道路ぎわの網",
+      "lat": 35.407354837,
+      "lon": 139.231074122,
+      "heading": 353,
+      "height_m": 0.95,
+      "ground_m": 0.2782,
+      "width_m": 0.035,
+      "length_m": 22.0,
+      "collision": false,
+      "replaces": [],
+      "photos": [
+        "farm_beds",
+        "s08_e",
+        "mid_e"
+      ],
+      "basis": "針金の網・赤茶の支柱・緑の端柱。県道に沿う列、長さ・目の寸法は写真推定。",
+      "source_group": "farm",
+      "soil": {
+        "x": [
+          -0.019250000000000003,
+          -0.009625000000000002,
+          0.0,
+          0.009625000000000002,
+          0.019250000000000003
+        ],
+        "y": [
+          -12.100000000000001,
+          -9.680000000000001,
+          -7.260000000000001,
+          -4.84,
+          -2.42,
+          0.0,
+          2.4200000000000017,
+          4.84,
+          7.260000000000002,
+          9.680000000000003,
+          12.100000000000001
+        ],
+        "z_rel": [
+          [
+            -0.57079,
+            -0.57079,
+            -0.57079,
+            -0.57079,
+            -0.57079
+          ],
+          [
+            -0.52034,
+            -0.51993,
+            -0.51953,
+            -0.51912,
+            -0.51871
+          ],
+          [
+            -0.3822,
+            -0.38185,
+            -0.38149,
+            -0.38113,
+            -0.38076
+          ],
+          [
+            -0.25417,
+            -0.25416,
+            -0.25415,
+            -0.25364,
+            -0.25301
+          ],
+          [
+            -0.0772,
+            -0.0772,
+            -0.0772,
+            -0.0772,
+            -0.0772
+          ],
+          [
+            -2e-05,
+            -2e-05,
+            -2e-05,
+            -2e-05,
+            -2e-05
+          ],
+          [
+            0.15362,
+            0.15362,
+            0.15362,
+            0.15362,
+            0.15362
+          ],
+          [
+            0.33917,
+            0.33917,
+            0.33917,
+            0.33917,
+            0.33917
+          ],
+          [
+            0.46647,
+            0.46647,
+            0.46647,
+            0.46647,
+            0.46647
+          ],
+          [
+            0.62626,
+            0.62626,
+            0.62626,
+            0.62626,
+            0.62626
+          ],
+          [
+            0.75248,
+            0.75248,
+            0.75248,
+            0.75248,
+            0.75248
+          ]
+        ]
+      },
+      "east_m": 9.74781,
+      "north_m": 4.5305
+    }
+  ]
+}

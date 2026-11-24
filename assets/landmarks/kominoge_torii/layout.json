@@ -1,0 +1,141 @@
+{
+  "origin": {
+    "lat": 35.407314,
+    "lon": 139.2309668
+  },
+  "axes": "m。Xは真東、Yは真北、Zは上向きで鳥居地際を高さ0とする。yawは正面の真北基準時計回り方位。全数値は写真推定。",
+  "method": "10撮影位置の緯度経度を初期値に、柱芯・横材の端・宝珠・台脚・石碑上端と県の現況図で3.0 mの車線（赤い舗装の北端で両側線を読取）を複数方向から合わせた。航空写真で島の内外と並びを確認。",
+  "reference": [
+    "work/jobs_before.json",
+    "work/t01_calibration.json",
+    "work/before_top.jpg",
+    "user_aerial.png",
+    "work/ref_pref_k70kominoge_202502.pdf p.1 §5 現況"
+  ],
+  "objects": {
+    "torii": {
+      "name": "石鳥居",
+      "east": 0.7096,
+      "north": 3.5021,
+      "z": 0,
+      "lat": 35.40734557,
+      "lon": 139.23097461,
+      "yaw": 189.592,
+      "height_m": 5.7601,
+      "dimensions": {
+        "beam_width_m": 7.496,
+        "post_span_base_m": 4.679,
+        "post_span_top_m": 4.254,
+        "pedestal_height_m": 0.586,
+        "pedestal_width_m": 0.992,
+        "post_diameter_m": 0.5,
+        "cap_center_top_m": 5.31,
+        "cap_center_bottom_m": 5.06,
+        "lower_beam_center_bottom_m": 4.78,
+        "nuki_top_m": 4.37,
+        "nuki_bottom_m": 3.92,
+        "nuki_width_m": 6.68,
+        "plaque_top_m": 5.218,
+        "plaque_bottom_m": 4.035,
+        "plaque_width_m": 0.714,
+        "plaque_face_offset_top_m": 0.53,
+        "plaque_face_offset_bottom_m": 0.18
+      },
+      "basis": "南西・南東・北西・上り近景で笠端、柱芯、台外角を照合。中央横材と額は南側2方向から推定。 額は南西・南東の接写と上り望遠で幅・前傾を再推定。額の上下は横縁の芯高で、留め具はその外側。",
+      "previous_manual": {
+        "lat": 35.4073598,
+        "lon": 139.2309773,
+        "facing_deg": 6.9,
+        "height_m": 4.3,
+        "estimated_minus_previous_east_north_m": [
+          -0.24409,
+          -1.579
+        ],
+        "horizontal_difference_m": 1.598
+      }
+    },
+    "lantern_west": {
+      "name": "西灯籠",
+      "east": -1.9807,
+      "north": 1.9352,
+      "z": -0.0996,
+      "lat": 35.40733144,
+      "lon": 139.23094499,
+      "yaw": 189.592,
+      "height_m": 3.0485,
+      "dimensions": {
+        "base_width_m": 1.25,
+        "base_depth_m": 1.25,
+        "cap_width_m": 0.72
+      },
+      "basis": "西車線・南東・東車線の宝珠、台の地際を照合。地際は目地・見える外角から推定。",
+      "previous_manual": {
+        "lat": 35.40733889,
+        "lon": 139.23094887,
+        "facing_deg": 6.9,
+        "height_m": 2.6,
+        "estimated_minus_previous_east_north_m": [
+          -0.35216,
+          -0.82612
+        ],
+        "horizontal_difference_m": 0.898
+      }
+    },
+    "lantern_east": {
+      "name": "東灯籠",
+      "east": 2.8419,
+      "north": 0.9192,
+      "z": -0.0359,
+      "lat": 35.40732229,
+      "lon": 139.23099809,
+      "yaw": 189.592,
+      "height_m": 2.9917,
+      "dimensions": {
+        "base_width_m": 1.25,
+        "base_depth_m": 1.25,
+        "cap_width_m": 0.72
+      },
+      "basis": "西車線・南東・東車線の宝珠、台の地際を照合。地際は目地・見える外角から推定。",
+      "previous_manual": {
+        "lat": 35.40733414,
+        "lon": 139.23099918,
+        "facing_deg": 6.9,
+        "height_m": 2.6,
+        "estimated_minus_previous_east_north_m": [
+          -0.0991,
+          -1.31515
+        ],
+        "horizontal_difference_m": 1.319
+      }
+    },
+    "stele": {
+      "name": "北東の石碑",
+      "east": 3.822,
+      "north": 8.2329,
+      "z": 0.4556,
+      "lat": 35.40738821,
+      "lon": 139.23100888,
+      "yaw": 250.0,
+      "height_m": 1.8909,
+      "dimensions": {
+        "base_width_m": 1.05,
+        "base_depth_m": 0.62,
+        "body_width_m": 0.86,
+        "body_depth_m": 0.14,
+        "pedestal_height_m": 0.23
+      },
+      "basis": "北西・北からの上端と接地。方位・碑身の幅厚は両拡大の上端輪郭と南東からの細い側面で推定。",
+      "previous_manual": {
+        "lat": 35.4074175,
+        "lon": 139.230995,
+        "facing_deg": 276.9,
+        "height_m": 1.9,
+        "estimated_minus_previous_east_north_m": [
+          1.26066,
+          -3.2495
+        ],
+        "horizontal_difference_m": 3.485
+      }
+    }
+  }
+}

@@ -45,22 +45,35 @@ class Flat:
         self.materials = []
         self.material_ranges = []
         self.diffuse_textures = []
+        self.normal_textures = []
         self.alpha_tested = []
+        self.alpha_ref = []
+        self.blend = []
         for _ in range(r.one("i")):
             start = r.p
             self.materials.append(r.string())
             r.string()
-            _, alpha, _ = r.unpack("B?i")
+            blend, alpha, _ = r.unpack("B?i")
             self.alpha_tested.append(alpha)
+            self.blend.append(blend)
+            cutoff = .3
             for _ in range(r.one("i")):
-                r.string()
-                r.p += 40
-            diffuse = None
+                prop = r.string()
+                if prop == "ksAlphaRef":
+                    cutoff = r.one("f") or .3
+                    r.p += 36
+                else:
+                    r.p += 40
+            self.alpha_ref.append(cutoff)
+            diffuse = normal = None
             for _ in range(r.one("i")):
                 slot, _, texture = r.string(), r.one("i"), r.string()
                 if slot == "txDiffuse":
                     diffuse = texture
+                elif slot == "txNormal":
+                    normal = texture
             self.diffuse_textures.append(diffuse)
+            self.normal_textures.append(normal)
             self.material_ranges.append((start, r.p))
         if r.one("i") != kn5.NODE_BASE:
             raise ValueError("KN5 root must be a base")

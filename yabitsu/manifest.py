@@ -18,8 +18,12 @@ class Manifest:
     def _group(self, g):
         return self.groups.setdefault(g, {"meshes": [], "empties": []})
 
-    def add_material(self, name, texture=None, color=None, alpha=False, two_sided=False):
+    def add_material(self, name, texture=None, color=None, alpha=False, two_sided=False, *,
+                     normal_texture=None, alpha_ref=None, opacity=None):
         self.materials[name] = {"texture": texture, "color": color, "alpha": alpha, "two_sided": two_sided}
+        for key, value in (("normal_texture", normal_texture), ("alpha_ref", alpha_ref), ("opacity", opacity)):
+            if value is not None:
+                self.materials[name][key] = value
 
     def add_mesh(self, group, name, verts, faces, uvs, material, renderable=True, *,
                  normals=None, removed_faces=None, cast_shadows=None, lod_out=0.0):

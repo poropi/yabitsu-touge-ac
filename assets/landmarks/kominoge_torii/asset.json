@@ -1,0 +1,90 @@
+{
+  "name": "大山阿夫利神社 裏参道 小蓑毛の鳥居",
+  "source_blend": "kominoge_torii.blend",
+  "layout": "layout.json",
+  "units": "m",
+  "axes": "Xは真東、Yは真北、Zは上。島の鳥居地際がZ=0。4コレクションに地理配置済み。各物の部品頂点はローカル座標（正面−Y）、物の移動・回転をオブジェクト変換に保持。",
+  "origin": {
+    "lat": 35.407314,
+    "lon": 139.2309668
+  },
+  "geometry_source": "ストリートビューの2024年4月・2025年7月、県の現況図、地理院空中写真とユーザー提供の航空写真。全寸法は複数写真による推定。",
+  "reference_root": "export/compare/kominoge_torii",
+  "reference_files": [
+    "sv/",
+    "work/jobs_before.json",
+    "work/t01_shots.json",
+    "work/t01_calibration.json",
+    "work/t01_detail_cameras.json",
+    "work/before_top.jpg",
+    "user_aerial.png",
+    "work/ref_pref_k70kominoge_202502.pdf"
+  ],
+  "parts": {
+    "torii": {
+      "meshes": 22,
+      "height_m": 5.7601,
+      "bottom_z_m": 0.0,
+      "triangles": 1526
+    },
+    "west": {
+      "meshes": 23,
+      "height_m": 3.0485,
+      "bottom_z_m": -0.0996,
+      "triangles": 2168
+    },
+    "east": {
+      "meshes": 23,
+      "height_m": 2.9917,
+      "bottom_z_m": -0.0359,
+      "triangles": 2168
+    },
+    "monument": {
+      "meshes": 2,
+      "height_m": 1.8909,
+      "bottom_z_m": 0.4556,
+      "triangles": 104
+    }
+  },
+  "triangles": 5966,
+  "artwork": "全原画はノイズ・粒・色むら・地衣と字形の自作描画。参照写真は比較のみに使用。外部PNGと同一データをblendに封入。額の文字は凹凸画像。石面の欠け・旧字の筆致は近似。",
+  "textures": [
+    "artwork/dark.png",
+    "artwork/donors.png",
+    "artwork/dripstone.png",
+    "artwork/frame.png",
+    "artwork/granite.png",
+    "artwork/iron.png",
+    "artwork/lantern_e_script.png",
+    "artwork/lantern_script.png",
+    "artwork/moss.png",
+    "artwork/plaque.png",
+    "artwork/plaque_relief.png",
+    "artwork/roofstone.png",
+    "artwork/shaft_e.png",
+    "artwork/shaft_w.png",
+    "artwork/stele.png"
+  ],
+  "inscriptions": {
+    "扁額": "阿夫利神社",
+    "西柱": "國土安穩",
+    "東柱": "天下泰平",
+    "西灯籠": "御明（竿）・万人講（台、右から左）",
+    "東灯籠": "竿の「明」だけ判読",
+    "石碑": "両広面とも字形未確定。石肌のみ。"
+  },
+  "build_from_repository_root": [
+    ".venv/bin/python blender_scripts/kominoge_torii_art.py",
+    "/opt/homebrew/bin/blender -b --factory-startup --python-exit-code 1 --python blender_scripts/kominoge_torii.py"
+  ],
+  "build_inputs": [
+    "blender_scripts/kominoge_torii.py",
+    "blender_scripts/kominoge_torii_stones.py",
+    "blender_scripts/kominoge_torii_art.py",
+    "assets/landmarks/kominoge_torii/layout.json"
+  ],
+  "dependencies": "原画を再作図する場合はPillow・NumPy・SciPyと和文フォント（このMacの游教科書体、代替はヒラギノ明朝）。同梱PNGからのblend再生成はBlender単独で可能。",
+  "verification": "export/compare/kominoge_torii/work/check_t01.json",
+  "delivery": "単体制作。ゲームへの組み込み・路面への接地確認・当たり判定・ゲームPCでの表示確認は対象外。",
+  "polygons": 2628
+}
