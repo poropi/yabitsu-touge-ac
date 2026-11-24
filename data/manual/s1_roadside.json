@@ -1,0 +1,162 @@
+{
+  "kn5": "yabitsu_s1_roadside.kn5",
+  "nagoki_osm_bus_stops": [
+    9421236582,
+    9421236583
+  ],
+  "s3_osm_bus_stops": [
+    2600578666,
+    2600578667,
+    2600578668,
+    2600578680,
+    2600578682,
+    2600578687,
+    2600578697,
+    2600584045,
+    2600584052,
+    2600584059,
+    2600584081,
+    2600614207,
+    9327891429,
+    9421236534,
+    9421236554,
+    9421236555,
+    9421236569
+  ],
+  "survey": "export/compare/s1_signals_bus/obj03_busstop_pos/survey.json",
+  "positions": {
+    "osm_9421236582": {
+      "s_m": 127.241,
+      "lat_m": -4.046,
+      "surface": "sidewalk",
+      "edge": "road",
+      "shape": "white_lily"
+    },
+    "osm_9421236583": {
+      "s_m": 94.333,
+      "lat_m": 3.832,
+      "surface": "sidewalk",
+      "edge": "road",
+      "shape": "white_lily"
+    },
+    "s3_01": {
+      "s_m": 376.369,
+      "lat_m": 7.562,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_02": {
+      "s_m": 787.149,
+      "lat_m": 3.571,
+      "surface": "sidewalk",
+      "edge": "road",
+      "shape": "white_lily"
+    },
+    "s3_03": {
+      "s_m": 771.903,
+      "lat_m": -4.241,
+      "surface": "sidewalk",
+      "edge": "road",
+      "shape": "white_lily"
+    },
+    "s3_04": {
+      "s_m": 1523.034,
+      "lat_m": -9.711,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_05": {
+      "s_m": 1628.052,
+      "lat_m": 8.912,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_06": {
+      "s_m": 1880.46,
+      "lat_m": -6.11,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_07": {
+      "s_m": 2188.812,
+      "lat_m": -3.576,
+      "surface": "sidewalk",
+      "edge": "road",
+      "shape": "white_lily"
+    },
+    "s3_08": {
+      "s_m": 2535.339,
+      "lat_m": -6.756,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_09": {
+      "s_m": 2840.045,
+      "lat_m": -5.452,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_10": {
+      "s_m": 3112.469,
+      "lat_m": -4.766,
+      "surface": "shoulder",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_11": {
+      "s_m": 3495.848,
+      "lat_m": -4.007,
+      "surface": "shoulder",
+      "edge": "any",
+      "shape": "white_lily"
+    },
+    "s3_12": {
+      "s_m": 3808.001,
+      "lat_m": -3.94,
+      "surface": "shoulder",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_13": {
+      "s_m": 4057.682,
+      "lat_m": 3.737,
+      "surface": "shoulder",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_14": {
+      "s_m": 1919.169,
+      "lat_m": 4.752,
+      "surface": "sidewalk",
+      "edge": "road",
+      "shape": "white_lily"
+    },
+    "s3_15": {
+      "s_m": 954.384,
+      "lat_m": -5.303,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    },
+    "s3_16": {
+      "s_m": 930.892,
+      "lat_m": 4.179,
+      "surface": "sidewalk",
+      "edge": "road",
+      "shape": "rect"
+    },
+    "s3_17": {
+      "s_m": 357.499,
+      "lat_m": -5.251,
+      "surface": "sidewalk",
+      "edge": "outer",
+      "shape": "white_lily"
+    }
+  }
+}

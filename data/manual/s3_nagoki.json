@@ -1,4 +1,5 @@
 {
+  "start_integration": "s3_nagoki_start.json",
  "note": "名古木交差点（町の範囲 半径200m）。道幅は空中写真（5m の目盛り）とストリートビュー（2025）で測った値。横断歩道・停止線・封鎖は auto=true で OSM の横断歩道・信号から自動で置き、ここで足し引きする",
  "auto": true,
  "corner_radius_m": 8.0,

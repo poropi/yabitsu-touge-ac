@@ -467,11 +467,13 @@ class Town:
             q = paved.exterior.interpolate(paved.exterior.project(Point(*p))) if paved.geom_type == "Polygon" else Point(*p)
             return float(self.ground.z(np.atleast_1d(q.x), np.atleast_1d(q.y))[0]) + CURB_H
         objects = [dict(ob, _z_fn=walk_z) if ob.get("kind") == "retaining_wall" else ob for ob in self.spec.get("objects", [])]
+        replacements = self.spec.get("bus_stop_replacements", {})
         for e in self._bus_stops:   # OSM のバス停：道の方を向ける
             p = _xy([[e["lat"], e["lon"]]])[0]
             q = np.array(self.carriageway.exterior.interpolate(self.carriageway.exterior.project(Point(*p))).coords[0])                 if self.carriageway.geom_type == "Polygon" else p
             v = q - p
             objects.append({"kind": "bus_stop", "points": [[e["lat"], e["lon"]]],
+                            "replacement": replacements.get(e.get("id")),
                             "facing_deg": (math.degrees(math.atan2(v[0], v[1])) + 360.0) % 360.0})
         if objects:
             out += to.object_meshes(objects, self.ground.z)

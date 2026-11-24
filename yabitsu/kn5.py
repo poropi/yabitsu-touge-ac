@@ -84,23 +84,42 @@ def _coverage_mips(img, alpha_ref, grid):
         yield mip
 
 
-def dds_bytes(img: Image.Image, *, alpha_ref: float | None = None, grid: int = 8) -> bytes:
+def dds_bytes(img: Image.Image, *, alpha_ref: float | None = None, grid: int = 8,
+              pixel_format: str | None = None, mipmaps: bool = True) -> bytes:
     """alpha_ref 指定時は grid×grid の区画別にミップの被覆率を補正する。"""
     img = img.convert("RGBA")
     w, h = img.size
     levels = [img]
     if alpha_ref is None:
-        while levels[-1].size != (1, 1):
+        while mipmaps and levels[-1].size != (1, 1):
             lw, lh = levels[-1].size
             levels.append(levels[-1].resize((max(1, lw // 2), max(1, lh // 2)), Image.BOX))
     else:
         levels.extend(_coverage_mips(img, alpha_ref, grid))
-    flags = 0x1 | 0x2 | 0x4 | 0x8 | 0x1000 | 0x20000  # CAPS HEIGHT WIDTH PITCH PIXELFORMAT MIPMAPCOUNT
-    pixfmt = struct.pack("<8I", 32, 0x41, 0, 32, 0x00FF0000, 0x0000FF00, 0x000000FF, 0xFF000000)
-    caps = 0x1000 | 0x400000 | 0x8  # TEXTURE MIPMAP COMPLEX
-    header = struct.pack("<7I", 124, flags, h, w, w * 4, 0, len(levels)) + b"\0" * 44 + pixfmt \
+    flags = 0x1 | 0x2 | 0x4 | 0x1000  # CAPS HEIGHT WIDTH PIXELFORMAT
+    caps = 0x1000
+    if len(levels) > 1:
+        flags |= 0x20000  # MIPMAPCOUNT
+        caps |= 0x400000 | 0x8  # MIPMAP COMPLEX
+    if pixel_format is None:
+        flags |= 0x8  # PITCH
+        pitch = w * 4
+        pixfmt = struct.pack("<8I", 32, 0x41, 0, 32, 0x00FF0000, 0x0000FF00, 0x000000FF, 0xFF000000)
+        payload = [level.tobytes("raw", "BGRA") for level in levels]
+    else:
+        if pixel_format not in {"DXT1", "DXT5"}:
+            raise ValueError(f"Unsupported DDS compression: {pixel_format}")
+        flags |= 0x80000  # LINEARSIZE
+        pixfmt = struct.pack("<2I4s5I", 32, 4, pixel_format.encode("ascii"), *([0] * 5))
+        payload = []
+        for level in levels:
+            stream = io.BytesIO()
+            level.save(stream, format="DDS", pixel_format=pixel_format)
+            payload.append(stream.getvalue()[128:])
+        pitch = len(payload[0])
+    header = struct.pack("<7I", 124, flags, h, w, pitch, 0, len(levels)) + b"\0" * 44 + pixfmt \
         + struct.pack("<5I", caps, 0, 0, 0, 0)
-    return b"DDS " + header + b"".join(l.tobytes("raw", "BGRA") for l in levels)
+    return b"DDS " + header + b"".join(payload)
 
 
 # ---------- 書き出し ----------
@@ -174,7 +193,7 @@ def _tangents(pos, uv, nrm, tris):
     return np.where(ln > 1e-9, t / np.maximum(ln, 1e-9), fallback)
 
 
-def _write_mesh(o, name, pos, nrm, uv, tan, tris, material_id, renderable, *, cast_shadows=None):
+def _write_mesh(o, name, pos, nrm, uv, tan, tris, material_id, renderable, *, cast_shadows=None, lod_out=0.0):
     o.pack("i", NODE_MESH); o.string(name); o.pack("i?", 0, True)
     shadows = renderable if cast_shadows is None else cast_shadows
     o.pack("???", shadows, renderable, not renderable)  # 影を落とす / 見える / 透明（隠し壁は実例に合わせる）
@@ -185,7 +204,7 @@ def _write_mesh(o, name, pos, nrm, uv, tan, tris, material_id, renderable, *, ca
     center = (pos.min(0) + pos.max(0)) / 2
     radius = float(np.linalg.norm(pos - center, axis=1).max())
     o.pack("ii", material_id, 0)                 # マテリアル番号、レイヤー
-    o.pack("ff", 0.0, 0.0)                       # LOD in/out（0 = 常に表示）
+    o.pack("ff", 0.0, lod_out)                   # LOD in/out（0 = 常に表示）
     o.pack("4f", *center, radius * 1.0001 + 1e-4)
     o.pack("?", renderable)
 
@@ -206,17 +225,25 @@ def write_from_manifest(manifest_path, group, out_path) -> Path:
     g = m["groups"][group]
     mat_names = list(dict.fromkeys(m["meshes"][n]["material"] for n in g["meshes"]))
 
-    textures = {}
+    textures, tex_of, source_of = {}, {}, {}
     for name in mat_names:
         spec = m["materials"][name]
-        if spec.get("texture"):
-            img = Image.open(root / spec["texture"])
-            textures[Path(spec["texture"]).stem + ".dds"] = dds_bytes(img)
+        source = spec.get("texture")
+        tex_name = (Path(source).stem if source else name) + ".dds"
+        tex_of[name] = tex_name
+        if tex_name in textures:
+            if not source or source_of[tex_name] != source:
+                raise ValueError(f"Two texture sources for {tex_name}")
+            continue
+        source_of[tex_name] = source
+        if source and Path(source).suffix.lower() == ".dds":
+            textures[tex_name] = (root / source).read_bytes()
+        elif source:
+            with Image.open(root / source) as img:
+                textures[tex_name] = dds_bytes(img)
         else:
             rgb = tuple(int(round(c * 255)) for c in (spec.get("color") or (1.0, 0.0, 1.0)))
-            textures[f"{name}.dds"] = dds_bytes(Image.new("RGBA", (4, 4), (*rgb, 255)))
-    tex_of = {n: (Path(m["materials"][n]["texture"]).stem if m["materials"][n].get("texture") else n) + ".dds"
-              for n in mat_names}
+            textures[tex_name] = dds_bytes(Image.new("RGBA", (4, 4), (*rgb, 255)))
 
     o = _Out()
     o.raw(b"sc6969"); o.pack("i", VERSION)
@@ -228,7 +255,7 @@ def write_from_manifest(manifest_path, group, out_path) -> Path:
         spec = m["materials"][name]; alpha = bool(spec.get("alpha"))
         o.string(name); o.string("ksPerPixelAT" if alpha else "ksPerPixel")
         o.pack("B?i", 0, alpha, 0)  # ブレンド=不透明、アルファテスト、深度=通常
-        props = {**MATERIAL_PROPS, **({"ksAlphaRef": ALPHA_REF} if alpha else {})}
+        props = {**MATERIAL_PROPS, **({"ksAlphaRef": spec.get("alpha_ref", ALPHA_REF)} if alpha else {})}
         o.pack("i", len(props))
         for pname, val in props.items():
             o.string(pname); o.pack("10f", val, *([0.0] * 9))
@@ -243,15 +270,16 @@ def write_from_manifest(manifest_path, group, out_path) -> Path:
         tris = _triangles(d["faces"])
         nrm = vertex_normals(d, pos, tris); tan = _tangents(pos, uv, nrm, tris)
         mid = mat_names.index(info["material"])
-        children.append((name, pos, nrm, uv, tan, tris, mid, info["renderable"]))
+        flags = {key: info[key] for key in ("cast_shadows", "lod_out") if key in info}
+        children.append(((name, pos, nrm, uv, tan, tris, mid, info["renderable"]), flags))
         if spec.get("two_sided"):
-            children.append((f"{name}_back", pos, -nrm, uv, tan, tris[:, ::-1], mid, info["renderable"]))
+            children.append(((f"{name}_back", pos, -nrm, uv, tan, tris[:, ::-1], mid, info["renderable"]), flags))
     empties = [m["empties"][k] for k in g["empties"]]
 
     o.pack("i", NODE_BASE); o.string(group); o.pack("i?", len(children) + len(empties), True)
     o.pack("16f", *np.eye(4).ravel())
-    for c in children:
-        _write_mesh(o, *c)
+    for c, flags in children:
+        _write_mesh(o, *c, **flags)
     for e in empties:
         o.pack("i", NODE_BASE); o.string(e["name"]); o.pack("i?", 0, True)
         o.pack("16f", *_dummy_matrix(e["location"], e["rotation_z"]).ravel())

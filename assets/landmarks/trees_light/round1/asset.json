@@ -1,0 +1,33 @@
+{
+  "name": "trees_light",
+  "units": "metres",
+  "up": "+Z",
+  "origin": "根元・地表、地下に0.30 m",
+  "source": "trees_light.blend",
+  "generator": "blender_scripts/build_trees_light.py",
+  "model_index": "export/models.json",
+  "textures": [
+    "trees_light_middle.png",
+    "trees_light_dark.png"
+  ],
+  "default": "trees_light_middle.png",
+  "dimensions": [
+    2048,
+    2048
+  ],
+  "layout": "左1536 pxに林6種、右512 pxに3樹種×2種の枝葉と3種の樹皮。同じUVで2色案を排他使用。",
+  "attribution": "自作。近景は依頼55の自作の枝葉と樹皮を編み直した。遠景は trees_light_groves.py で作画。",
+  "reference_dimensions": "旧CSPのtree.iniと現地写真の樹形を参考にした推定寸法。個体の実測ではない。",
+  "references": [
+    "export/compare/route70_inventory_20261030/images/sv/R70-0364_f.jpg",
+    "export/compare/route70_inventory_20261030/images/sv/R70-0365_f.jpg",
+    "export/compare/route70_inventory_20261030/images/sv/R70-0366_f.jpg",
+    "export/compare/route70_inventory_20261030/images/sv/R70-0912_f.jpg",
+    "export/compare/route70_inventory_20261030/images/sv/R70-0366_b.jpg",
+    "export/compare/route70_inventory_20261030/images/sv/R70-0551_f.jpg"
+  ],
+  "limitations": "枝・葉の細部と樹冠の背後は推定。ゲームの光、画質設定、縮小時の見え方とFPSは未確認。",
+  "game_integration": false,
+  "triangle_count_includes_backfaces": true,
+  "model_count": 12
+}

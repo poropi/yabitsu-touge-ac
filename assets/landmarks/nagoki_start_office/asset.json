@@ -1,0 +1,360 @@
+{
+  "id": "nagoki_start_office",
+  "building_id": "osm1468565550",
+  "display_name": "マッケンジーハウス秦野支店",
+  "blend": "nagoki_start_office.blend",
+  "script": "blender_scripts/nagoki_start_office.py",
+  "reproduce": "/opt/homebrew/bin/blender -b --factory-startup --python-exit-code 1 --python blender_scripts/nagoki_start_office.py",
+  "unit": "m",
+  "handedness": "right",
+  "up": "+Z",
+  "origin_ground_corner": "建物輪郭の県道側北西角、基礎の高さの基準点",
+  "origin_wgs84_lat_lon": [
+    35.3799867,
+    139.2361317
+  ],
+  "axes": {
+    "X_true_heading_deg": 175.172736,
+    "Y_true_heading_deg": 85.172736,
+    "Z": "up"
+  },
+  "front": {
+    "roadside_window_face": "−Y・真方位265.17°",
+    "public_entrance": "+X・真方位175.17°"
+  },
+  "model_collection": "01 事務所と敷地付属物",
+  "studio_collection": "90 確認用カメラ・照明",
+  "basis": {
+    "地上輪郭": "建物データの隣り合う2辺。下記は地上・資料からの推定で、現地実測ではない。",
+    "写真の物差し": "輪郭の9.286 m辺とa/bの既知の撮影地点間距離。b/c同一点回転とd/f/jから投影を検算。",
+    "真上": "top_start_before.jpg・top_raw.png。原画像0.2 m/画素。北西角と前面方位を固定し、保存モデルを真上から重ねた。"
+  },
+  "dimensions_m": {
+    "ground_footprint_w_d": [
+      9.286,
+      13.577
+    ],
+    "high_wall_cap_height_center": 7.77,
+    "high_wall_cap_top": 7.812,
+    "lower_wing_top_approx": 4.7,
+    "bay_division_y": 7.29,
+    "street_fin_overhang": 1.51,
+    "street_window_x_ranges": [
+      [
+        1.69,
+        3.97
+      ],
+      [
+        6.14,
+        8.45
+      ]
+    ],
+    "street_window_rows_z": [
+      [
+        0.68,
+        2.96
+      ],
+      [
+        3.63,
+        6.15
+      ]
+    ],
+    "billboard_end_posts_xy": [
+      [
+        17.5,
+        -14.7
+      ],
+      [
+        22.84,
+        -13.22
+      ]
+    ],
+    "billboard_support_span": 5.54,
+    "billboard_print_width_height": [
+      5.3,
+      3.1
+    ],
+    "fence_height": 1.05
+  },
+  "artwork": [
+    "board.png",
+    "consultation.png",
+    "fascia.png",
+    "flag.png",
+    "front_awning.png",
+    "glass_s1.png",
+    "glass_s2.png",
+    "glass_s3.png",
+    "glass_s4.png",
+    "glass_w1.png",
+    "glass_w2.png",
+    "glass_w3.png",
+    "glass_w4.png",
+    "teardrop.png"
+  ],
+  "artwork_provenance": "看板・窓の画像はすべて自作。原画14点を保存ファイル内にも収録した。",
+  "reference_folder": "export/compare/nagoki/start/obj01_office",
+  "source_urls": {
+    "店舗と入口": "https://www.mackenzie.co.jp/hadano/shop/",
+    "外壁の断面と材料": "https://yodokokenzai.jp/product/roof_and_siding/kakunami_series/",
+    "ビル用固定窓の縦枠・横枠": "https://cad.ykkap.co.jp/downloads/file/building/pdf/EX91CB01.pdf",
+    "地理院の全国最新写真（シームレス）": "https://maps.gsi.go.jp/development/ichiran.html#seamlessphoto"
+  },
+  "camera_measurements": "export/compare/nagoki/start/obj01_office/work/survey.json",
+  "street_view_sources": [
+    {
+      "file": "sv_office_a_hot_055.png",
+      "capture": "2025年7月",
+      "panoid": "KPes85Uu2Z2QIQ296tuqQw",
+      "heading": 55,
+      "vfov": 75,
+      "t": 95,
+      "lat": 35.3797513,
+      "lon": 139.2358518,
+      "url": "https://www.google.com/maps/@35.3797513,139.2358518,3a,75y,55h,95t/data=!3m6!1e1!3m4!1sKPes85Uu2Z2QIQ296tuqQw!2e0!7i16384!8i8192"
+    },
+    {
+      "file": "sv_office_b_grid_085.png",
+      "capture": "2025年7月",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "heading": 85,
+      "vfov": 75,
+      "t": 95,
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,75y,85h,95t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192"
+    },
+    {
+      "file": "sv_office_c_grid_125.png",
+      "capture": "2025年7月",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "heading": 125,
+      "vfov": 75,
+      "t": 95,
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,75y,125h,95t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192"
+    },
+    {
+      "file": "sv_office_d_r246_344.png",
+      "label": "国道246号・南正面",
+      "panoid": "9hkrwXNiR-eKOCCAs9kcpg",
+      "lat": 35.3797056,
+      "lon": 139.2363052,
+      "heading": 344,
+      "vfov": 50,
+      "t": 94,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797056,139.2363052,3a,50y,344h,94t/data=!3m6!1e1!3m4!1s9hkrwXNiR-eKOCCAs9kcpg!2e0!7i16384!8i8192?hl=ja",
+      "observation": "国道から二階の灰色壁と入口、一階棟の社名、白い幕と夜の家の幕。電柱が入口左に重なる。"
+    },
+    {
+      "file": "sv_office_e_north_125.png",
+      "label": "県道70号・北西",
+      "panoid": "Vd0mu2EB0H2fhUXnKhMVAA",
+      "lat": 35.3800329,
+      "lon": 139.236017,
+      "heading": 125,
+      "vfov": 68,
+      "t": 94,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3800329,139.236017,3a,68y,125h,94t/data=!3m6!1e1!3m4!1sVd0mu2EB0H2fhUXnKhMVAA!2e0!7i16384!8i8192?hl=ja",
+      "observation": "県道北西から縦張りの白壁、西面窓と屋根際。北面の大半・接地部は擁壁や防音壁で確認不能。"
+    },
+    {
+      "file": "sv_office_f_rear_319.png",
+      "label": "国道246号・南東から東面",
+      "panoid": "41AyUXCoF02loroTQPny9g",
+      "lat": 35.3797729,
+      "lon": 139.2364243,
+      "heading": 319,
+      "vfov": 56,
+      "t": 94,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797729,139.2364243,3a,56y,319h,94t/data=!3m6!1e1!3m4!1s41AyUXCoF02loroTQPny9g!2e0!7i16384!8i8192?hl=ja",
+      "observation": "国道南東から東側二階の窓と壁面機器を確認。一階東側は隣家と低い棟に隠れる。"
+    },
+    {
+      "file": "sv_office_g_board_069.png",
+      "label": "角の看板・拡大",
+      "panoid": "KPes85Uu2Z2QIQ296tuqQw",
+      "lat": 35.3797513,
+      "lon": 139.2358518,
+      "heading": 69,
+      "vfov": 28,
+      "t": 94,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797513,139.2358518,3a,28y,69h,94t/data=!3m6!1e1!3m4!1sKPes85Uu2Z2QIQ296tuqQw!2e0!7i16384!8i8192?hl=ja",
+      "observation": "敷地角の看板を拡大。「湘南に暮らそう」Natural Life、不動産売買／注文住宅／リフォーム、土地分譲／ローン相談／売却無料査定 etc.、秦野支店、～家族と育む快適な住まいづくり～、RELAX WITH LOVED ONES、TEL.0463-85-0303。"
+    },
+    {
+      "file": "sv_office_h_flag_086.png",
+      "label": "県道沿いののぼり・拡大",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 86,
+      "vfov": 22,
+      "t": 89,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,22y,86h,89t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "observation": "白・青ののぼりの裏写り。反転照合してマッケンジーハウス、REAL ESTATE / ORDERMADE HOUSE、不動産・注文住宅の ご相談なら、0463-85-0303を確認。"
+    },
+    {
+      "file": "sv_office_i_north_blocked_135.png",
+      "label": "県道70号・北からの見通し",
+      "panoid": "SlpFLdBes_BWQGv_ofp9pg",
+      "lat": 35.3801102,
+      "lon": 139.2360609,
+      "heading": 135,
+      "vfov": 68,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2024年4月",
+      "url": "https://www.google.com/maps/@35.3801102,139.2360609,3a,68y,135h,90t/data=!3m6!1e1!3m4!1sSlpFLdBes_BWQGv_ofp9pg!2e0!7i16384!8i8192?hl=ja",
+      "observation": "県道のさらに北側の撮影点。防音壁の端と旗が写り、北面本体は見通せない。"
+    },
+    {
+      "file": "sv_office_j_south_000.png",
+      "label": "国道246号・南から入口",
+      "panoid": "he1mn9VpaiaXBvyvPyrvKg",
+      "lat": 35.3796392,
+      "lon": 139.2361929,
+      "heading": 0,
+      "vfov": 47,
+      "t": 92,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796392,139.2361929,3a,47y,0h,92t/data=!3m6!1e1!3m4!1she1mn9VpaiaXBvyvPyrvKg!2e0!7i16384!8i8192?hl=ja",
+      "observation": "2025年7月の国道真正面。入口に電柱は重ならず、ガラス入口、庇、左右二列の二階窓と東の低い棟が読める。"
+    },
+    {
+      "file": "sv_office_k_banner_351.png",
+      "label": "国道の入口脇の看板と幕・拡大",
+      "panoid": "9hkrwXNiR-eKOCCAs9kcpg",
+      "lat": 35.3797056,
+      "lon": 139.2363052,
+      "heading": 351,
+      "vfov": 15,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797056,139.2363052,3a,15y,351h,90t/data=!3m6!1e1!3m4!1s9hkrwXNiR-eKOCCAs9kcpg!2e0!7i16384!8i8192?hl=ja",
+      "observation": "国道一階棟に会社の立体文字、白幕に「好きなものを」「好きなかたちで」「どう創る」。残る細字と末尾は不明。"
+    },
+    {
+      "file": "sv_office_l_flag_040.png",
+      "label": "県道側・のぼり南向きの面",
+      "panoid": "W4wqF5iEdoCt3eZB07lR5w",
+      "lat": 35.3798749,
+      "lon": 139.2359213,
+      "heading": 40,
+      "vfov": 27,
+      "t": 91,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3798749,139.2359213,3a,27y,40h,91t/data=!3m6!1e1!3m4!1sW4wqF5iEdoCt3eZB07lR5w!2e0!7i16384!8i8192?hl=ja",
+      "observation": "県道南側からのぼりの向きと本数を確認。手前の車と旗の巻きで文字の一部は不明。"
+    },
+    {
+      "file": "sv_office_m_front_2024_012.png",
+      "label": "2024年4月・国道入口近景",
+      "panoid": "sPPE8_lJE0y2LUNWwsGU9g",
+      "lat": 35.3797483,
+      "lon": 139.2361748,
+      "heading": 12,
+      "vfov": 65,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2024年4月",
+      "url": "https://www.google.com/maps/@35.3797483,139.2361748,3a,65y,12h,90t/data=!3m6!1e1!3m4!1ssPPE8_lJE0y2LUNWwsGU9g!2e0!7i16384!8i8192?hl=ja",
+      "observation": "2024年4月の近い国道車線。柱と入口を確認できる。青い幕は2025年7月には白地・家写真へ替わっている。"
+    },
+    {
+      "file": "sv_office_n_east_281.png",
+      "label": "国道東側から裏を探る",
+      "panoid": "xDlItxWqcz4cILMJ_MfsbQ",
+      "lat": 35.3798816,
+      "lon": 139.2366309,
+      "heading": 281,
+      "vfov": 32,
+      "t": 92,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3798816,139.2366309,3a,32y,281h,92t/data=!3m6!1e1!3m4!1sxDlItxWqcz4cILMJ_MfsbQ!2e0!7i16384!8i8192?hl=ja",
+      "relative_path": "sv_office_n_east_281.png",
+      "observation": "東方へ進んだ国道の一地点。クリーム色の隣家が本体の東面を隠し、入口庇と角の上部がわずかに見える。"
+    },
+    {
+      "file": "sv_office_o_east_267.png",
+      "label": "国道の東方から東面を見る",
+      "panoid": "XipoVyjlrLhhzHisEBIJ3A",
+      "lat": 35.3799771,
+      "lon": 139.2368018,
+      "heading": 267,
+      "vfov": 32,
+      "t": 92,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799771,139.2368018,3a,32y,267h,92t/data=!3m6!1e1!3m4!1sXipoVyjlrLhhzHisEBIJ3A!2e0!7i16384!8i8192?hl=ja",
+      "relative_path": "sv_office_o_east_267.png",
+      "observation": "さらに東から撮影。隣家の屋根と壁が東面ほぼ全体を隠す。"
+    },
+    {
+      "file": "sv_office_p_north_172.png",
+      "label": "県道遠方から南を見る",
+      "panoid": "bNRej2NBlcTOllDT10F6xg",
+      "lat": 35.3803334,
+      "lon": 139.2361483,
+      "heading": 172,
+      "vfov": 40,
+      "t": 92,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2015年7月",
+      "url": "https://www.google.com/maps/@35.3803334,139.2361483,3a,40y,172h,92t/data=!3m6!1e1!3m4!1sbNRej2NBlcTOllDT10F6xg!2e0!7i16384!8i8192?hl=ja",
+      "relative_path": "sv_office_p_north_172.png",
+      "observation": "北方の候補では2015年7月画像が開き、樹木に遮られる。2025年比較には使用しない。"
+    }
+  ],
+  "unknown_lettering": [
+    "角看板の電話番号左の注記と日本語標語直下の細い英文",
+    "青いのぼり最上段の「Natural Life」より前の文字",
+    "国道側の社名板最下段の細字、白幕・夜景の幕の下端、茶色い旗の縦書き"
+  ],
+  "approximations": [
+    "北裏の窓・東棟の隣家寄りの壁は遮蔽で確認できず、白い金属壁として補った。",
+    "屋上の細かな設備と勾配は空中写真で決められず、青灰色の二つの屋根に簡略化した。",
+    "屋根の西縁と中央の境には空中写真との約0.5～1 mの差が一部残る。",
+    "窓から見える室内と反射、のぼりのしわ、ロゴの輪郭・書体、看板内の外観・室内・夜景は自作の近似。",
+    "実際の製品型番、地盤の細かな高低差、看板の台の見えない裏側は不明。"
+  ],
+  "budget": {
+    "source_objects": 460,
+    "source_faces": 3778,
+    "estimated_game_triangles": 8928,
+    "basis": "保存済みモデルの本体コレクションだけを検査。現在の形をゲーム用の描画単位に分割した場合。撮影台とカメラ類は含まない。"
+  },
+  "integration": {
+    "converted": false,
+    "placed": false,
+    "in_game_evaluation": false
+  }
+}

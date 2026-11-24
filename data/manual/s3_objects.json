@@ -10,7 +10,8 @@
    "arm_m": 4.0,
    "arm_deg": 63.6,
    "height_m": 5.5,
-   "note": "s=963 の停止線（上り）"
+   "note": "s=963 の停止線（上り）",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -22,7 +23,8 @@
    "arm_m": 4.0,
    "arm_deg": 243.2,
    "height_m": 5.5,
-   "note": "s=986 の停止線（下り）"
+   "note": "s=986 の停止線（下り）",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -34,7 +36,8 @@
    "arm_m": 4.0,
    "arm_deg": 87.7,
    "height_m": 5.5,
-   "note": "s=1570 の停止線（上り）"
+   "note": "s=1570 の停止線（上り）",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -46,7 +49,8 @@
    "arm_m": 4.65,
    "arm_deg": 268.2,
    "height_m": 5.5,
-   "note": "s=1597 の停止線（下り）"
+   "note": "s=1597 の停止線（下り）",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -58,7 +62,8 @@
    "arm_m": 4.0,
    "arm_deg": 71.9,
    "height_m": 5.5,
-   "note": "s=2101 の停止線（上り）"
+   "note": "s=2101 の停止線（上り）",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -70,7 +75,8 @@
    "arm_m": 4.0,
    "arm_deg": 255.9,
    "height_m": 5.5,
-   "note": "s=2109 の停止線（下り）"
+   "note": "s=2109 の停止線（下り）",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -80,7 +86,8 @@
    "facing_deg": 63.7,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=967 の横断歩道"
+   "note": "s=967 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -90,7 +97,8 @@
    "facing_deg": 243.7,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=967 の横断歩道"
+   "note": "s=967 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -100,7 +108,8 @@
    "facing_deg": 63.4,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=982 の横断歩道"
+   "note": "s=982 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -110,7 +119,8 @@
    "facing_deg": 243.4,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=982 の横断歩道"
+   "note": "s=982 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -120,7 +130,8 @@
    "facing_deg": 88.5,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=1574 の横断歩道"
+   "note": "s=1574 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -130,7 +141,8 @@
    "facing_deg": 268.5,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=1574 の横断歩道"
+   "note": "s=1574 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -140,7 +152,8 @@
    "facing_deg": 89.9,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=1593 の横断歩道"
+   "note": "s=1593 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -150,7 +163,8 @@
    "facing_deg": 269.9,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=1593 の横断歩道"
+   "note": "s=1593 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -160,7 +174,8 @@
    "facing_deg": 74.1,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=2105 の横断歩道"
+   "note": "s=2105 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   },
   {
    "at": [
@@ -170,12 +185,14 @@
    "facing_deg": 254.1,
    "kind": "pedestrian",
    "height_m": 2.6,
-   "note": "s=2105 の横断歩道"
+   "note": "s=2105 の横断歩道",
+   "replacement": "yabitsu_s1_roadside"
   }
  ],
  "objects": [
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3824366,
@@ -183,10 +200,12 @@
     ]
    ],
    "facing_deg": 98.8,
-   "note": "バス停「名古木」（OSM）"
+   "note": "バス停「名古木」（OSM）",
+   "osm_id": 2600578666
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3859955,
@@ -194,10 +213,12 @@
     ]
    ],
    "facing_deg": 62.3,
-   "note": "バス停「上原台」（OSM）"
+   "note": "バス停「上原台」（OSM）",
+   "osm_id": 2600578667
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3858911,
@@ -205,10 +226,12 @@
     ]
    ],
    "facing_deg": 238.0,
-   "note": "バス停「上原台」（OSM）"
+   "note": "バス停「上原台」（OSM）",
+   "osm_id": 2600578668
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3920583,
@@ -216,10 +239,12 @@
     ]
    ],
    "facing_deg": 284.8,
-   "note": "バス停「藤棚」（OSM）"
+   "note": "バス停「藤棚」（OSM）",
+   "osm_id": 2600578680
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3930247,
@@ -227,10 +252,12 @@
     ]
    ],
    "facing_deg": 93.6,
-   "note": "バス停「藤棚」（OSM）"
+   "note": "バス停「藤棚」（OSM）",
+   "osm_id": 2600578682
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.395244,
@@ -238,10 +265,12 @@
     ]
    ],
    "facing_deg": 259.5,
-   "note": "バス停「東中学校前」（OSM）"
+   "note": "バス停「東中学校前」（OSM）",
+   "osm_id": 2600578687
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3978471,
@@ -249,10 +278,12 @@
     ]
    ],
    "facing_deg": 239.4,
-   "note": "バス停「中丸橋」（OSM）"
+   "note": "バス停「中丸橋」（OSM）",
+   "osm_id": 2600578697
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3998377,
@@ -260,10 +291,12 @@
     ]
    ],
    "facing_deg": 265.8,
-   "note": "バス停「久保」（OSM）"
+   "note": "バス停「久保」（OSM）",
+   "osm_id": 2600584045
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.4025805,
@@ -271,10 +304,12 @@
     ]
    ],
    "facing_deg": 257.6,
-   "note": "バス停「才戸入口」（OSM）"
+   "note": "バス停「才戸入口」（OSM）",
+   "osm_id": 2600584052
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.4047841,
@@ -282,10 +317,12 @@
     ]
    ],
    "facing_deg": 261.0,
-   "note": "バス停「小蓑毛」（OSM）"
+   "note": "バス停「小蓑毛」（OSM）",
+   "osm_id": 2600584059
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.4080178,
@@ -293,10 +330,12 @@
     ]
    ],
    "facing_deg": 262.1,
-   "note": "バス停「鳥居前」（OSM）"
+   "note": "バス停「鳥居前」（OSM）",
+   "osm_id": 2600584081
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.4108984,
@@ -304,10 +343,12 @@
     ]
    ],
    "facing_deg": 238.9,
-   "note": "バス停「青年橋」（OSM）"
+   "note": "バス停「青年橋」（OSM）",
+   "osm_id": 2600614207
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.4129501,
@@ -315,10 +356,12 @@
     ]
    ],
    "facing_deg": 63.0,
-   "note": "バス停「蓑毛中」（OSM）"
+   "note": "バス停「蓑毛中」（OSM）",
+   "osm_id": 9327891429
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3955519,
@@ -326,10 +369,12 @@
     ]
    ],
    "facing_deg": 70.5,
-   "note": "バス停「東中学校前」（OSM）"
+   "note": "バス停「東中学校前」（OSM）",
+   "osm_id": 9421236534
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3872984,
@@ -337,10 +382,12 @@
     ]
    ],
    "facing_deg": 241.3,
-   "note": "バス停「上原入口」（OSM）"
+   "note": "バス停「上原入口」（OSM）",
+   "osm_id": 9421236554
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3870673,
@@ -348,10 +395,12 @@
     ]
    ],
    "facing_deg": 67.8,
-   "note": "バス停「上原入口」（OSM）"
+   "note": "バス停「上原入口」（OSM）",
+   "osm_id": 9421236555
   },
   {
    "kind": "bus_stop",
+   "replacement": "yabitsu_s1_roadside",
    "points": [
     [
      35.3823163,
@@ -359,7 +408,8 @@
     ]
    ],
    "facing_deg": 280.4,
-   "note": "バス停「名古木」（OSM）"
+   "note": "バス停「名古木」（OSM）",
+   "osm_id": 9421236569
   },
   {
    "kind": "hoarding",

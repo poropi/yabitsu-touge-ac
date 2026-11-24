@@ -57,6 +57,10 @@ def load_ground(junction=NAGOKI):
 
 def load_town(sec, ground=None, junction=NAGOKI):
     spec = json.loads((config.DATA_MANUAL / junction.spec).read_text(encoding="utf-8"))
+    replacements = config.DATA_MANUAL / "s1_roadside.json"
+    if junction is NAGOKI and replacements.exists():
+        roadside = json.loads(replacements.read_text(encoding="utf-8"))
+        spec["bus_stop_replacements"] = dict.fromkeys(roadside["nagoki_osm_bus_stops"], roadside["kn5"].removesuffix(".kn5"))
     t = town.Town(spec, side_roads.load_elements(), sec, ground or load_ground(junction), center(junction), config.TOWN_RADIUS_M)
     if junction is not NAGOKI:
         t.prefix = junction.name

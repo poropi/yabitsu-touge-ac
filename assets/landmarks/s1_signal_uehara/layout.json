@@ -1,0 +1,270 @@
+{
+  "origin": {
+    "lat": 35.3874357,
+    "lon": 139.2358589,
+    "course_local_m": [
+      1472.8976,
+      -4489.3851
+    ],
+    "aerial_px": [
+      750,
+      500
+    ]
+  },
+  "axes": "X 真東、Y 真北、Z 上、単位 m。方位は真北0°から時計回り。",
+  "basis": "2025年7月の街路写真と航空写真で推定。航空写真の82pxを5mとし、横断歩道の白帯・灯心・柱脚と柱頂を再投影して合わせた。高さ0は交差点中心の車道面。絶対座標は航空写真の概略中心に依存する。",
+  "poles": [
+    {
+      "id": "NW",
+      "base": [
+        -8.1876,
+        6.5966,
+        0.1023
+      ],
+      "height": 7.265,
+      "lat": 35.38749516,
+      "lon": 139.23576878,
+      "course_local_m": [
+        1464.75,
+        -4482.7391
+      ],
+      "fixtures": [
+        {
+          "id": "V1",
+          "group": "main",
+          "kind": "vehicle",
+          "center": [
+            -6.0402,
+            7.3781,
+            5.5567
+          ],
+          "azimuth": 153,
+          "arm_azimuth": 70.0,
+          "arm_length_m": 2.285
+        },
+        {
+          "id": "P1",
+          "group": "cross_main",
+          "kind": "pedestrian",
+          "center": [
+            -8.0646,
+            5.8635,
+            3.5986
+          ],
+          "azimuth": 64,
+          "arm_azimuth": 170.48,
+          "arm_length_m": 0.743
+        },
+        {
+          "id": "V4",
+          "group": "main",
+          "kind": "vehicle_vertical",
+          "center": [
+            -8.5583,
+            6.8764,
+            5.0847
+          ],
+          "azimuth": 334,
+          "arm_azimuth": 307.04,
+          "arm_length_m": 0.464
+        }
+      ],
+      "label": "北西",
+      "orientation_reference": "鋼柱は回転対称。代表灯器 V1 の表示面正面を基準とする。",
+      "orientation_azimuth": 153,
+      "base_aerial_px": [
+        615.7,
+        391.8
+      ]
+    },
+    {
+      "id": "NE",
+      "base": [
+        -1.3153,
+        10.1727,
+        0.3094
+      ],
+      "height": 7.051,
+      "lat": 35.3875274,
+      "lon": 139.23584442,
+      "course_local_m": [
+        1471.6438,
+        -4479.2046
+      ],
+      "fixtures": [
+        {
+          "id": "P2",
+          "group": "cross_main",
+          "kind": "pedestrian",
+          "center": [
+            -0.8611,
+            9.7904,
+            3.4448
+          ],
+          "azimuth": 244,
+          "arm_azimuth": 130.09,
+          "arm_length_m": 0.594
+        },
+        {
+          "id": "P3",
+          "group": "cross_side",
+          "kind": "pedestrian",
+          "center": [
+            0.1517,
+            9.4253,
+            3.4392
+          ],
+          "azimuth": 153,
+          "arm_azimuth": 117.0,
+          "arm_length_m": 1.646
+        }
+      ],
+      "label": "北東",
+      "orientation_reference": "鋼柱は回転対称。代表灯器 P2 の表示面正面を基準とする。",
+      "orientation_azimuth": 244,
+      "base_aerial_px": [
+        728.4,
+        333.2
+      ]
+    },
+    {
+      "id": "SE",
+      "base": [
+        8.8067,
+        -6.0767,
+        0.1209
+      ],
+      "height": 7.28,
+      "lat": 35.38738093,
+      "lon": 139.23595584,
+      "course_local_m": [
+        1481.6674,
+        -4495.5149
+      ],
+      "fixtures": [
+        {
+          "id": "V2",
+          "group": "main",
+          "kind": "vehicle",
+          "center": [
+            5.7819,
+            -7.2404,
+            5.2694
+          ],
+          "azimuth": 334,
+          "arm_azimuth": 248.96,
+          "arm_length_m": 3.241
+        },
+        {
+          "id": "P4",
+          "group": "cross_main",
+          "kind": "pedestrian",
+          "center": [
+            8.1643,
+            -5.6238,
+            3.38
+          ],
+          "azimuth": 256,
+          "arm_azimuth": 305.19,
+          "arm_length_m": 0.786
+        },
+        {
+          "id": "P5",
+          "group": "cross_side",
+          "kind": "pedestrian",
+          "center": [
+            7.5558,
+            -4.6299,
+            3.3198
+          ],
+          "azimuth": 334,
+          "arm_azimuth": 319.15,
+          "arm_length_m": 1.913
+        }
+      ],
+      "label": "南東",
+      "orientation_reference": "鋼柱は回転対称。代表灯器 V2 の表示面正面を基準とする。",
+      "orientation_azimuth": 334,
+      "base_aerial_px": [
+        894.4,
+        599.7
+      ]
+    },
+    {
+      "id": "SWV",
+      "base": [
+        -4.4526,
+        -0.8884,
+        -0.0014
+      ],
+      "height": 7.398,
+      "lat": 35.38742769,
+      "lon": 139.23580989,
+      "course_local_m": [
+        1468.4397,
+        -4490.2466
+      ],
+      "fixtures": [
+        {
+          "id": "V3",
+          "group": "side",
+          "kind": "vehicle",
+          "center": [
+            -4.0969,
+            0.7115,
+            5.6908
+          ],
+          "azimuth": 94.44,
+          "arm_azimuth": 12.53,
+          "arm_length_m": 1.639
+        }
+      ],
+      "label": "南西・枝道車両灯",
+      "orientation_reference": "鋼柱は回転対称。代表灯器 V3 の表示面正面を基準とする。",
+      "orientation_azimuth": 94.44,
+      "base_aerial_px": [
+        677.0,
+        514.6
+      ],
+      "sign_azimuth": 155
+    },
+    {
+      "id": "SWP",
+      "base": [
+        -1.9594,
+        -5.9983,
+        -0.0732
+      ],
+      "height": 7.404,
+      "lat": 35.38738163,
+      "lon": 139.23583733,
+      "course_local_m": [
+        1470.9019,
+        -4495.3714
+      ],
+      "fixtures": [
+        {
+          "id": "P6",
+          "group": "cross_main",
+          "kind": "pedestrian",
+          "center": [
+            -1.8516,
+            -6.7336,
+            3.2153
+          ],
+          "azimuth": 74,
+          "arm_azimuth": 171.66,
+          "arm_length_m": 0.743
+        }
+      ],
+      "label": "南西・歩行者灯",
+      "orientation_reference": "鋼柱は回転対称。代表灯器 P6 の表示面正面を基準とする。",
+      "orientation_azimuth": 74,
+      "base_aerial_px": [
+        717.9,
+        598.4
+      ]
+    }
+  ],
+  "arm_definition": "柱芯から灯器正面の中心へ向かう水平ベクトルの長さと方位。金具は灯器の背面に接続する。寸法・方位は写真推定。"
+}

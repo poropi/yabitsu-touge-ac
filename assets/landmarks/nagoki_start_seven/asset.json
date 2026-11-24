@@ -1,0 +1,1290 @@
+{
+  "id": "nagoki_start_seven",
+  "label": "セブン‐イレブン 秦野名古木店",
+  "source": "nagoki_start_seven.blend",
+  "script": "blender_scripts/nagoki_start_seven.py",
+  "unit": "m",
+  "axes": {
+    "X": "真東",
+    "Y": "真北",
+    "Z": "上",
+    "front_azimuth_deg": 180
+  },
+  "origin": {
+    "lat": 35.3799159,
+    "lon": 139.2355068,
+    "definition": "osm524071635 の南西角・店前の地盤"
+  },
+  "layout_m": {
+    "store_size": [
+      20.973,
+      10.378,
+      3.85
+    ],
+    "grade": [
+      0.015,
+      0.05
+    ],
+    "fascia_start": 2.86,
+    "fascia_front": 0.0,
+    "fascia_bottom": 2.6,
+    "logo_x": 14.15,
+    "door_center": 13.94,
+    "window_stations": [
+      3.19,
+      4.96,
+      6.75,
+      8.56,
+      10.33,
+      12.2,
+      15.65,
+      17.45,
+      19.24,
+      20.72
+    ],
+    "brick_piers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "perimeter": [
+      [
+        -7,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        10.8
+      ],
+      [
+        20.5,
+        10.8
+      ],
+      [
+        23,
+        11.8
+      ],
+      [
+        32,
+        11.3
+      ],
+      [
+        38.8,
+        8.0
+      ],
+      [
+        38,
+        6.9
+      ],
+      [
+        34,
+        -1.7
+      ],
+      [
+        29,
+        -12.3
+      ],
+      [
+        24,
+        -22.9
+      ],
+      [
+        19.9,
+        -23.8
+      ],
+      [
+        14,
+        -24.9
+      ],
+      [
+        7.6,
+        -25.6
+      ],
+      [
+        -1.9,
+        -26.2
+      ],
+      [
+        -15.5,
+        -27
+      ],
+      [
+        -13.6,
+        -21.9
+      ],
+      [
+        -12.5,
+        -19
+      ],
+      [
+        -7,
+        -3
+      ]
+    ],
+    "entrances": {
+      "国道246号": [
+        [
+          -15.5,
+          -27
+        ],
+        [
+          -1.9,
+          -26.2
+        ]
+      ],
+      "県道70号": [
+        [
+          28.97,
+          -12.29
+        ],
+        [
+          33.96,
+          -1.67
+        ]
+      ]
+    },
+    "high_sign": {
+      "center": [
+        21.6,
+        -21.1
+      ],
+      "azimuth": 81,
+      "width": 1.55,
+      "depth": 0.27,
+      "lower": 7.7,
+      "height": 2.4
+    },
+    "low_sign": {
+      "posts": [
+        [
+          23.98,
+          -19.51
+        ],
+        [
+          24.95,
+          -20.15
+        ]
+      ],
+      "azimuth": 34,
+      "depth": 0.14,
+      "top": 3.78,
+      "lower": 1.03
+    },
+    "rows": [
+      {
+        "name": "国道沿い",
+        "first": [
+          0.02,
+          -23.8
+        ],
+        "last": [
+          22.11,
+          -21.15
+        ],
+        "intervals": 8,
+        "toward_aisle": [
+          -0.115,
+          0.994
+        ],
+        "length": 3.6
+      },
+      {
+        "name": "店頭",
+        "first": [
+          -0.8,
+          -1.5
+        ],
+        "last": [
+          20,
+          -1.5
+        ],
+        "intervals": 8,
+        "toward_aisle": [
+          0,
+          -1
+        ],
+        "length": 4.9
+      },
+      {
+        "name": "西側の境界",
+        "first": [
+          -7.4,
+          -5.6
+        ],
+        "last": [
+          -12.2,
+          -19
+        ],
+        "intervals": 5,
+        "toward_aisle": [
+          0.921,
+          -0.389
+        ],
+        "length": 4.8
+      },
+      {
+        "name": "北東の境界",
+        "first": [
+          22,
+          7.5
+        ],
+        "last": [
+          35.3,
+          7.5
+        ],
+        "intervals": 5,
+        "toward_aisle": [
+          0,
+          -1
+        ],
+        "length": 5
+      },
+      {
+        "name": "県道沿い",
+        "first": [
+          24.99,
+          -18.7
+        ],
+        "last": [
+          28.45,
+          -12.17
+        ],
+        "intervals": 3,
+        "toward_aisle": [
+          -0.91,
+          0.42
+        ],
+        "length": 3.35
+      }
+    ],
+    "stop": [
+      {
+        "name": "国道口",
+        "center": [
+          -6.6,
+          -22.47
+        ],
+        "exit_bearing": 204,
+        "width": 6.4,
+        "text_width": 3.95
+      },
+      {
+        "name": "県道口",
+        "center": [
+          29.15,
+          -5.15
+        ],
+        "exit_bearing": 118,
+        "width": 5.75,
+        "text_width": 3.9
+      }
+    ],
+    "hatching": [
+      [
+        [
+          -5.68,
+          -1.42
+        ],
+        [
+          -1.02,
+          -1.42
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -2.09
+        ],
+        [
+          -1.02,
+          -2.09
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -2.76
+        ],
+        [
+          -1.02,
+          -2.76
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -3.43
+        ],
+        [
+          -1.02,
+          -3.43
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -4.1
+        ],
+        [
+          -1.02,
+          -4.1
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -4.77
+        ],
+        [
+          -1.02,
+          -4.77
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -5.44
+        ],
+        [
+          -1.02,
+          -5.44
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -6.11
+        ],
+        [
+          -1.02,
+          -6.11
+        ]
+      ],
+      [
+        [
+          -5.68,
+          -1.42
+        ],
+        [
+          -5.68,
+          -6.11
+        ]
+      ],
+      [
+        [
+          -1.02,
+          -1.42
+        ],
+        [
+          -1.02,
+          -6.11
+        ]
+      ]
+    ],
+    "fences": [
+      {
+        "style": "wave",
+        "start": [
+          -0.65,
+          -27.71
+        ],
+        "end": [
+          5.1,
+          -27.2
+        ],
+        "spans": 2,
+        "height": 0.74,
+        "base_height": -0.035
+      },
+      {
+        "style": "wave",
+        "start": [
+          5.1,
+          -27.2
+        ],
+        "end": [
+          14.2,
+          -26.0
+        ],
+        "spans": 3,
+        "height": 0.74,
+        "base_height": -0.035,
+        "shared_start": true
+      },
+      {
+        "style": "wave",
+        "start": [
+          14.2,
+          -26.0
+        ],
+        "end": [
+          23.2,
+          -24.3
+        ],
+        "spans": 3,
+        "height": 0.74,
+        "base_height": -0.035,
+        "shared_start": true
+      },
+      {
+        "style": "wave",
+        "start": [
+          -24.1,
+          -27.5
+        ],
+        "end": [
+          -15.6,
+          -27.6
+        ],
+        "spans": 3,
+        "height": 0.74,
+        "base_height": -0.035
+      },
+      {
+        "style": "vertical",
+        "start": [
+          33.96,
+          -1.67
+        ],
+        "end": [
+          37.97,
+          6.85
+        ],
+        "spans": 3,
+        "height": 1.11
+      }
+    ],
+    "planting": [
+      [
+        -25.5,
+        -25.8
+      ],
+      [
+        -24.5,
+        -16.9
+      ],
+      [
+        -13.6,
+        -21.9
+      ],
+      [
+        -15.5,
+        -27
+      ]
+    ],
+    "bollards": [
+      [
+        -1.9,
+        -26.2
+      ],
+      [
+        -0.6,
+        -26
+      ],
+      [
+        1.4,
+        -26
+      ],
+      [
+        3.5,
+        -26
+      ],
+      [
+        5.5,
+        -25.9
+      ],
+      [
+        7.6,
+        -25.6
+      ],
+      [
+        10.2,
+        -25.4
+      ],
+      [
+        12.1,
+        -25.2
+      ],
+      [
+        14,
+        -24.9
+      ],
+      [
+        16,
+        -24.6
+      ],
+      [
+        19.85,
+        -23.77
+      ],
+      [
+        21.8,
+        -23.35
+      ],
+      [
+        23.7,
+        -22.9
+      ],
+      [
+        24.52,
+        -20.96
+      ],
+      [
+        26.31,
+        -17.53
+      ],
+      [
+        27.21,
+        -15.71
+      ],
+      [
+        28.09,
+        -13.91
+      ],
+      [
+        28.97,
+        -12.29
+      ]
+    ],
+    "grade_note": "店前を基準とし、国道側の近似勾配は東0.015・北0.05。店前と県道奥ではなだらかに切り替える。撮影車と路面の標高は未実測。"
+  },
+  "geodetic": {
+    "datum": "GRS80。各組は [緯度, 経度]",
+    "perimeter": [
+      [
+        35.37990689,
+        139.23542976
+      ],
+      [
+        35.37992491,
+        139.23549579
+      ],
+      [
+        35.38001324,
+        139.23549579
+      ],
+      [
+        35.38001324,
+        139.23573241
+      ],
+      [
+        35.38002226,
+        139.23575993
+      ],
+      [
+        35.38001775,
+        139.23585897
+      ],
+      [
+        35.37998801,
+        139.23593381
+      ],
+      [
+        35.37997809,
+        139.23592501
+      ],
+      [
+        35.37990058,
+        139.23588098
+      ],
+      [
+        35.37980504,
+        139.23582596
+      ],
+      [
+        35.3797095,
+        139.23577093
+      ],
+      [
+        35.37970138,
+        139.23572581
+      ],
+      [
+        35.37969147,
+        139.23566088
+      ],
+      [
+        35.37968516,
+        139.23559044
+      ],
+      [
+        35.37967975,
+        139.23548589
+      ],
+      [
+        35.37967254,
+        139.23533622
+      ],
+      [
+        35.37971851,
+        139.23535713
+      ],
+      [
+        35.37974465,
+        139.23536923
+      ],
+      [
+        35.37988886,
+        139.23542976
+      ]
+    ],
+    "entrances": {
+      "国道246号": [
+        [
+          35.37967254,
+          139.23533622
+        ],
+        [
+          35.37967975,
+          139.23548589
+        ]
+      ],
+      "県道70号": [
+        [
+          35.37980513,
+          139.23582563
+        ],
+        [
+          35.37990085,
+          139.23588054
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "name": "国道沿い",
+        "first": [
+          35.37970138,
+          139.23550702
+        ],
+        "last": [
+          35.37972527,
+          139.23575013
+        ],
+        "aisle_direction_EN": [
+          -0.115,
+          0.994
+        ]
+      },
+      {
+        "name": "店頭",
+        "first": [
+          35.37990238,
+          139.235498
+        ],
+        "last": [
+          35.37990238,
+          139.23572691
+        ],
+        "aisle_direction_EN": [
+          0,
+          -1
+        ]
+      },
+      {
+        "name": "西側の境界",
+        "first": [
+          35.37986543,
+          139.23542536
+        ],
+        "last": [
+          35.37974465,
+          139.23537253
+        ],
+        "aisle_direction_EN": [
+          0.921,
+          -0.389
+        ]
+      },
+      {
+        "name": "北東の境界",
+        "first": [
+          35.3799835,
+          139.23574892
+        ],
+        "last": [
+          35.3799835,
+          139.23589529
+        ],
+        "aisle_direction_EN": [
+          0,
+          -1
+        ]
+      },
+      {
+        "name": "県道沿い",
+        "first": [
+          35.37974735,
+          139.23578183
+        ],
+        "last": [
+          35.37980621,
+          139.2358199
+        ],
+        "aisle_direction_EN": [
+          -0.91,
+          0.42
+        ]
+      }
+    ],
+    "tall_sign": [
+      35.37972572,
+      139.23574452
+    ],
+    "parking_sign_posts": [
+      [
+        35.37974005,
+        139.23577071
+      ],
+      [
+        35.37973428,
+        139.23578138
+      ]
+    ]
+  },
+  "measurement_basis": [
+    "店舗平面はs3_buildings.jsonのosm524071635。地理院空中写真の原寸は0.20m/画素。",
+    "店舗高さ、看板、駐車列、敷地境界、出入口、勾配は推定。a〜hと追加写真で同じ端を読み、撮影地点間の距離を物差しにした。",
+    "国道・県道の入口はオレンジの柱、柵の端、生垣が途切れる位置に合わせた。車の陰に隠れた白線の本数、裏、植え込みの奥、敷地北端は推定。"
+  ],
+  "artwork": "原画をartwork/に同梱。比較写真を使わずに描画。",
+  "artwork_files": [
+    "bank_guide.png",
+    "banner.png",
+    "compact.png",
+    "fascia.png",
+    "glass_strip.png",
+    "hedge_leaves.jpg",
+    "hedge_sprig.png",
+    "notice.png",
+    "parking_left.png",
+    "parking_right.png",
+    "seven_emblem.png",
+    "shop_glazing.jpg",
+    "tower.png",
+    "tower_west.png"
+  ],
+  "views": [
+    {
+      "file": "sv_seven_a_corner_300.png",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 300,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,75y,300h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192",
+      "key": "a",
+      "xyz_m": [
+        24.96956,
+        -26.10592,
+        1.26
+      ]
+    },
+    {
+      "file": "sv_seven_b_corner_335.png",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 335,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,75y,335h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192",
+      "key": "b",
+      "xyz_m": [
+        24.96956,
+        -26.10592,
+        1.26
+      ]
+    },
+    {
+      "file": "sv_seven_c_grid_255.png",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 255,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,75y,255h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192",
+      "key": "c",
+      "xyz_m": [
+        42.14281,
+        4.24939,
+        3.13
+      ]
+    },
+    {
+      "file": "sv_seven_d_r246_w1_020.png",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 20,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,75y,20h,92t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192",
+      "key": "d",
+      "xyz_m": [
+        -4.00713,
+        -30.4662,
+        0.55
+      ]
+    },
+    {
+      "file": "sv_seven_e_r246_w1_340.png",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 340,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,75y,340h,92t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192",
+      "key": "e",
+      "xyz_m": [
+        -4.00713,
+        -30.4662,
+        0.55
+      ]
+    },
+    {
+      "file": "sv_seven_f_r246_w2_040.png",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "heading": 40,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,75y,40h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192",
+      "key": "f",
+      "xyz_m": [
+        -36.65476,
+        -31.25385,
+        0.52
+      ]
+    },
+    {
+      "file": "sv_seven_g_r246_mid_350.png",
+      "panoid": "tpwxkTcAt9rDF_RwUywVtQ",
+      "lat": 35.3796489,
+      "lon": 139.2355614,
+      "heading": 350,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796489,139.2355614,3a,75y,350h,92t/data=!3m6!1e1!3m4!1stpwxkTcAt9rDF_RwUywVtQ!2e0!7i16384!8i8192",
+      "key": "g",
+      "xyz_m": [
+        4.9612,
+        -29.62299,
+        0.67
+      ]
+    },
+    {
+      "file": "sv_seven_h_south_340.png",
+      "panoid": "_tkcGbZWWsEfAHPGhD7jew",
+      "lat": 35.3793864,
+      "lon": 139.2356985,
+      "heading": 340,
+      "t": 92,
+      "vfov": 75,
+      "capture": "2024年4月",
+      "url": "https://www.google.com/maps/@35.3793864,139.2356985,3a,75y,340h,92t/data=!3m6!1e1!3m4!1s_tkcGbZWWsEfAHPGhD7jew!2e0!7i16384!8i8192",
+      "key": "h",
+      "xyz_m": [
+        17.41879,
+        -58.74671,
+        0.65
+      ]
+    },
+    {
+      "file": "sv_seven_i_front_025.png",
+      "label": "国道から正面とひさし",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 25,
+      "vfov": 22,
+      "t": 91,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,22y,25h,91t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "observation": "国道から見た正面。左区画の茶色い縦枠、奥の蛍光灯、三色帯、白いロゴ板、左袖の案内と緑の電話機。",
+      "key": "i",
+      "xyz_m": [
+        -4.00713,
+        -30.4662,
+        0.55
+      ]
+    },
+    {
+      "file": "sv_seven_j_high_219.png",
+      "label": "高い看板の北東面",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 219,
+      "vfov": 15,
+      "t": 99,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,15y,219h,99t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "observation": "高い看板を北東から確認。７と緑のiを組み合わせた企業ロゴ「SEVEN&i HOLDINGS」。下は左から赤たばこ・緑酒・赤ATM。",
+      "key": "j",
+      "xyz_m": [
+        42.14281,
+        4.24939,
+        3.13
+      ]
+    },
+    {
+      "file": "sv_seven_k_parking_216.png",
+      "label": "駐車案内の北東面",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 216,
+      "vfov": 15,
+      "t": 87,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,15y,216h,87t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "observation": "低い看板を北東から確認。緑円内の店名７ ELEVEN、青いP、緑酒・赤たばこ、右矢印、下端に緑帯。",
+      "key": "k",
+      "xyz_m": [
+        42.14281,
+        4.24939,
+        3.13
+      ]
+    },
+    {
+      "file": "sv_seven_l_parking_356.png",
+      "label": "駐車案内の南西面",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 356,
+      "vfov": 29,
+      "t": 89,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,29y,356h,89t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "observation": "低い看板の南向き面。電柱が中央を隠すが、左に赤のたばこ、下に左矢印が見える。",
+      "key": "l",
+      "xyz_m": [
+        24.96956,
+        -26.10592,
+        1.26
+      ]
+    },
+    {
+      "file": "sv_seven_m_high_250.png",
+      "label": "交差点から角の２本",
+      "panoid": "KPes85Uu2Z2QIQ296tuqQw",
+      "lat": 35.3797513,
+      "lon": 139.2358518,
+      "heading": 250,
+      "vfov": 65,
+      "t": 107,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797513,139.2358518,3a,65y,250h,107t/data=!3m6!1e1!3m4!1sKPes85Uu2Z2QIQ296tuqQw!2e0!7i16384!8i8192?hl=ja",
+      "observation": "灰白色の太い丸柱に立つ企業ロゴ看板と、銀色の２本の角柱で支える駐車場案内板を側面近くから同時に確認。",
+      "key": "m",
+      "xyz_m": [
+        31.34822,
+        -18.26191,
+        1.85
+      ]
+    },
+    {
+      "file": "sv_seven_n_front_east.png",
+      "label": "正面入口と帯",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 337,
+      "vfov": 18,
+      "t": 91,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,18y,337h,91t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "observation": "入口上の横幕は野球のマークと「メジャー級グルメ」、両端に料理の絵。窓には白地に小さな７の帯。",
+      "key": "n",
+      "xyz_m": [
+        24.96956,
+        -26.10592,
+        1.26
+      ]
+    },
+    {
+      "file": "sv_seven_o_west_wall_355.png",
+      "label": "店の左壁と公衆電話",
+      "panoid": "tpwxkTcAt9rDF_RwUywVtQ",
+      "lat": 35.3796489,
+      "lon": 139.2355614,
+      "heading": 355,
+      "vfov": 15,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796489,139.2355614,3a,15y,355h,90t/data=!3m6!1e1!3m4!1stpwxkTcAt9rDF_RwUywVtQ!2e0!7i16384!8i8192?hl=ja",
+      "observation": "左の掲示は「お客様へのお願い」「アイドリング STOP」「…会・飲食等お断り」「セブン‐イレブン」。車に隠れた行頭とその下の細字、隣のセブン銀行掲示の細字は不明。",
+      "key": "o",
+      "xyz_m": [
+        4.9612,
+        -29.62299,
+        0.67
+      ]
+    },
+    {
+      "file": "sv_seven_p_front_020.png",
+      "label": "店先と宣伝幕",
+      "panoid": "tpwxkTcAt9rDF_RwUywVtQ",
+      "lat": 35.3796489,
+      "lon": 139.2355614,
+      "heading": 20,
+      "vfov": 15,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796489,139.2355614,3a,15y,20h,90t/data=!3m6!1e1!3m4!1stpwxkTcAt9rDF_RwUywVtQ!2e0!7i16384!8i8192?hl=ja",
+      "observation": "入口の横幕、ひさしのロゴを正面から確認。入口のガラス下部に車両が重なる。",
+      "key": "p",
+      "xyz_m": [
+        4.9612,
+        -29.62299,
+        0.67
+      ]
+    },
+    {
+      "file": "sv_seven_q_south_sign_010.png",
+      "label": "南方から駐車案内の反対面",
+      "panoid": "_tkcGbZWWsEfAHPGhD7jew",
+      "lat": 35.3793864,
+      "lon": 139.2356985,
+      "heading": 10,
+      "vfov": 15,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2024年4月",
+      "url": "https://www.google.com/maps/@35.3793864,139.2356985,3a,15y,10h,90t/data=!3m6!1e1!3m4!1s_tkcGbZWWsEfAHPGhD7jew!2e0!7i16384!8i8192?hl=ja",
+      "observation": "2024年の南向き面。緑円の店舗ロゴ、青P、左から赤たばこ・緑酒、左矢印、緑帯。2025年のlで左半分が一致。",
+      "key": "q",
+      "xyz_m": [
+        17.41879,
+        -58.74671,
+        0.65
+      ]
+    },
+    {
+      "file": "sv_seven_r_west_high_068.png",
+      "label": "高い看板の国道側の面",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 68,
+      "vfov": 15,
+      "t": 107,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,15y,68h,107t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "observation": "高い看板の西向き面。企業ロゴの下は左から赤ATM・緑酒・赤たばこ。東から見るj/mと順番が逆。",
+      "key": "r",
+      "xyz_m": [
+        -4.00713,
+        -30.4662,
+        0.55
+      ]
+    },
+    {
+      "file": "sv_seven_s_facade_270.png",
+      "label": "県道側からの店の側面と駐車場",
+      "panoid": "W4wqF5iEdoCt3eZB07lR5w",
+      "lat": 35.3798749,
+      "lon": 139.2359213,
+      "heading": 270,
+      "vfov": 35,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3798749,139.2359213,3a,35y,270h,90t/data=!3m6!1e1!3m4!1sW4wqF5iEdoCt3eZB07lR5w!2e0!7i16384!8i8192?hl=ja",
+      "observation": "県道から正面と東側の回り込み。赤・緑・橙の帯の下に東向きの大窓が一枚あり、れんが腰壁と黒い横帯が角を回る。そばの路面にSTOP。",
+      "key": "s",
+      "xyz_m": [
+        37.66324,
+        -4.54877,
+        2.46
+      ]
+    },
+    {
+      "file": "sv_seven_t_front_2024_312.png",
+      "label": "交差点から見た2024年の店先",
+      "panoid": "dQZSv9u6xHPFEKqtAdYVtw",
+      "lat": 35.3797088,
+      "lon": 139.2358899,
+      "heading": 312,
+      "vfov": 25,
+      "t": 90,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2024年4月",
+      "url": "https://www.google.com/maps/@35.3797088,139.2358899,3a,25y,312h,90t/data=!3m6!1e1!3m4!1sdQZSv9u6xHPFEKqtAdYVtw!2e0!7i16384!8i8192?hl=ja",
+      "observation": "2024年の店頭の見通し。玄関左に銀色の逆U字の保護柵が４本、右端にも１本。東側の小型車用の枠の中の白い字は床面に沿って読むと「軽」。東からの窓の割り、緑の公衆電話を確認。横幕は2025年と違う。",
+      "key": "t",
+      "xyz_m": [
+        34.81017,
+        -22.97717,
+        1.584
+      ]
+    }
+  ],
+  "sources": {
+    "標準店舗": "https://www.sej.co.jp/sej_case/index.html",
+    "柱看板の施工": "https://www.toaresin.co.jp/example/convenience/sej_normal/",
+    "別店舗の看板採寸": "https://dailyportalz.jp/kiji/height-of-polesign-01",
+    "駐車枠": "https://www.city.hadano.kanagawa.jp/kurashi-tetsuzuki/bosai-anzen/kotsuanzen/2/11258.html",
+    "車止め": "https://kawamoto-con.jp/product/p0004/",
+    "ポール": "https://www.sekisuijushi.co.jp/catalog/ebook/roadtrafficsafety/pdf/0034.pdf",
+    "波形柵の参考寸法": "https://www.shinkokenzai.co.jp/products/guardfence/cross_fall_prevention/pavefence/",
+    "縦格子柵": "https://www.asahi-fence.co.jp/productdetail/subs?product=73",
+    "空中写真": "https://maps.gsi.go.jp/development/ichiran.html#seamlessphoto"
+  },
+  "aerial": {
+    "source": "export/compare/nagoki/start/top_start_before.jpg の左面",
+    "crop_original_px": [
+      335,
+      526,
+      689,
+      769
+    ],
+    "pixel_m": 0.2,
+    "width_m": 70.8,
+    "center_xy": [
+      8.12357,
+      -6.9781
+    ],
+    "rotation_deg": 0.34616113742668114,
+    "render_px": [
+      1416,
+      972
+    ],
+    "roof_alignment": "建物輪郭の西端は、空中写真に写る明るい屋根の西端より約0.7 m東。"
+  },
+  "collision": {
+    "solid": [
+      "店舗本体",
+      "独立看板の柱・脚",
+      "道路沿いの白い柵・低い境界壁",
+      "コンクリートの車止め"
+    ],
+    "drivable": [
+      "敷地の舗装",
+      "国道246号側の出入口",
+      "県道70号側の出入口"
+    ],
+    "paint": "路面の白線・文字は舗装と同じ高さとして走行可",
+    "stage": "撮影用の地面・光源・カメラは配置対象外"
+  },
+  "integration": {
+    "converted": false,
+    "placed": false,
+    "game_verified": false
+  },
+  "approximations": [
+    "屋根と北裏、看板の板厚、店舗ガラス越しの室内は簡略。",
+    "店頭のごみ箱・灰皿・布のぼりは写真から同定できない。",
+    "読めない細字、商品の文字、隠れた部分の宣伝文は不明。",
+    "看板の字形・料理の絵・広告の細部、反射、路面の傷、車で隠れる白線、地形の細かな高低差は近似。"
+  ],
+  "budget": {
+    "source_objects": 38,
+    "source_faces": 10184,
+    "estimated_game_triangles": 19694,
+    "estimate_basis": "別プロセスで保存元を読み戻し、本体コレクションの面をゲーム用の単位に分割して数えた。撮影台・光源・カメラを除外。個別の衝突用形状は将来の変換時に作る。"
+  },
+  "measurements_file": "export/compare/nagoki/start/obj02_seven/work/survey.json",
+  "artwork_provenance": "ロゴ、案内板、料理の絵、窓、葉は現地写真を参照して自作した。artwork/の14点と保存ファイル内の画像をバイト単位で照合した。",
+  "readable": {
+    "ひさし": [
+      "7 ELEVEN",
+      "メジャー級グルメ"
+    ],
+    "高看板東": [
+      "SEVEN&i HOLDINGS",
+      "たばこ",
+      "酒",
+      "ATM"
+    ],
+    "高看板西": [
+      "SEVEN&i HOLDINGS",
+      "ATM",
+      "酒",
+      "たばこ"
+    ],
+    "駐車案内北東": [
+      "7 ELEVEN",
+      "P",
+      "酒",
+      "たばこ",
+      "→"
+    ],
+    "駐車案内南西": [
+      "7 ELEVEN",
+      "P",
+      "たばこ",
+      "酒",
+      "←"
+    ],
+    "店頭": [
+      "お客様へのお願い",
+      "アイドリング STOP",
+      "…会・飲食等お断り",
+      "セブン‐イレブン",
+      "セブン銀行"
+    ],
+    "路面": [
+      "STOP",
+      "軽"
+    ]
+  },
+  "future_replacement": {
+    "building": "s3_buildings.json / osm524071635 (conv_store)",
+    "fence": "s3_nagoki.json / objects[0]",
+    "old_parking_board": "s3_nagoki.json / pole_signs[0]",
+    "old_lot": "s3_town_lots.MANUAL_LOTS の店舗と STALLS の旧3列。s3_lots.lots/lines の敷地内重複を除く。",
+    "drive": "s3_nagoki.drivable_extra と道路境界を入口で接続する。s3_plazas の広場は対象外。"
+  },
+  "verification": {
+    "reopened": true,
+    "parts_checked": 20,
+    "packed_images_checked": 14,
+    "comparison": "export/compare/nagoki/start/obj02_seven/seven_compare.jpg",
+    "report": "export/compare/nagoki/start/obj02_seven/work/codex_report_o03.md"
+  }
+}

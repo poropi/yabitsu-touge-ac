@@ -1,0 +1,450 @@
+{
+  "id": "s1_signal_fujidana",
+  "source": "s1_signal_fujidana.blend",
+  "script": "blender_scripts/s1_signal_fujidana.py",
+  "model_collection": "01 藤棚の信号",
+  "unit": "m",
+  "axes": {
+    "X": "真東",
+    "Y": "真北",
+    "Z": "上"
+  },
+  "origin": {
+    "lat": 35.3926227,
+    "lon": 139.2354713,
+    "course_local_m": [
+      1441.1623,
+      -3913.7336
+    ],
+    "aerial_px": [
+      750,
+      500
+    ]
+  },
+  "placement": "layout.json",
+  "counts": {
+    "poles": 6,
+    "vehicle_horizontal": 6,
+    "vehicle_vertical": 0,
+    "pedestrian": 6,
+    "named_lamps": 30,
+    "meshes": 306,
+    "triangles": 6600
+  },
+  "groups": {
+    "main": {
+      "description": "県道70号の上り・下り",
+      "scene_property": "signal_main",
+      "fixtures": [
+        "V1",
+        "V4",
+        "V2",
+        "V5"
+      ]
+    },
+    "side": {
+      "description": "西の枝道から県道へ進入する車",
+      "scene_property": "signal_side",
+      "fixtures": [
+        "V3",
+        "V6"
+      ]
+    },
+    "cross_main": {
+      "description": "県道を渡る北・南の横断歩道",
+      "scene_property": "signal_cross_main",
+      "fixtures": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    "cross_side": {
+      "description": "西の枝道を渡る横断歩道",
+      "scene_property": "signal_cross_side",
+      "fixtures": [
+        "P5",
+        "P6"
+      ]
+    }
+  },
+  "lamp_naming": "lamp_<group>_<fixture>_<green|yellow|red>。歩灯は末尾がwalk_greenまたはwalk_red。",
+  "display_states": {
+    "0": "消灯",
+    "1": "青",
+    "2": "黄（車両のみ）",
+    "3": "赤"
+  },
+  "artwork": {
+    "file": "artwork/signal_atlas.png",
+    "script": "artwork/draw.py",
+    "dimensions_px": [
+      1024,
+      512
+    ],
+    "packed": true,
+    "source": "上原入口で作った歩行者の図柄を再使用。車両の点状レンズと歩行者・自転車専用の表示は藤棚用に自作。"
+  },
+  "geometry_reuse": {
+    "source": "assets/landmarks/s1_signal_uehara/",
+    "parts": [
+      "横三灯の筐体・庇・光学面",
+      "歩行者灯の筐体・角庇・光学面",
+      "専用柱のメッシュ"
+    ],
+    "site_specific": [
+      "先細り柱の太さ",
+      "枝道車灯の長い筒状の庇",
+      "上腕・下腕・振れ止めと背合わせ金具",
+      "制御箱、補助腕と小箱、専用札"
+    ]
+  },
+  "dimensions_m": {
+    "vehicle_lens_diameter": 0.3,
+    "vehicle_lamp_pitch": 0.36,
+    "horizontal_housing_whd": [
+      1.143,
+      0.403,
+      0.263
+    ],
+    "vehicle_hood_depth": {
+      "main": 0.38,
+      "V3": 0.48,
+      "V6": 0.51
+    },
+    "pedestrian_housing_whd": [
+      0.334,
+      0.682,
+      0.15
+    ],
+    "pedestrian_window_wh": [
+      0.257,
+      0.255
+    ],
+    "pedestrian_hood_max_depth": 0.201,
+    "pole_diameter_base_top": {
+      "SW": [
+        0.202,
+        0.142
+      ],
+      "other": [
+        0.32,
+        0.176
+      ]
+    },
+    "SE_cabinet_whd": [
+      0.366,
+      0.85,
+      0.241
+    ],
+    "WN_box_whd": [
+      0.25,
+      0.5,
+      0.151
+    ],
+    "P4_sign_wh": [
+      0.2602,
+      0.6971
+    ],
+    "basis": "2025年7月・2022年11月の街路写真と航空写真で推定。航空写真の82pxを5mとし、横断歩道の白帯・灯心・柱脚と柱頂を再投影して合わせた。高さ0は交差点中心の車道面。絶対座標は航空写真の概略中心に依存する。"
+  },
+  "sources": {
+    "street_views": {
+      "sig2_m30": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_m30.png",
+        "date": "2025-07",
+        "requested_heading": 359.1,
+        "requested_fov": 70,
+        "url": "https://www.google.com/maps/@35.39235238620171,139.23547957150765,3a,70y,359.1h,96t/data=!3m1!1e1"
+      },
+      "sig2_m16": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_m16.png",
+        "date": "2025-07",
+        "requested_heading": 358.6,
+        "requested_fov": 70,
+        "url": "https://www.google.com/maps/@35.392478570837206,139.23547782394718,3a,70y,358.6h,96t/data=!3m1!1e1"
+      },
+      "sig2_m06": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_m06.png",
+        "date": "2022-11",
+        "requested_heading": 358.4,
+        "requested_fov": 70,
+        "url": "https://www.google.com/maps/@35.39256865705127,139.23547481386305,3a,70y,358.4h,96t/data=!3m1!1e1"
+      },
+      "sig2_p06": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_p06.png",
+        "date": "2025-07",
+        "requested_heading": 176.1,
+        "requested_fov": 70,
+        "url": "https://www.google.com/maps/@35.39267663347902,139.2354676658157,3a,70y,176.1h,96t/data=!3m1!1e1"
+      },
+      "sig2_p16": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_p16.png",
+        "date": "2025-07",
+        "requested_heading": 178.9,
+        "requested_fov": 70,
+        "url": "https://www.google.com/maps/@35.392766646051946,139.23546821088624,3a,70y,178.9h,96t/data=!3m1!1e1"
+      },
+      "sig2_p30": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_p30.png",
+        "date": "2025-07",
+        "requested_heading": 181.2,
+        "requested_fov": 70,
+        "url": "https://www.google.com/maps/@35.39289258521067,139.23547731637078,3a,70y,181.2h,96t/data=!3m1!1e1"
+      },
+      "sig2_c000": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_c000.png",
+        "date": "2025-07",
+        "requested_heading": 357.0,
+        "requested_fov": 80,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,80y,357.0h,100t/data=!3m1!1e1"
+      },
+      "sig2_c090": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_c090.png",
+        "date": "2025-07",
+        "requested_heading": 87.0,
+        "requested_fov": 80,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,80y,87.0h,100t/data=!3m1!1e1"
+      },
+      "sig2_c180": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_c180.png",
+        "date": "2025-07",
+        "requested_heading": 177.0,
+        "requested_fov": 80,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,80y,177.0h,100t/data=!3m1!1e1"
+      },
+      "sig2_c270": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv/sig2_c270.png",
+        "date": "2025-07",
+        "requested_heading": 267.0,
+        "requested_fov": 80,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,80y,267.0h,100t/data=!3m1!1e1"
+      },
+      "z2_c000": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c000.png",
+        "date": "2025-07",
+        "requested_heading": 357.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,357.0h,108t/data=!3m1!1e1"
+      },
+      "z2_c045": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c045.png",
+        "date": "2025-07",
+        "requested_heading": 42.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,42.0h,108t/data=!3m1!1e1"
+      },
+      "z2_c090": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c090.png",
+        "date": "2025-07",
+        "requested_heading": 87.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,87.0h,108t/data=!3m1!1e1"
+      },
+      "z2_c135": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c135.png",
+        "date": "2025-07",
+        "requested_heading": 132.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,132.0h,108t/data=!3m1!1e1"
+      },
+      "z2_c180": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c180.png",
+        "date": "2025-07",
+        "requested_heading": 177.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,177.0h,108t/data=!3m1!1e1"
+      },
+      "z2_c225": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c225.png",
+        "date": "2025-07",
+        "requested_heading": 222.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,222.0h,108t/data=!3m1!1e1"
+      },
+      "z2_c270": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c270.png",
+        "date": "2025-07",
+        "requested_heading": 267.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,267.0h,108t/data=!3m1!1e1"
+      },
+      "z2_c315": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_c315.png",
+        "date": "2025-07",
+        "requested_heading": 312.0,
+        "requested_fov": 45,
+        "url": "https://www.google.com/maps/@35.392622657072785,139.23547128199033,3a,45y,312.0h,108t/data=!3m1!1e1"
+      },
+      "z2_m30_347": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m30_347.png",
+        "date": "2025-07",
+        "requested_heading": 347.1,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39235238620171,139.23547957150765,3a,35y,347.1h,100t/data=!3m1!1e1"
+      },
+      "z2_m30_359": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m30_359.png",
+        "date": "2025-07",
+        "requested_heading": 359.1,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39235238620171,139.23547957150765,3a,35y,359.1h,100t/data=!3m1!1e1"
+      },
+      "z2_m30_011": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m30_011.png",
+        "date": "2025-07",
+        "requested_heading": 11.1,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39235238620171,139.23547957150765,3a,35y,11.1h,100t/data=!3m1!1e1"
+      },
+      "z2_m16_338": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m16_338.png",
+        "date": "2025-07",
+        "requested_heading": 338.6,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.392478570837206,139.23547782394718,3a,35y,338.6h,100t/data=!3m1!1e1"
+      },
+      "z2_m16_350": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m16_350.png",
+        "date": "2025-07",
+        "requested_heading": 350.6,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.392478570837206,139.23547782394718,3a,35y,350.6h,100t/data=!3m1!1e1"
+      },
+      "z2_m16_003": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m16_003.png",
+        "date": "2025-07",
+        "requested_heading": 3.6,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.392478570837206,139.23547782394718,3a,35y,3.6h,100t/data=!3m1!1e1"
+      },
+      "z2_m16_018": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m16_018.png",
+        "date": "2025-07",
+        "requested_heading": 18.6,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.392478570837206,139.23547782394718,3a,35y,18.6h,100t/data=!3m1!1e1"
+      },
+      "z2_m06_323": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m06_323.png",
+        "date": "2022-11",
+        "requested_heading": 323.4,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39256865705127,139.23547481386305,3a,35y,323.4h,100t/data=!3m1!1e1"
+      },
+      "z2_m06_358": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m06_358.png",
+        "date": "2022-11",
+        "requested_heading": 358.4,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39256865705127,139.23547481386305,3a,35y,358.4h,100t/data=!3m1!1e1"
+      },
+      "z2_m06_028": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_m06_028.png",
+        "date": "2022-11",
+        "requested_heading": 28.4,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39256865705127,139.23547481386305,3a,35y,28.4h,100t/data=!3m1!1e1"
+      },
+      "z2_p06_146": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p06_146.png",
+        "date": "2025-07",
+        "requested_heading": 146.1,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39267663347902,139.2354676658157,3a,35y,146.1h,100t/data=!3m1!1e1"
+      },
+      "z2_p06_176": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p06_176.png",
+        "date": "2025-07",
+        "requested_heading": 176.1,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39267663347902,139.2354676658157,3a,35y,176.1h,100t/data=!3m1!1e1"
+      },
+      "z2_p06_206": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p06_206.png",
+        "date": "2025-07",
+        "requested_heading": 206.1,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39267663347902,139.2354676658157,3a,35y,206.1h,100t/data=!3m1!1e1"
+      },
+      "z2_p06_231": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p06_231.png",
+        "date": "2025-07",
+        "requested_heading": 231.1,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39267663347902,139.2354676658157,3a,35y,231.1h,100t/data=!3m1!1e1"
+      },
+      "z2_p16_163": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p16_163.png",
+        "date": "2025-07",
+        "requested_heading": 163.9,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.392766646051946,139.23546821088624,3a,35y,163.9h,100t/data=!3m1!1e1"
+      },
+      "z2_p16_178": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p16_178.png",
+        "date": "2025-07",
+        "requested_heading": 178.9,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.392766646051946,139.23546821088624,3a,35y,178.9h,100t/data=!3m1!1e1"
+      },
+      "z2_p16_193": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p16_193.png",
+        "date": "2025-07",
+        "requested_heading": 193.9,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.392766646051946,139.23546821088624,3a,35y,193.9h,100t/data=!3m1!1e1"
+      },
+      "z2_p30_171": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p30_171.png",
+        "date": "2025-07",
+        "requested_heading": 171.2,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39289258521067,139.23547731637078,3a,35y,171.2h,100t/data=!3m1!1e1"
+      },
+      "z2_p30_181": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p30_181.png",
+        "date": "2025-07",
+        "requested_heading": 181.2,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39289258521067,139.23547731637078,3a,35y,181.2h,100t/data=!3m1!1e1"
+      },
+      "z2_p30_191": {
+        "file": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/z2_p30_191.png",
+        "date": "2025-07",
+        "requested_heading": 191.2,
+        "requested_fov": 35,
+        "url": "https://www.google.com/maps/@35.39289258521067,139.23547731637078,3a,35y,191.2h,100t/data=!3m1!1e1"
+      }
+    },
+    "pano_id": "支給された撮影記録に記載なし。",
+    "aerial": "export/compare/s1_signals_bus/obj02_signals/sv_zoom2/air_site2.png",
+    "scale": "航空写真の右下の物差し約82 pxが5 m。白帯の幅を補助尺度とした。",
+    "dimensional_reference": {
+      "title": "札幌市 北野通委任信号機車両用信号灯器ほか更新業務 仕様書",
+      "page": 1,
+      "section": "4(1)・(3)",
+      "url": "https://www.city.sapporo.jp/kensetsu/doroiji/nyuusatu/r6nendo/documents/4siyousyo-kitanotrafficlight-koshin.pdf#page=1",
+      "scope": "他地点での径300 mmの車灯と250 mm級の歩灯。藤棚の型式・寸法は写真推定。"
+    }
+  },
+  "approximations": [
+    "絶対座標・地際・腕の方位と取付寸法は航空写真と街路写真からの推定。",
+    "P3で上下灯の間に見える青文字は全体が読めない。",
+    "材質、細かい金具、裏蓋の凹凸と汚れ、色温度・輝度・現地の周期は未同定。"
+  ],
+  "build_commands": [
+    ".venv/bin/python assets/landmarks/s1_signal_fujidana/artwork/draw.py",
+    "blender --factory-startup -b --python-exit-code 1 --python blender_scripts/s1_signal_fujidana.py"
+  ],
+  "output": {
+    "comparison": "export/compare/s1_signals_bus/obj02_signals/signal2_compare.jpg",
+    "outline": "export/compare/s1_signals_bus/obj02_signals/work/g02_street_overlay.jpg",
+    "aerial": "export/compare/s1_signals_bus/obj02_signals/work/g02_aerial_overlay.jpg",
+    "inspection": "export/compare/s1_signals_bus/obj02_signals/work/check_g02.json",
+    "readback": "export/compare/s1_signals_bus/obj02_signals/work/readback_g02.json",
+    "report": "export/compare/s1_signals_bus/obj02_signals/work/codex_report_g02.md",
+    "stage": "単体モデル。ゲーム未組み込み。"
+  }
+}

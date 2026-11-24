@@ -1,0 +1,451 @@
+{
+  "asset_id": "s1_bus_stop",
+  "name": "神奈川中央交通の白百合型バス停標識（S1共通形状）",
+  "source": "s1_bus_stop.blend",
+  "blender_version": "5.2.2",
+  "rebuild": "blender_scripts/s1_bus_stop.py",
+  "default_stop": "中丸橋",
+  "coordinates": {
+    "unit": "m",
+    "up": "+Z",
+    "front": "-Y",
+    "origin": "台座の接地面中央、Z=0。表は黄地の下段、裏は白地の下段。"
+  },
+  "dimensions_m": {
+    "overall_height": 2.46,
+    "body_width": 0.408,
+    "depth_including_frame": 0.086,
+    "depth_between_prints": 0.078,
+    "head_print_width": 0.388,
+    "head_print_height": 0.565,
+    "main_white_panel_z": [
+      1.2,
+      1.887
+    ],
+    "taper_print_bottom_z": 0.805,
+    "base_xyz": [
+      0.523,
+      0.477,
+      0.463
+    ]
+  },
+  "dimension_basis": {
+    "head": "同型の他停留所の公表寸法を縮尺とした。S1の現地寸法は推定。",
+    "scale": "bus16_f.png（1500×1000）の頭頂は y≈425、面板下端は y≈515、接地点は y≈818。高さ比393/90 × 0.565 m ≈ 2.47 m。縁や地面の見え方を含めたモデル採用値は2.46 m。",
+    "frame": "面板端の左右に約10 mmずつ銀の縁。厚さ86 mmはbus13_nの斜め像の側板幅と正面板の見え幅を合わせた推定。",
+    "base": "bus16_fで肩の上端 y≈743、下端 y≈818。高さ75/393×2.46 ≈ 0.47 m。二側面が見える裾の投影寸法とbus19_fの角の欠け方から幅、奥行き、裾を推定。"
+  },
+  "sources": [
+    {
+      "title": "神奈中商事『初のお宝グッズ発売のお知らせ』",
+      "url": "https://kanachushoji.co.jp/20240122goods/",
+      "use": "神奈中で使われていた面板の呼称「白百合型」。"
+    },
+    {
+      "title": "神奈中商事・バスマニアックス 白百合型バス停面板（岩井口）",
+      "url": "https://busmaniax.com/view/item/000000000262?category_page_id=ct81",
+      "use": "同型の取り外し面板は高さ565 mm、幅388 mm、塩化ビニール製。S1実物の実測値ではない。"
+    },
+    {
+      "title": "神奈中商事・バスマニアックス 白百合型バス停面板（小出一本松）",
+      "url": "https://www.busmaniax.com/view/item/000000000197",
+      "use": "別個体の掲載値は高さ565 mm、幅385 mm。製品例にも幅の差がある。"
+    },
+    {
+      "title": "神奈川中央交通 秦野営業所管内路線図",
+      "url": "https://www.kanachu.co.jp/routebus/files/hadano.pdf",
+      "use": "秦20・秦21の行先、経由地、停留所の順。版の異なる時刻は転記していない。"
+    },
+    {
+      "title": "秦野市 名古木の棚田群 案内図",
+      "url": "https://www.city.hadano.kanagawa.jp/www/contents/1644997533381/simple/route.pdf",
+      "use": "名古木に藤棚・蓑毛・ヤビツ峠行があることを照合。表示は写真から判別できる主要系統の近似。"
+    }
+  ],
+  "reference_photos": [
+    {
+      "file": "export/compare/s1_signals_bus/obj01_busstop/sv/bus13_n.png",
+      "capture_month": "2025-07",
+      "lat": 35.397861729493606,
+      "lon": 139.23544369058536,
+      "heading_deg": 103.6,
+      "fov_deg": 45,
+      "pano_id": null,
+      "url": "https://www.google.com/maps/@35.397861729493606,139.23544369058536,3a,45y,103.6h,92t/data=!3m1!1e1?hl=ja"
+    },
+    {
+      "file": "export/compare/s1_signals_bus/obj01_busstop/sv/bus16_n.png",
+      "capture_month": "2025-07",
+      "lat": 35.40482194633729,
+      "lon": 139.23162549300721,
+      "heading_deg": 133.1,
+      "fov_deg": 45,
+      "pano_id": null,
+      "url": "https://www.google.com/maps/@35.40482194633729,139.23162549300721,3a,45y,133.1h,92t/data=!3m1!1e1?hl=ja"
+    },
+    {
+      "file": "export/compare/s1_signals_bus/obj01_busstop/sv/bus16_f.png",
+      "capture_month": "2025-07",
+      "lat": 35.40471462367385,
+      "lon": 139.23163869797182,
+      "heading_deg": 23.8,
+      "fov_deg": 45,
+      "pano_id": null,
+      "url": "https://www.google.com/maps/@35.40471462367385,139.23163869797182,3a,45y,23.8h,92t/data=!3m1!1e1?hl=ja"
+    },
+    {
+      "file": "export/compare/s1_signals_bus/obj01_busstop/sv/bus02_n.png",
+      "capture_month": "2025-07",
+      "lat": 35.380763394285545,
+      "lon": 139.23630003982487,
+      "heading_deg": 142.4,
+      "fov_deg": 45,
+      "pano_id": null,
+      "url": "https://www.google.com/maps/@35.380763394285545,139.23630003982487,3a,45y,142.4h,92t/data=!3m1!1e1?hl=ja"
+    },
+    {
+      "file": "export/compare/s1_signals_bus/obj01_busstop/sv/bus02_z.png",
+      "capture_month": "2025-07",
+      "lat": 35.380799045181426,
+      "lon": 139.23630653181684,
+      "heading_deg": 158.8,
+      "fov_deg": 25,
+      "pano_id": null,
+      "url": "https://www.google.com/maps/@35.380799045181426,139.23630653181684,3a,25y,158.8h,92t/data=!3m1!1e1?hl=ja"
+    },
+    {
+      "file": "export/compare/s1_signals_bus/obj01_busstop/sv/bus19_f.png",
+      "capture_month": "2025-07",
+      "lat": 35.41290661130091,
+      "lon": 139.22961937863002,
+      "heading_deg": 308.6,
+      "fov_deg": 45,
+      "pano_id": null,
+      "url": "https://www.google.com/maps/@35.41290661130091,139.22961937863002,3a,45y,308.6h,92t/data=!3m1!1e1?hl=ja"
+    }
+  ],
+  "reference_note": "Google ストリートビューを比較にのみ使用。緯度経度URLは撮影地点へのリンクで、固定パノラマIDは撮影台帳に記録なし。",
+  "textures": [
+    {
+      "file": "bus_stop_atlas.png",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "usage": "13停留所の頭部、表裏の下部掲示・時刻表、首掛け案内、ポイント表示、側面と首の帯。文字・図形を自作。"
+    },
+    {
+      "file": "concrete.png",
+      "size_px": [
+        256,
+        256
+      ],
+      "usage": "コンクリートの骨材・色むらを固定シードで生成。色および微小な凹凸に共用。"
+    }
+  ],
+  "atlas": {
+    "grid": [
+      4,
+      4
+    ],
+    "cell_px": 256,
+    "gutter_px": 4,
+    "pixel_origin": "左上。矩形は右端と下端を含まない。四周4 pxは端の色の延長。",
+    "uv_origin": "左下。裏面ではXを反転して文字を正読みにする。",
+    "stops": [
+      {
+        "name": "落合入口",
+        "kana": "おちあいいりぐち",
+        "tile_index": 0,
+        "png_rect_xyxy_exclusive": [
+          4,
+          4,
+          252,
+          252
+        ],
+        "uv_min": [
+          0.00390625,
+          0.75390625
+        ],
+        "uv_max": [
+          0.24609375,
+          0.99609375
+        ]
+      },
+      {
+        "name": "名古木",
+        "kana": "ながぬき",
+        "tile_index": 1,
+        "png_rect_xyxy_exclusive": [
+          260,
+          4,
+          508,
+          252
+        ],
+        "uv_min": [
+          0.25390625,
+          0.75390625
+        ],
+        "uv_max": [
+          0.49609375,
+          0.99609375
+        ]
+      },
+      {
+        "name": "上原台",
+        "kana": "うえばらだい",
+        "tile_index": 2,
+        "png_rect_xyxy_exclusive": [
+          516,
+          4,
+          764,
+          252
+        ],
+        "uv_min": [
+          0.50390625,
+          0.75390625
+        ],
+        "uv_max": [
+          0.74609375,
+          0.99609375
+        ]
+      },
+      {
+        "name": "上原入口",
+        "kana": "うえばらいりぐち",
+        "tile_index": 3,
+        "png_rect_xyxy_exclusive": [
+          772,
+          4,
+          1020,
+          252
+        ],
+        "uv_min": [
+          0.75390625,
+          0.75390625
+        ],
+        "uv_max": [
+          0.99609375,
+          0.99609375
+        ]
+      },
+      {
+        "name": "藤棚",
+        "kana": "ふじだな",
+        "tile_index": 4,
+        "png_rect_xyxy_exclusive": [
+          4,
+          260,
+          252,
+          508
+        ],
+        "uv_min": [
+          0.00390625,
+          0.50390625
+        ],
+        "uv_max": [
+          0.24609375,
+          0.74609375
+        ]
+      },
+      {
+        "name": "東中学校前",
+        "kana": "ひがしちゅうがっこうまえ",
+        "tile_index": 5,
+        "png_rect_xyxy_exclusive": [
+          260,
+          260,
+          508,
+          508
+        ],
+        "uv_min": [
+          0.25390625,
+          0.50390625
+        ],
+        "uv_max": [
+          0.49609375,
+          0.74609375
+        ]
+      },
+      {
+        "name": "中丸橋",
+        "kana": "なかまるばし",
+        "tile_index": 6,
+        "png_rect_xyxy_exclusive": [
+          516,
+          260,
+          764,
+          508
+        ],
+        "uv_min": [
+          0.50390625,
+          0.50390625
+        ],
+        "uv_max": [
+          0.74609375,
+          0.74609375
+        ]
+      },
+      {
+        "name": "久保",
+        "kana": "くぼ",
+        "tile_index": 7,
+        "png_rect_xyxy_exclusive": [
+          772,
+          260,
+          1020,
+          508
+        ],
+        "uv_min": [
+          0.75390625,
+          0.50390625
+        ],
+        "uv_max": [
+          0.99609375,
+          0.74609375
+        ]
+      },
+      {
+        "name": "才戸入口",
+        "kana": "さいといりぐち",
+        "tile_index": 8,
+        "png_rect_xyxy_exclusive": [
+          4,
+          516,
+          252,
+          764
+        ],
+        "uv_min": [
+          0.00390625,
+          0.25390625
+        ],
+        "uv_max": [
+          0.24609375,
+          0.49609375
+        ]
+      },
+      {
+        "name": "小蓑毛",
+        "kana": "こみのげ",
+        "tile_index": 9,
+        "png_rect_xyxy_exclusive": [
+          260,
+          516,
+          508,
+          764
+        ],
+        "uv_min": [
+          0.25390625,
+          0.25390625
+        ],
+        "uv_max": [
+          0.49609375,
+          0.49609375
+        ]
+      },
+      {
+        "name": "鳥居前",
+        "kana": "とりいまえ",
+        "tile_index": 10,
+        "png_rect_xyxy_exclusive": [
+          516,
+          516,
+          764,
+          764
+        ],
+        "uv_min": [
+          0.50390625,
+          0.25390625
+        ],
+        "uv_max": [
+          0.74609375,
+          0.49609375
+        ]
+      },
+      {
+        "name": "青年橋",
+        "kana": "せいねんばし",
+        "tile_index": 11,
+        "png_rect_xyxy_exclusive": [
+          772,
+          516,
+          1020,
+          764
+        ],
+        "uv_min": [
+          0.75390625,
+          0.25390625
+        ],
+        "uv_max": [
+          0.99609375,
+          0.49609375
+        ]
+      },
+      {
+        "name": "蓑毛中",
+        "kana": "みのげなか",
+        "tile_index": 12,
+        "png_rect_xyxy_exclusive": [
+          4,
+          772,
+          252,
+          1020
+        ],
+        "uv_min": [
+          0.00390625,
+          0.00390625
+        ],
+        "uv_max": [
+          0.24609375,
+          0.24609375
+        ]
+      }
+    ],
+    "shared_cells": {
+      "13": "表の白い時刻表と黄地の下段",
+      "14": "裏の白い時刻表と白い下段",
+      "15": "紙面・橙色のポイント札・側面のねじと継目・首の帯"
+    },
+    "variant_rule": "set_stop(name) は名前の部分を表裏で同じ区画へ設定する。落合入口・小蓑毛・才戸入口は表に略図があるため、裏のZ=1.887〜2.14 mにある行先部分に限り中丸橋区画の同じ高さを共用。名前と次停留所は個別。",
+    "side_plaque_stops": [
+      "名古木",
+      "中丸橋",
+      "青年橋"
+    ]
+  },
+  "triangles": {
+    "body": 276,
+    "base": 96,
+    "notice_and_straps": 20,
+    "optional_side_panels": 4,
+    "visible_per_stop": [
+      392,
+      396
+    ],
+    "stored_in_blend": 396
+  },
+  "rebuild_commands": {
+    "working_directory": "リポジトリのルート",
+    "art": ".venv/bin/python blender_scripts/s1_bus_stop.py --draw-art",
+    "model": "blender -b --factory-startup --python-exit-code 1 --python blender_scripts/s1_bus_stop.py -- --stop 中丸橋",
+    "compare": "blender -b --factory-startup assets/landmarks/s1_bus_stop/s1_bus_stop.blend --python-exit-code 1 --python blender_scripts/s1_bus_stop.py -- --compare",
+    "dependencies": "絵の再生成と比較画像の組版にはリポジトリのPython環境のPillow・NumPyと、macOSのヒラギノ角ゴシックを使用。納品blendはPNGを内包。",
+    "selection": "モデル生成コマンドの中丸橋をstopsのnameに置き換えると制作元blendを指定した停留所で再生成する。開いた制作元で試すときは、BlenderのPythonコンソールで下のconsole欄を実行する。",
+    "console": "import runpy, bpy; from pathlib import Path; api = runpy.run_path(str(Path(bpy.data.filepath).resolve().parents[3] / 'blender_scripts/s1_bus_stop.py')); api['set_stop']('小蓑毛')"
+  },
+  "limitations": [
+    "S1全19本の現地実測、個体ごとの路線表記・退色・台座の欠け方の採寸はしていない。共通形状に13名称を割り付けた。",
+    "読めない細字・発車時刻・臨時の告知は短い描線で表し、運行用の時刻表は再現していない。路線略図と運行系統は主要表示に絞った。",
+    "銀縁の内部構造、留め帯の材質、台座裏の凹凸は写真で確定できず、外観を近似した。比較の照明・焦点距離・パノラマの歪みは現地と異なる。"
+  ],
+  "status": {
+    "emission": false,
+    "photos_embedded": false,
+    "game_bake": false,
+    "npz": false,
+    "kn5": false,
+    "course_build": false
+  },
+  "comparison": "export/compare/s1_signals_bus/obj01_busstop/busstop_compare.jpg",
+  "report": "export/compare/s1_signals_bus/obj01_busstop/work/codex_report_b01.md"
+}

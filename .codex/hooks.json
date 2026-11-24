@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python '/Users/poropi/Documents/develop/yabitsu-touge-ac/.codex/hooks/japanese_check.py'",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

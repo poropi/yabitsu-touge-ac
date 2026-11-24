@@ -8,7 +8,7 @@ import math
 
 import numpy as np
 
-from yabitsu import config, geo, side_roads, track
+from yabitsu import config, geo, side_roads, track, s1_signals
 from yabitsu.crosssection import GUTTER_WIDTH, Section
 
 P = config.DATA_PROCESSED
@@ -56,15 +56,24 @@ def main():
             pos, _ = at(sm, side * hw)
             signals.append({"at": pos, "facing_deg": round(bearing(sec.heading[i] + (-math.pi / 2 if side > 0 else math.pi / 2)), 1),
                             "kind": "pedestrian", "height_m": 2.6, "note": f"s={sm - s0:.0f} の横断歩道"})
+    s1_signals.mark_replacements(signals)
     objects = []
     stops = json.loads((config.DATA_RAW / "osm_s3_busstops.json").read_text(encoding="utf-8"))["elements"]
+    roadside = config.DATA_MANUAL / "s1_roadside.json"
+    replacements = {}
+    if roadside.is_file():
+        spec = json.loads(roadside.read_text(encoding="utf-8"))
+        replacements = dict.fromkeys(spec["s3_osm_bus_stops"], spec["kn5"].removesuffix(".kn5"))
     for e in stops:
         x, y = geo.to_local(e["lat"], e["lon"]); d = np.hypot(sec.x - x, sec.y - y); i = int(np.argmin(d))
         if d[i] > 15.0 or not (s_town < sec.s[i] < s_end):
             continue
         to_road = math.degrees(math.atan2(float(sec.x[i] - x), float(sec.y[i] - y))) % 360.0
-        objects.append({"kind": "bus_stop", "points": [[e["lat"], e["lon"]]], "facing_deg": round(to_road, 1),
-                        "note": f"バス停「{e.get('tags', {}).get('name', '')}」（OSM）"})
+        obj = {"kind": "bus_stop", "points": [[e["lat"], e["lon"]]], "facing_deg": round(to_road, 1),
+               "note": f"バス停「{e.get('tags', {}).get('name', '')}」（OSM）", "osm_id": e["id"]}
+        if e["id"] in replacements:
+            obj["replacement"] = replacements[e["id"]]
+        objects.append(obj)
     for s, lat, kind in ():   # 鳥居と灯籠は、島の上の物として s3_branches.json に（branches.py）
         i = int(np.argmin(np.abs(sec.s - (s0 + s))))
         off = sec.hw_right[i] + GUTTER_WIDTH + (3.5 if kind == "torii" else 1.8)

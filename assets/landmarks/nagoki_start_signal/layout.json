@@ -1,0 +1,2341 @@
+{
+  "origin_lat_lon": [
+    35.3795,
+    139.2359
+  ],
+  "axis": "X=東、Y=北、Z=上。各長さm、表示正面と腕の方位は真北0°から時計回り。",
+  "positions": "柱のxyと各部中心xyzは原点基準。地盤・高さ・角度は全て写真推定。",
+  "poles": [
+    {
+      "id": "SW",
+      "corner": "南西",
+      "label": "給油所角・2方向の車両灯と2方向の歩行者灯",
+      "kind": "signal",
+      "xy": [
+        -26.899,
+        7.212
+      ],
+      "lat_lon": [
+        35.379565,
+        139.23560397
+      ],
+      "base_z": -0.966,
+      "height": 6.8,
+      "radius": 0.114,
+      "references": [
+        "a",
+        "e",
+        "sw_west"
+      ],
+      "stripe": true
+    },
+    {
+      "id": "NE",
+      "corner": "北東",
+      "label": "白い事務所角・背中合わせの国道灯",
+      "kind": "signal",
+      "xy": [
+        11.377,
+        26.851
+      ],
+      "lat_lon": [
+        35.37974201,
+        139.23602521
+      ],
+      "base_z": -0.332,
+      "height": 6.9,
+      "radius": 0.125,
+      "references": [
+        "f",
+        "g",
+        "ne_housings"
+      ],
+      "stripe": true
+    },
+    {
+      "id": "SE1",
+      "corner": "南東",
+      "label": "島の南口・名板と歩行者灯",
+      "kind": "signal",
+      "xy": [
+        -7.655,
+        2.279
+      ],
+      "lat_lon": [
+        35.37952054,
+        139.23581575
+      ],
+      "base_z": -0.493,
+      "height": 8.1,
+      "radius": 0.14,
+      "references": [
+        "a",
+        "c",
+        "seh"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "SE2",
+      "corner": "南東",
+      "label": "島の南口・南進入用灯器と感知器の腕",
+      "kind": "signal",
+      "xy": [
+        -9.423,
+        -1.175
+      ],
+      "lat_lon": [
+        35.37948941,
+        139.2357963
+      ],
+      "base_z": -0.57,
+      "height": 7.0,
+      "radius": 0.109,
+      "references": [
+        "a",
+        "d",
+        "seh"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "SE3",
+      "corner": "南東",
+      "label": "国道側・島の東側の柱",
+      "kind": "signal",
+      "xy": [
+        8.75,
+        11.187
+      ],
+      "lat_lon": [
+        35.37960083,
+        139.2359963
+      ],
+      "base_z": -0.056,
+      "height": 7.15,
+      "radius": 0.11,
+      "references": [
+        "b",
+        "c",
+        "sea"
+      ],
+      "stripe": true
+    },
+    {
+      "id": "NW1",
+      "corner": "北西",
+      "label": "県道北口の車両灯・架線のある電柱",
+      "kind": "utility",
+      "xy": [
+        -5.303,
+        33.192
+      ],
+      "lat_lon": [
+        35.37979916,
+        139.23584164
+      ],
+      "base_z": -0.407,
+      "height": 11.6,
+      "radius": 0.155,
+      "references": [
+        "corner_ne",
+        "g",
+        "nw_arrow"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "NW2",
+      "corner": "北西",
+      "label": "北口の歩行者灯・茶色の専用柱",
+      "kind": "signal",
+      "xy": [
+        -11.019,
+        23.983
+      ],
+      "lat_lon": [
+        35.37971616,
+        139.23577873
+      ],
+      "base_z": -0.809,
+      "height": 6.95,
+      "radius": 0.1,
+      "references": [
+        "corner_nw",
+        "nw_wide",
+        "nw_arrow"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "NW3",
+      "corner": "北西",
+      "label": "西の横断歩道・店側の歩行者灯",
+      "kind": "signal",
+      "xy": [
+        -30.568,
+        20.682
+      ],
+      "lat_lon": [
+        35.37968641,
+        139.23556359
+      ],
+      "base_z": -1.947,
+      "height": 6.0,
+      "radius": 0.11,
+      "references": [
+        "seveng",
+        "sevena",
+        "sevend"
+      ],
+      "stripe": true
+    },
+    {
+      "id": "SB",
+      "corner": "南",
+      "label": "屈曲の警戒標識",
+      "kind": "sign",
+      "xy": [
+        -11.33,
+        -5.358
+      ],
+      "lat_lon": [
+        35.37945171,
+        139.23577531
+      ],
+      "base_z": -1.01,
+      "height": 3.11,
+      "radius": 0.039,
+      "references": [
+        "a",
+        "c",
+        "d"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "SC",
+      "corner": "南",
+      "label": "駐車禁止の独立柱",
+      "kind": "sign",
+      "xy": [
+        -13.381,
+        -9.606
+      ],
+      "lat_lon": [
+        35.37941342,
+        139.23575274
+      ],
+      "base_z": -1.03,
+      "height": 2.44,
+      "radius": 0.038,
+      "references": [
+        "a",
+        "c",
+        "d"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "SD",
+      "corner": "南",
+      "label": "側道の島先・銀柱",
+      "kind": "sign",
+      "xy": [
+        -15.61,
+        -12.82
+      ],
+      "lat_lon": [
+        35.37938445,
+        139.23572821
+      ],
+      "base_z": -1.5,
+      "height": 5.7,
+      "radius": 0.095,
+      "references": [
+        "d",
+        "reg_s",
+        "seh"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "SE4",
+      "corner": "南",
+      "label": "側道の外側・茶色の片持柱",
+      "kind": "sign",
+      "xy": [
+        -9.01,
+        -15.33
+      ],
+      "lat_lon": [
+        35.37936183,
+        139.23580084
+      ],
+      "base_z": -1.4,
+      "height": 5.55,
+      "radius": 0.08,
+      "references": [
+        "d",
+        "reg_s"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "SS",
+      "corner": "南",
+      "label": "側道出口の止まれと横断歩道",
+      "kind": "sign",
+      "xy": [
+        -0.503,
+        -9.046
+      ],
+      "lat_lon": [
+        35.37941847,
+        139.23589446
+      ],
+      "base_z": -0.625,
+      "height": 2.7,
+      "radius": 0.036,
+      "references": [
+        "sea",
+        "island_stop",
+        "d"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "CT",
+      "corner": "東",
+      "label": "市役所案内の柱",
+      "kind": "sign",
+      "xy": [
+        21.59,
+        16.117
+      ],
+      "lat_lon": [
+        35.37964526,
+        139.23613761
+      ],
+      "base_z": 0.39,
+      "height": 7.33,
+      "radius": 0.064,
+      "references": [
+        "seg",
+        "city"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "EA",
+      "corner": "東",
+      "label": "島東側の橙色二灯の台",
+      "kind": "base",
+      "xy": [
+        23.2,
+        16.7
+      ],
+      "lat_lon": [
+        35.37965052,
+        139.23615532
+      ],
+      "base_z": 0.43,
+      "height": 0.22,
+      "radius": 0.08,
+      "references": [
+        "seg",
+        "side"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "GN",
+      "corner": "北",
+      "label": "県道の方面案内",
+      "kind": "guide",
+      "xy": [
+        16.919,
+        56.529
+      ],
+      "lat_lon": [
+        35.3800095,
+        139.2360862
+      ],
+      "base_z": 1.733,
+      "height": 7.05,
+      "radius": 0.135,
+      "references": [
+        "guide_front_near",
+        "guide_rear_2025",
+        "guide_side"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "ER",
+      "corner": "東",
+      "label": "国道東の歩道・規制と補助板",
+      "kind": "sign",
+      "xy": [
+        43.888,
+        24.853
+      ],
+      "lat_lon": [
+        35.379724,
+        139.236383
+      ],
+      "base_z": 1.243,
+      "height": 4.15,
+      "radius": 0.052,
+      "references": [
+        "in_e",
+        "east_regs"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "NR",
+      "corner": "北",
+      "label": "北口歩道の青丸・斜帯",
+      "kind": "sign",
+      "xy": [
+        0.953,
+        45.184
+      ],
+      "lat_lon": [
+        35.37990725,
+        139.23591049
+      ],
+      "base_z": 0.403,
+      "height": 2.8,
+      "radius": 0.039,
+      "references": [
+        "f",
+        "corner_ne"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "ND",
+      "corner": "北",
+      "label": "北口の茶色の感知器柱",
+      "kind": "detector",
+      "xy": [
+        1.812,
+        46.557
+      ],
+      "lat_lon": [
+        35.37991962,
+        139.23591994
+      ],
+      "base_z": 0.516,
+      "height": 7.75,
+      "radius": 0.11,
+      "references": [
+        "f",
+        "corner_ne",
+        "g"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "ED",
+      "corner": "東",
+      "label": "国道東の茶柱・検知用らしい張出し",
+      "kind": "detector",
+      "xy": [
+        30.531,
+        33.507
+      ],
+      "lat_lon": [
+        35.379802,
+        139.236236
+      ],
+      "base_z": 0.583,
+      "height": 7.18,
+      "radius": 0.11,
+      "references": [
+        "in_e",
+        "ne_wide"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "DS",
+      "corner": "南",
+      "label": "南の本線の茶色い感知器柱",
+      "kind": "detector",
+      "xy": [
+        -29.259,
+        -31.066
+      ],
+      "lat_lon": [
+        35.37922,
+        139.23557799
+      ],
+      "base_z": -1.917,
+      "height": 6.6,
+      "radius": 0.115,
+      "references": [
+        "in_s",
+        "south_detector"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "GS",
+      "corner": "南",
+      "label": "南進入の方面案内の支柱",
+      "kind": "guide",
+      "xy": [
+        -67.88524149853728,
+        -46.52133499969331
+      ],
+      "lat_lon": [
+        35.3790807,
+        139.2351529
+      ],
+      "base_z": -5.12,
+      "height": 6.7,
+      "radius": 0.133,
+      "references": [
+        "south_in_guide_far",
+        "south_guide_limit"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "WR",
+      "corner": "西",
+      "label": "国道西へ出る交通の規制標識",
+      "kind": "sign",
+      "xy": [
+        -100.7692849986708,
+        12.315449999652017
+      ],
+      "lat_lon": [
+        35.379611,
+        139.234791
+      ],
+      "base_z": -2.48,
+      "height": 7.18,
+      "radius": 0.1,
+      "references": [
+        "west_reg",
+        "west_reg_near"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "WL",
+      "corner": "西",
+      "label": "国道東行き二車線の進行方向",
+      "kind": "sign",
+      "xy": [
+        -91.50105499882798,
+        22.189999999948284
+      ],
+      "lat_lon": [
+        35.3797,
+        139.234893
+      ],
+      "base_z": -2.45,
+      "height": 6.97,
+      "radius": 0.11,
+      "references": [
+        "west_in_close",
+        "west_in_board"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "WD",
+      "corner": "西",
+      "label": "道路へ感知器を出す茶柱",
+      "kind": "detector",
+      "xy": [
+        -73.05545999891294,
+        7.655549999591926
+      ],
+      "lat_lon": [
+        35.379569,
+        139.235096
+      ],
+      "base_z": -1.3166999999999973,
+      "height": 7.25,
+      "radius": 0.113,
+      "references": [
+        "west_detect_front",
+        "west_detect_other",
+        "west_ground"
+      ],
+      "stripe": false
+    },
+    {
+      "id": "WU",
+      "corner": "西",
+      "label": "敷地側の電柱・短い腕と箱",
+      "kind": "utility",
+      "xy": [
+        -69.78431999942416,
+        4.659900000060091
+      ],
+      "lat_lon": [
+        35.379542,
+        139.235132
+      ],
+      "base_z": -1.5167000000000002,
+      "height": 11.8,
+      "radius": 0.17,
+      "references": [
+        "west_ground",
+        "west_detect_front"
+      ],
+      "stripe": false
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "V1",
+      "pole": "SW",
+      "kind": "vehicle",
+      "xyz": [
+        -27.068,
+        9.542,
+        4.724
+      ],
+      "lat_lon": [
+        35.379586,
+        139.23560211
+      ],
+      "height": 5.69,
+      "facing": 81,
+      "arm_bearing": 356,
+      "arm_length": 2.34,
+      "references": [
+        "a",
+        "e"
+      ],
+      "group": "r246_west",
+      "nameboard": true,
+      "arrow": false,
+      "nameboard_xyz": [
+        -26.993,
+        8.276,
+        4.724
+      ],
+      "nameboard_lat_lon": [
+        35.37957459,
+        139.23560293
+      ],
+      "nameboard_width": 0.9,
+      "nameboard_height": 0.46,
+      "lamp_objects": [
+        "lamp_r246_west_V1_green",
+        "lamp_r246_west_V1_yellow",
+        "lamp_r246_west_V1_red"
+      ],
+      "viewer": "国道東からの車"
+    },
+    {
+      "id": "V2",
+      "pole": "SW",
+      "kind": "vehicle",
+      "xyz": [
+        -30.457,
+        6.486,
+        4.478
+      ],
+      "lat_lon": [
+        35.37955846,
+        139.23556481
+      ],
+      "height": 5.44,
+      "facing": 276,
+      "arm_bearing": 258,
+      "arm_length": 3.63,
+      "references": [
+        "a",
+        "e"
+      ],
+      "group": "r246_east",
+      "nameboard": false,
+      "arrow": false,
+      "lamp_objects": [
+        "lamp_r246_east_V2_green",
+        "lamp_r246_east_V2_yellow",
+        "lamp_r246_east_V2_red"
+      ],
+      "viewer": "国道西からの車"
+    },
+    {
+      "id": "V3",
+      "pole": "NE",
+      "kind": "vehicle",
+      "xyz": [
+        12.073,
+        23.719,
+        5.288
+      ],
+      "lat_lon": [
+        35.37971378,
+        139.23603287
+      ],
+      "height": 5.62,
+      "facing": 278,
+      "arm_bearing": 167,
+      "arm_length": 3.21,
+      "references": [
+        "sea",
+        "c",
+        "f"
+      ],
+      "group": "r246_east",
+      "nameboard": true,
+      "arrow": false,
+      "nameboard_xyz": [
+        12.038,
+        25.477,
+        5.4
+      ],
+      "nameboard_lat_lon": [
+        35.37972963,
+        139.23603248
+      ],
+      "nameboard_width": 0.9,
+      "nameboard_height": 0.46,
+      "lamp_objects": [
+        "lamp_r246_east_V3_green",
+        "lamp_r246_east_V3_yellow",
+        "lamp_r246_east_V3_red"
+      ],
+      "viewer": "国道西からの車"
+    },
+    {
+      "id": "V4",
+      "pole": "NE",
+      "kind": "vehicle",
+      "xyz": [
+        12.439,
+        23.969,
+        5.349
+      ],
+      "lat_lon": [
+        35.37971603,
+        139.2360369
+      ],
+      "height": 5.68,
+      "facing": 76,
+      "arm_bearing": 160,
+      "arm_length": 3.07,
+      "references": [
+        "ne_equip_e",
+        "ne_equip_w",
+        "ne_housings"
+      ],
+      "group": "r246_west",
+      "nameboard": false,
+      "arrow": false,
+      "lamp_objects": [
+        "lamp_r246_west_V4_green",
+        "lamp_r246_west_V4_yellow",
+        "lamp_r246_west_V4_red"
+      ],
+      "viewer": "国道東からの車"
+    },
+    {
+      "id": "V5",
+      "pole": "SE3",
+      "kind": "vehicle",
+      "xyz": [
+        7.664,
+        13.82,
+        5.775
+      ],
+      "lat_lon": [
+        35.37962456,
+        139.23598434
+      ],
+      "height": 5.83,
+      "facing": 74,
+      "arm_bearing": 338,
+      "arm_length": 2.85,
+      "references": [
+        "b",
+        "c",
+        "seg"
+      ],
+      "group": "r246_west",
+      "nameboard": true,
+      "arrow": false,
+      "nameboard_xyz": [
+        8.104,
+        12.455,
+        5.78
+      ],
+      "nameboard_lat_lon": [
+        35.37961226,
+        139.23598919
+      ],
+      "nameboard_width": 0.9,
+      "nameboard_height": 0.46,
+      "lamp_objects": [
+        "lamp_r246_west_V5_green",
+        "lamp_r246_west_V5_yellow",
+        "lamp_r246_west_V5_red"
+      ],
+      "viewer": "国道東からの車"
+    },
+    {
+      "id": "V6",
+      "pole": "SE1",
+      "kind": "vehicle",
+      "xyz": [
+        -10.092,
+        3.497,
+        4.988
+      ],
+      "lat_lon": [
+        35.37953152,
+        139.23578893
+      ],
+      "height": 5.48,
+      "facing": 16,
+      "arm_bearing": 297,
+      "arm_length": 2.72,
+      "references": [
+        "a",
+        "c",
+        "d"
+      ],
+      "group": "north_out",
+      "nameboard": true,
+      "arrow": false,
+      "nameboard_xyz": [
+        -8.891,
+        2.663,
+        5.095
+      ],
+      "nameboard_lat_lon": [
+        35.379524,
+        139.23580215
+      ],
+      "nameboard_width": 0.9,
+      "nameboard_height": 0.46,
+      "lamp_objects": [
+        "lamp_north_out_V6_green",
+        "lamp_north_out_V6_yellow",
+        "lamp_north_out_V6_red"
+      ],
+      "viewer": "県道北からの車"
+    },
+    {
+      "id": "V7",
+      "pole": "SE2",
+      "kind": "vehicle",
+      "xyz": [
+        -8.769,
+        -2.176,
+        4.686
+      ],
+      "lat_lon": [
+        35.37948039,
+        139.23580349
+      ],
+      "height": 5.26,
+      "facing": 199,
+      "arm_bearing": 147,
+      "arm_length": 1.2,
+      "references": [
+        "d",
+        "seh",
+        "a"
+      ],
+      "group": "south_out",
+      "nameboard": false,
+      "arrow": true,
+      "lamp_objects": [
+        "lamp_south_out_V7_green",
+        "lamp_south_out_V7_yellow",
+        "lamp_south_out_V7_red",
+        "lamp_south_out_V7_arrow_right"
+      ],
+      "viewer": "南本線からの車"
+    },
+    {
+      "id": "V8",
+      "pole": "NW1",
+      "kind": "vehicle",
+      "xyz": [
+        -2.669,
+        31.361,
+        5.278
+      ],
+      "lat_lon": [
+        35.37978266,
+        139.23587063
+      ],
+      "height": 5.68,
+      "facing": 202,
+      "arm_bearing": 125,
+      "arm_length": 3.21,
+      "references": [
+        "g",
+        "seh",
+        "corner_ne"
+      ],
+      "group": "south_out",
+      "nameboard": true,
+      "arrow": true,
+      "nameboard_xyz": [
+        -4.541,
+        32.27,
+        5.353
+      ],
+      "nameboard_lat_lon": [
+        35.37979085,
+        139.23585002
+      ],
+      "nameboard_width": 0.9,
+      "nameboard_height": 0.46,
+      "lamp_objects": [
+        "lamp_south_out_V8_green",
+        "lamp_south_out_V8_yellow",
+        "lamp_south_out_V8_red",
+        "lamp_south_out_V8_arrow_right"
+      ],
+      "viewer": "南本線からの車"
+    },
+    {
+      "id": "P1",
+      "pole": "SE1",
+      "kind": "pedestrian",
+      "xyz": [
+        -7.201,
+        1.992,
+        2.633
+      ],
+      "lat_lon": [
+        35.37951796,
+        139.23582075
+      ],
+      "height": 3.13,
+      "facing": 292,
+      "arm_bearing": 122,
+      "arm_length": 0.54,
+      "references": [
+        "a",
+        "c",
+        "se_ped"
+      ],
+      "group": "cross_s",
+      "lamp_objects": [
+        "lamp_cross_s_P1_red",
+        "lamp_cross_s_P1_green"
+      ],
+      "viewer": "南口・給油所側から渡る人"
+    },
+    {
+      "id": "P2",
+      "pole": "SW",
+      "kind": "pedestrian",
+      "xyz": [
+        -25.852,
+        7.2,
+        2.326
+      ],
+      "lat_lon": [
+        35.37956489,
+        139.23561549
+      ],
+      "height": 3.29,
+      "facing": 111,
+      "arm_bearing": 91,
+      "arm_length": 1.05,
+      "references": [
+        "sw_west",
+        "e"
+      ],
+      "group": "cross_s",
+      "lamp_objects": [
+        "lamp_cross_s_P2_red",
+        "lamp_cross_s_P2_green"
+      ],
+      "viewer": "南口・島から渡る人"
+    },
+    {
+      "id": "P3",
+      "pole": "SW",
+      "kind": "pedestrian",
+      "xyz": [
+        -26.066,
+        7.363,
+        2.366
+      ],
+      "lat_lon": [
+        35.37956636,
+        139.23561313
+      ],
+      "height": 3.33,
+      "facing": 353,
+      "arm_bearing": 80,
+      "arm_length": 0.85,
+      "references": [
+        "sw_west",
+        "e"
+      ],
+      "group": "cross_w",
+      "lamp_objects": [
+        "lamp_cross_w_P3_red",
+        "lamp_cross_w_P3_green"
+      ],
+      "viewer": "西口・セブン側から渡る人"
+    },
+    {
+      "id": "P4",
+      "pole": "NW3",
+      "kind": "pedestrian",
+      "xyz": [
+        -29.217,
+        20.52,
+        1.232
+      ],
+      "lat_lon": [
+        35.37968495,
+        139.23557846
+      ],
+      "height": 3.18,
+      "facing": 171,
+      "arm_bearing": 97,
+      "arm_length": 1.36,
+      "references": [
+        "seveng",
+        "sevend"
+      ],
+      "group": "cross_w",
+      "lamp_objects": [
+        "lamp_cross_w_P4_red",
+        "lamp_cross_w_P4_green"
+      ],
+      "viewer": "西口・給油所側から渡る人"
+    },
+    {
+      "id": "P5",
+      "pole": "NW2",
+      "kind": "pedestrian",
+      "xyz": [
+        -10.584,
+        24.946,
+        1.874
+      ],
+      "lat_lon": [
+        35.37972484,
+        139.23578352
+      ],
+      "height": 2.68,
+      "facing": 77,
+      "arm_bearing": 24,
+      "arm_length": 1.06,
+      "references": [
+        "corner_nw",
+        "nw_wide"
+      ],
+      "group": "cross_n",
+      "lamp_objects": [
+        "lamp_cross_n_P5_red",
+        "lamp_cross_n_P5_green"
+      ],
+      "viewer": "北口・事務所側から渡る人"
+    },
+    {
+      "id": "P6",
+      "pole": "NE",
+      "kind": "pedestrian",
+      "xyz": [
+        11.245,
+        27.664,
+        2.732
+      ],
+      "lat_lon": [
+        35.37974934,
+        139.23602376
+      ],
+      "height": 3.06,
+      "facing": 284,
+      "arm_bearing": 351,
+      "arm_length": 0.82,
+      "references": [
+        "f",
+        "sea",
+        "ped_ne"
+      ],
+      "group": "cross_n",
+      "lamp_objects": [
+        "lamp_cross_n_P6_red",
+        "lamp_cross_n_P6_green"
+      ],
+      "viewer": "北口・セブン側から渡る人"
+    },
+    {
+      "id": "P7",
+      "pole": "NE",
+      "kind": "pedestrian",
+      "xyz": [
+        11.085,
+        26.886,
+        2.735
+      ],
+      "lat_lon": [
+        35.37974233,
+        139.23602199
+      ],
+      "height": 3.07,
+      "facing": 166,
+      "arm_bearing": 277,
+      "arm_length": 0.29,
+      "references": [
+        "f",
+        "ped_ne",
+        "g"
+      ],
+      "group": "cross_e",
+      "lamp_objects": [
+        "lamp_cross_e_P7_red",
+        "lamp_cross_e_P7_green"
+      ],
+      "viewer": "東口・島から渡る人"
+    },
+    {
+      "id": "P8",
+      "pole": "SE3",
+      "kind": "pedestrian",
+      "xyz": [
+        9.639,
+        11.536,
+        3.312
+      ],
+      "lat_lon": [
+        35.37960397,
+        139.23600608
+      ],
+      "height": 3.37,
+      "facing": 345,
+      "arm_bearing": 69,
+      "arm_length": 0.96,
+      "references": [
+        "b",
+        "c",
+        "g"
+      ],
+      "group": "cross_e",
+      "lamp_objects": [
+        "lamp_cross_e_P8_red",
+        "lamp_cross_e_P8_green"
+      ],
+      "viewer": "東口・事務所側から渡る人"
+    },
+    {
+      "id": "S01",
+      "pole": "SE1",
+      "kind": "sign",
+      "xyz": [
+        -6.706,
+        1.706,
+        2.261
+      ],
+      "lat_lon": [
+        35.37951538,
+        139.2358262
+      ],
+      "height": 2.75,
+      "facing": 344,
+      "arm_bearing": 121,
+      "arm_length": 1.11,
+      "references": [
+        "a",
+        "se_warn"
+      ],
+      "art": "shared",
+      "width": 0.48,
+      "board_height": 0.48,
+      "shape": "circle",
+      "viewer": "南東角から下り口に入る歩行者・自転車"
+    },
+    {
+      "id": "S02",
+      "pole": "SE1",
+      "kind": "sign",
+      "xyz": [
+        -6.701,
+        1.714,
+        1.942
+      ],
+      "lat_lon": [
+        35.37951545,
+        139.23582625
+      ],
+      "height": 2.43,
+      "facing": 344,
+      "arm_bearing": 121,
+      "arm_length": 1.11,
+      "references": [
+        "se_warn"
+      ],
+      "art": "shared_sub",
+      "width": 0.51,
+      "board_height": 0.33,
+      "shape": "rect",
+      "viewer": "南東角から下り口に入る歩行者・自転車"
+    },
+    {
+      "id": "S03",
+      "pole": "SB",
+      "kind": "sign",
+      "xyz": [
+        -11.286,
+        -5.259,
+        2.079
+      ],
+      "lat_lon": [
+        35.3794526,
+        139.23577579
+      ],
+      "height": 3.09,
+      "facing": 24,
+      "arm_bearing": 24,
+      "arm_length": 0.11,
+      "references": [
+        "a",
+        "c",
+        "d"
+      ],
+      "art": "bend_right",
+      "width": 0.69,
+      "board_height": 0.69,
+      "shape": "diamond",
+      "viewer": "交差点から南へ下る車"
+    },
+    {
+      "id": "S04",
+      "pole": "SC",
+      "kind": "sign",
+      "xyz": [
+        -13.336,
+        -9.509,
+        1.385
+      ],
+      "lat_lon": [
+        35.37941429,
+        139.23575324
+      ],
+      "height": 2.42,
+      "facing": 25,
+      "arm_bearing": 25,
+      "arm_length": 0.11,
+      "references": [
+        "a",
+        "c",
+        "d"
+      ],
+      "art": "no_parking",
+      "width": 0.62,
+      "board_height": 0.62,
+      "shape": "circle",
+      "viewer": "交差点から南へ下る車"
+    },
+    {
+      "id": "S05",
+      "pole": "SD",
+      "kind": "sign",
+      "xyz": [
+        -15.702,
+        -12.981,
+        1.622
+      ],
+      "lat_lon": [
+        35.379383,
+        139.2357272
+      ],
+      "height": 3.12,
+      "facing": 219,
+      "arm_bearing": 210,
+      "arm_length": 0.19,
+      "references": [
+        "d",
+        "in_s"
+      ],
+      "art": "no_entry",
+      "width": 0.62,
+      "board_height": 0.62,
+      "shape": "circle",
+      "viewer": "南から側道の出口へ向く車"
+    },
+    {
+      "id": "S06",
+      "pole": "SE4",
+      "kind": "sign",
+      "xyz": [
+        -11.153,
+        -13.291,
+        4.157
+      ],
+      "lat_lon": [
+        35.37938021,
+        139.23577726
+      ],
+      "height": 5.56,
+      "facing": 222,
+      "arm_bearing": 314,
+      "arm_length": 2.96,
+      "references": [
+        "d",
+        "in_s"
+      ],
+      "art": "no_entry",
+      "width": 0.68,
+      "board_height": 0.68,
+      "shape": "circle",
+      "viewer": "南から側道の出口へ向く車"
+    },
+    {
+      "id": "S07",
+      "pole": "SE4",
+      "kind": "sign",
+      "xyz": [
+        -11.096,
+        -13.174,
+        3.997
+      ],
+      "lat_lon": [
+        35.37938126,
+        139.23577788
+      ],
+      "height": 5.4,
+      "facing": 26,
+      "arm_bearing": 316,
+      "arm_length": 3.0,
+      "references": [
+        "a",
+        "c",
+        "d"
+      ],
+      "art": "straight",
+      "width": 0.61,
+      "board_height": 0.61,
+      "shape": "circle",
+      "viewer": "交差点から南へ下る車"
+    },
+    {
+      "id": "S08",
+      "pole": "SD",
+      "kind": "sign",
+      "xyz": [
+        -15.273,
+        -12.796,
+        1.475
+      ],
+      "lat_lon": [
+        35.37938467,
+        139.23573191
+      ],
+      "height": 2.98,
+      "facing": 25,
+      "arm_bearing": 86,
+      "arm_length": 0.34,
+      "references": [
+        "a",
+        "c",
+        "reg_s"
+      ],
+      "art": "bear_right",
+      "width": 0.6,
+      "board_height": 0.6,
+      "shape": "circle",
+      "viewer": "交差点から南へ下る車"
+    },
+    {
+      "id": "S09",
+      "pole": "SD",
+      "kind": "sign",
+      "xyz": [
+        -14.991,
+        -12.889,
+        0.961
+      ],
+      "lat_lon": [
+        35.37938383,
+        139.23573502
+      ],
+      "height": 2.46,
+      "facing": 172,
+      "arm_bearing": 96,
+      "arm_length": 0.62,
+      "references": [
+        "reg_s",
+        "d"
+      ],
+      "art": "oneway_left",
+      "width": 0.65,
+      "board_height": 0.36,
+      "shape": "rect",
+      "viewer": "南側から側道を見る車"
+    },
+    {
+      "id": "S10",
+      "pole": "SD",
+      "kind": "sign",
+      "xyz": [
+        -14.963,
+        -12.856,
+        1.309
+      ],
+      "lat_lon": [
+        35.37938413,
+        139.23573532
+      ],
+      "height": 2.81,
+      "facing": 163,
+      "arm_bearing": 93,
+      "arm_length": 0.65,
+      "references": [
+        "reg_s",
+        "d"
+      ],
+      "art": "end",
+      "width": 0.46,
+      "board_height": 0.46,
+      "shape": "circle",
+      "viewer": "南側から側道を見る車"
+    },
+    {
+      "id": "S11",
+      "pole": "SS",
+      "kind": "sign",
+      "xyz": [
+        -0.431,
+        -8.969,
+        1.905
+      ],
+      "lat_lon": [
+        35.37941916,
+        139.23589525
+      ],
+      "height": 2.53,
+      "facing": 43,
+      "arm_bearing": 43,
+      "arm_length": 0.11,
+      "references": [
+        "island_stop"
+      ],
+      "art": "stop",
+      "width": 0.8,
+      "board_height": 0.7,
+      "shape": "triangle",
+      "viewer": "側道から出口へ来る車"
+    },
+    {
+      "id": "S12",
+      "pole": "SS",
+      "kind": "sign",
+      "xyz": [
+        -0.446,
+        -8.955,
+        1.175
+      ],
+      "lat_lon": [
+        35.37941929,
+        139.23589509
+      ],
+      "height": 1.8,
+      "facing": 43,
+      "arm_bearing": 32,
+      "arm_length": 0.11,
+      "references": [
+        "island_stop"
+      ],
+      "art": "crosswalk",
+      "width": 0.6,
+      "board_height": 0.6,
+      "shape": "pentagon",
+      "viewer": "側道から出口へ来る車"
+    },
+    {
+      "id": "S13",
+      "pole": "CT",
+      "kind": "sign",
+      "xyz": [
+        21.71,
+        16.175,
+        4.063
+      ],
+      "lat_lon": [
+        35.37964579,
+        139.23613892
+      ],
+      "height": 3.67,
+      "facing": 64,
+      "arm_bearing": 64,
+      "arm_length": 0.13,
+      "references": [
+        "seg",
+        "city"
+      ],
+      "art": "city",
+      "width": 1.39,
+      "board_height": 0.65,
+      "shape": "rect",
+      "viewer": "国道東からの車"
+    },
+    {
+      "id": "A01",
+      "pole": "SD",
+      "kind": "amber",
+      "xyz": [
+        -15.82,
+        -12.821,
+        -0.277
+      ],
+      "lat_lon": [
+        35.37938444,
+        139.2357259
+      ],
+      "height": 1.22,
+      "facing": 216,
+      "arm_bearing": 270,
+      "arm_length": 0.21,
+      "references": [
+        "d",
+        "reg_s"
+      ],
+      "viewer": "南側道の入口に近づく車",
+      "beacon_objects": [
+        "beacon_A01_upper_amber",
+        "beacon_A01_lower_amber"
+      ]
+    },
+    {
+      "id": "A02",
+      "pole": "EA",
+      "kind": "amber",
+      "xyz": [
+        23.2,
+        16.7,
+        1.24
+      ],
+      "lat_lon": [
+        35.37965052,
+        139.23615532
+      ],
+      "height": 0.81,
+      "facing": 62,
+      "arm_bearing": 0,
+      "arm_length": 0.0,
+      "references": [
+        "seg",
+        "side"
+      ],
+      "viewer": "島の東端に近づく車",
+      "beacon_objects": [
+        "beacon_A02_upper_amber",
+        "beacon_A02_lower_amber"
+      ]
+    },
+    {
+      "id": "G01",
+      "pole": "GN",
+      "kind": "sign",
+      "xyz": [
+        14.875,
+        57.683,
+        8.028
+      ],
+      "lat_lon": [
+        35.3800199,
+        139.2360637
+      ],
+      "height": 6.29,
+      "facing": 24,
+      "arm_bearing": 299,
+      "arm_length": 2.35,
+      "references": [
+        "guide_front_near",
+        "guide_side",
+        "guide_front_25"
+      ],
+      "art": "guide",
+      "width": 3.28,
+      "board_height": 1.82,
+      "shape": "rect",
+      "viewer": "県道北からの車"
+    },
+    {
+      "id": "G02",
+      "pole": "GN",
+      "kind": "sign",
+      "xyz": [
+        14.386,
+        57.715,
+        7.798
+      ],
+      "lat_lon": [
+        35.38002019,
+        139.23605832
+      ],
+      "height": 6.06,
+      "facing": 204,
+      "arm_bearing": 295,
+      "arm_length": 2.8,
+      "references": [
+        "guide_rear_2025",
+        "guide_side"
+      ],
+      "art": "guide_rear",
+      "width": 2.1,
+      "board_height": 1.28,
+      "shape": "rect",
+      "viewer": "県道を峠側へ向かう車"
+    },
+    {
+      "id": "S14",
+      "pole": "ER",
+      "kind": "sign",
+      "xyz": [
+        43.999,
+        24.9,
+        4.083
+      ],
+      "lat_lon": [
+        35.37972443,
+        139.23638423
+      ],
+      "height": 2.84,
+      "facing": 67,
+      "arm_bearing": 67,
+      "arm_length": 0.12,
+      "references": [
+        "in_e",
+        "east_regs"
+      ],
+      "art": "no_parking",
+      "width": 0.6,
+      "board_height": 0.6,
+      "shape": "circle",
+      "viewer": "国道東からの車"
+    },
+    {
+      "id": "S15",
+      "pole": "ER",
+      "kind": "sign",
+      "xyz": [
+        44.07,
+        24.187,
+        4.833
+      ],
+      "lat_lon": [
+        35.379718,
+        139.236385
+      ],
+      "height": 3.59,
+      "facing": 67,
+      "arm_bearing": 165,
+      "arm_length": 0.69,
+      "references": [
+        "in_e",
+        "east_regs"
+      ],
+      "art": "shared",
+      "width": 0.42,
+      "board_height": 0.42,
+      "shape": "circle",
+      "viewer": "国道東の歩道を西へ進む人"
+    },
+    {
+      "id": "S16",
+      "pole": "ER",
+      "kind": "sign",
+      "xyz": [
+        44.07,
+        24.187,
+        4.483
+      ],
+      "lat_lon": [
+        35.379718,
+        139.236385
+      ],
+      "height": 3.24,
+      "facing": 67,
+      "arm_bearing": 165,
+      "arm_length": 0.69,
+      "references": [
+        "in_e",
+        "east_regs"
+      ],
+      "art": "shared_priority",
+      "width": 0.47,
+      "board_height": 0.17,
+      "shape": "rect",
+      "viewer": "国道東の歩道を西へ進む人"
+    },
+    {
+      "id": "S17",
+      "pole": "NR",
+      "kind": "sign",
+      "xyz": [
+        0.797,
+        45.126,
+        3.063
+      ],
+      "lat_lon": [
+        35.37990672,
+        139.23590877
+      ],
+      "height": 2.66,
+      "facing": 200,
+      "arm_bearing": 250,
+      "arm_length": 0.17,
+      "references": [
+        "f",
+        "corner_ne"
+      ],
+      "art": "faded_slash",
+      "width": 0.56,
+      "board_height": 0.56,
+      "shape": "circle",
+      "viewer": "県道北口の歩道を峠側へ進む人"
+    },
+    {
+      "id": "D1",
+      "pole": "ND",
+      "kind": "detector",
+      "xyz": [
+        4.719,
+        47.284,
+        6.1
+      ],
+      "lat_lon": [
+        35.37992617,
+        139.23595193
+      ],
+      "height": 5.58,
+      "facing": 24,
+      "arm_bearing": 76,
+      "arm_length": 3.0,
+      "references": [
+        "f",
+        "corner_ne",
+        "g"
+      ],
+      "viewer": "北口の道路"
+    },
+    {
+      "id": "C1",
+      "pole": "ND",
+      "kind": "cabinet",
+      "xyz": [
+        1.566,
+        46.485,
+        3.444
+      ],
+      "lat_lon": [
+        35.37991897,
+        139.23591723
+      ],
+      "height": 2.93,
+      "facing": 174,
+      "arm_bearing": 254,
+      "arm_length": 0.26,
+      "references": [
+        "g"
+      ]
+    },
+    {
+      "id": "D2",
+      "pole": "ED",
+      "kind": "detector",
+      "xyz": [
+        31.53,
+        30.844,
+        5.753
+      ],
+      "lat_lon": [
+        35.379778,
+        139.236247
+      ],
+      "height": 5.17,
+      "facing": 70,
+      "arm_bearing": 159,
+      "arm_length": 2.84,
+      "references": [
+        "in_e"
+      ],
+      "extension_tip_m": 4.13,
+      "viewer": "国道東口の道路"
+    },
+    {
+      "id": "D3",
+      "pole": "DS",
+      "kind": "detector",
+      "xyz": [
+        -31.984,
+        -29.291,
+        2.483
+      ],
+      "lat_lon": [
+        35.379236,
+        139.235548
+      ],
+      "height": 4.4,
+      "facing": 207,
+      "arm_bearing": 303,
+      "arm_length": 3.25,
+      "references": [
+        "south_detector"
+      ],
+      "extension_tip_m": 4.2,
+      "viewer": "南進入の本線"
+    },
+    {
+      "id": "C2",
+      "pole": "DS",
+      "kind": "cabinet",
+      "xyz": [
+        -29.388,
+        -31.219,
+        0.093
+      ],
+      "lat_lon": [
+        35.37921862,
+        139.23557658
+      ],
+      "height": 2.01,
+      "facing": 221,
+      "arm_bearing": 220,
+      "arm_length": 0.2,
+      "references": [
+        "south_detector",
+        "in_s"
+      ]
+    },
+    {
+      "id": "D4",
+      "pole": "SE2",
+      "kind": "detector",
+      "xyz": [
+        -14.462,
+        2.144,
+        4.72
+      ],
+      "lat_lon": [
+        35.37951932,
+        139.23574084
+      ],
+      "height": 5.29,
+      "facing": 202,
+      "arm_bearing": 303,
+      "arm_length": 6.03,
+      "references": [
+        "a",
+        "se_ped"
+      ],
+      "viewer": "南口の道路"
+    },
+    {
+      "id": "C3",
+      "pole": "SW",
+      "kind": "controller",
+      "xyz": [
+        -27.191,
+        7.279,
+        2.044
+      ],
+      "lat_lon": [
+        35.37956561,
+        139.23560075
+      ],
+      "height": 3.01,
+      "facing": 287,
+      "arm_bearing": 283,
+      "arm_length": 0.3,
+      "references": [
+        "e",
+        "light_sw"
+      ]
+    },
+    {
+      "id": "S18",
+      "pole": "SE1",
+      "kind": "sign",
+      "xyz": [
+        -7.548,
+        2.527,
+        2.625
+      ],
+      "lat_lon": [
+        35.37952278,
+        139.23581694
+      ],
+      "height": 3.12,
+      "facing": 344,
+      "arm_bearing": 23,
+      "arm_length": 0.27,
+      "references": [
+        "se_walker_detail"
+      ],
+      "art": "ped_sub",
+      "width": 0.27,
+      "board_height": 0.65,
+      "shape": "rect",
+      "viewer": "島の歩行者灯を見る人・自転車"
+    },
+    {
+      "id": "S19",
+      "pole": "ER",
+      "kind": "sign",
+      "xyz": [
+        43.988,
+        24.149,
+        4.833
+      ],
+      "lat_lon": [
+        35.37971766,
+        139.23638411
+      ],
+      "height": 3.59,
+      "facing": 245,
+      "arm_bearing": 172,
+      "arm_length": 0.71,
+      "references": [
+        "east_reg_reverse"
+      ],
+      "art": "shared_reverse",
+      "width": 0.42,
+      "board_height": 0.42,
+      "shape": "circle",
+      "viewer": "国道東の歩道を東へ進む人"
+    },
+    {
+      "id": "S20",
+      "pole": "ER",
+      "kind": "sign",
+      "xyz": [
+        43.988,
+        24.149,
+        4.483
+      ],
+      "lat_lon": [
+        35.37971766,
+        139.23638411
+      ],
+      "height": 3.24,
+      "facing": 245,
+      "arm_bearing": 172,
+      "arm_length": 0.71,
+      "references": [
+        "east_reg_reverse"
+      ],
+      "art": "shared_priority",
+      "width": 0.47,
+      "board_height": 0.17,
+      "shape": "rect",
+      "viewer": "国道東の歩道を東へ進む人"
+    },
+    {
+      "id": "S21",
+      "pole": "ER",
+      "kind": "sign",
+      "xyz": [
+        43.805,
+        24.942,
+        4.843
+      ],
+      "lat_lon": [
+        35.37972481,
+        139.23638208
+      ],
+      "height": 3.6,
+      "facing": 325,
+      "arm_bearing": 317,
+      "arm_length": 0.12,
+      "references": [
+        "east_reg_reverse"
+      ],
+      "art": "oneway_right",
+      "width": 0.66,
+      "board_height": 0.38,
+      "shape": "rect",
+      "viewer": "国道側から東の側道を見る車"
+    },
+    {
+      "id": "S22",
+      "pole": "ER",
+      "kind": "sign",
+      "xyz": [
+        43.805,
+        24.942,
+        4.533
+      ],
+      "lat_lon": [
+        35.37972481,
+        139.23638208
+      ],
+      "height": 3.29,
+      "facing": 325,
+      "arm_bearing": 317,
+      "arm_length": 0.12,
+      "references": [
+        "east_reg_reverse"
+      ],
+      "art": "start_here",
+      "width": 0.53,
+      "board_height": 0.21,
+      "shape": "rect",
+      "viewer": "国道側から東の側道を見る車"
+    },
+    {
+      "id": "G03",
+      "pole": "GS",
+      "kind": "sign",
+      "xyz": [
+        -66.4,
+        -48.659,
+        0.36
+      ],
+      "lat_lon": [
+        35.37906144,
+        139.23516924
+      ],
+      "height": 5.48,
+      "facing": 236,
+      "arm_bearing": 145,
+      "arm_length": 2.6,
+      "references": [
+        "south_in_guide_far",
+        "south_sign_close"
+      ],
+      "art": "guide_s",
+      "width": 2.8,
+      "board_height": 1.8,
+      "shape": "rect",
+      "viewer": "南の本線からの車"
+    },
+    {
+      "id": "S23",
+      "pole": "GS",
+      "kind": "sign",
+      "xyz": [
+        -68.051,
+        -46.637,
+        -1.2
+      ],
+      "lat_lon": [
+        35.37907966,
+        139.23515108
+      ],
+      "height": 3.92,
+      "facing": 235,
+      "arm_bearing": 235,
+      "arm_length": 0.2,
+      "references": [
+        "south_in_guide_far"
+      ],
+      "art": "bend_left",
+      "width": 0.78,
+      "board_height": 0.78,
+      "shape": "diamond",
+      "viewer": "南の本線を交差点に向かう車"
+    },
+    {
+      "id": "S24",
+      "pole": "GS",
+      "kind": "sign",
+      "xyz": [
+        -68.051,
+        -46.637,
+        -2.12
+      ],
+      "lat_lon": [
+        35.37907966,
+        139.23515108
+      ],
+      "height": 3.0,
+      "facing": 235,
+      "arm_bearing": 235,
+      "arm_length": 0.2,
+      "references": [
+        "south_in_guide_far"
+      ],
+      "art": "signal_ahead",
+      "width": 0.78,
+      "board_height": 0.78,
+      "shape": "diamond",
+      "viewer": "南の本線を交差点に向かう車"
+    },
+    {
+      "id": "S25",
+      "pole": "WR",
+      "kind": "sign",
+      "xyz": [
+        -99.793,
+        15.152,
+        4.683
+      ],
+      "lat_lon": [
+        35.37963657,
+        139.23480175
+      ],
+      "height": 7.16,
+      "facing": 100,
+      "arm_bearing": 19,
+      "arm_length": 3.0,
+      "references": [
+        "west_reg",
+        "west_reg_near"
+      ],
+      "art": "speed50",
+      "width": 0.8,
+      "board_height": 0.8,
+      "shape": "circle",
+      "viewer": "国道を西へ向かう車"
+    },
+    {
+      "id": "S26",
+      "pole": "WR",
+      "kind": "sign",
+      "xyz": [
+        -100.086,
+        14.301,
+        4.683
+      ],
+      "lat_lon": [
+        35.3796289,
+        139.23479852
+      ],
+      "height": 7.16,
+      "facing": 100,
+      "arm_bearing": 19,
+      "arm_length": 2.1,
+      "references": [
+        "west_reg",
+        "west_reg_near"
+      ],
+      "art": "no_parking",
+      "width": 0.8,
+      "board_height": 0.8,
+      "shape": "circle",
+      "viewer": "国道を西へ向かう車"
+    },
+    {
+      "id": "G04",
+      "pole": "WL",
+      "kind": "sign",
+      "xyz": [
+        -92.228,
+        19.527,
+        4.297
+      ],
+      "lat_lon": [
+        35.379676,
+        139.234885
+      ],
+      "height": 6.75,
+      "facing": 279,
+      "arm_bearing": 195,
+      "arm_length": 2.76,
+      "references": [
+        "west_in_close",
+        "west_in_board"
+      ],
+      "art": "lane_w",
+      "width": 1.4,
+      "board_height": 0.93,
+      "shape": "rect",
+      "viewer": "国道西からの車"
+    },
+    {
+      "id": "D5",
+      "pole": "WD",
+      "kind": "detector",
+      "xyz": [
+        -72.965,
+        10.762,
+        3.783
+      ],
+      "lat_lon": [
+        35.379597,
+        139.235097
+      ],
+      "height": 5.1,
+      "facing": 273,
+      "arm_bearing": 2,
+      "arm_length": 3.11,
+      "references": [
+        "west_detect_front",
+        "west_detect_other",
+        "west_detect_back"
+      ],
+      "extension_tip_m": 4.17,
+      "viewer": "国道西口の道路"
+    },
+    {
+      "id": "C4",
+      "pole": "WD",
+      "kind": "cabinet",
+      "xyz": [
+        -73.022,
+        7.974,
+        1.593
+      ],
+      "lat_lon": [
+        35.37957187,
+        139.23509637
+      ],
+      "height": 2.91,
+      "facing": 97,
+      "arm_bearing": 6,
+      "arm_length": 0.32,
+      "references": [
+        "west_ground"
+      ]
+    },
+    {
+      "id": "C5",
+      "pole": "WD",
+      "kind": "cabinet",
+      "xyz": [
+        -73.083,
+        7.337,
+        1.593
+      ],
+      "lat_lon": [
+        35.37956613,
+        139.23509569
+      ],
+      "height": 2.91,
+      "facing": 97,
+      "arm_bearing": 185,
+      "arm_length": 0.32,
+      "references": [
+        "west_ground"
+      ]
+    },
+    {
+      "id": "D6",
+      "pole": "WU",
+      "kind": "sensor_box",
+      "xyz": [
+        -69.512,
+        5.548,
+        3.483
+      ],
+      "lat_lon": [
+        35.37955,
+        139.235135
+      ],
+      "height": 5.0,
+      "facing": 279,
+      "arm_bearing": 17,
+      "arm_length": 0.93,
+      "references": [
+        "west_detect_front",
+        "west_detect_other"
+      ],
+      "viewer": "国道西口の道路"
+    },
+    {
+      "id": "S27",
+      "pole": "WR",
+      "kind": "sign",
+      "xyz": [
+        -100.974,
+        11.552,
+        2.033
+      ],
+      "lat_lon": [
+        35.37960412,
+        139.23478875
+      ],
+      "height": 4.51,
+      "facing": 100,
+      "arm_bearing": 195,
+      "arm_length": 0.79,
+      "references": [
+        "west_walkplate",
+        "west_reg_near"
+      ],
+      "art": "shared",
+      "width": 0.43,
+      "board_height": 0.43,
+      "shape": "circle",
+      "viewer": "国道西の歩道を西へ進む人"
+    },
+    {
+      "id": "S28",
+      "pole": "WR",
+      "kind": "sign",
+      "xyz": [
+        -100.974,
+        11.552,
+        1.683
+      ],
+      "lat_lon": [
+        35.37960412,
+        139.23478875
+      ],
+      "height": 4.16,
+      "facing": 100,
+      "arm_bearing": 195,
+      "arm_length": 0.79,
+      "references": [
+        "west_walkplate",
+        "west_reg_near"
+      ],
+      "art": "shared_priority",
+      "width": 0.43,
+      "board_height": 0.17,
+      "shape": "rect",
+      "viewer": "国道西の歩道を西へ進む人"
+    },
+    {
+      "id": "C6",
+      "pole": "SE3",
+      "kind": "cabinet_small",
+      "xyz": [
+        8.754,
+        11.407,
+        1.724
+      ],
+      "lat_lon": [
+        35.37960281,
+        139.23599634
+      ],
+      "height": 1.78,
+      "facing": 340,
+      "arm_bearing": 1,
+      "arm_length": 0.22,
+      "references": [
+        "base_se3"
+      ]
+    },
+    {
+      "id": "C7",
+      "pole": "SE3",
+      "kind": "cabinet_brown",
+      "xyz": [
+        8.986,
+        11.077,
+        0.904
+      ],
+      "lat_lon": [
+        35.37959984,
+        139.23599889
+      ],
+      "height": 0.96,
+      "facing": 350,
+      "arm_bearing": 115,
+      "arm_length": 0.26,
+      "references": [
+        "base_se3"
+      ]
+    }
+  ]
+}

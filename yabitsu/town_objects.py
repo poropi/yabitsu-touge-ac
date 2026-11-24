@@ -185,6 +185,8 @@ def signal_meshes(signals, z_fn, prefix="town_signal"):
     柱は当たり判定あり（1WALL）。灯器の表の面に信号の絵（車用は青、歩行者用は赤が点いた絵）。"""
     poles, bodies, faces = [], [], {"vehicle": [], "pedestrian": []}
     for s in signals:
+        if s.get("replacement") == "yabitsu_s1_roadside":
+            continue
         p = _xy(s["at"]); z0 = float(z_fn(np.atleast_1d(p[0]), np.atleast_1d(p[1]))[0])
         kind = s.get("kind", "vehicle"); h = float(s.get("height_m", 5.5 if kind == "vehicle" else 2.6))
         face = _heading(float(s["facing_deg"]))
@@ -223,6 +225,8 @@ def object_meshes(objects, z_fn, prefix="town_obj"):
         pts = [_xy(q) for q in ob["points"]]
         kind = ob["kind"]
         if kind == "bus_stop":
+            if ob.get("replacement") == "yabitsu_s1_roadside":
+                continue
             p = pts[0]; z = zf(p); face = _heading(float(ob.get("facing_deg", 0.0)))
             add("pole_grey", _prism(p, 0.04, z, z + 2.2))
             n = np.array([-face[1], face[0]]); c = p + face * 0.05

@@ -56,3 +56,23 @@ def test_save_load_roundtrip(tmp_path):
     g.save(tmp_path / "g.npz")
     h = tg.TownGround.load(tmp_path / "g.npz")
     assert np.array_equal(h.Z, g.Z) and float(h.z(100.0, 30.0)) == float(g.z(100.0, 30.0))
+
+
+def test_oblique_road_has_no_step_from_switching_section_rows():
+    sec = _straight()
+    angle = .61
+    sec.x = sec.s * np.cos(angle)
+    sec.y = sec.s * np.sin(angle)
+    sec.heading = np.full(sec.n, angle)
+    sec.z = 100 + .06 * sec.s
+    sec.slope = .01 + .0001 * sec.s
+    sec.crown = .01 + .0001 * sec.s
+    sec.hw_left = 3 + .005 * sec.s
+    ground = tg.build(sec, _Dem(lambda x, y: np.full_like(x, 100.0)),
+                      (sec.x[100], sec.y[100]), radius=50, unproject=IDENT)
+    s = np.linspace(65, 135, 701)
+    for lat in (-1.5, 1.5):
+        x = s * np.cos(angle) - lat * np.sin(angle)
+        y = s * np.sin(angle) + lat * np.cos(angle)
+        expected = surface_height(lat, 100 + .06 * s, .01 + .0001 * s, .01 + .0001 * s)
+        assert np.max(abs(ground.z(x, y) - expected)) < .001

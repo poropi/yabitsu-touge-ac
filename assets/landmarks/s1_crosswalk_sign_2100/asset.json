@@ -1,0 +1,93 @@
+{
+  "id": "s1_crosswalk_sign_2100",
+  "name": "S1 約2,105 m 横断歩道の標識",
+  "source_blend": "s1_crosswalk_sign_2100.blend",
+  "layout": "layout.json",
+  "script": "blender_scripts/s1_crosswalk_sign_2100.py",
+  "artwork": [
+    "artwork/crosswalk_atlas.png"
+  ],
+  "artwork_generator": "artwork/draw.py",
+  "units": "m",
+  "axes": "X 真東、Y 真北、Z 上。方位は真北から時計回り。横断帯中央を局所原点にする。",
+  "source_date": "2025年7月（支給のGoogleストリートビュー画面）",
+  "source_images": "export/compare/s1_signals_bus/obj02_signals/sv/sig3_*.png",
+  "camera_metadata": "export/compare/s1_signals_bus/obj02_signals/work/sv_shots.json",
+  "geometry_source": "名古木の自作部品「部品 標識 crosswalk」の五角形を元に隅を丸めた。柱・腕・裏桟・留め金・補助札は現地の写真に合わせて制作。",
+  "image_source": "名古木の自作原画の横断帯を再使用し、二人の図柄・反射帯・裏表の向き・小札の色面を作図。1,024 × 1,024 pxのPNGをblendに封入。街路写真は比較用。",
+  "scale_basis": "緯度経度・向き・地際・寸法はすべて写真推定。上空資料なし。横断帯の白帯1本を0.45 mとして8本の外端幅6.75 mを尺度とし、撮影要求座標を緩い位置拘束として使用。",
+  "dimensions": {
+    "poles": 4,
+    "boards": 5,
+    "faces": {
+      "U": {
+        "host": "H",
+        "width_m": 0.9144,
+        "mesh_height_m": 1.0447,
+        "face_center_above_pole_base_m": 6.2279,
+        "facing_deg": 178.291
+      },
+      "D": {
+        "host": "H",
+        "width_m": 0.9127,
+        "mesh_height_m": 0.996,
+        "face_center_above_pole_base_m": 6.2691,
+        "facing_deg": 340.059
+      },
+      "W": {
+        "host": "W",
+        "width_m": 0.5764,
+        "mesh_height_m": 0.665,
+        "face_center_above_pole_base_m": 2.6361,
+        "facing_deg": 163.909
+      },
+      "E": {
+        "host": "E",
+        "width_m": 0.6232,
+        "mesh_height_m": 0.6376,
+        "face_center_above_pole_base_m": 2.6605,
+        "facing_deg": 235.959
+      },
+      "R": {
+        "host": "R",
+        "width_m": 0.6144,
+        "mesh_height_m": 0.7052,
+        "face_center_above_pole_base_m": 2.7474,
+        "facing_deg": 30.827
+      }
+    },
+    "arm_length_m": 3.0644,
+    "arm_bearing_deg": 258.856,
+    "pole_diameters_m": {
+      "H": [
+        0.216,
+        0.16
+      ],
+      "W/E/R": [
+        0.074,
+        0.062
+      ]
+    },
+    "plate_depth_m": 0.0105
+  },
+  "layout_fields": "base は柱脚の局所XYZ、height は柱本体と柱端の全高、orientation_azimuth は代表表示面の正面。fixtures.height は角丸め前の設計高さ。丸め後の板の高さは dimensions.faces.mesh_height_m。notice.tilt は正面法線回りの回転角。",
+  "inferred": [
+    "絶対位置・地際・寸法・方位は写真推定。真上の資料なし。",
+    "枝道南角の青い表面の図柄・人物の向きは、他の標識に準じた推定。",
+    "裏桟・腕先の金具、板厚、補助札の色面を近似。小さい文字は判読不能。"
+  ],
+  "geometry_check": {
+    "mesh_objects": 53,
+    "triangles": 1936,
+    "closed_poles": 4
+  },
+  "rebuild": [
+    ".venv/bin/python assets/landmarks/s1_crosswalk_sign_2100/artwork/draw.py",
+    "blender -b --python-exit-code 1 --python blender_scripts/s1_crosswalk_sign_2100.py"
+  ],
+  "dependencies": [
+    "assets/landmarks/nagoki_start_signal/nagoki_start_signal.blend （再生成時）",
+    "assets/landmarks/nagoki_start_signal/artwork/crosswalk.png （原画の再生成時）"
+  ],
+  "state": "単体制作。ゲームへのベイク・組み込み・走行確認は範囲外。"
+}

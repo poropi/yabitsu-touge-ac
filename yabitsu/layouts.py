@@ -153,6 +153,7 @@ def kn5_files(layout_name, *, track_dir=None):
 
     files = [f"{g}.kn5" for g in shared_groups()] + list(config.DRESS_KN5) + [f"{layout_name}_objects.kn5"]
     track_dir = config.TRACK_DIR if track_dir is None else track_dir
-    if (track_dir / forest_light.KN5_NAME).is_file():
-        files.append(forest_light.KN5_NAME)
+    for name in (forest_light.KN5_NAME, "yabitsu_nagoki_start.kn5", "yabitsu_s1_roadside.kn5"):
+        if (track_dir / name).is_file():
+            files.append(name)
     return files

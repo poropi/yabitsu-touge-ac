@@ -1,0 +1,160 @@
+{
+  "id": "s1_bus_stop_rect",
+  "label": "上原入口・上り側（s3_16）",
+  "source": "s1_bus_stop_rect.blend",
+  "script": "blender_scripts/s1_bus_stop_rect.py",
+  "model_collection": "01 上原入口・角型標柱",
+  "axes": {
+    "unit": "m",
+    "origin": "舗装面・角支柱の中心",
+    "X": "表を見て右",
+    "Y": "裏方向",
+    "Z": "上",
+    "front": "−Y、上り向きの写真に写る路線図の面",
+    "back": "+Y、下り向きの写真に写る行先2段の面"
+  },
+  "dimensions_m": {
+    "basis": "2025年7月の現地写真から推定",
+    "overall_xyz": [
+      0.387,
+      0.1303,
+      2.184
+    ],
+    "board_w_d_h": [
+      0.387,
+      0.091,
+      1.648
+    ],
+    "base_of_board": 0.536,
+    "top_of_board": 2.184,
+    "post_section": [
+      0.048,
+      0.043
+    ],
+    "photo_scale": "P01の同一標柱の頭と接地の復元高 151.763 − 149.579 = 2.184 m。4撮影点の外枠と側面を透視投影して幅と厚さを推定。全奥行には支柱の掲示札を含む。",
+    "yaw_estimate": "モデルの+Xが東から北へ約25.4度。表の法線は北から時計回り約154.6度。撮影照合用の推定値。"
+  },
+  "mesh_triangles": 304,
+  "meshes": 7,
+  "artwork": {
+    "file": "uehara_rect_atlas.png",
+    "pixels": [
+      1024,
+      1024
+    ],
+    "packed": true,
+    "authorship": "自作。B01台本の日本語組版と細字を線で表す関数を利用。写真は比較用。",
+    "atlas_rectangles_px_from_top_left": {
+      "表": [
+        4,
+        4,
+        456,
+        1020
+      ],
+      "裏": [
+        468,
+        4,
+        920,
+        1020
+      ],
+      "札": [
+        932,
+        4,
+        1020,
+        252
+      ],
+      "札裏": [
+        932,
+        264,
+        1020,
+        512
+      ],
+      "側": [
+        932,
+        524,
+        1020,
+        1020
+      ]
+    },
+    "front": "クリーム色の名称板、路線図、白い掲示面と小さい告知、下段の案内表",
+    "rear": "クリーム色の名称板、蓑毛とヤビツ峠の行先2段、白い余白、下段は黄地の小見出し",
+    "pole_notice": "緑の帯の下に路線図側から見える札を取り付け、裏側に縦金具を設置。"
+  },
+  "reference": {
+    "photo_provider": "Google Street View",
+    "imagery_date": "2025-07",
+    "pano_id": null,
+    "pano_id_note": "撮影台帳は実撮影点の緯度経度を記録。パノラマIDは未記録。",
+    "vertical_fov_deg": 75,
+    "raw_size_px": [
+      1500,
+      1000
+    ],
+    "pitch_deg_up": 2,
+    "survey": "export/compare/s1_signals_bus/obj03_busstop_pos/survey.json",
+    "views": [
+      {
+        "photo": "export/compare/s1_signals_bus/obj03_busstop_pos/sv/g04_s00915_f.png",
+        "pano_lat_lon": [
+          35.3869754,
+          139.2361237
+        ],
+        "heading_deg": 332.5,
+        "url": "https://www.google.com/maps/@35.3869754,139.2361237,3a,75y,332.5h,92t/data=!3m1!1e1?hl=ja"
+      },
+      {
+        "photo": "export/compare/s1_signals_bus/obj03_busstop_pos/sv/g04_s00923_f.png",
+        "pano_lat_lon": [
+          35.3870478,
+          139.2360764
+        ],
+        "heading_deg": 333.2,
+        "url": "https://www.google.com/maps/@35.3870478,139.2360764,3a,75y,333.2h,92t/data=!3m1!1e1?hl=ja"
+      },
+      {
+        "photo": "export/compare/s1_signals_bus/obj03_busstop_pos/sv/g04_s00939_b.png",
+        "pano_lat_lon": [
+          35.3871209,
+          139.2360301
+        ],
+        "heading_deg": 153.7,
+        "url": "https://www.google.com/maps/@35.3871209,139.2360301,3a,75y,153.7h,92t/data=!3m1!1e1?hl=ja"
+      },
+      {
+        "photo": "export/compare/s1_signals_bus/obj03_busstop_pos/sv/g04_s00947_b.png",
+        "pano_lat_lon": [
+          35.3871957,
+          139.2359835
+        ],
+        "heading_deg": 153.7,
+        "url": "https://www.google.com/maps/@35.3871957,139.2359835,3a,75y,153.7h,92t/data=!3m1!1e1?hl=ja"
+      }
+    ],
+    "same_position_photo": "g04_s00931_f.png は g04_s00923_f.png と同一撮影地点。独立点には含めない。",
+    "name_and_destinations": "https://transfer-cloud.navitime.biz/kanachu/courses?busstop=00021588",
+    "other_type_reference": "https://kanachushoji.co.jp/20240122goods/"
+  },
+  "limitations": [
+    "この角型に対応する製作図・寸法表を確認できず、寸法は写真推定。現地での製作寸法の実測は行っていない。",
+    "時刻、路線図の小さい停留所名、告知本文は線と色面。金具の断面・札の裏面・取り付け構造と表面反射は近似。舗装面より下の構造は写真に写らない。"
+  ],
+  "validation": {
+    "report": "export/compare/s1_signals_bus/obj01_busstop/work/codex_report_b02.md",
+    "check": "export/compare/s1_signals_bus/obj01_busstop/work/check_b02.json",
+    "comparison": "export/compare/s1_signals_bus/obj01_busstop/busstop_rect_compare.jpg",
+    "shape_inputs": "export/compare/s1_signals_bus/obj01_busstop/work/b02_fit.json"
+  },
+  "game": {
+    "stage": "単体制作まで",
+    "baked_for_game": false,
+    "integrated": false
+  },
+  "rebuild_commands": [
+    ".venv/bin/python -B blender_scripts/s1_bus_stop_rect.py art",
+    "blender -b --factory-startup --python-exit-code 1 --python blender_scripts/s1_bus_stop_rect.py -- build",
+    ".venv/bin/python -B export/compare/s1_signals_bus/obj01_busstop/work/b02_fit.py",
+    "blender -b --factory-startup assets/landmarks/s1_bus_stop_rect/s1_bus_stop_rect.blend --python-exit-code 1 --python blender_scripts/s1_bus_stop_rect.py -- render",
+    ".venv/bin/python -B blender_scripts/s1_bus_stop_rect.py compare",
+    "blender -b --factory-startup assets/landmarks/s1_bus_stop_rect/s1_bus_stop_rect.blend --python-exit-code 1 --python export/compare/s1_signals_bus/obj01_busstop/work/b02_verify.py"
+  ]
+}

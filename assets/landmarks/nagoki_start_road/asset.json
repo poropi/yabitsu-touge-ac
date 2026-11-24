@@ -1,0 +1,753 @@
+{
+ "id": "nagoki_start_road",
+ "title": "名古木交差点の走行面と歩道（O09b）",
+ "source": "nagoki_start_road.blend",
+ "model_collection": "01 名古木の車道と歩道",
+ "units": "m",
+ "origin_wgs84_lat_lon": [
+  35.3795,
+  139.2359
+ ],
+ "axes": "O05・O07と共通。X真東(90865m/度)、Y真北(110950m/度)、ZはO05。",
+ "vertical_origin": "O05丸太看板の南脚の地際が0。O07、O05共通。",
+ "layout": "layout.json",
+ "generator": "blender_scripts/nagoki_start_road.py",
+ "geometry_helper": "build_surface.py",
+ "artwork_generator": "artwork/draw.py",
+ "artwork": [
+  "artwork/curb.png",
+  "artwork/grating.png",
+  "artwork/iron_cover.png",
+  "artwork/junction.png",
+  "artwork/orange.png",
+  "artwork/plant.png",
+  "artwork/prefecture.png",
+  "artwork/repair.png",
+  "artwork/tactile_bars.png",
+  "artwork/tactile_dots.png",
+  "artwork/walk.png",
+  "artwork/white.png"
+ ],
+ "counts": {
+  "parts": 67,
+  "faces": 8427,
+  "game_faces": 11966,
+  "painted_shapes": 331,
+  "surface_records": 400,
+  "street_furniture": 17
+ },
+ "physics": {
+  "drivable": [
+   {
+    "object": "側溝 gutter",
+    "layout_ids": [
+     "GUT_SW",
+     "GUT_NW",
+     "GUT_SE",
+     "GUT_NE",
+     "EB_DRAIN"
+    ]
+   },
+   {
+    "object": "車道 交差点・国道と南口の舗装",
+    "layout_ids": [
+     "P01"
+    ]
+   },
+   {
+    "object": "車道 県道北口の再舗装",
+    "layout_ids": [
+     "P02"
+    ]
+   }
+  ],
+  "approved_join": "O03店の駐車場、O04給油所、O05の側道を既存の走行面でつなぐ。",
+  "mountable": {
+   "parts": [
+    "歩道舗装",
+    "縁石 天端",
+    "縁石 立上り"
+   ],
+   "typical_height_m": 0.15,
+   "crosswalk_height_m": 0.02,
+   "driveway_height_m": 0.035,
+   "ramp_transition_m": 1.25,
+   "entries": [
+    {
+     "corner": "NW",
+     "cuts": [
+      {
+       "label": "西横断口",
+       "station_m": 67.008,
+       "length_m": 4.06,
+       "height_m": 0.02,
+       "center_xy": [
+        -25.737,
+        18.991
+       ],
+       "center_lat_lon": [
+        35.37967117,
+        139.23561676
+       ],
+       "reference": "NW_Wcut",
+       "endpoints_lat_lon": [
+        [
+         35.37966899,
+         139.23559457
+        ],
+        [
+         35.37967335,
+         139.23563894
+        ]
+       ]
+      },
+      {
+       "label": "北横断口",
+       "station_m": 84.44,
+       "length_m": 3.31,
+       "height_m": 0.02,
+       "center_xy": [
+        -10.078,
+        24.033
+       ],
+       "center_lat_lon": [
+        35.37971661,
+        139.23578909
+       ],
+       "reference": "NW_Ncut",
+       "endpoints_lat_lon": [
+        [
+         35.37970298,
+         139.23578171
+        ],
+        [
+         35.37973001,
+         139.23579708
+        ]
+       ]
+      },
+      {
+       "label": "店舗国道口",
+       "station_m": 46.51,
+       "length_m": 13.6,
+       "height_m": 0.035,
+       "center_xy": [
+        -46.198,
+        18.42
+       ],
+       "center_lat_lon": [
+        35.37966602,
+        139.23539157
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37966296,
+         139.23531748
+        ],
+        [
+         35.37966459,
+         139.23546641
+        ]
+       ]
+      },
+      {
+       "label": "店舗県道口",
+       "station_m": 101.76,
+       "length_m": 11.7,
+       "height_m": 0.035,
+       "center_xy": [
+        -2.42,
+        39.562
+       ],
+       "center_lat_lon": [
+        35.37985658,
+        139.23587337
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37980888,
+         139.235846
+        ],
+        [
+         35.37990444,
+         139.23590044
+        ]
+       ]
+      },
+      {
+       "label": "宅地出入口",
+       "station_m": 28.91,
+       "length_m": 5.3,
+       "height_m": 0.035,
+       "center_xy": [
+        -63.603,
+        17.352
+       ],
+       "center_lat_lon": [
+        35.3796564,
+        139.23520003
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37965699,
+         139.23517085
+        ],
+        [
+         35.37965592,
+         139.23522916
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "corner": "NE",
+     "cuts": [
+      {
+       "label": "北横断口",
+       "station_m": 63.637,
+       "length_m": 3.7,
+       "height_m": 0.02,
+       "center_xy": [
+        4.982,
+        28.873
+       ],
+       "center_lat_lon": [
+        35.37976023,
+        139.23595483
+       ],
+       "reference": "NE_Ncut",
+       "endpoints_lat_lon": [
+        [
+         35.37977608,
+         139.23594889
+        ],
+        [
+         35.37974599,
+         139.23596521
+        ]
+       ]
+      },
+      {
+       "label": "東横断口",
+       "station_m": 70.387,
+       "length_m": 1.52,
+       "height_m": 0.02,
+       "center_xy": [
+        10.308,
+        25.837
+       ],
+       "center_lat_lon": [
+        35.37973287,
+        139.23601344
+       ],
+       "reference": "NE_Ecut",
+       "endpoints_lat_lon": [
+        [
+         35.37973144,
+         139.23600527
+        ],
+        [
+         35.37973431,
+         139.23602162
+        ]
+       ]
+      },
+      {
+       "label": "事務所出入口",
+       "station_m": 49.06,
+       "length_m": 5.3,
+       "height_m": 0.035,
+       "center_xy": [
+        8.085,
+        42.54
+       ],
+       "center_lat_lon": [
+        35.37988342,
+        139.23598897
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37990523,
+         139.23600092
+        ],
+        [
+         35.37986161,
+         139.23597714
+        ]
+       ]
+      },
+      {
+       "label": "敷地出入口",
+       "station_m": 87.45,
+       "length_m": 5.4,
+       "height_m": 0.035,
+       "center_xy": [
+        26.261,
+        31.833
+       ],
+       "center_lat_lon": [
+        35.37978691,
+        139.23618901
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37977804,
+         139.23616134
+        ],
+        [
+         35.37979578,
+         139.23621668
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "corner": "SE",
+     "cuts": [
+      {
+       "label": "東横断口",
+       "station_m": 70.34,
+       "length_m": 4.2,
+       "height_m": 0.02,
+       "center_xy": [
+        14.035,
+        16.01
+       ],
+       "center_lat_lon": [
+        35.3796443,
+        139.23605446
+       ],
+       "reference": "SE_Ecut",
+       "endpoints_lat_lon": [
+        [
+         35.3796494,
+         139.23607671
+        ],
+        [
+         35.37963919,
+         139.2360322
+        ]
+       ]
+      },
+      {
+       "label": "南横断口",
+       "station_m": 94.033,
+       "length_m": 2.26,
+       "height_m": 0.02,
+       "center_xy": [
+        -7.291,
+        7.267
+       ],
+       "center_lat_lon": [
+        35.3795655,
+        139.23581976
+       ],
+       "reference": "SE_Scut",
+       "endpoints_lat_lon": [
+        [
+         35.37957445,
+         139.23582562
+        ],
+        [
+         35.37955609,
+         139.23581504
+        ]
+       ]
+      },
+      {
+       "label": "O05側道東口",
+       "station_m": 54.68,
+       "length_m": 9,
+       "height_m": 0.035,
+       "center_xy": [
+        29.007,
+        20.58
+       ],
+       "center_lat_lon": [
+        35.37968549,
+        139.23621923
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37969813,
+         139.23626628
+        ],
+        [
+         35.3796723,
+         139.23617239
+        ]
+       ]
+      },
+      {
+       "label": "O05側道南口",
+       "station_m": 126.3,
+       "length_m": 8.2,
+       "height_m": 0.035,
+       "center_xy": [
+        -22.008,
+        -21.256
+       ],
+       "center_lat_lon": [
+        35.37930842,
+        139.23565779
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37933871,
+         139.23568352
+        ],
+        [
+         35.37927787,
+         139.23563281
+        ]
+       ]
+      },
+      {
+       "label": "東の枝道口",
+       "station_m": 28.41,
+       "length_m": 10,
+       "height_m": 0.035,
+       "center_xy": [
+        53.305,
+        30.452
+       ],
+       "center_lat_lon": [
+        35.37977447,
+        139.23648664
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37979545,
+         139.23653518
+        ],
+        [
+         35.37975689,
+         139.23643591
+        ]
+       ]
+      },
+      {
+       "label": "宅地出入口",
+       "station_m": 159.25,
+       "length_m": 4.8,
+       "height_m": 0.035,
+       "center_xy": [
+        -46.508,
+        -42.99
+       ],
+       "center_lat_lon": [
+        35.37911253,
+        139.23538817
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37912543,
+         139.23540942
+        ],
+        [
+         35.37909938,
+         139.23536725
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "corner": "SW",
+     "cuts": [
+      {
+       "label": "西横断口",
+       "station_m": 72.774,
+       "length_m": 2.66,
+       "height_m": 0.02,
+       "center_xy": [
+        -24.151,
+        7.411
+       ],
+       "center_lat_lon": [
+        35.37956679,
+        139.23563421
+       ],
+       "reference": "SW_Wcut",
+       "endpoints_lat_lon": [
+        [
+         35.37955778,
+         139.23564328
+        ],
+        [
+         35.37957156,
+         139.23562094
+        ]
+       ]
+      },
+      {
+       "label": "南横断口",
+       "station_m": 71.198,
+       "length_m": 1.43,
+       "height_m": 0.02,
+       "center_xy": [
+        -23.2,
+        6.2
+       ],
+       "center_lat_lon": [
+        35.37955588,
+        139.23564468
+       ],
+       "reference": "SW_Scut",
+       "endpoints_lat_lon": [
+        [
+         35.37954944,
+         139.23564468
+        ],
+        [
+         35.37956141,
+         139.23564063
+        ]
+       ]
+      },
+      {
+       "label": "給油所西口",
+       "station_m": 108.81,
+       "length_m": 10.2,
+       "height_m": 0.035,
+       "center_xy": [
+        -60.0,
+        7.295
+       ],
+       "center_lat_lon": [
+        35.37956575,
+        139.23523968
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37956489,
+         139.23529577
+        ],
+        [
+         35.37956731,
+         139.23518357
+        ]
+       ]
+      },
+      {
+       "label": "給油所東口",
+       "station_m": 81.79,
+       "length_m": 8.6,
+       "height_m": 0.035,
+       "center_xy": [
+        -33.0,
+        7.8
+       ],
+       "center_lat_lon": [
+        35.3795703,
+        139.23553682
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37957218,
+         139.23558412
+        ],
+        [
+         35.37956849,
+         139.23548958
+        ]
+       ]
+      },
+      {
+       "label": "給油所南口",
+       "station_m": 47.44,
+       "length_m": 7.8,
+       "height_m": 0.035,
+       "center_xy": [
+        -31.28,
+        -15.868
+       ],
+       "center_lat_lon": [
+        35.37935698,
+        139.23555575
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37932777,
+         139.23553202
+        ],
+        [
+         35.37938706,
+         139.23557792
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "corner": "BXW",
+     "cuts": [
+      {
+       "label": "東の枝道の横断口",
+       "station_m": 2.543,
+       "length_m": 4.15,
+       "height_m": 0.02,
+       "center_xy": [
+        49.001,
+        23.792
+       ],
+       "center_lat_lon": [
+        35.37971444,
+        139.23643927
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37972302,
+         139.23642236
+        ],
+        [
+         35.37969614,
+         139.23644291
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "corner": "BXE",
+     "cuts": [
+      {
+       "label": "東の枝道の横断口",
+       "station_m": 18.714,
+       "length_m": 4.15,
+       "height_m": 0.02,
+       "center_xy": [
+        57.24,
+        28.474
+       ],
+       "center_lat_lon": [
+        35.37975664,
+        139.23652995
+       ],
+       "endpoints_lat_lon": [
+        [
+         35.37973811,
+         139.23652743
+        ],
+        [
+         35.37977309,
+         139.23654083
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "edge_construction": "車道・側溝と歩道は同じ縁の位置で分け、段の上下端を縁石の側面でつないだ。"
+  },
+  "solid_objects": [
+   {
+    "id": "lamp_NE",
+    "kind": "lamp",
+    "object": "白い事務所角の道路灯 lamp_NE",
+    "color": "金属灰・乳白"
+   },
+   {
+    "id": "lamp_SE",
+    "kind": "lamp",
+    "object": "丸太看板前の道路灯 lamp_SE",
+    "color": "金属灰・乳白"
+   },
+   {
+    "id": "lamp_W",
+    "kind": "lamp",
+    "object": "セブン西側の道路灯 lamp_W",
+    "color": "金属灰・乳白"
+   },
+   {
+    "id": "lamp_S",
+    "kind": "lamp",
+    "object": "南の曲線部の道路灯 lamp_S",
+    "color": "金属灰・乳白"
+   },
+   {
+    "id": "lamp_E",
+    "kind": "lamp",
+    "object": "東の側道出口・規制標識の隣の道路灯 lamp_E",
+    "color": "金属灰・乳白"
+   },
+   {
+    "id": "rail_W_N",
+    "kind": "beam",
+    "object": "西の北側・草地前の車両用防護柵 rail_W_N",
+    "color": "乳白"
+   },
+   {
+    "id": "rail_W_S",
+    "kind": "beam",
+    "object": "西の南側・給油所西方の車両用防護柵 rail_W_S",
+    "color": "乳白"
+   },
+   {
+    "id": "rail_E_N_short",
+    "kind": "wave",
+    "object": "東の北側・事務所の南の短い波形柵 rail_E_N_short",
+    "color": "銀灰"
+   },
+   {
+    "id": "rail_E_N_long",
+    "kind": "wave",
+    "object": "東の北側・東側店舗と学校対岸の波形柵 rail_E_N_long",
+    "color": "銀灰"
+   },
+   {
+    "id": "rail_E_S",
+    "kind": "wave",
+    "object": "東の南側・学校擁壁前の波形柵 rail_E_S",
+    "color": "銀灰"
+   },
+   {
+    "id": "rail_S_E",
+    "kind": "beam",
+    "object": "南の東側・赤白表示をつけた防護柵 rail_S_E",
+    "color": "乳白・赤の山形"
+   },
+   {
+    "id": "rail_S_W",
+    "kind": "pipe",
+    "object": "南の西側・給油所の南の歩道の白横桟 rail_S_W",
+    "color": "乳白"
+   },
+   {
+    "id": "WN_FALL_BACK",
+    "kind": "four_rail",
+    "object": "国道西・北側歩道の背面、草地沿いの白い四段横桟柵 WN_FALL_BACK",
+    "color": "白"
+   },
+   {
+    "id": "WN_FALL_RETURN",
+    "kind": "four_rail",
+    "object": "国道西・北側の草地の囲い、出入口に沿う折返し WN_FALL_RETURN",
+    "color": "白"
+   }
+  ],
+  "decoration": "塗装、点字板、補修、側溝の蓋、反射材はそれぞれ下の舗装または柵の当たりに従う。",
+  "integration": "設計上の分類。ゲーム用の路面名、当たり、走行判定は未設定。"
+ },
+ "check": {
+  "passed": true,
+  "layout_ids_missing": [],
+  "layout_ids_unknown": [],
+  "comparison": "export/compare/nagoki/start/obj07_road/road_compare.jpg",
+  "seams": "export/compare/nagoki/start/obj07_road/work/o09b_audit.json"
+ },
+ "measurement": "写真・空撮による推定値。緯度経度の桁数は換算の保持用。",
+ "photographs": "export/compare/nagoki/start/obj07_road/work/photo_sources.md",
+ "limitations": [
+  "車列・摩耗で隠れる部分は異なる撮影月や近くの繰り返しから推定。",
+  "既作O04敷地と現地車道縁が一部重なる。O07の3柱は車道縁の内側に出る。",
+  "既作O03西端の柵と撮影時の中桟の形に差がある。",
+  "北西の点字帯の端は写真より約1列分左に見える。"
+ ],
+ "baked_for_game": false,
+ "integrated": false,
+ "pavement": "pavement.json",
+ "fixed_covers": "fixed_covers.json"
+}

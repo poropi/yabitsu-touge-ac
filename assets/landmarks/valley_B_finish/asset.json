@@ -1,0 +1,177 @@
+{
+  "site": "B-s4-6354",
+  "stage": "依頼46・依頼44の形を保って拡散色を再調整",
+  "blend": "export/blender_sites/B-s4-6354/site.blend",
+  "coordinate_system": "Blender のZが上、単位m。サイト原点は site.json の origin。",
+  "workflow": "依頼44で編集した地形・部品に専用PNGを割り当て、現行照明で木なしの元・新シーンを描き、第2巡のゲーム撮影に画素・RGB別の変化比を掛けた。写真は見比べに使った。",
+  "sources": [
+    {
+      "file": "export/compare/route70_inventory_20261030/images/sv/R70-0551_f.jpg",
+      "position": "35.4646634,139.2143593",
+      "heading_deg": 321.8,
+      "use": "比較のみ、前向きの縁・旧道・林床。"
+    },
+    {
+      "file": "export/compare/route70_inventory_20261030/images/sv/R70-0552_b.jpg",
+      "position": "35.4648013,139.2141758",
+      "heading_deg": 129.8,
+      "use": "比較のみ、後ろ向きの旧道と谷。"
+    },
+    {
+      "file": "export/compare/route70_inventory_20261030/images/sv/R70-0781_b.jpg",
+      "use": "比較のみ、同じ県道の別地点で水辺の石・濡れ・岸の植生を観察。"
+    },
+    {
+      "files": [
+        "export/compare/terrain_audit/maps/B_gsi_map.png",
+        "export/compare/terrain_audit/maps/B_gsi_contour.png"
+      ],
+      "use": "川と道路の位置関係。"
+    }
+  ],
+  "estimated": [
+    "橋下の石の粒径・色・分布、濡れの幅、漂着葉、旧道床の細部、コンクリートの染みと小口の厚み。",
+    "護岸小口の見込みは26 cmで、壁の元の端の両側に13 cmずつ。接地する裏側を絞った。意匠上の推定寸法。"
+  ],
+  "unresolved": [
+    "石は地表の拡散色に描いた。石が水面を立体的に遮る姿、水深、CSP反射、現地の川床断面は再現・実測していない。",
+    "沢の曲がり、橋下と川の見通し、土手の折れ、護岸の見付け高さは2段目の候補。",
+    "木は切り出し時の代用形状。実ゲームの最終描画は今回の範囲外。"
+  ],
+  "output": "data/manual/valley_edits/B-s4-6354",
+  "images": [
+    {
+      "file": "cobbles_source.png",
+      "size_px": [
+        768,
+        768
+      ],
+      "purpose": "原画。湿った砂と粒の向き、丸い石の縁と陰影を6 m四方に描いた。",
+      "source": "自作。粒ごとの明暗と複数の大きさの丸礫を合成。",
+      "material": null,
+      "sha256": "f548a9d9ffcf90b6f1859348daee678c8b6c4ca8fdbd53c3a16fffdfdb2e0669"
+    },
+    {
+      "file": "humus.png",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "purpose": "中間原画。葉と土の間に下草・苔が出る林床。",
+      "source": "data/processed/track/textures/valley_forest_floor.png、自作の下草・腐植の色むら。",
+      "material": null,
+      "sha256": "0946d1a52d8fd2c018bfbb5182c2a824f1c2db2ff11e71500ca3ba1bfeab0c6a"
+    },
+    {
+      "file": "old_track.png",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "purpose": "旧道橋の上面。葉のたまりの間に砂利が残る。",
+      "source": "cobbles_source.png、valley_forest_floor.png を基にした林床、葉の寄る部分を示す自作マスク。 依頼46で床を調色し、長さ3–8 cmに当たる葉を描き加えた。",
+      "material": "valley_edit_B-s4-6354_old_track",
+      "sha256": "266c2cde3ee09d1cbabffece4e1c2ab88ec424c695be4ee1d3cff4a61aa88d1f"
+    },
+    {
+      "file": "old_bank.png",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "purpose": "旧道の両端。橋際の林床から既存斜面の土・草へ移る。",
+      "source": "humus.png、data/processed/dress_mountain/extension/dress_mt_terrain.dds。固定地形のUVを接地線で見本にした。",
+      "material": "valley_edit_B-s4-6354_old_bank",
+      "sha256": "59f0fd46156ce7ae180283fdccf83e1c9fd24480445e1dee0b485e65980391ba"
+    },
+    {
+      "file": "curb.png",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "purpose": "ガードレール基礎の天端。コンクリートに細かな粒、苔、縁の草を描いた。地中の対応する底面にも使用。",
+      "source": "data/processed/track/textures/concrete_moss.png・concrete_plain.png、自作の汚れと草の線。",
+      "material": "valley_edit_B-s4-6354_curb",
+      "sha256": "7961ba59e530ba28586a98e4d21ea8f5bed608b792a512d053a0f754c652027b"
+    },
+    {
+      "file": "revetment.png",
+      "size_px": [
+        2048,
+        2048
+      ],
+      "purpose": "護岸斜面。石の目地を残し、裾の湿り・苔・流れ跡を加えた。",
+      "source": "kenchi_shade.pngの目地と面の位相を保持。二つの区画に雨筋、橋際の染み、裾の湿りを描いた。",
+      "material": "valley_edit_B-s4-6354_revetment",
+      "sha256": "904a080ca7287ad73ab6a352127605297ccf2e8d0f6f07ca2d8d886df097b8c9"
+    },
+    {
+      "file": "aged_concrete.png",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "purpose": "旧道の床版・橋台・本橋の橋台と袖壁・護岸小口。垂れ跡と細かな骨材の明暗。",
+      "source": "data/processed/track/textures/concrete_plain.png、自作の細粒・雨染み・苔。",
+      "material": "valley_edit_B-s4-6354_aged_concrete",
+      "sha256": "ac80720e1ed9f5843d9ff46cdd440849e3621f5ee0acb31c5637ef0ce1692b1c"
+    },
+    {
+      "file": "alluvium_0.png",
+      "size_px": [
+        1063,
+        757
+      ],
+      "purpose": "沢底・岸・路肩にまたがる連続した拡散色を、橋の平面座標で分割して焼いた。",
+      "source": "元の谷の地形の林床UV、valley_forest_floor.png、gravel_dark.png、自作cobbles_source.png。沢底・水面・外周の位置から落ち葉と濡れた礫の帯を焼いた。",
+      "material": "valley_edit_B-s4-6354_alluvium_0",
+      "sha256": "fd15b762e38ae19eebc70eaa66f16c2f7cf51493bb7d6f2e4eacd2af727e88f9"
+    },
+    {
+      "file": "alluvium_1.png",
+      "size_px": [
+        1675,
+        1811
+      ],
+      "purpose": "沢底・岸・路肩にまたがる連続した拡散色を、橋の平面座標で分割して焼いた。",
+      "source": "元の谷の地形の林床UV、valley_forest_floor.png、gravel_dark.png、自作cobbles_source.png。沢底・水面・外周の位置から落ち葉と濡れた礫の帯を焼いた。",
+      "material": "valley_edit_B-s4-6354_alluvium_1",
+      "sha256": "d58b61c352f5c087a0cc19a456c0779acf2f18019e891065dd725a0d322f156d"
+    },
+    {
+      "file": "alluvium_2.png",
+      "size_px": [
+        1607,
+        1828
+      ],
+      "purpose": "沢底・岸・路肩にまたがる連続した拡散色を、橋の平面座標で分割して焼いた。",
+      "source": "元の谷の地形の林床UV、valley_forest_floor.png、gravel_dark.png、自作cobbles_source.png。沢底・水面・外周の位置から落ち葉と濡れた礫の帯を焼いた。",
+      "material": "valley_edit_B-s4-6354_alluvium_2",
+      "sha256": "362e324d81670ed38a784a3e793f82a263252339d8587b634fbcc23e324fa277"
+    },
+    {
+      "file": "alluvium_3.png",
+      "size_px": [
+        1165,
+        978
+      ],
+      "purpose": "沢底・岸・路肩にまたがる連続した拡散色を、橋の平面座標で分割して焼いた。",
+      "source": "元の谷の地形の林床UV、valley_forest_floor.png、gravel_dark.png、自作cobbles_source.png。沢底・水面・外周の位置から落ち葉と濡れた礫の帯を焼いた。",
+      "material": "valley_edit_B-s4-6354_alluvium_3",
+      "sha256": "4366eeb9f1b7ae4faae12eff55205195266c6708d46b973813603a723ffd8759"
+    },
+    {
+      "file": "wet_return.png",
+      "material": "valley_edit_B-s4-6354_wet_return",
+      "source": "自作の細粒、雨筋、湿り。依頼44の小口32面に使用。",
+      "purpose": "護岸小口。上部から濡れた裾へ濃くする。",
+      "size_px": [
+        512,
+        512
+      ],
+      "sha256": "6d6c818dbcaf10c77c2456cc356cee7daba968d88337f65594c57b5612b4cf7b"
+    }
+  ],
+  "method_46": "export/compare/route70/work/finish_46/"
+}

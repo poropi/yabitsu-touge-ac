@@ -1,0 +1,198 @@
+{
+  "id": "nagoki_start_signal",
+  "source": "nagoki_start_signal.blend",
+  "script": "blender_scripts/nagoki_start_signal.py",
+  "unit": "m",
+  "axes": {
+    "X": "真東",
+    "Y": "真北",
+    "Z": "上"
+  },
+  "origin": {
+    "lat": 35.3795,
+    "lon": 139.2359,
+    "definition": "O05丸太看板南側の脚元が高さ0。現地写真を同じ原点に換算。",
+    "longitude_m_per_degree": 90865,
+    "latitude_m_per_degree": 110950
+  },
+  "model_collection": "01 名古木の信号・道路標識",
+  "placement": "layout.json",
+  "artwork": {
+    "script": "artwork/draw.py",
+    "count": 29,
+    "files": [
+      "arrow_right.png",
+      "bear_right.png",
+      "bend_left.png",
+      "bend_right.png",
+      "city.png",
+      "crosswalk.png",
+      "end.png",
+      "faded_slash.png",
+      "guide.png",
+      "guide_rear.png",
+      "guide_s.png",
+      "lane_w.png",
+      "name.png",
+      "no_entry.png",
+      "no_parking.png",
+      "oneway_left.png",
+      "oneway_right.png",
+      "ped_sub.png",
+      "shared.png",
+      "shared_priority.png",
+      "shared_reverse.png",
+      "shared_sub.png",
+      "signal_ahead.png",
+      "speed50.png",
+      "start_here.png",
+      "stop.png",
+      "straight.png",
+      "walk_green.png",
+      "walk_red.png"
+    ]
+  },
+  "reusable_collections": [
+    "部品 信号の専用柱",
+    "部品 平行腕と控え",
+    "部品 標識 bear_right",
+    "部品 標識 bend_left",
+    "部品 標識 bend_right",
+    "部品 標識 city",
+    "部品 標識 crosswalk",
+    "部品 標識 end",
+    "部品 標識 faded_slash",
+    "部品 標識 guide",
+    "部品 標識 guide_rear",
+    "部品 標識 guide_s",
+    "部品 標識 lane_w",
+    "部品 標識 no_entry",
+    "部品 標識 no_parking",
+    "部品 標識 oneway_left",
+    "部品 標識 oneway_right",
+    "部品 標識 ped_sub",
+    "部品 標識 shared",
+    "部品 標識 shared_priority",
+    "部品 標識 shared_reverse",
+    "部品 標識 shared_sub",
+    "部品 標識 signal_ahead",
+    "部品 標識 speed50",
+    "部品 標識 start_here",
+    "部品 標識 stop",
+    "部品 標識 straight",
+    "部品 歩行者縦二灯",
+    "部品 車両横三灯",
+    "部品 車両横三灯と右矢印"
+  ],
+  "lamp_naming": "lamp_<group>_<fixture>_<green|yellow|red|arrow_right>",
+  "states": {
+    "0": "消灯",
+    "1": "青",
+    "2": "黄（車両のみ）",
+    "3": "赤",
+    "4": "右矢印のみ（南のみ）",
+    "5": "赤と右矢印（南のみ）"
+  },
+  "light_groups": {
+    "r246_east": {
+      "label": "国道246号・東行き",
+      "toward": "西から進入",
+      "fixtures": [
+        "V2",
+        "V3"
+      ],
+      "scene_property": "signal_r246_east"
+    },
+    "r246_west": {
+      "label": "国道246号・西行き",
+      "toward": "東から進入",
+      "fixtures": [
+        "V1",
+        "V4",
+        "V5"
+      ],
+      "scene_property": "signal_r246_west"
+    },
+    "north_out": {
+      "label": "県道70号・北から出る車",
+      "toward": "峠側から南へ",
+      "fixtures": [
+        "V6"
+      ],
+      "scene_property": "signal_north_out"
+    },
+    "south_out": {
+      "label": "南の本線から出る車",
+      "toward": "南から交差点へ上る",
+      "fixtures": [
+        "V7",
+        "V8"
+      ],
+      "scene_property": "signal_south_out"
+    },
+    "cross_n": {
+      "label": "北口の横断歩道",
+      "toward": "セブン側と白い事務所側を結ぶ",
+      "fixtures": [
+        "P5",
+        "P6"
+      ],
+      "scene_property": "signal_cross_n"
+    },
+    "cross_s": {
+      "label": "南口の横断歩道",
+      "toward": "給油所側と島の南端を結ぶ",
+      "fixtures": [
+        "P1",
+        "P2"
+      ],
+      "scene_property": "signal_cross_s"
+    },
+    "cross_e": {
+      "label": "国道の東側の横断歩道",
+      "toward": "事務所側と丹沢大山の島を結ぶ",
+      "fixtures": [
+        "P7",
+        "P8"
+      ],
+      "scene_property": "signal_cross_e"
+    },
+    "cross_w": {
+      "label": "国道の西側の横断歩道",
+      "toward": "セブン側と給油所側を結ぶ",
+      "fixtures": [
+        "P3",
+        "P4"
+      ],
+      "scene_property": "signal_cross_w"
+    }
+  },
+  "roadside_beacons": [
+    "beacon_A01_upper_amber",
+    "beacon_A01_lower_amber",
+    "beacon_A02_upper_amber",
+    "beacon_A02_lower_amber"
+  ],
+  "timing": "実際の周期・秒数・相互の連動は不明。初期点灯は配置を確認する例。",
+  "counts": {
+    "placed_faces": 7820,
+    "placed_objects": 460,
+    "pole_sites": 26,
+    "fixtures": 63,
+    "lamps": 42,
+    "packed_artwork": 29
+  },
+  "face_count_basis": "配置した設備をゲーム用の最小面に分けた合計。部品棚の複製と比較用の背景を除く。",
+  "comparison": "export/compare/nagoki/start/obj06_signal/signal_compare.jpg",
+  "report": "export/compare/nagoki/start/obj06_signal/work/codex_report_o07.md",
+  "camera_sources": "export/compare/nagoki/start/obj06_signal/work/photos.json",
+  "survey": "写真による推定。支柱のxyは柱芯、器具のxyzは取付中心または表面中心。arm_length は柱から器具中心までの水平距離。",
+  "utility_host_only": [
+    "NW1",
+    "WU"
+  ],
+  "build_commands": [
+    ".venv/bin/python assets/landmarks/nagoki_start_signal/artwork/draw.py",
+    "/opt/homebrew/bin/blender -b --python-exit-code 1 --python blender_scripts/nagoki_start_signal.py"
+  ]
+}

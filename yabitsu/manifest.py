@@ -21,7 +21,8 @@ class Manifest:
     def add_material(self, name, texture=None, color=None, alpha=False, two_sided=False):
         self.materials[name] = {"texture": texture, "color": color, "alpha": alpha, "two_sided": two_sided}
 
-    def add_mesh(self, group, name, verts, faces, uvs, material, renderable=True, *, normals=None, removed_faces=None):
+    def add_mesh(self, group, name, verts, faces, uvs, material, renderable=True, *,
+                 normals=None, removed_faces=None, cast_shadows=None, lod_out=0.0):
         verts = np.asarray(verts, np.float64); faces = np.asarray(faces, np.int32); uvs = np.asarray(uvs, np.float32)
         if name in self.meshes:
             raise ValueError(f"名前が重複しています: {name}")
@@ -41,6 +42,10 @@ class Manifest:
         np.savez_compressed(self.root / rel, **arrays)
         self.meshes[name] = {"file": rel, "material": material, "renderable": bool(renderable),
                              "verts": int(len(verts)), "faces": int(len(faces))}
+        if cast_shadows is not None:
+            self.meshes[name]["cast_shadows"] = bool(cast_shadows)
+        if lod_out:
+            self.meshes[name]["lod_out"] = float(lod_out)
         self._group(group)["meshes"].append(name)
 
     def split_group(self, src, dst, inside, *, centers=None):

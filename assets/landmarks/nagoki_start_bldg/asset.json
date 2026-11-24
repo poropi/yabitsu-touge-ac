@@ -1,0 +1,2454 @@
+{
+  "id": "nagoki_start_bldg",
+  "label": "名古木交差点から見える北西・南西・西の建物",
+  "source": "nagoki_start_bldg.blend",
+  "script": "blender_scripts/nagoki_start_bldg.py",
+  "unit": "m",
+  "axes": {
+    "X": "真東",
+    "Y": "真北",
+    "Z": "上"
+  },
+  "origin": {
+    "lat": 35.3795,
+    "lon": 139.2359,
+    "z": "O05の丸太看板の脚元"
+  },
+  "building_table": "buildings.json",
+  "references_directory": "export/compare/nagoki/start/obj05_bldg",
+  "views": [
+    {
+      "xyz_m": [
+        -10.758415999179505,
+        20.037570000021887,
+        0.7159
+      ],
+      "heading": 335,
+      "pitch": 2,
+      "vfov": 75,
+      "file": "sv_bldg_a_nw_335.png",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "key": "a",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "t": 92,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,75y,335h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192"
+    },
+    {
+      "xyz_m": [
+        6.41506900136477,
+        50.3934900000079,
+        2.5859
+      ],
+      "heading": 255,
+      "pitch": 2,
+      "vfov": 75,
+      "file": "sv_bldg_b_nw_255.png",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "key": "b",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "t": 92,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,75y,255h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192"
+    },
+    {
+      "xyz_m": [
+        -39.735264498847584,
+        15.677235000309153,
+        0.0059
+      ],
+      "heading": 340,
+      "pitch": 2,
+      "vfov": 75,
+      "file": "sv_bldg_c_nw_340.png",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "key": "c",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "t": 92,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,75y,340h,92t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192"
+    },
+    {
+      "xyz_m": [
+        -72.38305899751154,
+        14.889489999775307,
+        -0.0241
+      ],
+      "heading": 40,
+      "pitch": 2,
+      "vfov": 75,
+      "file": "sv_bldg_d_nw_040.png",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "key": "d",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "t": 92,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,75y,40h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192"
+    },
+    {
+      "xyz_m": [
+        -10.758415999179505,
+        20.037570000021887,
+        0.7159
+      ],
+      "heading": 205,
+      "pitch": 2,
+      "vfov": 75,
+      "file": "sv_bldg_e_sw_205.png",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "key": "e",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "t": 92,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,75y,205h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192"
+    },
+    {
+      "xyz_m": [
+        -10.758415999179505,
+        20.037570000021887,
+        0.7159
+      ],
+      "heading": 240,
+      "pitch": 2,
+      "vfov": 75,
+      "file": "sv_bldg_f_sw_240.png",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "key": "f",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "t": 92,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,75y,240h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192"
+    },
+    {
+      "xyz_m": [
+        -39.735264498847584,
+        15.677235000309153,
+        0.0059
+      ],
+      "heading": 195,
+      "pitch": 2,
+      "vfov": 75,
+      "file": "sv_bldg_g_sw_195.png",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "key": "g",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "t": 92,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,75y,195h,92t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192"
+    },
+    {
+      "xyz_m": [
+        6.41506900136477,
+        50.3934900000079,
+        2.5859
+      ],
+      "heading": 264.8,
+      "pitch": -1.15,
+      "vfov": 60,
+      "file": "sv_bldg_h_grid_265.png",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "key": "h",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "t": 88.85,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,60y,264.8h,88.85t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192"
+    },
+    {
+      "file": "sv_bldg_i_center_000.png",
+      "label": "交差点全周・北",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 0,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,85y,0h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379583,139.235866,3a,85y,0h,92t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        85,
+        0,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,85y,92t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D0!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "i",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_j_center_090.png",
+      "label": "交差点全周・東",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 90,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,85y,90h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379583,139.235866,3a,85y,90h,92t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        85,
+        90,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,85y,90h,92t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D90!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "j",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_k_center_180.png",
+      "label": "交差点全周・南",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 180,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,85y,180h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379583,139.235866,3a,85y,180h,92t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        85,
+        180,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,85y,180h,92t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D180!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "k",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_l_center_270.png",
+      "label": "交差点全周・西",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 270,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,85y,270h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379583,139.235866,3a,85y,270h,92t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        85,
+        270,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,85y,270h,92t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D270!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "l",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_m_grid_000.png",
+      "label": "グリッド全周・北",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 0,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,0h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,0h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        0,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,85y,92t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D0!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "m",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_n_grid_090.png",
+      "label": "グリッド全周・東",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 90,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,90h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,90h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        90,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,85y,90h,92t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D90!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "n",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_o_grid_180.png",
+      "label": "グリッド全周・南",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 180,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,180h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,180h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        180,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,85y,180h,92t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D180!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "o",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_p_grid_270.png",
+      "label": "グリッド全周・西",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 270,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,270h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,85y,270h,92t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        270,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,85y,270h,92t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D270!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "p",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_q_brick_334.png",
+      "label": "れんが色の4階建ての南西面と妻面",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 334,
+      "vfov": 37,
+      "t": 103,
+      "pitch": 13,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,37y,334h,103t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796413,139.2354627,3a,37y,334h,103t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        37,
+        334,
+        103
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796413,139.2354627,101a,37y,334h,103t/data=!3m7!1e1!3m5!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-13%26panoid%3DjkF0AsV7lbSWsIzcKUPkZA%26yaw%3D334!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "q",
+      "xyz_m": [
+        -39.7353,
+        15.6772,
+        0.0059
+      ]
+    },
+    {
+      "file": "sv_bldg_r_brick_037.png",
+      "label": "ベランダの区画と屋外階段",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "heading": 37,
+      "vfov": 37,
+      "t": 100,
+      "pitch": 10,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,37y,37h,100t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796342,139.2351034,3a,37y,37h,100t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        37,
+        37,
+        100
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796342,139.2351034,101a,37y,37h,100t/data=!3m7!1e1!3m5!1s4u-WhcFu7kB5T1qXkbecdw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-10%26panoid%3D4u-WhcFu7kB5T1qXkbecdw%26yaw%3D37!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "r",
+      "xyz_m": [
+        -72.3831,
+        14.8895,
+        -0.0241
+      ]
+    },
+    {
+      "file": "sv_bldg_s_brown_289.png",
+      "label": "白い3階と、奥に見える低い茶色の棟",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 284,
+      "vfov": 28,
+      "t": 95,
+      "pitch": 5,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,28y,284h,95t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,28y,284h,95t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        28,
+        284,
+        95
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,28y,284h,95t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D284!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "s",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_t_white_302.png",
+      "label": "白タイルの3階建て、車庫と屋上",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 299,
+      "vfov": 33,
+      "t": 98,
+      "pitch": 8,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,33y,299h,98t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,33y,299h,98t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        33,
+        299,
+        98
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,33y,299h,98t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-8%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D299!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "t",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_u_dark_247.png",
+      "label": "給油所奥の濃灰色の集合住宅",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 247,
+      "vfov": 19,
+      "t": 94,
+      "pitch": 4,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,19y,247h,94t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,19y,247h,94t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        19,
+        247,
+        94
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,19y,247h,94t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-4%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D247!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "u",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_v_pets_277.png",
+      "label": "国道北側のペットショップと広告",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 277,
+      "vfov": 18,
+      "t": 93,
+      "pitch": 3,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,18y,277h,93t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,18y,277h,93t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        18,
+        277,
+        93
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,18y,277h,93t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D277!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "v",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_w_west_258.png",
+      "label": "株式会社アイエンスと国道の見通し",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 260,
+      "vfov": 17,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,17y,260h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,17y,260h,92t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        17,
+        260,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,17y,260h,92t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D260!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "w",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_x_south_151.png",
+      "label": "給油所東から南側の戸建てを望む",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 151,
+      "vfov": 35,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,35y,151h,92t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796413,139.2354627,3a,35y,151h,92t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        35,
+        151,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796413,139.2354627,101a,35y,151h,92t/data=!3m7!1e1!3m5!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DjkF0AsV7lbSWsIzcKUPkZA%26yaw%3D151!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "x",
+      "xyz_m": [
+        -39.7353,
+        15.6772,
+        0.0059
+      ]
+    },
+    {
+      "file": "sv_bldg_y_back_278.png",
+      "label": "給油所南・西側の近景と家並み",
+      "panoid": "haQx68NdPyAz2OjF6qDbdg",
+      "lat": 35.3791838,
+      "lon": 139.2354719,
+      "heading": 278,
+      "vfov": 50,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3791838,139.2354719,3a,50y,278h,92t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3791838,139.2354719,3a,50y,278h,92t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        50,
+        278,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3791838,139.2354719,99a,50y,278h,92t/data=!3m7!1e1!3m5!1shaQx68NdPyAz2OjF6qDbdg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DhaQx68NdPyAz2OjF6qDbdg%26yaw%3D278!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "y",
+      "xyz_m": [
+        -38.8993,
+        -35.0824,
+        -1.6699
+      ]
+    },
+    {
+      "file": "sv_bldg_z_west_278.png",
+      "label": "交差点西の国道沿いの近景、店舗と住宅",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "heading": 278,
+      "vfov": 52,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,52y,278h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796342,139.2351034,3a,52y,278h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        52,
+        278,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796342,139.2351034,101a,52y,278h,92t/data=!3m7!1e1!3m5!1s4u-WhcFu7kB5T1qXkbecdw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3D4u-WhcFu7kB5T1qXkbecdw%26yaw%3D278!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "z",
+      "xyz_m": [
+        -72.3831,
+        14.8895,
+        -0.0241
+      ]
+    },
+    {
+      "file": "sv_bldg_aa_slate_160.png",
+      "label": "アイエンスの西側と濃い集合住宅の階段側",
+      "panoid": "YTzeeBEtySleUEZm3yud2w",
+      "lat": 35.3797856,
+      "lon": 139.2343243,
+      "heading": 160,
+      "vfov": 47,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797856,139.2343243,3a,47y,160h,96t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37966,139.23423,3a,47y,160h,96t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        47,
+        160,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797856,139.2343243,101a,47y,160h,96t/data=!3m7!1e1!3m5!1sYTzeeBEtySleUEZm3yud2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DYTzeeBEtySleUEZm3yud2w%26yaw%3D160!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "aa",
+      "xyz_m": [
+        -143.176,
+        31.6873,
+        0.621
+      ]
+    },
+    {
+      "file": "sv_bldg_ab_shop_337.png",
+      "label": "ペット店の西側に立つ独立看板",
+      "panoid": "YTzeeBEtySleUEZm3yud2w",
+      "lat": 35.3797856,
+      "lon": 139.2343243,
+      "heading": 337,
+      "vfov": 54,
+      "t": 93,
+      "pitch": 3,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797856,139.2343243,3a,54y,337h,93t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37966,139.23423,3a,54y,337h,93t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        54,
+        337,
+        93
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797856,139.2343243,101a,54y,337h,93t/data=!3m7!1e1!3m5!1sYTzeeBEtySleUEZm3yud2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DYTzeeBEtySleUEZm3yud2w%26yaw%3D337!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ab",
+      "xyz_m": [
+        -143.176,
+        31.6873,
+        0.621
+      ]
+    },
+    {
+      "file": "sv_bldg_ac_store_298.png",
+      "label": "ペット店の通りに面した庇・のぼりと遠くの黄いろの楕円看板",
+      "panoid": "J0vVxHx4M6Uy7uWFNOOlwg",
+      "lat": 35.379702,
+      "lon": 139.2346402,
+      "heading": 301,
+      "vfov": 40,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.379702,139.2346402,3a,40y,301h,96t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37969,139.23465,3a,40y,301h,96t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        40,
+        301,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.379702,139.2346402,101a,40y,301h,96t/data=!3m7!1e1!3m5!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DJ0vVxHx4M6Uy7uWFNOOlwg%26yaw%3D301!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ac",
+      "xyz_m": [
+        -114.4717,
+        22.4119,
+        0.357
+      ]
+    },
+    {
+      "file": "sv_bldg_ad_office_222.png",
+      "label": "アイエンスの西隣の淡色の2階建て",
+      "panoid": "YTzeeBEtySleUEZm3yud2w",
+      "lat": 35.3797856,
+      "lon": 139.2343243,
+      "heading": 232,
+      "vfov": 42,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797856,139.2343243,3a,42y,232h,96t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37979,139.23432,3a,42y,232h,96t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        42,
+        232,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797856,139.2343243,101a,42y,232h,96t/data=!3m7!1e1!3m5!1sYTzeeBEtySleUEZm3yud2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DYTzeeBEtySleUEZm3yud2w%26yaw%3D232!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ad",
+      "xyz_m": [
+        -143.176,
+        31.6873,
+        0.621
+      ]
+    },
+    {
+      "file": "sv_bldg_ae_flats_240.png",
+      "label": "株式会社アイエンスの国道に向く窓列と青地の看板",
+      "panoid": "WPO_oK1WsVOQqwU9zruvrQ",
+      "lat": 35.3796615,
+      "lon": 139.2348481,
+      "heading": 235,
+      "vfov": 42,
+      "t": 97,
+      "pitch": 7,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796615,139.2348481,3a,42y,235h,97t/data=!3m6!1e1!3m4!1sWPO_oK1WsVOQqwU9zruvrQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37965,139.23484,3a,42y,235h,97t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        42,
+        235,
+        97
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796615,139.2348481,101a,42y,235h,97t/data=!3m7!1e1!3m5!1sWPO_oK1WsVOQqwU9zruvrQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-7%26panoid%3DWPO_oK1WsVOQqwU9zruvrQ%26yaw%3D235!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ae",
+      "xyz_m": [
+        -95.5809,
+        17.9184,
+        -0.717
+      ]
+    },
+    {
+      "file": "sv_bldg_af_south_264.png",
+      "label": "手前の戸建ての連続する屋根と東面",
+      "panoid": "haQx68NdPyAz2OjF6qDbdg",
+      "lat": 35.3791838,
+      "lon": 139.2354719,
+      "heading": 266,
+      "vfov": 24,
+      "t": 91,
+      "pitch": 1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3791838,139.2354719,3a,24y,266h,91t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3791838,139.2354719,3a,24y,266h,91t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        24,
+        266,
+        91
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3791838,139.2354719,99a,24y,266h,91t/data=!3m7!1e1!3m5!1shaQx68NdPyAz2OjF6qDbdg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-1%26panoid%3DhaQx68NdPyAz2OjF6qDbdg%26yaw%3D266!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "af",
+      "xyz_m": [
+        -38.8993,
+        -35.0824,
+        -1.6699
+      ]
+    },
+    {
+      "file": "sv_bldg_ag_low_353.png",
+      "label": "セブンの看板に遮られるグリッド寄りの白壁",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 355,
+      "vfov": 17,
+      "t": 94,
+      "pitch": 4,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,17y,355h,94t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,17y,355h,94t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        17,
+        355,
+        94
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,17y,355h,94t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-4%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D355!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ag",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_ah_white_252.png",
+      "label": "4階の茶棟の外廊下と、軒だけ見える白タイル棟",
+      "panoid": "Vd0mu2EB0H2fhUXnKhMVAA",
+      "lat": 35.3800329,
+      "lon": 139.236017,
+      "heading": 256,
+      "vfov": 44,
+      "t": 99,
+      "pitch": 9,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3800329,139.236017,3a,44y,256h,99t/data=!3m6!1e1!3m4!1sVd0mu2EB0H2fhUXnKhMVAA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3800329,139.236017,3a,44y,256h,99t/data=!3m6!1e1!3m4!1sVd0mu2EB0H2fhUXnKhMVAA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        44,
+        256,
+        99
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3800329,139.236017,104a,44y,256h,99t/data=!3m7!1e1!3m5!1sVd0mu2EB0H2fhUXnKhMVAA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-9%26panoid%3DVd0mu2EB0H2fhUXnKhMVAA%26yaw%3D256!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ah",
+      "xyz_m": [
+        10.6312,
+        59.1253,
+        2.147
+      ]
+    },
+    {
+      "file": "sv_bldg_ai_brown_017.png",
+      "label": "二棟の茶色の建物の間と窓",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 4,
+      "vfov": 23,
+      "t": 94,
+      "pitch": 4,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,23y,4h,94t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796413,139.2354627,3a,23y,4h,94t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        23,
+        4,
+        94
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796413,139.2354627,101a,23y,4h,94t/data=!3m7!1e1!3m5!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-4%26panoid%3DjkF0AsV7lbSWsIzcKUPkZA%26yaw%3D4!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ai",
+      "xyz_m": [
+        -39.7353,
+        15.6772,
+        0.0059
+      ]
+    },
+    {
+      "file": "sv_bldg_aj_west_258.png",
+      "label": "アイエンスから西の淡色切妻と、さらに奥の橙色の店",
+      "panoid": "WPO_oK1WsVOQqwU9zruvrQ",
+      "lat": 35.3796615,
+      "lon": 139.2348481,
+      "heading": 259,
+      "vfov": 30,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796615,139.2348481,3a,30y,259h,92t/data=!3m6!1e1!3m4!1sWPO_oK1WsVOQqwU9zruvrQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37976,139.23485,3a,30y,259h,92t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        30,
+        259,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796615,139.2348481,101a,30y,259h,92t/data=!3m7!1e1!3m5!1sWPO_oK1WsVOQqwU9zruvrQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DWPO_oK1WsVOQqwU9zruvrQ%26yaw%3D259!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "aj",
+      "xyz_m": [
+        -95.5809,
+        17.9184,
+        -0.717
+      ]
+    },
+    {
+      "file": "sv_bldg_ak_pet_025.png",
+      "label": "ペット店の西端・入口と駐車場",
+      "panoid": "YTzeeBEtySleUEZm3yud2w",
+      "lat": 35.3797856,
+      "lon": 139.2343243,
+      "heading": 24,
+      "vfov": 48,
+      "t": 99,
+      "pitch": 9,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797856,139.2343243,3a,48y,24h,99t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37966,139.23423,3a,48y,24h,99t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        48,
+        24,
+        99
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797856,139.2343243,101a,48y,24h,99t/data=!3m7!1e1!3m5!1sYTzeeBEtySleUEZm3yud2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-9%26panoid%3DYTzeeBEtySleUEZm3yud2w%26yaw%3D24!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ak",
+      "xyz_m": [
+        -143.176,
+        31.6873,
+        0.621
+      ]
+    },
+    {
+      "file": "sv_bldg_al_row_255.png",
+      "label": "ガソリンスタンドの右に現れる南西棟",
+      "panoid": "bIEjIDxNVfPtobaplEWBAw",
+      "lat": 35.3793442,
+      "lon": 139.2357262,
+      "heading": 250,
+      "vfov": 44,
+      "t": 93,
+      "pitch": 3,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3793442,139.2357262,3a,44y,250h,93t/data=!3m6!1e1!3m4!1sbIEjIDxNVfPtobaplEWBAw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37935,139.23567,3a,44y,250h,93t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        44,
+        250,
+        93
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3793442,139.2357262,101a,44y,250h,93t/data=!3m7!1e1!3m5!1sbIEjIDxNVfPtobaplEWBAw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DbIEjIDxNVfPtobaplEWBAw%26yaw%3D250!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "al",
+      "xyz_m": [
+        -15.7923,
+        -17.286,
+        -0.0833
+      ]
+    },
+    {
+      "file": "sv_bldg_am_row_305.png",
+      "label": "南西棟の東側ベランダと手前の戸建て列",
+      "panoid": "zjVHoFfUx_TcNFsD6kxehQ",
+      "lat": 35.3789886,
+      "lon": 139.2351605,
+      "heading": 305,
+      "vfov": 55,
+      "t": 95,
+      "pitch": 5,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3789886,139.2351605,3a,55y,305h,95t/data=!3m6!1e1!3m4!1szjVHoFfUx_TcNFsD6kxehQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37894,139.2352,3a,55y,305h,95t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        55,
+        305,
+        95
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3789886,139.2351605,97a,55y,305h,95t/data=!3m7!1e1!3m5!1szjVHoFfUx_TcNFsD6kxehQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3DzjVHoFfUx_TcNFsD6kxehQ%26yaw%3D305!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "am",
+      "xyz_m": [
+        -67.1947,
+        -56.7398,
+        -4.281
+      ]
+    },
+    {
+      "file": "sv_bldg_an_brown_228.png",
+      "label": "グリッド南西側の見通しと茶棟妻面",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 228,
+      "vfov": 52,
+      "t": 93,
+      "pitch": 3,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,52y,228h,93t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.38011,139.23558,3a,52y,228h,93t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        52,
+        228,
+        93
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,52y,228h,93t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D228!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "an",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_ao_low_354.png",
+      "label": "茶色の低棟の三層のベランダ・南面",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 354,
+      "vfov": 16,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,16y,354h,96t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796413,139.2354627,3a,16y,354h,96t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        16,
+        354,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796413,139.2354627,101a,16y,354h,96t/data=!3m7!1e1!3m5!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DjkF0AsV7lbSWsIzcKUPkZA%26yaw%3D354!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ao",
+      "xyz_m": [
+        -39.7353,
+        15.6772,
+        0.0059
+      ]
+    },
+    {
+      "file": "sv_bldg_ap_low_306.png",
+      "label": "茶色の低棟の別方向・外廊下",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 316,
+      "vfov": 15,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,316h,96t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,316h,96t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        316,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,15y,316h,96t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D316!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ap",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_aq_white_344.png",
+      "label": "白タイル棟の南壁と東側面・屋上の手すり",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 344,
+      "vfov": 19,
+      "t": 99,
+      "pitch": 9,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,19y,344h,99t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,19y,344h,99t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        19,
+        344,
+        99
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,19y,344h,99t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-9%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D344!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "aq",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_ar_white_025.png",
+      "label": "白い3階建て・南面と屋上",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 22,
+      "vfov": 22,
+      "t": 97,
+      "pitch": 7,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,22y,22h,97t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796413,139.2354627,3a,22y,22h,97t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        22,
+        22,
+        97
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796413,139.2354627,101a,22y,22h,97t/data=!3m7!1e1!3m5!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-7%26panoid%3DjkF0AsV7lbSWsIzcKUPkZA%26yaw%3D22!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ar",
+      "xyz_m": [
+        -39.7353,
+        15.6772,
+        0.0059
+      ]
+    },
+    {
+      "file": "sv_bldg_as_pet_065.png",
+      "label": "ペット店の西側からの正面看板、茶色の庇",
+      "panoid": "YTzeeBEtySleUEZm3yud2w",
+      "lat": 35.3797856,
+      "lon": 139.2343243,
+      "heading": 69,
+      "vfov": 55,
+      "t": 103,
+      "pitch": 13,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797856,139.2343243,3a,55y,69h,103t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37966,139.23423,3a,55y,69h,103t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        55,
+        69,
+        103
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797856,139.2343243,101a,55y,69h,103t/data=!3m7!1e1!3m5!1sYTzeeBEtySleUEZm3yud2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-13%26panoid%3DYTzeeBEtySleUEZm3yud2w%26yaw%3D69!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "as",
+      "xyz_m": [
+        -143.176,
+        31.6873,
+        0.621
+      ]
+    },
+    {
+      "file": "sv_bldg_at_pet_340.png",
+      "label": "ペット店の国道南東側から外壁と入口",
+      "panoid": "J0vVxHx4M6Uy7uWFNOOlwg",
+      "lat": 35.379702,
+      "lon": 139.2346402,
+      "heading": 342,
+      "vfov": 67,
+      "t": 101,
+      "pitch": 11,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.379702,139.2346402,3a,67y,342h,101t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379702,139.2346402,3a,67y,342h,101t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        67,
+        342,
+        101
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.379702,139.2346402,101a,67y,342h,101t/data=!3m7!1e1!3m5!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-11%26panoid%3DJ0vVxHx4M6Uy7uWFNOOlwg%26yaw%3D342!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "at",
+      "xyz_m": [
+        -114.4717,
+        22.4119,
+        0.357
+      ]
+    },
+    {
+      "file": "sv_bldg_au_pet_276.png",
+      "label": "交差点から読むペット店屋上広告",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 278,
+      "vfov": 15,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,278h,96t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,278h,96t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        278,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,15y,278h,96t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D278!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "au",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_av_dark_284.png",
+      "label": "南西棟の東側ベランダと最上段のひさし",
+      "panoid": "haQx68NdPyAz2OjF6qDbdg",
+      "lat": 35.3791838,
+      "lon": 139.2354719,
+      "heading": 282,
+      "vfov": 18,
+      "t": 98,
+      "pitch": 8,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3791838,139.2354719,3a,18y,282h,98t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3791838,139.2354719,3a,18y,282h,98t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        18,
+        282,
+        98
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3791838,139.2354719,99a,18y,282h,98t/data=!3m7!1e1!3m5!1shaQx68NdPyAz2OjF6qDbdg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-8%26panoid%3DhaQx68NdPyAz2OjF6qDbdg%26yaw%3D282!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "av",
+      "xyz_m": [
+        -38.8993,
+        -35.0824,
+        -1.6699
+      ]
+    },
+    {
+      "file": "sv_bldg_aw_homes_219.png",
+      "label": "交差点から給油所のキャノピー越しの家並み",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 207,
+      "vfov": 15,
+      "t": 90,
+      "pitch": 0,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,207h,90t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,207h,90t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        207,
+        90
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,15y,207h,90t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D207!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "aw",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_ax_homes_202.png",
+      "label": "グリッドから給油所付近を拡大して遮られる範囲を確認",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 214,
+      "vfov": 15,
+      "t": 89,
+      "pitch": -1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,15y,214h,89t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,15y,214h,89t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        214,
+        89
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,15y,214h,89t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D1%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D214!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ax",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_ay_low_009.png",
+      "label": "店舗越しの低棟と白タイルの南側の壁",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 10,
+      "vfov": 19,
+      "t": 95,
+      "pitch": 5,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,19y,10h,95t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796413,139.2354627,3a,19y,10h,95t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        19,
+        10,
+        95
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796413,139.2354627,101a,19y,10h,95t/data=!3m7!1e1!3m5!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3DjkF0AsV7lbSWsIzcKUPkZA%26yaw%3D10!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ay",
+      "xyz_m": [
+        -39.7353,
+        15.6772,
+        0.0059
+      ]
+    },
+    {
+      "file": "sv_bldg_az_low_316.png",
+      "label": "白い3階の東面と背後の低い茶色の外廊下",
+      "panoid": "W4wqF5iEdoCt3eZB07lR5w",
+      "lat": 35.3798749,
+      "lon": 139.2359213,
+      "heading": 307,
+      "vfov": 24,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3798749,139.2359213,3a,24y,307h,96t/data=!3m6!1e1!3m4!1sW4wqF5iEdoCt3eZB07lR5w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3798749,139.2359213,3a,24y,307h,96t/data=!3m6!1e1!3m4!1sW4wqF5iEdoCt3eZB07lR5w!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        24,
+        307,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3798749,139.2359213,103a,24y,307h,96t/data=!3m7!1e1!3m5!1sW4wqF5iEdoCt3eZB07lR5w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DW4wqF5iEdoCt3eZB07lR5w%26yaw%3D307!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "az",
+      "xyz_m": [
+        1.9354,
+        41.5952,
+        1.9159
+      ]
+    },
+    {
+      "file": "sv_bldg_ba_far_270.png",
+      "label": "交差点から国道西の消失点を拡大、広告の見える範囲",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 267,
+      "vfov": 15,
+      "t": 91,
+      "pitch": 1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,267h,91t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,267h,91t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        267,
+        91
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,15y,267h,91t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-1%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D267!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ba",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_bb_far_275.png",
+      "label": "国道西向きの道路上から遠景の広告と屋根",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "heading": 272,
+      "vfov": 15,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,15y,272h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796342,139.2351034,3a,15y,272h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        272,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796342,139.2351034,101a,15y,272h,92t/data=!3m7!1e1!3m5!1s4u-WhcFu7kB5T1qXkbecdw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3D4u-WhcFu7kB5T1qXkbecdw%26yaw%3D272!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bb",
+      "xyz_m": [
+        -72.3831,
+        14.8895,
+        -0.0241
+      ]
+    },
+    {
+      "file": "sv_bldg_bc_rest_282.png",
+      "label": "黄楕円の広告と橙屋根・国道沿いの遠景",
+      "panoid": "J0vVxHx4M6Uy7uWFNOOlwg",
+      "lat": 35.379702,
+      "lon": 139.2346402,
+      "heading": 282,
+      "vfov": 15,
+      "t": 90,
+      "pitch": 0,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.379702,139.2346402,3a,15y,282h,90t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379702,139.2346402,3a,15y,282h,90t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        282,
+        90
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.379702,139.2346402,101a,15y,282h,90t/data=!3m7!1e1!3m5!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DJ0vVxHx4M6Uy7uWFNOOlwg%26yaw%3D282!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bc",
+      "xyz_m": [
+        -114.4717,
+        22.4119,
+        0.357
+      ]
+    },
+    {
+      "file": "sv_bldg_bd_rows_290.png",
+      "label": "低い住宅の見える面、外階段・屋根の形状と色",
+      "panoid": "ryq5hS-KfpOBL5QVdxuuDQ",
+      "lat": 35.3791105,
+      "lon": 139.2353551,
+      "heading": 277,
+      "vfov": 46,
+      "t": 89,
+      "pitch": -1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3791105,139.2353551,3a,46y,277h,89t/data=!3m6!1e1!3m4!1sryq5hS-KfpOBL5QVdxuuDQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37912,139.23535,3a,46y,277h,89t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        46,
+        277,
+        89
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3791105,139.2353551,99a,46y,277h,89t/data=!3m7!1e1!3m5!1sryq5hS-KfpOBL5QVdxuuDQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D1%26panoid%3Dryq5hS-KfpOBL5QVdxuuDQ%26yaw%3D277!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bd",
+      "xyz_m": [
+        -49.5123,
+        -43.215,
+        -2.4871
+      ]
+    },
+    {
+      "file": "sv_bldg_be_tower_290.png",
+      "label": "ガラス手すりと日除け下の各戸の違い",
+      "panoid": "zjVHoFfUx_TcNFsD6kxehQ",
+      "lat": 35.3789886,
+      "lon": 139.2351605,
+      "heading": 282,
+      "vfov": 15,
+      "t": 99,
+      "pitch": 9,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3789886,139.2351605,3a,15y,282h,99t/data=!3m6!1e1!3m4!1szjVHoFfUx_TcNFsD6kxehQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3789886,139.2351605,3a,15y,282h,99t/data=!3m6!1e1!3m4!1szjVHoFfUx_TcNFsD6kxehQ!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        282,
+        99
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3789886,139.2351605,97a,15y,282h,99t/data=!3m7!1e1!3m5!1szjVHoFfUx_TcNFsD6kxehQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-9%26panoid%3DzjVHoFfUx_TcNFsD6kxehQ%26yaw%3D282!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "be",
+      "xyz_m": [
+        -67.1947,
+        -56.7398,
+        -4.281
+      ]
+    },
+    {
+      "file": "sv_bldg_bf_shop_283.png",
+      "label": "グリッドから茶棟の間に写る白い塔と青い外壁",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 279,
+      "vfov": 17,
+      "t": 98,
+      "pitch": 8,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,17y,279h,98t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,17y,279h,98t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        17,
+        279,
+        98
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,17y,279h,98t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-8%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D279!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bf",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_bg_flat_293.png",
+      "label": "低い茶棟の外廊下とその後ろの塔",
+      "panoid": "hJBmDvrbrkcbHbT2nRWoqg",
+      "lat": 35.3799542,
+      "lon": 139.2359706,
+      "heading": 277,
+      "vfov": 15,
+      "t": 93,
+      "pitch": 3,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799542,139.2359706,3a,15y,277h,93t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799542,139.2359706,3a,15y,277h,93t/data=!3m6!1e1!3m4!1shJBmDvrbrkcbHbT2nRWoqg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        277,
+        93
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799542,139.2359706,104a,15y,277h,93t/data=!3m7!1e1!3m5!1shJBmDvrbrkcbHbT2nRWoqg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DhJBmDvrbrkcbHbT2nRWoqg%26yaw%3D277!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bg",
+      "xyz_m": [
+        6.4151,
+        50.3935,
+        2.5859
+      ]
+    },
+    {
+      "file": "sv_bldg_bh_tower_280.png",
+      "label": "ペット店背後の白い塔と青い胴部と独立看板",
+      "panoid": "J0vVxHx4M6Uy7uWFNOOlwg",
+      "lat": 35.379702,
+      "lon": 139.2346402,
+      "heading": 304,
+      "vfov": 19,
+      "t": 97,
+      "pitch": 7,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.379702,139.2346402,3a,19y,304h,97t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379702,139.2346402,3a,19y,304h,97t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        19,
+        304,
+        97
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.379702,139.2346402,101a,19y,304h,97t/data=!3m7!1e1!3m5!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-7%26panoid%3DJ0vVxHx4M6Uy7uWFNOOlwg%26yaw%3D304!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bh",
+      "xyz_m": [
+        -114.4717,
+        22.4119,
+        0.357
+      ]
+    },
+    {
+      "file": "sv_bldg_bi_panasonic_277.png",
+      "label": "西向きの歩道で見える青い縦看板と横看板の裏",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "heading": 284,
+      "vfov": 23,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,23y,284h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796342,139.2351034,3a,23y,284h,92t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        23,
+        284,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796342,139.2351034,101a,23y,284h,92t/data=!3m7!1e1!3m5!1s4u-WhcFu7kB5T1qXkbecdw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3D4u-WhcFu7kB5T1qXkbecdw%26yaw%3D284!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bi",
+      "xyz_m": [
+        -72.3831,
+        14.8895,
+        -0.0241
+      ]
+    },
+    {
+      "file": "sv_bldg_bj_panasonic_025.png",
+      "label": "通りの北縁の店舗誘導看板、赤茶集合住宅の廊下側",
+      "panoid": "WPO_oK1WsVOQqwU9zruvrQ",
+      "lat": 35.3796615,
+      "lon": 139.2348481,
+      "heading": 22,
+      "vfov": 72,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796615,139.2348481,3a,72y,22h,92t/data=!3m6!1e1!3m4!1sWPO_oK1WsVOQqwU9zruvrQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796615,139.2348481,3a,72y,22h,92t/data=!3m6!1e1!3m4!1sWPO_oK1WsVOQqwU9zruvrQ!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        72,
+        22,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796615,139.2348481,101a,72y,22h,92t/data=!3m7!1e1!3m5!1sWPO_oK1WsVOQqwU9zruvrQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DWPO_oK1WsVOQqwU9zruvrQ%26yaw%3D22!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bj",
+      "xyz_m": [
+        -95.5809,
+        17.9184,
+        -0.717
+      ]
+    },
+    {
+      "file": "sv_bldg_bk_panasonic_105.png",
+      "label": "ペット店を西から見通した先の車用品店の案内",
+      "panoid": "YTzeeBEtySleUEZm3yud2w",
+      "lat": 35.3797856,
+      "lon": 139.2343243,
+      "heading": 105,
+      "vfov": 23,
+      "t": 89,
+      "pitch": -1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797856,139.2343243,3a,23y,105h,89t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37966,139.23423,3a,23y,105h,89t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        23,
+        105,
+        89
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797856,139.2343243,101a,23y,105h,89t/data=!3m7!1e1!3m5!1sYTzeeBEtySleUEZm3yud2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D1%26panoid%3DYTzeeBEtySleUEZm3yud2w%26yaw%3D105!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bk",
+      "xyz_m": [
+        -143.176,
+        31.6873,
+        0.621
+      ]
+    },
+    {
+      "file": "sv_bldg_bl_tower_001.png",
+      "label": "白と青のビルの道路側、高い擁壁と3段の窓",
+      "panoid": "odoVZM0fkhErlitihycbRw",
+      "lat": 35.3799546,
+      "lon": 139.2337769,
+      "heading": 18,
+      "vfov": 52,
+      "t": 103,
+      "pitch": 13,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799546,139.2337769,3a,52y,18h,103t/data=!3m6!1e1!3m4!1sodoVZM0fkhErlitihycbRw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37995,139.23371,3a,52y,18h,103t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        52,
+        18,
+        103
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799546,139.2337769,102a,52y,18h,103t/data=!3m7!1e1!3m5!1sodoVZM0fkhErlitihycbRw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-13%26panoid%3DodoVZM0fkhErlitihycbRw%26yaw%3D18!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bl",
+      "xyz_m": [
+        -192.9155,
+        50.4379,
+        -0.812
+      ]
+    },
+    {
+      "file": "sv_bldg_bm_rest_249.png",
+      "label": "西方飲食店外壁と道路側の広告",
+      "panoid": "nPe0MKBcXyEo_hoOesmnMw",
+      "lat": 35.3799116,
+      "lon": 139.2339203,
+      "heading": 242,
+      "vfov": 43,
+      "t": 95,
+      "pitch": 5,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799116,139.2339203,3a,43y,242h,95t/data=!3m6!1e1!3m4!1snPe0MKBcXyEo_hoOesmnMw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3799,139.23385,3a,43y,242h,95t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        43,
+        242,
+        95
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799116,139.2339203,102a,43y,242h,95t/data=!3m7!1e1!3m5!1snPe0MKBcXyEo_hoOesmnMw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3DnPe0MKBcXyEo_hoOesmnMw%26yaw%3D242!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bm",
+      "xyz_m": [
+        -179.8854,
+        45.667,
+        -0.814
+      ]
+    },
+    {
+      "file": "sv_bldg_bn_mansion_291.png",
+      "label": "集合住宅の塔にあるNisshin・パレステージ・秦野の文字",
+      "panoid": "zjVHoFfUx_TcNFsD6kxehQ",
+      "lat": 35.3789886,
+      "lon": 139.2351605,
+      "heading": 284,
+      "vfov": 33,
+      "t": 108,
+      "pitch": 18,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3789886,139.2351605,3a,33y,284h,108t/data=!3m6!1e1!3m4!1szjVHoFfUx_TcNFsD6kxehQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3789886,139.2351605,3a,33y,284h,108t/data=!3m6!1e1!3m4!1szjVHoFfUx_TcNFsD6kxehQ!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        33,
+        284,
+        108
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3789886,139.2351605,97a,33y,284h,108t/data=!3m7!1e1!3m5!1szjVHoFfUx_TcNFsD6kxehQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-18%26panoid%3DzjVHoFfUx_TcNFsD6kxehQ%26yaw%3D284!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bn",
+      "xyz_m": [
+        -67.1947,
+        -56.7398,
+        -4.281
+      ]
+    },
+    {
+      "file": "sv_bldg_bo_rental_313.png",
+      "label": "賃貸募集の看板と駐輪用の丸屋根",
+      "panoid": "jkF0AsV7lbSWsIzcKUPkZA",
+      "lat": 35.3796413,
+      "lon": 139.2354627,
+      "heading": 311,
+      "vfov": 15,
+      "t": 88,
+      "pitch": -2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796413,139.2354627,3a,15y,311h,88t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796413,139.2354627,3a,15y,311h,88t/data=!3m6!1e1!3m4!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        311,
+        88
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796413,139.2354627,101a,15y,311h,88t/data=!3m7!1e1!3m5!1sjkF0AsV7lbSWsIzcKUPkZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D2%26panoid%3DjkF0AsV7lbSWsIzcKUPkZA%26yaw%3D311!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bo",
+      "xyz_m": [
+        -39.7353,
+        15.6772,
+        0.0059
+      ]
+    },
+    {
+      "file": "sv_bldg_bp_car_286.png",
+      "label": "国道西向きで見える青い縦看板と横看板の裏",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "heading": 283,
+      "vfov": 15,
+      "t": 91,
+      "pitch": 1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,15y,283h,91t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796342,139.2351034,3a,15y,283h,91t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        283,
+        91
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796342,139.2351034,101a,15y,283h,91t/data=!3m7!1e1!3m5!1s4u-WhcFu7kB5T1qXkbecdw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-1%26panoid%3D4u-WhcFu7kB5T1qXkbecdw%26yaw%3D283!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bp",
+      "xyz_m": [
+        -72.3831,
+        14.8895,
+        -0.0241
+      ]
+    },
+    {
+      "file": "sv_bldg_bq_car_110.png",
+      "label": "ペット店から東へ向くと見える青い縦看板と石庄庵の誘導",
+      "panoid": "J0vVxHx4M6Uy7uWFNOOlwg",
+      "lat": 35.379702,
+      "lon": 139.2346402,
+      "heading": 105,
+      "vfov": 25,
+      "t": 88,
+      "pitch": -2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.379702,139.2346402,3a,25y,105h,88t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379702,139.2346402,3a,25y,105h,88t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        25,
+        105,
+        88
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.379702,139.2346402,101a,25y,105h,88t/data=!3m7!1e1!3m5!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D2%26panoid%3DJ0vVxHx4M6Uy7uWFNOOlwg%26yaw%3D105!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bq",
+      "xyz_m": [
+        -114.4717,
+        22.4119,
+        0.357
+      ]
+    },
+    {
+      "file": "sv_bldg_br_flats_122.png",
+      "label": "アイエンスの先から北面の一部が見える集合住宅",
+      "panoid": "J0vVxHx4M6Uy7uWFNOOlwg",
+      "lat": 35.379702,
+      "lon": 139.2346402,
+      "heading": 124,
+      "vfov": 60,
+      "t": 98,
+      "pitch": 8,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.379702,139.2346402,3a,60y,124h,98t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.379702,139.2346402,3a,60y,124h,98t/data=!3m6!1e1!3m4!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        60,
+        124,
+        98
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.379702,139.2346402,101a,60y,124h,98t/data=!3m7!1e1!3m5!1sJ0vVxHx4M6Uy7uWFNOOlwg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-8%26panoid%3DJ0vVxHx4M6Uy7uWFNOOlwg%26yaw%3D124!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "br",
+      "xyz_m": [
+        -114.4717,
+        22.4119,
+        0.357
+      ]
+    },
+    {
+      "file": "sv_bldg_bs_tower_008.png",
+      "label": "西にある白い角塔、青い3階建ての道路側",
+      "panoid": "odoVZM0fkhErlitihycbRw",
+      "lat": 35.3799546,
+      "lon": 139.2337769,
+      "heading": 12,
+      "vfov": 60,
+      "t": 124,
+      "pitch": 34,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3799546,139.2337769,3a,60y,12h,124t/data=!3m6!1e1!3m4!1sodoVZM0fkhErlitihycbRw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.37995,139.23371,3a,60y,12h,124t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        60,
+        12,
+        124
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3799546,139.2337769,102a,60y,12h,124t/data=!3m7!1e1!3m5!1sodoVZM0fkhErlitihycbRw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-34%26panoid%3DodoVZM0fkhErlitihycbRw%26yaw%3D12!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bs",
+      "xyz_m": [
+        -192.9155,
+        50.4379,
+        -0.812
+      ]
+    },
+    {
+      "file": "sv_bldg_bt_tower_314.png",
+      "label": "西にある白い角塔・ツクイの独立看板と位置関係",
+      "panoid": "YTzeeBEtySleUEZm3yud2w",
+      "lat": 35.3797856,
+      "lon": 139.2343243,
+      "heading": 313,
+      "vfov": 34,
+      "t": 102,
+      "pitch": 12,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797856,139.2343243,3a,34y,313h,102t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3797856,139.2343243,3a,34y,313h,102t/data=!3m6!1e1!3m4!1sYTzeeBEtySleUEZm3yud2w!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        34,
+        313,
+        102
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797856,139.2343243,101a,34y,313h,102t/data=!3m7!1e1!3m5!1sYTzeeBEtySleUEZm3yud2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-12%26panoid%3DYTzeeBEtySleUEZm3yud2w%26yaw%3D313!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bt",
+      "xyz_m": [
+        -143.176,
+        31.6873,
+        0.621
+      ]
+    },
+    {
+      "file": "sv_bldg_bv_gap3_303.png",
+      "label": "北西の隙間、交差点東の別角度から白い建物の帯と横桟窓",
+      "panoid": "KPes85Uu2Z2QIQ296tuqQw",
+      "lat": 35.3797513,
+      "lon": 139.2358518,
+      "heading": 304,
+      "vfov": 22,
+      "t": 95,
+      "pitch": 5,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3797513,139.2358518,3a,22y,304h,95t/data=!3m6!1e1!3m4!1sKPes85Uu2Z2QIQ296tuqQw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3797513,139.2358518,3a,22y,304h,95t/data=!3m6!1e1!3m4!1sKPes85Uu2Z2QIQ296tuqQw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        22,
+        304,
+        95
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3797513,139.2358518,102a,22y,304h,95t/data=!3m7!1e1!3m5!1sKPes85Uu2Z2QIQ296tuqQw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3DKPes85Uu2Z2QIQ296tuqQw%26yaw%3D304!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "bv",
+      "xyz_m": [
+        -4.3797,
+        27.8817,
+        1.029
+      ]
+    },
+    {
+      "file": "sv_bldg_cb_white_062.png",
+      "label": "白い建物と茶色い切妻住宅の背面・側面",
+      "panoid": "2VFnG8Cj5pCnZYFjZMcttg",
+      "lat": 35.3801909,
+      "lon": 139.2345233,
+      "heading": 64,
+      "vfov": 60,
+      "t": 94,
+      "pitch": 4,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2024年4月",
+      "url": "https://www.google.com/maps/@35.3801909,139.2345233,3a,60y,64h,94t/data=!3m6!1e1!3m4!1s2VFnG8Cj5pCnZYFjZMcttg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.38009,139.23471,3a,60y,64h,94t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        60,
+        64,
+        94
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3801909,139.2345233,102a,60y,64h,94t/data=!3m7!1e1!3m5!1s2VFnG8Cj5pCnZYFjZMcttg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-4%26panoid%3D2VFnG8Cj5pCnZYFjZMcttg%26yaw%3D64!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cb",
+      "xyz_m": [
+        -125.0938,
+        76.6554,
+        1.013
+      ]
+    },
+    {
+      "file": "sv_bldg_cd_blue_269.png",
+      "label": "白い建物と橙色の建物を県道北側から別々に確認",
+      "panoid": "6vXDaH_5QYODcImtwkJXhw",
+      "lat": 35.3805584,
+      "lon": 139.2362311,
+      "heading": 277,
+      "vfov": 45,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3805584,139.2362311,3a,45y,277h,92t/data=!3m6!1e1!3m4!1s6vXDaH_5QYODcImtwkJXhw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3805584,139.2362311,3a,45y,277h,92t/data=!3m6!1e1!3m4!1s6vXDaH_5QYODcImtwkJXhw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        45,
+        277,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3805584,139.2362311,108a,45y,277h,92t/data=!3m7!1e1!3m5!1s6vXDaH_5QYODcImtwkJXhw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3D6vXDaH_5QYODcImtwkJXhw%26yaw%3D277!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cd",
+      "xyz_m": [
+        30.0854,
+        117.4295,
+        2.8
+      ]
+    },
+    {
+      "file": "sv_bldg_cg_white_309.png",
+      "label": "白い陸屋根、暗い三角妻、その背後の橙色の屋根帯",
+      "panoid": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "lat": 35.3796806,
+      "lon": 139.2357816,
+      "heading": 309,
+      "vfov": 15,
+      "t": 94,
+      "pitch": 4,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,309h,94t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796806,139.2357816,3a,15y,309h,94t/data=!3m6!1e1!3m4!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        15,
+        309,
+        94
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796806,139.2357816,102a,15y,309h,94t/data=!3m7!1e1!3m5!1sXh1Y5wm4-yUdQDFwjSLaBw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-4%26panoid%3DXh1Y5wm4-yUdQDFwjSLaBw%26yaw%3D309!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cg",
+      "xyz_m": [
+        -10.7584,
+        20.0376,
+        0.7159
+      ]
+    },
+    {
+      "file": "sv_bldg_ch_row_075.png",
+      "label": "灰青の寄棟住宅の路地側の玄関・壁",
+      "panoid": "Xvjy7sJ6yD6-Fe8JeZTelA",
+      "lat": 35.38063,
+      "lon": 139.2353845,
+      "heading": 80,
+      "vfov": 80,
+      "t": 96,
+      "pitch": 6,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2024年4月",
+      "url": "https://www.google.com/maps/@35.38063,139.2353845,3a,80y,80h,96t/data=!3m6!1e1!3m4!1sXvjy7sJ6yD6-Fe8JeZTelA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.38063,139.2353845,3a,80y,80h,96t/data=!3m6!1e1!3m4!1sXvjy7sJ6yD6-Fe8JeZTelA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        80,
+        80,
+        96
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.38063,139.2353845,102a,80y,80h,96t/data=!3m7!1e1!3m5!1sXvjy7sJ6yD6-Fe8JeZTelA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6%26panoid%3DXvjy7sJ6yD6-Fe8JeZTelA%26yaw%3D80!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "ch",
+      "xyz_m": [
+        -46.8409,
+        125.3735,
+        2.8
+      ]
+    },
+    {
+      "file": "sv_bldg_cl_gap_345.png",
+      "label": "国道西側から確認した橙色の帯、独立した2階の外壁",
+      "panoid": "4u-WhcFu7kB5T1qXkbecdw",
+      "lat": 35.3796342,
+      "lon": 139.2351034,
+      "heading": 337,
+      "vfov": 43,
+      "t": 95,
+      "pitch": 5,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3796342,139.2351034,3a,43y,337h,95t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3796342,139.2351034,3a,43y,337h,95t/data=!3m6!1e1!3m4!1s4u-WhcFu7kB5T1qXkbecdw!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        43,
+        337,
+        95
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3796342,139.2351034,101a,43y,337h,95t/data=!3m7!1e1!3m5!1s4u-WhcFu7kB5T1qXkbecdw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5%26panoid%3D4u-WhcFu7kB5T1qXkbecdw%26yaw%3D337!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cl",
+      "xyz_m": [
+        -72.3831,
+        14.8895,
+        -0.0241
+      ]
+    },
+    {
+      "file": "sv_bldg_cn_east_322.png",
+      "label": "敷地北東の道から垣越しに並ぶ戸建ての屋根",
+      "panoid": "Vd0mu2EB0H2fhUXnKhMVAA",
+      "lat": 35.3800329,
+      "lon": 139.236017,
+      "heading": 325,
+      "vfov": 26,
+      "t": 93,
+      "pitch": 3,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3800329,139.236017,3a,26y,325h,93t/data=!3m6!1e1!3m4!1sVd0mu2EB0H2fhUXnKhMVAA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3800329,139.236017,3a,26y,325h,93t/data=!3m6!1e1!3m4!1sVd0mu2EB0H2fhUXnKhMVAA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        26,
+        325,
+        93
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3800329,139.236017,104a,26y,325h,93t/data=!3m7!1e1!3m5!1sVd0mu2EB0H2fhUXnKhMVAA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3%26panoid%3DVd0mu2EB0H2fhUXnKhMVAA%26yaw%3D325!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cn",
+      "xyz_m": [
+        10.6312,
+        59.1253,
+        2.147
+      ]
+    },
+    {
+      "file": "sv_bldg_cp_east_269.png",
+      "label": "東から見た灰青の寄棟住宅の軒先、側壁と窓",
+      "panoid": "6vXDaH_5QYODcImtwkJXhw",
+      "lat": 35.3805584,
+      "lon": 139.2362311,
+      "heading": 275,
+      "vfov": 37,
+      "t": 91,
+      "pitch": 1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3805584,139.2362311,3a,37y,275h,91t/data=!3m6!1e1!3m4!1s6vXDaH_5QYODcImtwkJXhw!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.38051,139.23618,3a,37y,275h,91t/data=!3m1!1e1?hl=ja",
+      "actualCamera": [
+        37,
+        275,
+        91
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3805584,139.2362311,108a,37y,275h,91t/data=!3m7!1e1!3m5!1s6vXDaH_5QYODcImtwkJXhw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-1%26panoid%3D6vXDaH_5QYODcImtwkJXhw%26yaw%3D275!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cp",
+      "xyz_m": [
+        30.0854,
+        117.4295,
+        2.8
+      ]
+    },
+    {
+      "file": "sv_bldg_cq_south_205.png",
+      "label": "給油所の南から茶色い長い建物の妻、白い家の灰瓦を識別",
+      "panoid": "haQx68NdPyAz2OjF6qDbdg",
+      "lat": 35.3791838,
+      "lon": 139.2354719,
+      "heading": 209,
+      "vfov": 52,
+      "t": 91,
+      "pitch": 1,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3791838,139.2354719,3a,52y,209h,91t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3791838,139.2354719,3a,52y,209h,91t/data=!3m6!1e1!3m4!1shaQx68NdPyAz2OjF6qDbdg!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        52,
+        209,
+        91
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3791838,139.2354719,99a,52y,209h,91t/data=!3m7!1e1!3m5!1shaQx68NdPyAz2OjF6qDbdg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-1%26panoid%3DhaQx68NdPyAz2OjF6qDbdg%26yaw%3D209!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cq",
+      "xyz_m": [
+        -38.8993,
+        -35.0824,
+        -1.6699
+      ]
+    },
+    {
+      "file": "sv_bldg_cs_south_170.png",
+      "label": "南の道路から茶色い窓と、灰瓦の家の白い妻・側壁を確認",
+      "panoid": "ryq5hS-KfpOBL5QVdxuuDQ",
+      "lat": 35.3791105,
+      "lon": 139.2353551,
+      "heading": 160,
+      "vfov": 83,
+      "t": 94,
+      "pitch": 4,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3791105,139.2353551,3a,83y,160h,94t/data=!3m6!1e1!3m4!1sryq5hS-KfpOBL5QVdxuuDQ!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3791105,139.2353551,3a,83y,160h,94t/data=!3m6!1e1!3m4!1sryq5hS-KfpOBL5QVdxuuDQ!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        83,
+        160,
+        94
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3791105,139.2353551,99a,83y,160h,94t/data=!3m7!1e1!3m5!1sryq5hS-KfpOBL5QVdxuuDQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-4%26panoid%3Dryq5hS-KfpOBL5QVdxuuDQ%26yaw%3D160!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "key": "cs",
+      "xyz_m": [
+        -49.5123,
+        -43.215,
+        -2.4871
+      ]
+    },
+    {
+      "file": "sv_bldg_cu_crossing_000.png",
+      "label": "交差点中心に近い南東側・0°",
+      "panoid": "giqdVedb0Kt9wMsCc5KwVA",
+      "lat": 35.3794994,
+      "lon": 139.2359673,
+      "heading": 0,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,0h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,0h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        0,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3794994,139.2359673,102a,85y,92t/data=!3m7!1e1!3m5!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DgiqdVedb0Kt9wMsCc5KwVA%26yaw%3D0!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "note": "国道南東側の側道。交差点中心35.379583,139.235866から約13.07m。",
+      "key": "cu",
+      "xyz_m": [
+        6.1152,
+        -0.0666,
+        1.1175
+      ]
+    },
+    {
+      "file": "sv_bldg_cv_crossing_090.png",
+      "label": "交差点中心に近い南東側・90°",
+      "panoid": "giqdVedb0Kt9wMsCc5KwVA",
+      "lat": 35.3794994,
+      "lon": 139.2359673,
+      "heading": 90,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,90h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,90h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        90,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3794994,139.2359673,102a,85y,90h,92t/data=!3m7!1e1!3m5!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DgiqdVedb0Kt9wMsCc5KwVA%26yaw%3D90!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "note": "国道南東側の側道。交差点中心35.379583,139.235866から約13.07m。",
+      "key": "cv",
+      "xyz_m": [
+        6.1152,
+        -0.0666,
+        1.1175
+      ]
+    },
+    {
+      "file": "sv_bldg_cw_crossing_180.png",
+      "label": "交差点中心に近い南東側・180°",
+      "panoid": "giqdVedb0Kt9wMsCc5KwVA",
+      "lat": 35.3794994,
+      "lon": 139.2359673,
+      "heading": 180,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,180h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,180h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        180,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3794994,139.2359673,102a,85y,180h,92t/data=!3m7!1e1!3m5!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DgiqdVedb0Kt9wMsCc5KwVA%26yaw%3D180!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "note": "国道南東側の側道。交差点中心35.379583,139.235866から約13.07m。",
+      "key": "cw",
+      "xyz_m": [
+        6.1152,
+        -0.0666,
+        1.1175
+      ]
+    },
+    {
+      "file": "sv_bldg_cx_crossing_270.png",
+      "label": "交差点中心に近い南東側・270°",
+      "panoid": "giqdVedb0Kt9wMsCc5KwVA",
+      "lat": 35.3794994,
+      "lon": 139.2359673,
+      "heading": 270,
+      "vfov": 85,
+      "t": 92,
+      "pitch": 2,
+      "width": 1500,
+      "height": 1000,
+      "capture": "2025年7月",
+      "url": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,270h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "requestURL": "https://www.google.com/maps/@35.3794994,139.2359673,3a,85y,270h,92t/data=!3m6!1e1!3m4!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!7i16384!8i8192?hl=ja",
+      "actualCamera": [
+        85,
+        270,
+        92
+      ],
+      "finalUrl": "https://www.google.com/maps/@35.3794994,139.2359673,102a,85y,270h,92t/data=!3m7!1e1!3m5!1sgiqdVedb0Kt9wMsCc5KwVA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-2%26panoid%3DgiqdVedb0Kt9wMsCc5KwVA%26yaw%3D270!7i16384!8i8192?hl=ja&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "note": "国道南東側の側道。交差点中心35.379583,139.235866から約13.07m。",
+      "key": "cx",
+      "xyz_m": [
+        6.1152,
+        -0.0666,
+        1.1175
+      ]
+    }
+  ],
+  "aerial": {
+    "bounds": [
+      -270,
+      -125,
+      25,
+      145
+    ],
+    "width_m": 295,
+    "center_xy": [
+      -122.5,
+      10
+    ],
+    "render_px": [
+      1475,
+      1350
+    ],
+    "north_up": true
+  },
+  "status": "単体の制作元。ゲームへの配置、変換、ベイクは実施していない。",
+  "artwork": "自作の壁・窓・設備の原画は draw_surfaces.py、店舗の表示は draw_shop_signs.py。写真は比較のみ。",
+  "dimensions_basis": "写真の軒先を複数視点で照合。建物の輪郭は写真と空中写真、両建物台帳で照合。位置・寸法は推定。",
+  "limitations": "交差点とグリッド側を優先。遮られた室内、背面の窓割り、屋上設備の裏側と外壁製品は不明。",
+  "references": [
+    "https://maps.gsi.go.jp/development/ichiran.html#seamlessphoto",
+    "https://www.pet-coo.com/shop/shop-detail/?sid=1258",
+    "https://www.pref.aichi.jp/uploaded/attachment/275476.pdf"
+  ],
+  "game_faces": {
+    "total": 14893,
+    "per_building": {
+      "N1": 2572,
+      "N2": 1590,
+      "N3": 1292,
+      "N4": 70,
+      "N5": 888,
+      "N6": 100,
+      "N7": 50,
+      "N8": 96,
+      "N9": 50,
+      "S1": 5266,
+      "S2": 234,
+      "S3": 118,
+      "S4": 118,
+      "S5": 118,
+      "S6": 34,
+      "S7": 66,
+      "W1": 608,
+      "W2": 192,
+      "W3": 128,
+      "W4": 654,
+      "W5": 361,
+      "W6": 28,
+      "W7": 44,
+      "W8": 28,
+      "W9": 28,
+      "W10": 122,
+      "W11": 38
+    }
+  },
+  "artwork_files": [
+    "//artwork/aiens_siding.png",
+    "//artwork/animal_clinic.png",
+    "//artwork/brown_mosaic.png",
+    "//artwork/condenser.png",
+    "//artwork/drinks.png",
+    "//artwork/grey_brown_tile.png",
+    "//artwork/office_posters.png",
+    "//artwork/pale_grey_roof.png",
+    "//artwork/retaining_blocks.png",
+    "//artwork/roof_tiles.png",
+    "//artwork/sash_curtain.png",
+    "//artwork/sash_lace.png",
+    "//artwork/sash_smoke.png",
+    "//artwork/shop_aiens.png",
+    "//artwork/shop_aiens_flag.png",
+    "//artwork/shop_jolly.png",
+    "//artwork/shop_jolly_entry.png",
+    "//artwork/shop_jolly_wall.png",
+    "//artwork/shop_kfc.png",
+    "//artwork/shop_panasonic.png",
+    "//artwork/shop_panasonic_vertical.png",
+    "//artwork/shop_panasonic_vertical_etc.png",
+    "//artwork/shop_pet_canopy.png",
+    "//artwork/shop_pet_flag.png",
+    "//artwork/shop_pet_front.png",
+    "//artwork/shop_pet_pylon.png",
+    "//artwork/shop_pet_roof.png",
+    "//artwork/shop_pet_roof_ja.png",
+    "//artwork/shop_pet_wall.png",
+    "//artwork/shop_rental.png",
+    "//artwork/shop_soba.png",
+    "//artwork/shop_summer_pasta.png",
+    "//artwork/shopglass0.png",
+    "//artwork/shopglass1.png",
+    "//artwork/shopglass2.png",
+    "//artwork/shutter.png",
+    "//artwork/smoked_railing.png",
+    "//artwork/tower_name.png",
+    "//artwork/white_ceramic.png",
+    "//artwork/white_transom.png"
+  ]
+}

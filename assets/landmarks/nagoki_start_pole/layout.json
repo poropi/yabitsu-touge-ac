@@ -1,0 +1,2419 @@
+{
+  "origin_lat_lon": [
+    35.3795,
+    139.2359
+  ],
+  "axis": "東X・北Y・上Z、m、方位は真北0°から時計回り。O05の原点と共通。",
+  "positions": "位置・寸法は2025年7月優先の街路画像からの推定。xyの表示桁数は配置を再現するためのもの。回路の資料は使用せず、視覚上の束と取り付け位置を記録。",
+  "poles": [
+    {
+      "id": "NW1",
+      "xy": [
+        -5.303,
+        33.192
+      ],
+      "lat_lon": [
+        35.37979916,
+        139.23584164
+      ],
+      "base_z": -0.407,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "北西・信号と変圧器の共架",
+      "kind": "distribution",
+      "height": 11.6,
+      "radius": 0.2,
+      "top_radius": 0.094,
+      "arm_heading": 109,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "transformer",
+        "switch",
+        "conduit",
+        "steps",
+        "plate",
+        "faded_stripe"
+      ],
+      "references": [
+        "c",
+        "g",
+        "detail_nw1",
+        "f"
+      ],
+      "confidence": "写真推定。O07の柱芯・高さ・地際を継承。",
+      "extension_height": 13.9,
+      "transformer_height": 8.94,
+      "equipment_heading": 109
+    },
+    {
+      "id": "N1",
+      "xy": [
+        6.747,
+        59.326
+      ],
+      "lat_lon": [
+        35.38003471,
+        139.23597425
+      ],
+      "base_z": 1.773,
+      "ground_reference": "WALK_NW",
+      "label": "北口・店名の札と小形灯",
+      "kind": "distribution",
+      "height": 13,
+      "radius": 0.19,
+      "top_radius": 0.094,
+      "arm_heading": 98,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "steps",
+        "plate",
+        "conduit",
+        "lamp",
+        "shop_sign"
+      ],
+      "references": [
+        "b_m",
+        "pole_n1",
+        "in_n_approach"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "lamp_heading": 89,
+      "lamp_height": 5.53,
+      "shop_sign_height": 1.71,
+      "shop_sign_heading": 202,
+      "shop_sign_width": 0.28,
+      "shop_sign_size_z": 1.54
+    },
+    {
+      "id": "N2",
+      "xy": [
+        12.932,
+        76.489
+      ],
+      "lat_lon": [
+        35.3801894,
+        139.23604232
+      ],
+      "base_z": 3.06,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "北・畑沿いの上段腕金",
+      "kind": "distribution",
+      "height": 11.85,
+      "radius": 0.185,
+      "top_radius": 0.094,
+      "arm_heading": 105,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "steps",
+        "plate"
+      ],
+      "references": [
+        "north_reg",
+        "guide_long",
+        "b_m",
+        "detail_nroad",
+        "pole_n2",
+        "head_n2"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。"
+    },
+    {
+      "id": "N3",
+      "xy": [
+        25.234,
+        118.789
+      ],
+      "lat_lon": [
+        35.38057065,
+        139.23617771
+      ],
+      "base_z": 5.109,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "北端・電光案内の隣の配電柱",
+      "kind": "distribution",
+      "height": 11.8,
+      "radius": 0.185,
+      "top_radius": 0.094,
+      "arm_heading": 103,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "switch",
+        "conduit",
+        "guy",
+        "steps",
+        "plate"
+      ],
+      "references": [
+        "field_northside",
+        "check_n3_ahead",
+        "check_n3_south",
+        "field_northwest",
+        "pole_n3"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "guy_heading": 292,
+      "guy_length": 3.8,
+      "switch_height": 9.65
+    },
+    {
+      "id": "NE1",
+      "xy": [
+        18.869,
+        55.947
+      ],
+      "lat_lon": [
+        35.38000425,
+        139.23610766
+      ],
+      "base_z": 2.128,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "北東・白い事務所の奥",
+      "kind": "distribution",
+      "height": 10.9,
+      "radius": 0.155,
+      "top_radius": 0.09,
+      "arm_heading": 113,
+      "fittings": [
+        "steps",
+        "plate"
+      ],
+      "references": [
+        "f",
+        "guide_long",
+        "guide_front_near",
+        "pole_ne1",
+        "head_ne1"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。"
+    },
+    {
+      "id": "Y1",
+      "xy": [
+        -12.546,
+        57.723
+      ],
+      "lat_lon": [
+        35.38002026,
+        139.23576193
+      ],
+      "base_z": -0.166,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "セブンの駐車場奥・引込柱",
+      "kind": "distribution",
+      "height": 9.55,
+      "radius": 0.13,
+      "top_radius": 0.085,
+      "arm_heading": 348,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "switch",
+        "conduit",
+        "plate",
+        "box"
+      ],
+      "references": [
+        "h",
+        "b_ar",
+        "detail_yard",
+        "pole_y1"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "switch_height": 7.85
+    },
+    {
+      "id": "Y2",
+      "xy": [
+        0.254,
+        54.176
+      ],
+      "lat_lon": [
+        35.37998829,
+        139.2359028
+      ],
+      "base_z": 0.307,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "セブンの駐車場北東・二段腕の白い柱",
+      "kind": "yard_light",
+      "height": 4.4,
+      "radius": 0.0725,
+      "top_radius": 0.067,
+      "arm_heading": 230,
+      "fittings": [
+        "lamp",
+        "box"
+      ],
+      "references": [
+        "yard_camera_s",
+        "yard_camera_n",
+        "h"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "lamp_headings": [
+        226,
+        164
+      ],
+      "lamp_heights": [
+        4.36,
+        3.9
+      ]
+    },
+    {
+      "id": "OS",
+      "xy": [
+        8.255,
+        35.601
+      ],
+      "lat_lon": [
+        35.37982087,
+        139.23599085
+      ],
+      "base_z": 0.183,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "白い事務所角看板上の引込管",
+      "kind": "mast_extension",
+      "height": 5.9,
+      "radius": 0.031,
+      "top_radius": 0.022,
+      "arm_heading": 36,
+      "fittings": [],
+      "references": [
+        "f",
+        "b_i"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "start_height": 3.85
+    },
+    {
+      "id": "WN1",
+      "xy": [
+        -35.552,
+        20.498
+      ],
+      "lat_lon": [
+        35.37968475,
+        139.23550874
+      ],
+      "base_z": -1.78,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "国道北側・駐車場の出入口",
+      "kind": "distribution",
+      "height": 10.7,
+      "radius": 0.17,
+      "top_radius": 0.094,
+      "arm_heading": 2,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "steps",
+        "plate",
+        "conduit"
+      ],
+      "references": [
+        "pole_wn1",
+        "d",
+        "in_w",
+        "detail_west"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。"
+    },
+    {
+      "id": "WN2",
+      "xy": [
+        -72.665,
+        20.312
+      ],
+      "lat_lon": [
+        35.37968307,
+        139.2351003
+      ],
+      "base_z": -1.816,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "国道北側・草地前の二本斜柱",
+      "kind": "distribution",
+      "height": 12.95,
+      "radius": 0.2,
+      "top_radius": 0.094,
+      "arm_heading": 3,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "steps",
+        "plate",
+        "conduit",
+        "brace_pair"
+      ],
+      "references": [
+        "pole_wn2",
+        "west_detect_back",
+        "west_in_board_near"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "brace_offsets": [
+        [
+          -1.1,
+          3.8
+        ],
+        [
+          -2.15,
+          5.7
+        ]
+      ]
+    },
+    {
+      "id": "WU",
+      "xy": [
+        -69.784,
+        4.66
+      ],
+      "lat_lon": [
+        35.379542,
+        139.235132
+      ],
+      "base_z": -1.517,
+      "ground_reference": "WALK_SW",
+      "label": "国道南側・感知器隣の共架柱",
+      "kind": "distribution",
+      "height": 11.8,
+      "radius": 0.17,
+      "top_radius": 0.094,
+      "arm_heading": 353,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "steps",
+        "plate",
+        "conduit"
+      ],
+      "references": [
+        "west_detect_front",
+        "west_detect_back",
+        "detail_wu"
+      ],
+      "confidence": "写真推定。O07の柱芯・高さ・地際を継承。",
+      "extension_height": 12.45,
+      "extension_heading": 255
+    },
+    {
+      "id": "WS2",
+      "xy": [
+        -87.227,
+        7.73
+      ],
+      "lat_lon": [
+        35.37956967,
+        139.23494004
+      ],
+      "base_z": -1.6,
+      "ground_reference": "WALK_SW",
+      "label": "国道西・集合住宅前の柱",
+      "kind": "distribution",
+      "height": 12.5,
+      "radius": 0.185,
+      "top_radius": 0.094,
+      "arm_heading": 352,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "transformer",
+        "guy",
+        "steps",
+        "plate"
+      ],
+      "references": [
+        "pole_ws2",
+        "west_detect_back",
+        "west_reverse"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "guy_heading": 231,
+      "guy_length": 2.95,
+      "equipment_heading": 107,
+      "transformer_height": 8.9
+    },
+    {
+      "id": "G1",
+      "xy": [
+        -22.463,
+        2.242
+      ],
+      "lat_lon": [
+        35.37952021,
+        139.23565279
+      ],
+      "base_z": -1.592,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "南西・給油所価格板の脇",
+      "kind": "distribution",
+      "height": 12.15,
+      "radius": 0.2,
+      "top_radius": 0.094,
+      "arm_heading": 108,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "transformer",
+        "switch",
+        "steps",
+        "plate",
+        "conduit"
+      ],
+      "references": [
+        "a",
+        "b_cx",
+        "in_w",
+        "detail_gas",
+        "up_sw"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "equipment_heading": 279,
+      "transformer_height": 8.62
+    },
+    {
+      "id": "G2",
+      "xy": [
+        -34.153,
+        -17.782
+      ],
+      "lat_lon": [
+        35.37933973,
+        139.23552413
+      ],
+      "base_z": -1.949,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "南西・給油所の白壁沿い",
+      "kind": "distribution",
+      "height": 12.05,
+      "radius": 0.185,
+      "top_radius": 0.094,
+      "arm_heading": 112,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "transformer",
+        "switch",
+        "conduit",
+        "steps",
+        "plate"
+      ],
+      "references": [
+        "road_s",
+        "south_in_guide_mid",
+        "pole_g2",
+        "head_g2"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "equipment_heading": 132,
+      "transformer_height": 9.18
+    },
+    {
+      "id": "S1",
+      "xy": [
+        -11.985,
+        -21.738
+      ],
+      "lat_lon": [
+        35.37930407,
+        139.2357681
+      ],
+      "base_z": -1.919,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "南東・茶店の前、路地先の柱",
+      "kind": "distribution",
+      "height": 13.0,
+      "radius": 0.185,
+      "top_radius": 0.094,
+      "arm_heading": 110,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "transformer",
+        "steps",
+        "plate",
+        "conduit",
+        "box"
+      ],
+      "references": [
+        "b_cx",
+        "a",
+        "pole_s1",
+        "head_s1",
+        "se_warn"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "equipment_heading": 112,
+      "transformer_height": 11.25
+    },
+    {
+      "id": "S2",
+      "xy": [
+        -33.872,
+        -39.636
+      ],
+      "lat_lon": [
+        35.37914276,
+        139.23552723
+      ],
+      "base_z": -2.909,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "南・住宅側の壁沿い",
+      "kind": "distribution",
+      "height": 12.55,
+      "radius": 0.185,
+      "top_radius": 0.094,
+      "arm_heading": 120,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "steps",
+        "plate",
+        "conduit"
+      ],
+      "references": [
+        "south_in_guide_mid",
+        "south_sensor_base",
+        "head_s2",
+        "pole_s2"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。"
+    },
+    {
+      "id": "E1",
+      "xy": [
+        48.644,
+        24.352
+      ],
+      "lat_lon": [
+        35.37971949,
+        139.23643534
+      ],
+      "base_z": 1.77,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "東・枝道手前の変圧器柱",
+      "kind": "distribution",
+      "height": 13.65,
+      "radius": 0.2,
+      "top_radius": 0.094,
+      "arm_heading": 335,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "transformer",
+        "switch",
+        "conduit",
+        "steps",
+        "plate"
+      ],
+      "references": [
+        "down_e_front",
+        "pole_e1",
+        "road_e",
+        "head_e1",
+        "b"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "transformer_height": 8.94,
+      "equipment_heading": 347
+    },
+    {
+      "id": "E2",
+      "xy": [
+        84.683,
+        44.396
+      ],
+      "lat_lon": [
+        35.37990014,
+        139.23683197
+      ],
+      "base_z": 4.337,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "東端・学校擁壁の先",
+      "kind": "distribution",
+      "height": 11.9,
+      "radius": 0.17,
+      "top_radius": 0.094,
+      "arm_heading": 334,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "transformer",
+        "steps",
+        "plate",
+        "conduit"
+      ],
+      "references": [
+        "east_reverse",
+        "east_reg_reverse",
+        "head_e2",
+        "pole_e2"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "transformer_height": 8.72,
+      "equipment_heading": 323
+    },
+    {
+      "id": "SP",
+      "xy": [
+        20.134,
+        3.567
+      ],
+      "lat_lon": [
+        35.37953215,
+        139.23612158
+      ],
+      "base_z": 0.34,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "南東・サンペイント前の細い片腕柱",
+      "kind": "distribution",
+      "height": 13.1,
+      "radius": 0.185,
+      "top_radius": 0.09,
+      "arm_heading": 323,
+      "fittings": [
+        "crossarm",
+        "insulators",
+        "conduit",
+        "steps",
+        "plate"
+      ],
+      "references": [
+        "paint_north_2025",
+        "paint_west",
+        "detail_island",
+        "at_ne",
+        "head_paint",
+        "paint_side_spring"
+      ],
+      "confidence": "写真推定。複数の撮影地点の柱芯を照合。",
+      "extension_height": 14.55,
+      "extension_heading": 323
+    }
+  ],
+  "anchors": [
+    {
+      "id": "NW2",
+      "xy": [
+        -11.019,
+        23.983
+      ],
+      "lat_lon": [
+        35.37971616,
+        139.23577873
+      ],
+      "base_z": -0.809,
+      "ground_reference": "国道沿いの歩道と縁石",
+      "label": "北口の歩行者灯・茶色の専用柱",
+      "kind": "O07",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "NW3",
+      "xy": [
+        -30.568,
+        20.682
+      ],
+      "lat_lon": [
+        35.37968641,
+        139.23556359
+      ],
+      "base_z": -1.947,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "西の横断歩道・店側の歩行者灯",
+      "kind": "O07",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "NE",
+      "xy": [
+        11.377,
+        26.851
+      ],
+      "lat_lon": [
+        35.37974201,
+        139.23602521
+      ],
+      "base_z": -0.332,
+      "ground_reference": "WALK_NE",
+      "label": "白い事務所角・背中合わせの国道灯",
+      "kind": "O07",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "SE3",
+      "xy": [
+        8.75,
+        11.187
+      ],
+      "lat_lon": [
+        35.37960083,
+        139.2359963
+      ],
+      "base_z": -0.056,
+      "ground_reference": "島の歩道",
+      "label": "国道側・島の東側の柱",
+      "kind": "O07",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "SE1",
+      "xy": [
+        -7.655,
+        2.279
+      ],
+      "lat_lon": [
+        35.37952054,
+        139.23581575
+      ],
+      "base_z": -0.493,
+      "ground_reference": "島の歩道",
+      "label": "島の南口・名板と歩行者灯",
+      "kind": "O07",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "WD",
+      "xy": [
+        -73.055,
+        7.656
+      ],
+      "lat_lon": [
+        35.379569,
+        139.23509601
+      ],
+      "base_z": -1.317,
+      "ground_reference": "WALK_SW",
+      "label": "道路へ感知器を出す茶柱",
+      "kind": "O07",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "BWn",
+      "xy": [
+        -114.66,
+        28.9
+      ],
+      "lat_lon": [
+        35.37976048,
+        139.23463813
+      ],
+      "base_z": -1.209,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "国道西端北側・ペット店の前",
+      "kind": "outside_pole",
+      "confidence": "ペット店前の支柱を角地と国道の両側から照合。O07案内板の隣にある。",
+      "height": 12.65,
+      "radius": 0.19,
+      "top_radius": 0.095,
+      "arm_heading": 12,
+      "references": [
+        "b_at",
+        "b_as",
+        "west_reverse"
+      ]
+    },
+    {
+      "id": "BWs",
+      "xy": [
+        -95.2,
+        8.5
+      ],
+      "lat_lon": [
+        35.37957661,
+        139.23485229
+      ],
+      "base_z": -1.918,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "国道西端南側",
+      "kind": "boundary",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "BSw",
+      "xy": [
+        -65.0,
+        -44.3
+      ],
+      "lat_lon": [
+        35.37910072,
+        139.23518465
+      ],
+      "base_z": -5.17,
+      "ground_reference": "WALK_SW",
+      "label": "南端・給油所側の延長",
+      "kind": "boundary",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "BSe",
+      "xy": [
+        -62.1,
+        -61.0
+      ],
+      "lat_lon": [
+        35.3789502,
+        139.23521657
+      ],
+      "base_z": -5.444,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "南端・民家側の植え込み",
+      "kind": "outside_pole",
+      "confidence": "分離帯状の生垣内の地際を南北3地点から照合。先端は写真の上端のため高さ推定。",
+      "height": 13.35,
+      "radius": 0.2,
+      "top_radius": 0.097,
+      "arm_heading": 128,
+      "references": [
+        "down_s6_back",
+        "down_s4_back",
+        "south_in_guide_far"
+      ]
+    },
+    {
+      "id": "BE",
+      "xy": [
+        91.0,
+        48.7
+      ],
+      "lat_lon": [
+        35.37993894,
+        139.23690149
+      ],
+      "base_z": 3.841,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "国道東端の延長",
+      "kind": "boundary",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "B7",
+      "xy": [
+        -15.1,
+        56.55
+      ],
+      "lat_lon": [
+        35.38000969,
+        139.23573382
+      ],
+      "base_z": -0.257,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "コンビニの裏壁",
+      "kind": "building",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "BG",
+      "xy": [
+        -52.7,
+        -11.0
+      ],
+      "lat_lon": [
+        35.37940086,
+        139.23532002
+      ],
+      "base_z": -1.732,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "給油所の建屋側",
+      "kind": "building",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "BO",
+      "xy": [
+        20.9,
+        53.8
+      ],
+      "lat_lon": [
+        35.3799849,
+        139.23613001
+      ],
+      "base_z": 1.87,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "白い事務所の北西端",
+      "kind": "building",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "BH",
+      "xy": [
+        -29.8,
+        -40.6
+      ],
+      "lat_lon": [
+        35.37913407,
+        139.23557204
+      ],
+      "base_z": -2.516,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "南の住宅の軒",
+      "kind": "building",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "BC",
+      "xy": [
+        31.74,
+        11.82
+      ],
+      "lat_lon": [
+        35.37960653,
+        139.23624931
+      ],
+      "base_z": 0.966,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "東南角の事業所側",
+      "kind": "building",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    },
+    {
+      "id": "SUN",
+      "xy": [
+        17.805,
+        -3.705
+      ],
+      "lat_lon": [
+        35.37946661,
+        139.23609595
+      ],
+      "base_z": 0.251,
+      "ground_reference": "O09 地表の格子から推定",
+      "label": "サンペイント南西角の壁際",
+      "kind": "building",
+      "confidence": "写真で方向を照合。末端と高さは推定。"
+    }
+  ],
+  "spans": [
+    {
+      "id": "L01",
+      "from": "BWn",
+      "to": "WN2",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.56,
+      "to_height": 12.56,
+      "spacing": 0.74,
+      "sag": 0.94,
+      "references": [
+        "west_reverse",
+        "pole_wn2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L02",
+      "from": "BWn",
+      "to": "WN2",
+      "kind": "low",
+      "count": 2,
+      "from_height": 9.64,
+      "to_height": 9.64,
+      "spacing": 0.39,
+      "sag": 1.2,
+      "references": [
+        "west_reverse",
+        "pole_wn2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L03",
+      "from": "BWn",
+      "to": "WN2",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.44,
+      "to_height": 6.44,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "west_reverse",
+        "pole_wn2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L04",
+      "from": "WN2",
+      "to": "WN1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.56,
+      "to_height": 10.36,
+      "spacing": 0.74,
+      "sag": 0.82,
+      "references": [
+        "in_w",
+        "d",
+        "pole_wn2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L05",
+      "from": "WN2",
+      "to": "WN1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 9.64,
+      "to_height": 8.62,
+      "spacing": 0.39,
+      "sag": 1.04,
+      "references": [
+        "in_w",
+        "d",
+        "pole_wn2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L06",
+      "from": "WN2",
+      "to": "WN1",
+      "kind": "telecom",
+      "count": 3,
+      "from_height": 6.44,
+      "to_height": 6.05,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "in_w",
+        "d",
+        "pole_wn2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L07",
+      "from": "WN1",
+      "to": "E1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 10.36,
+      "to_height": 13.05,
+      "spacing": 0.74,
+      "sag": 1.85,
+      "references": [
+        "b",
+        "head_e1",
+        "pole_wn1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L08",
+      "from": "WN1",
+      "to": "E1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 8.62,
+      "to_height": 10.18,
+      "spacing": 0.39,
+      "sag": 2.36,
+      "references": [
+        "b",
+        "head_e1",
+        "pole_wn1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L09",
+      "from": "E1",
+      "to": "E2",
+      "kind": "high",
+      "count": 3,
+      "from_height": 13.05,
+      "to_height": 11.56,
+      "spacing": 0.74,
+      "sag": 0.91,
+      "references": [
+        "b",
+        "road_e",
+        "east_reverse",
+        "head_e1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L10",
+      "from": "E1",
+      "to": "E2",
+      "kind": "low",
+      "count": 3,
+      "from_height": 10.18,
+      "to_height": 8.93,
+      "spacing": 0.39,
+      "sag": 1.15,
+      "references": [
+        "b",
+        "road_e",
+        "east_reverse",
+        "head_e1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L11",
+      "from": "E1",
+      "to": "E2",
+      "kind": "telecom",
+      "count": 3,
+      "from_height": 7.13,
+      "to_height": 6.7,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "b",
+        "road_e",
+        "east_reverse",
+        "head_e1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L12",
+      "from": "E2",
+      "to": "BE",
+      "kind": "high",
+      "count": 3,
+      "from_height": 11.56,
+      "to_height": 11.56,
+      "spacing": 0.74,
+      "sag": 0.17,
+      "references": [
+        "pole_e2",
+        "head_e2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L13",
+      "from": "E2",
+      "to": "BE",
+      "kind": "low",
+      "count": 3,
+      "from_height": 8.93,
+      "to_height": 8.93,
+      "spacing": 0.39,
+      "sag": 0.21,
+      "references": [
+        "pole_e2",
+        "head_e2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L14",
+      "from": "E2",
+      "to": "BE",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.7,
+      "to_height": 6.7,
+      "spacing": 0.17,
+      "sag": 0.28,
+      "references": [
+        "pole_e2",
+        "head_e2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L15",
+      "from": "BWs",
+      "to": "WS2",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.1,
+      "to_height": 12.1,
+      "spacing": 0.74,
+      "sag": 0.18,
+      "references": [
+        "west_reverse",
+        "pole_ws2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L16",
+      "from": "BWs",
+      "to": "WS2",
+      "kind": "low",
+      "count": 2,
+      "from_height": 9.45,
+      "to_height": 9.45,
+      "spacing": 0.39,
+      "sag": 0.22,
+      "references": [
+        "west_reverse",
+        "pole_ws2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L17",
+      "from": "BWs",
+      "to": "WS2",
+      "kind": "telecom",
+      "count": 1,
+      "from_height": 6.7,
+      "to_height": 6.7,
+      "spacing": 0.17,
+      "sag": 0.3,
+      "references": [
+        "west_reverse",
+        "pole_ws2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L18",
+      "from": "WS2",
+      "to": "WU",
+      "kind": "high",
+      "count": 2,
+      "from_height": 12.1,
+      "to_height": 12.085,
+      "spacing": 0.74,
+      "sag": 0.39,
+      "references": [
+        "west_detect_back",
+        "pole_ws2",
+        "detail_wu"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "to_vertical_spacing": 0.73,
+      "to_spacing": 0.05,
+      "width_m": 0.018
+    },
+    {
+      "id": "L19",
+      "from": "WS2",
+      "to": "WU",
+      "kind": "low",
+      "count": 2,
+      "from_height": 9.45,
+      "to_height": 10.295,
+      "spacing": 0.39,
+      "sag": 0.5,
+      "references": [
+        "west_detect_back",
+        "pole_ws2",
+        "detail_wu"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "to_vertical_spacing": 0.25,
+      "to_spacing": 0.035,
+      "width_m": 0.033
+    },
+    {
+      "id": "L20",
+      "from": "WS2",
+      "to": "WU",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.7,
+      "to_height": 6.46,
+      "spacing": 0.17,
+      "sag": 0.26,
+      "references": [
+        "west_detect_back",
+        "pole_ws2",
+        "detail_wu"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "to_vertical_spacing": 1.28,
+      "to_spacing": 0.03,
+      "width_m": 0.012,
+      "notes": "上は細い撚り線。下は感知器の取付付近の単線。用途は推定。"
+    },
+    {
+      "id": "L21",
+      "from": "WU",
+      "to": "G1",
+      "kind": "high",
+      "count": 2,
+      "from_height": 12.085,
+      "to_height": 11.65,
+      "spacing": 0.74,
+      "sag": 1.04,
+      "references": [
+        "in_w",
+        "a",
+        "detail_gas"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "from_vertical_spacing": 0.73,
+      "from_spacing": 0.05,
+      "width_m": 0.018
+    },
+    {
+      "id": "L22",
+      "from": "WU",
+      "to": "G1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 10.295,
+      "to_height": 8.22,
+      "spacing": 0.39,
+      "sag": 1.33,
+      "references": [
+        "in_w",
+        "a",
+        "detail_gas"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "from_vertical_spacing": 0.25,
+      "from_spacing": 0.035,
+      "width_m": 0.033
+    },
+    {
+      "id": "L23",
+      "from": "WU",
+      "to": "G1",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.46,
+      "to_height": 6.42,
+      "spacing": 0.17,
+      "sag": 0.26,
+      "references": [
+        "in_w",
+        "a",
+        "detail_gas"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "from_vertical_spacing": 1.28,
+      "from_spacing": 0.03,
+      "width_m": 0.012,
+      "notes": "上は細い撚り線。下は感知器の取付付近の単線。用途は推定。"
+    },
+    {
+      "id": "L24",
+      "from": "BSw",
+      "to": "G2",
+      "kind": "high",
+      "count": 3,
+      "from_height": 11.57,
+      "to_height": 11.57,
+      "spacing": 0.74,
+      "sag": 0.89,
+      "references": [
+        "south_in_guide_mid",
+        "head_g2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L25",
+      "from": "BSw",
+      "to": "G2",
+      "kind": "low",
+      "count": 2,
+      "from_height": 8.08,
+      "to_height": 8.08,
+      "spacing": 0.39,
+      "sag": 1.14,
+      "references": [
+        "south_in_guide_mid",
+        "head_g2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L26",
+      "from": "BSw",
+      "to": "G2",
+      "kind": "telecom",
+      "count": 1,
+      "from_height": 6.41,
+      "to_height": 6.41,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "south_in_guide_mid",
+        "head_g2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L27",
+      "from": "G2",
+      "to": "G1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 11.57,
+      "to_height": 11.65,
+      "spacing": 0.74,
+      "sag": 0.51,
+      "references": [
+        "road_s",
+        "pole_g2",
+        "a"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L28",
+      "from": "G2",
+      "to": "G1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 8.08,
+      "to_height": 8.22,
+      "spacing": 0.39,
+      "sag": 0.65,
+      "references": [
+        "road_s",
+        "pole_g2",
+        "a"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L29",
+      "from": "G2",
+      "to": "G1",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.41,
+      "to_height": 6.42,
+      "spacing": 0.17,
+      "sag": 0.86,
+      "references": [
+        "road_s",
+        "pole_g2",
+        "a"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L30",
+      "from": "G1",
+      "to": "NW1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 11.65,
+      "to_height": 12.5,
+      "spacing": 0.74,
+      "sag": 0.78,
+      "references": [
+        "a",
+        "c",
+        "g",
+        "up_sw",
+        "detail_nw1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L31",
+      "from": "G1",
+      "to": "NW1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 8.22,
+      "to_height": 7.38,
+      "spacing": 0.39,
+      "sag": 0.99,
+      "references": [
+        "a",
+        "c",
+        "g",
+        "up_sw",
+        "detail_nw1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L32",
+      "from": "G1",
+      "to": "NW1",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.42,
+      "to_height": 6.4,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "a",
+        "c",
+        "g",
+        "up_sw",
+        "detail_nw1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L33",
+      "from": "NW1",
+      "to": "N1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.5,
+      "to_height": 12.15,
+      "spacing": 0.74,
+      "sag": 0.63,
+      "references": [
+        "c",
+        "f",
+        "g",
+        "pole_n1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L34",
+      "from": "NW1",
+      "to": "N1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 7.38,
+      "to_height": 9.05,
+      "spacing": 0.39,
+      "sag": 0.81,
+      "references": [
+        "c",
+        "f",
+        "g",
+        "pole_n1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L35",
+      "from": "NW1",
+      "to": "N1",
+      "kind": "telecom",
+      "count": 3,
+      "from_height": 6.4,
+      "to_height": 6.8,
+      "spacing": 0.17,
+      "sag": 1.06,
+      "references": [
+        "c",
+        "f",
+        "g",
+        "pole_n1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L36",
+      "from": "N1",
+      "to": "N2",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.15,
+      "to_height": 11.55,
+      "spacing": 0.74,
+      "sag": 0.4,
+      "references": [
+        "b_m",
+        "detail_nroad",
+        "head_n2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L37",
+      "from": "N1",
+      "to": "N2",
+      "kind": "low",
+      "count": 2,
+      "from_height": 9.05,
+      "to_height": 8.7,
+      "spacing": 0.39,
+      "sag": 0.51,
+      "references": [
+        "b_m",
+        "detail_nroad",
+        "head_n2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L38",
+      "from": "N1",
+      "to": "N2",
+      "kind": "telecom",
+      "count": 3,
+      "from_height": 6.8,
+      "to_height": 6.6,
+      "spacing": 0.17,
+      "sag": 0.68,
+      "references": [
+        "b_m",
+        "detail_nroad",
+        "head_n2"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L39",
+      "from": "N2",
+      "to": "N3",
+      "kind": "high",
+      "count": 3,
+      "from_height": 11.55,
+      "to_height": 11.46,
+      "spacing": 0.74,
+      "sag": 0.97,
+      "references": [
+        "pole_n2",
+        "check_n3_ahead",
+        "field_northside"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L40",
+      "from": "N2",
+      "to": "N3",
+      "kind": "low",
+      "count": 2,
+      "from_height": 8.7,
+      "to_height": 8.72,
+      "spacing": 0.39,
+      "sag": 1.23,
+      "references": [
+        "pole_n2",
+        "check_n3_ahead",
+        "field_northside"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L41",
+      "from": "N2",
+      "to": "N3",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.6,
+      "to_height": 6.8,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "pole_n2",
+        "check_n3_ahead",
+        "field_northside"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L42",
+      "from": "N1",
+      "to": "NE1",
+      "kind": "low",
+      "count": 4,
+      "from_height": 10.75,
+      "to_height": 10.3,
+      "spacing": 0.08,
+      "sag": 0.35,
+      "references": [
+        "f",
+        "g",
+        "pole_n1",
+        "head_ne1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "vertical_spacing": 0.25,
+      "notes": "4条を高さ方向に約0.25mずつずらす。取付高は4条の中央。"
+    },
+    {
+      "id": "L43",
+      "from": "N1",
+      "to": "Y1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.15,
+      "to_height": 9.15,
+      "spacing": 0.74,
+      "sag": 0.43,
+      "references": [
+        "h",
+        "b_ar",
+        "pole_y1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L44",
+      "from": "Y1",
+      "to": "B7",
+      "kind": "service",
+      "count": 1,
+      "from_height": 7.55,
+      "to_height": 3.43,
+      "spacing": 0,
+      "sag": 0.13,
+      "references": [
+        "h",
+        "detail_yard"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L45",
+      "from": "NE1",
+      "to": "BO",
+      "kind": "service",
+      "count": 1,
+      "from_height": 7.1,
+      "to_height": 5.3,
+      "spacing": 0,
+      "sag": 0.13,
+      "references": [
+        "pole_ne1",
+        "f"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L46",
+      "from": "N1",
+      "to": "OS",
+      "kind": "service",
+      "count": 1,
+      "from_height": 8.5,
+      "to_height": 5.9,
+      "spacing": 0,
+      "sag": 1.07,
+      "references": [
+        "f",
+        "b_i",
+        "b_m"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L47",
+      "from": "BSe",
+      "to": "S2",
+      "kind": "high",
+      "count": 3,
+      "from_height": 13.02,
+      "to_height": 12.14,
+      "spacing": 0.74,
+      "sag": 0.78,
+      "references": [
+        "head_s2",
+        "down_s6_back"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L48",
+      "from": "BSe",
+      "to": "S2",
+      "kind": "low",
+      "count": 2,
+      "from_height": 9.25,
+      "to_height": 8.99,
+      "spacing": 0.39,
+      "sag": 0.99,
+      "references": [
+        "head_s2",
+        "down_s6_back"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L49",
+      "from": "BSe",
+      "to": "S2",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 7.22,
+      "to_height": 6.49,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "head_s2",
+        "down_s6_back"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L50",
+      "from": "S2",
+      "to": "S1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.14,
+      "to_height": 12.62,
+      "spacing": 0.74,
+      "sag": 0.62,
+      "references": [
+        "a",
+        "head_s1",
+        "south_sensor_base"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L51",
+      "from": "S2",
+      "to": "S1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 8.99,
+      "to_height": 9.12,
+      "spacing": 0.39,
+      "sag": 0.79,
+      "references": [
+        "a",
+        "head_s1",
+        "south_sensor_base"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L52",
+      "from": "S2",
+      "to": "S1",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.49,
+      "to_height": 6.78,
+      "spacing": 0.17,
+      "sag": 1.05,
+      "references": [
+        "a",
+        "head_s1",
+        "south_sensor_base"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L53",
+      "from": "S1",
+      "to": "SP",
+      "kind": "high",
+      "count": 3,
+      "from_height": 12.62,
+      "to_height": 14.05,
+      "spacing": 0.74,
+      "sag": 0.9,
+      "references": [
+        "a",
+        "paint_west",
+        "head_paint",
+        "head_s1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "to_spacing": 0.7,
+      "to_offset": 0.61
+    },
+    {
+      "id": "L54",
+      "from": "S1",
+      "to": "SP",
+      "kind": "low",
+      "count": 2,
+      "from_height": 9.12,
+      "to_height": 11.53,
+      "spacing": 0.39,
+      "sag": 1.14,
+      "references": [
+        "a",
+        "paint_west",
+        "head_paint",
+        "head_s1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L55",
+      "from": "S1",
+      "to": "SP",
+      "kind": "telecom",
+      "count": 1,
+      "from_height": 6.78,
+      "to_height": 10.3,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "a",
+        "paint_west",
+        "head_paint",
+        "head_s1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L56",
+      "from": "SP",
+      "to": "E1",
+      "kind": "high",
+      "count": 3,
+      "from_height": 14.05,
+      "to_height": 13.05,
+      "spacing": 0.74,
+      "sag": 0.78,
+      "references": [
+        "paint_north_2025",
+        "head_paint",
+        "head_e1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "from_spacing": 0.7,
+      "from_offset": 0.61
+    },
+    {
+      "id": "L57",
+      "from": "SP",
+      "to": "E1",
+      "kind": "low",
+      "count": 2,
+      "from_height": 11.53,
+      "to_height": 10.18,
+      "spacing": 0.39,
+      "sag": 0.99,
+      "references": [
+        "paint_north_2025",
+        "head_paint",
+        "head_e1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L58",
+      "from": "SP",
+      "to": "E1",
+      "kind": "telecom",
+      "count": 1,
+      "from_height": 10.3,
+      "to_height": 7.13,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "paint_north_2025",
+        "head_paint",
+        "head_e1"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L59",
+      "from": "S2",
+      "to": "BH",
+      "kind": "service",
+      "count": 1,
+      "from_height": 7.15,
+      "to_height": 4.35,
+      "spacing": 0,
+      "sag": 0.19,
+      "references": [
+        "pole_s2",
+        "south_in_guide_mid"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L60",
+      "from": "G2",
+      "to": "BG",
+      "kind": "service",
+      "count": 1,
+      "from_height": 7.15,
+      "to_height": 4.0,
+      "spacing": 0,
+      "sag": 0.89,
+      "references": [
+        "pole_g2",
+        "b_al"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L61",
+      "from": "SP",
+      "to": "BC",
+      "kind": "service",
+      "count": 1,
+      "from_height": 7.6,
+      "to_height": 5.95,
+      "spacing": 0,
+      "sag": 0.64,
+      "references": [
+        "head_paint",
+        "paint_side_spring",
+        "b"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L62",
+      "from": "WN1",
+      "to": "NW2",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.05,
+      "to_height": 6.82,
+      "spacing": 0.17,
+      "sag": 0.92,
+      "references": [
+        "d",
+        "e",
+        "up_nw"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L63",
+      "from": "NW2",
+      "to": "NE",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 6.82,
+      "to_height": 6.79,
+      "spacing": 0.17,
+      "sag": 0.84,
+      "references": [
+        "b",
+        "c",
+        "up_ne"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L64",
+      "from": "NE",
+      "to": "E1",
+      "kind": "telecom",
+      "count": 1,
+      "from_height": 6.79,
+      "to_height": 7.13,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "b",
+        "in_e"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L65",
+      "from": "NW2",
+      "to": "NW1",
+      "kind": "telecom",
+      "count": 1,
+      "from_height": 6.82,
+      "to_height": 6.4,
+      "spacing": 0.17,
+      "sag": 0.4,
+      "references": [
+        "e",
+        "up_nw"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L66",
+      "from": "NW3",
+      "to": "NW2",
+      "kind": "telecom",
+      "count": 1,
+      "from_height": 5.85,
+      "to_height": 6.82,
+      "spacing": 0.17,
+      "sag": 0.73,
+      "references": [
+        "pole_wn1",
+        "d",
+        "up_nw"
+      ],
+      "confidence": "NW3頭の横から駐車場側へ伸びる細い渡り。外観から行き先を推定。"
+    },
+    {
+      "id": "L67",
+      "from": "SE3",
+      "to": "E1",
+      "kind": "telecom",
+      "count": 2,
+      "from_height": 7.03,
+      "to_height": 7.13,
+      "spacing": 0.17,
+      "sag": 1.28,
+      "references": [
+        "b",
+        "detail_island"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。"
+    },
+    {
+      "id": "L68",
+      "from": "SE3",
+      "to": "SE1",
+      "kind": "telecom",
+      "count": 3,
+      "from_height": 7.03,
+      "to_height": 7.82,
+      "spacing": 0.06,
+      "sag": 0.22,
+      "references": [
+        "a",
+        "b_cu",
+        "up_se",
+        "at_se"
+      ],
+      "confidence": "経路の方向・層を写真で照合。遠側端の個別の結線、本数、地上高・たるみは外観推定。",
+      "vertical_spacing": 0.115,
+      "width_m": 0.025
+    },
+    {
+      "id": "L69",
+      "from": "WN2",
+      "to": "WD",
+      "kind": "low",
+      "count": 4,
+      "from_height": 6.83,
+      "to_height": 6.77,
+      "spacing": 0.16,
+      "sag": 0.24,
+      "references": [
+        "pole_wn2",
+        "west_detect_back",
+        "west_detect_front"
+      ],
+      "confidence": "草地前の腕から対向するO07の感知器柱へ。4条が付く。用途・各端の高さは推定。",
+      "to_spacing": 0.055,
+      "to_vertical_spacing": 0.15,
+      "width_m": 0.028
+    },
+    {
+      "id": "L70",
+      "from": "NW1",
+      "to": "NE",
+      "kind": "low",
+      "count": 4,
+      "from_height": 7.15,
+      "to_height": 6.51,
+      "spacing": 0.035,
+      "sag": 0.16,
+      "references": [
+        "detail_nw1",
+        "ne_wide",
+        "up_ne"
+      ],
+      "confidence": "北西の変圧器下を出た細い4条。反対側は既設信号柱のがいし。用途・遠端高さは推定。",
+      "from_vertical_spacing": 0.22,
+      "to_vertical_spacing": 0.15,
+      "width_m": 0.018
+    },
+    {
+      "id": "L71",
+      "from": "SE3",
+      "to": "NE",
+      "kind": "low",
+      "count": 4,
+      "from_height": 6.92,
+      "to_height": 6.51,
+      "spacing": 0.035,
+      "sag": 0.14,
+      "references": [
+        "at_se",
+        "at_ne",
+        "ne_wide"
+      ],
+      "confidence": "南東の信号柱上端から北東信号柱の側面へ渡る4条。用途・遠端高さは推定。",
+      "from_vertical_spacing": 0.13,
+      "to_vertical_spacing": 0.15,
+      "width_m": 0.021
+    },
+    {
+      "id": "L72",
+      "from": "SE3",
+      "to": "SUN",
+      "kind": "service",
+      "count": 2,
+      "from_height": 7.0,
+      "to_height": 6.2,
+      "spacing": 0.12,
+      "sag": 0.23,
+      "references": [
+        "at_se",
+        "at_ne",
+        "head_paint"
+      ],
+      "confidence": "左上に抜ける細い2条。サンペイントの外壁付近で他の線に重なるため、取付先と高さは推定。",
+      "vertical_spacing": 0.22,
+      "width_m": 0.018
+    },
+    {
+      "id": "L73",
+      "from": "SP",
+      "to": "SE3",
+      "kind": "service",
+      "count": 1,
+      "from_height": 11.65,
+      "to_height": 7.02,
+      "spacing": 0,
+      "sag": 0.23,
+      "references": [
+        "head_paint",
+        "at_ne",
+        "at_se"
+      ],
+      "confidence": "頭上へ立ち上がる別の細線はサンペイント前柱への渡りと推定。",
+      "width_m": 0.02
+    }
+  ],
+  "tower_spans": [
+    {
+      "from": "T1",
+      "to": "T2",
+      "count": 7,
+      "phase_count": 6,
+      "shield_count": 1,
+      "sag": 6.8,
+      "side_map": "positive→positive、negative→negative。各側の下段、中段、上段の順に対応。頂部1本は頂部どうし。",
+      "plan_length_m": 269.5,
+      "estimate": "腕先で見えた6本を対応順で推定。頂部の線1本と中央のたるみは景観用推定。"
+    }
+  ],
+  "map_evidence": "地理院標準地図Z17の2点を伴う線記号と、国土地理院最適化ベクトルタイルPwrTrnsmL（16/58115/25873・16/58114/25873）。写真位置は地図折点からT1で約4m、T2で約6m離れた。模型は写真の交会位置。",
+  "towers": [
+    {
+      "id": "T1",
+      "label": "県道北口の先・北北東の鉄塔",
+      "xy": [
+        40.99,
+        112.36
+      ],
+      "lat_lon": [
+        35.38051269,
+        139.23635111
+      ],
+      "base_z": 5.78,
+      "height": 35.8,
+      "base_width": 6.0,
+      "arm_heading": 355.5,
+      "arm_levels": [
+        27.1,
+        29.9,
+        33.0
+      ],
+      "arm_levels_by_side": {
+        "positive": [
+          27.1,
+          29.9,
+          33.0
+        ],
+        "negative": [
+          27.1,
+          29.9,
+          33.0
+        ]
+      },
+      "arm_half_widths": [
+        3.5,
+        3.5,
+        3.5
+      ],
+      "insulator_drop_m": 0.9,
+      "elevation_m": 106.8,
+      "refs": [
+        "f",
+        "c",
+        "detail_tower",
+        "detail_nroad",
+        "tower_n_from_east"
+      ],
+      "estimate": "寄り3地点から先端の標高142.50～142.88m。地理院の足元標高との差で高さを推定。幅・腕先・がいしは写真比率から推定。"
+    },
+    {
+      "id": "T2",
+      "label": "国道西側の建物越し・西北西の鉄塔",
+      "xy": [
+        -227.65,
+        91.41
+      ],
+      "lat_lon": [
+        35.38032384,
+        139.23339466
+      ],
+      "base_z": 2.48,
+      "height": 55.1,
+      "base_width": 6.8,
+      "arm_heading": 355.5,
+      "arm_levels": [
+        45.6,
+        48.6,
+        51.6
+      ],
+      "arm_levels_by_side": {
+        "positive": [
+          45.6,
+          48.6,
+          51.6
+        ],
+        "negative": [
+          33.0,
+          36.0,
+          39.1
+        ]
+      },
+      "arm_half_widths": [
+        3.6,
+        3.6,
+        3.6
+      ],
+      "insulator_drop_m": 0.9,
+      "elevation_m": 103.5,
+      "refs": [
+        "h",
+        "e",
+        "detail_tower_w",
+        "tower_w_from_west"
+      ],
+      "estimate": "寄り2地点から先端の標高158.56・158.60m。写真右（北側）の腕が高い。脚は前景に隠れ幅を推定。"
+    }
+  ],
+  "tower_view_extensions": [
+    {
+      "from": "T1",
+      "heading": 85.0,
+      "length": 245.0,
+      "count": 7,
+      "sag": 5.8,
+      "label": "右へ続く見切り。次の屈曲位置まで。塔は増やさない。"
+    },
+    {
+      "from": "T2",
+      "heading": 267.4,
+      "length": 171.0,
+      "count": 7,
+      "sag": 3.3,
+      "label": "西へ続く見切り。次の屈曲位置まで。塔は増やさない。"
+    }
+  ],
+  "inline_equipment": [
+    {
+      "id": "NW1継ぎ筒",
+      "near": "NW1",
+      "far": "NW2",
+      "kind": "telecom",
+      "distance_m": 1.05,
+      "length_m": 0.47,
+      "radius_m": 0.069,
+      "reference": "detail_nw1",
+      "estimate": "写真で見える斜めの黒い筒。用途・径・長さは外観推定。"
+    },
+    {
+      "id": "E1継ぎ筒",
+      "near": "E1",
+      "far": "E2",
+      "kind": "telecom",
+      "distance_m": 1.35,
+      "length_m": 0.41,
+      "radius_m": 0.059,
+      "reference": "head_e1",
+      "estimate": "写真で見える覆いの外形。支持線との対応は推定。"
+    }
+  ],
+  "height_datum": "O05/O07の局所標高換算（標高から101.0167mを引く）。地表は地理院の1m標高による。"
+}
