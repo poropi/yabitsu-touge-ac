@@ -1,0 +1,8682 @@
+{
+  "origin": {
+    "lat": 35.41571,
+    "lon": 139.2285,
+    "elevation_m": 318.38935354939207
+  },
+  "axes": "X 真東、Y 真北、Z 上。方位はローカル+Yが向く真北から時計回りの角度（度）。",
+  "vertical_reference": "原点の地理院標高からの比高。敷地高は写真と標高からの推定。",
+  "objects": [
+    {
+      "id": "m03_H00",
+      "name": "林の下に見える宝珠付きの堂屋根",
+      "source_group": "houses",
+      "lat": 35.415772,
+      "lon": 139.2268709,
+      "east_m": -147.9521,
+      "north_m": 6.8796,
+      "ground_m": 2.766,
+      "heading": 87.849,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[0]"
+      ],
+      "source_photos": [
+        "p150_left",
+        "west_temple",
+        "temple_roof",
+        "temple_side"
+      ],
+      "basis": "北側の路上から樹間に方形の屋根と宝珠が見える。航空写真の南に連続する赤い小屋根を分けた。堂名と隠れた壁面は未同定。",
+      "survey_id": "H00",
+      "visibility": "屋根",
+      "source_path": "data/manual/s2_minoge.json#/buildings/0",
+      "height_m": 9.71,
+      "reference_footprint_en_m": [
+        [
+          -139.281,
+          -6.855
+        ],
+        [
+          -140.335,
+          21.226
+        ],
+        [
+          -156.624,
+          20.614
+        ],
+        [
+          -155.569,
+          -7.466
+        ],
+        [
+          -139.281,
+          -6.855
+        ]
+      ],
+      "objects": [
+        "m03_H00_01_主棟",
+        "m03_H00_02_南の続き屋根"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -157.30745,
+          -5.30774,
+          2.766
+        ],
+        [
+          -140.51749,
+          21.90702,
+          12.476
+        ]
+      ]
+    },
+    {
+      "id": "m03_H01",
+      "name": "北の駐車場の上の平屋",
+      "source_group": "houses",
+      "lat": 35.41645539999999,
+      "lon": 139.22724050000002,
+      "east_m": -114.3847,
+      "north_m": 82.6963,
+      "ground_m": 15.55,
+      "heading": 352.049,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[1]"
+      ],
+      "source_photos": [
+        "h01",
+        "p110_right",
+        "fit01_0",
+        "fit01_2"
+      ],
+      "basis": "淡い外壁、灰緑の低い屋根。塀越しに見える道路側の窓を付けた。",
+      "survey_id": "H01",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/1",
+      "height_m": 3.9937,
+      "reference_footprint_en_m": [
+        [
+          -120.639,
+          77.229
+        ],
+        [
+          -106.872,
+          79.151
+        ],
+        [
+          -108.131,
+          88.164
+        ],
+        [
+          -121.897,
+          86.241
+        ],
+        [
+          -120.639,
+          77.229
+        ]
+      ],
+      "objects": [
+        "m03_H01_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -121.90543,
+          77.1814,
+          15.55
+        ],
+        [
+          -106.86552,
+          88.22236,
+          19.54369
+        ]
+      ]
+    },
+    {
+      "id": "m03_H04",
+      "name": "鳥居脇の木越しの妻棟",
+      "source_group": "houses",
+      "lat": 35.4160866,
+      "lon": 139.2280597,
+      "east_m": -39.9871,
+      "north_m": 41.7806,
+      "ground_m": 5.712,
+      "heading": 297.949,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[4]"
+      ],
+      "source_photos": [
+        "p050_right",
+        "h2",
+        "west_back_n"
+      ],
+      "basis": "生垣越しに北東側の白灰の妻壁と小さい窓を確認。",
+      "survey_id": "H04",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/4",
+      "height_m": 4.6337,
+      "reference_footprint_en_m": [
+        [
+          -41.494,
+          48.863
+        ],
+        [
+          -46.696,
+          39.057
+        ],
+        [
+          -38.481,
+          34.698
+        ],
+        [
+          -33.278,
+          44.504
+        ],
+        [
+          -41.494,
+          48.863
+        ]
+      ],
+      "objects": [
+        "m03_H04_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -46.74807,
+          34.67617,
+          5.712
+        ],
+        [
+          -33.23608,
+          48.89032,
+          10.34569
+        ]
+      ]
+    },
+    {
+      "id": "m03_H06",
+      "name": "境内手前の養生幕のある棟",
+      "source_group": "houses",
+      "lat": 35.416085100000004,
+      "lon": 139.2279019,
+      "east_m": -54.3182,
+      "north_m": 41.6142,
+      "ground_m": 5.484,
+      "heading": 89.649,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[6]"
+      ],
+      "source_photos": [
+        "h06",
+        "p080_right"
+      ],
+      "basis": "切妻と軒先は露出、手前側は黒灰の養生幕と仮設の枠で覆われる。",
+      "survey_id": "H06",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/6",
+      "height_m": 5.2537,
+      "reference_footprint_en_m": [
+        [
+          -49.84,
+          37.042
+        ],
+        [
+          -49.896,
+          46.241
+        ],
+        [
+          -58.796,
+          46.187
+        ],
+        [
+          -58.74,
+          36.987
+        ],
+        [
+          -49.84,
+          37.042
+        ]
+      ],
+      "objects": [
+        "m03_H06_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -59.0277,
+          36.75562,
+          5.484
+        ],
+        [
+          -49.6087,
+          46.47278,
+          10.7377
+        ]
+      ]
+    },
+    {
+      "id": "m03_H08",
+      "name": "橋の先の枝道脇の寄棟",
+      "source_group": "houses",
+      "lat": 35.4158287,
+      "lon": 139.2277963,
+      "east_m": -63.9088,
+      "north_m": 13.169,
+      "ground_m": 1.252,
+      "heading": 353.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[8]"
+      ],
+      "source_photos": [
+        "west_h08",
+        "p050_left",
+        "west_back"
+      ],
+      "basis": "木越しの青みを帯びた屋根と薄茶の外壁、上階に戸袋。道からは敷地が低い。",
+      "survey_id": "H08",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/8",
+      "height_m": 6.5637,
+      "reference_footprint_en_m": [
+        [
+          -68.261,
+          8.676
+        ],
+        [
+          -58.628,
+          9.816
+        ],
+        [
+          -59.557,
+          17.662
+        ],
+        [
+          -69.189,
+          16.521
+        ],
+        [
+          -68.261,
+          8.676
+        ]
+      ],
+      "objects": [
+        "m03_H08_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -69.19645,
+          8.62885,
+          1.252
+        ],
+        [
+          -58.62247,
+          17.72034,
+          7.81569
+        ]
+      ]
+    },
+    {
+      "id": "m03_H09",
+      "name": "橋のたもとの赤い雨戸と緑の手すりの家",
+      "source_group": "houses",
+      "lat": 35.41582,
+      "lon": 139.228099,
+      "east_m": -36.4181,
+      "north_m": 12.2036,
+      "ground_m": 1.85,
+      "heading": 295.6,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[9]"
+      ],
+      "source_photos": [
+        "bridge_house",
+        "p025_left",
+        "p050_left",
+        "p080_b"
+      ],
+      "basis": "川側は紅い戸袋と緑の金属ベランダ、下階に引戸が並ぶ。県道側は小窓と妻付きの玄関庇。",
+      "survey_id": "H09",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/9",
+      "height_m": 7.6837,
+      "reference_footprint_en_m": [
+        [
+          -39.576,
+          17.838
+        ],
+        [
+          -45.102,
+          5.85
+        ],
+        [
+          -35.93,
+          1.622
+        ],
+        [
+          -30.404,
+          13.609
+        ],
+        [
+          -39.576,
+          17.838
+        ]
+      ],
+      "material_substitutions": {
+        "shutter": "brickred"
+      },
+      "objects": [
+        "m03_H09_01_主棟",
+        "m03_H09_02_西側の玄関と庇",
+        "m03_H09_03_川下側の平屋部分"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -42.9012,
+          3.03693,
+          1.85
+        ],
+        [
+          -31.384,
+          17.68585,
+          9.53369
+        ]
+      ]
+    },
+    {
+      "id": "m03_H14",
+      "name": "折り返し場の奥の緑屋根の家",
+      "source_group": "houses",
+      "lat": 35.415542,
+      "lon": 139.2283048,
+      "east_m": -17.7278,
+      "north_m": -18.6381,
+      "ground_m": -1.362,
+      "heading": 281.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[14]"
+      ],
+      "source_photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "basis": "トイレの左奥。庭木越しに薄茶の妻壁、緑の板金屋根と段違いの下屋が見える。",
+      "survey_id": "H14",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/14",
+      "height_m": 6.8637,
+      "reference_footprint_en_m": [
+        [
+          -21.81,
+          -12.394
+        ],
+        [
+          -23.933,
+          -22.78
+        ],
+        [
+          -13.645,
+          -24.882
+        ],
+        [
+          -11.523,
+          -14.497
+        ],
+        [
+          -21.81,
+          -12.394
+        ]
+      ],
+      "objects": [
+        "m03_H14_01_主棟",
+        "m03_H14_02_庭側の下屋"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -23.99041,
+          -24.89143,
+          -1.362
+        ],
+        [
+          -11.47624,
+          -11.58763,
+          5.50169
+        ]
+      ]
+    },
+    {
+      "id": "m03_H15",
+      "name": "沢沿いのアイボリーの二階家",
+      "source_group": "houses",
+      "lat": 35.41601649999999,
+      "lon": 139.2286232,
+      "east_m": 11.1888,
+      "north_m": 34.0035,
+      "ground_m": 4.393,
+      "heading": 292.649,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[15]"
+      ],
+      "source_photos": [
+        "river_15",
+        "h15_front",
+        "h15",
+        "p025_right"
+      ],
+      "basis": "正面に引戸、金属の物干しベランダと半透明の覆い。沢沿いの道路に沿う。",
+      "survey_id": "H15",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/15",
+      "height_m": 7.2237,
+      "reference_footprint_en_m": [
+        [
+          10.612,
+          42.1
+        ],
+        [
+          5.028,
+          28.718
+        ],
+        [
+          11.765,
+          25.907
+        ],
+        [
+          17.349,
+          39.289
+        ],
+        [
+          10.612,
+          42.1
+        ]
+      ],
+      "objects": [
+        "m03_H15_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          4.27166,
+          25.88867,
+          4.393
+        ],
+        [
+          17.39323,
+          42.41572,
+          11.6167
+        ]
+      ]
+    },
+    {
+      "id": "m03_H16",
+      "name": "沢に沿う水色と白の二階家",
+      "source_group": "houses",
+      "lat": 35.4159138,
+      "lon": 139.2285326,
+      "east_m": 2.9607,
+      "north_m": 22.6098,
+      "ground_m": 2.13,
+      "heading": 297.72,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[16]"
+      ],
+      "source_photos": [
+        "h15",
+        "river_16",
+        "p025_r",
+        "h15_front",
+        "back_h17",
+        "approach_h17"
+      ],
+      "basis": "川沿いの壁は上下二色、黒い水切り、横長の小窓。南西の妻面に黒い玄関とその庇、二階に腰手すり。",
+      "survey_id": "H16",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/16",
+      "height_m": 7.1037,
+      "reference_footprint_en_m": [
+        [
+          2.683,
+          27.052
+        ],
+        [
+          -0.779,
+          19.509
+        ],
+        [
+          3.402,
+          17.59
+        ],
+        [
+          6.864,
+          25.134
+        ],
+        [
+          2.683,
+          27.052
+        ]
+      ],
+      "material_substitutions": {
+        "door": "blackdoor",
+        "wood": "trim"
+      },
+      "objects": [
+        "m03_H16_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -1.41564,
+          17.55355,
+          2.13
+        ],
+        [
+          7.22473,
+          27.47654,
+          9.2337
+        ]
+      ]
+    },
+    {
+      "id": "m03_H17",
+      "name": "像の奥の赤錆色の平屋と板張りの棟",
+      "source_group": "houses",
+      "lat": 35.4158179,
+      "lon": 139.228629,
+      "east_m": 11.7156,
+      "north_m": 11.9706,
+      "ground_m": 0.816,
+      "heading": 351.449,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[17]"
+      ],
+      "source_photos": [
+        "river_h17",
+        "approach_h17",
+        "h17"
+      ],
+      "basis": "像の背後。古い赤錆色の寄棟の脇に、灰色の板を張った高い棟と低い青い庇が見える。",
+      "survey_id": "H17",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/17",
+      "height_m": 5.1337,
+      "reference_footprint_en_m": [
+        [
+          17.076,
+          18.692
+        ],
+        [
+          4.616,
+          16.819
+        ],
+        [
+          6.355,
+          5.249
+        ],
+        [
+          18.815,
+          7.122
+        ],
+        [
+          17.076,
+          18.692
+        ]
+      ],
+      "material_substitutions": {
+        "sand": "pinkrender"
+      },
+      "objects": [
+        "m03_H17_01_主棟",
+        "m03_H17_02_北側の波板棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          4.35987,
+          6.90652,
+          0.816
+        ],
+        [
+          18.70839,
+          17.81687,
+          5.94969
+        ]
+      ]
+    },
+    {
+      "id": "m03_H18",
+      "name": "東の枝道の引戸の平屋",
+      "source_group": "houses",
+      "lat": 35.4157911235116,
+      "lon": 139.22885367330258,
+      "east_m": 32.12,
+      "north_m": 9.0,
+      "ground_m": 0.6,
+      "heading": 352.3,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[18]"
+      ],
+      "source_photos": [
+        "east_h18",
+        "m025_right",
+        "east_h19",
+        "fit18_0",
+        "fit18_1",
+        "fit18_2",
+        "fit18_4",
+        "fit18_5",
+        "fit18_7",
+        "h18_entrance"
+      ],
+      "basis": "南西向きの玄関、左右に大きい引違いと戸袋。屋根に見える細長い銀色の部材と軒先の庇。",
+      "survey_id": "H18",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/18",
+      "height_m": 5.5237,
+      "reference_footprint_en_m": [
+        [
+          38.169,
+          15.097
+        ],
+        [
+          25.201,
+          13.24
+        ],
+        [
+          26.803,
+          2.054
+        ],
+        [
+          39.771,
+          3.912
+        ],
+        [
+          38.169,
+          15.097
+        ]
+      ],
+      "material_substitutions": {
+        "door": "blackdoor",
+        "wood": "trim",
+        "shutter": "khaki"
+      },
+      "objects": [
+        "m03_H18_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          24.49593,
+          3.03111,
+          0.6
+        ],
+        [
+          39.78574,
+          14.66069,
+          6.12369
+        ]
+      ]
+    },
+    {
+      "id": "m03_H19",
+      "name": "枝道の平屋の前にある錆びた波板の小屋",
+      "source_group": "houses",
+      "lat": 35.41569990000001,
+      "lon": 139.2289493,
+      "east_m": 40.8047,
+      "north_m": -1.1204,
+      "ground_m": 0.74,
+      "heading": 344.5,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[19]"
+      ],
+      "source_photos": [
+        "measure19_0",
+        "measure19_2",
+        "measure19_3",
+        "fit18_5"
+      ],
+      "basis": "枝道から確認した濃茶の壁と波打つ赤錆の屋根。西端は一段低い波板の下屋、道沿いには白い網と細い支柱。奥行は古い外周からの推定。",
+      "survey_id": "H19",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/19",
+      "height_m": 2.32,
+      "reference_footprint_en_m": [
+        [
+          38.222,
+          -5.388
+        ],
+        [
+          45.245,
+          -3.394
+        ],
+        [
+          43.387,
+          3.147
+        ],
+        [
+          36.365,
+          1.153
+        ],
+        [
+          38.222,
+          -5.388
+        ]
+      ],
+      "objects": [
+        "m03_H19_01_主棟",
+        "m03_H19_02_西側の一段低い波板の下屋"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          36.2144,
+          -5.58822,
+          0.74
+        ],
+        [
+          45.36216,
+          3.19136,
+          3.06
+        ]
+      ]
+    },
+    {
+      "id": "m03_H20",
+      "name": "折り返し場の南に面する風化した板張りの棟",
+      "source_group": "houses",
+      "lat": 35.4155036,
+      "lon": 139.2285389,
+      "east_m": 3.5328,
+      "north_m": -22.8983,
+      "ground_m": -1.45,
+      "heading": 6,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[20]"
+      ],
+      "source_photos": [
+        "h20_bus",
+        "p000_left",
+        "p000_b"
+      ],
+      "basis": "北向きの妻面に横板、白い破風、横長の窓と縦長の建具。東に接する商店前の緑の庇とシャッターは施設担当M01の部品。",
+      "survey_id": "H20",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/20",
+      "height_m": 6.4437,
+      "reference_footprint_en_m": [
+        [
+          11.423,
+          -19.612
+        ],
+        [
+          -3.493,
+          -18.031
+        ],
+        [
+          -4.357,
+          -26.185
+        ],
+        [
+          10.559,
+          -27.766
+        ],
+        [
+          11.423,
+          -19.612
+        ]
+      ],
+      "objects": [
+        "m03_H20_01_主棟",
+        "m03_H20_02_店舗の奥で母屋に接する低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -1.32399,
+          -28.18993,
+          -1.45
+        ],
+        [
+          11.39083,
+          -18.50292,
+          4.99369
+        ]
+      ]
+    },
+    {
+      "id": "m03_H21",
+      "name": "坂の石垣に沿う細長いクリーム色の二階家",
+      "source_group": "houses",
+      "lat": 35.415466,
+      "lon": 139.228676,
+      "east_m": 15.9841,
+      "north_m": -27.0696,
+      "ground_m": -0.46,
+      "heading": 14.5,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[21]"
+      ],
+      "source_photos": [
+        "m025_left",
+        "h21_drive",
+        "h23",
+        "m050_f",
+        "h20_bus"
+      ],
+      "basis": "道路に妻を向ける。上下に茶色の戸袋、下屋にも小さい妻、長手に細長いベランダ。",
+      "survey_id": "H21",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/21",
+      "height_m": 5.8237,
+      "reference_footprint_en_m": [
+        [
+          22.15,
+          -24.55
+        ],
+        [
+          12.858,
+          -22.138
+        ],
+        [
+          10.999,
+          -29.301
+        ],
+        [
+          20.291,
+          -31.713
+        ],
+        [
+          22.15,
+          -24.55
+        ]
+      ],
+      "material_substitutions": {
+        "shutter": "khaki"
+      },
+      "objects": [
+        "m03_H21_01_主棟",
+        "m03_H21_02_道路向きの低い妻"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          10.55873,
+          -31.10609,
+          -0.46
+        ],
+        [
+          22.64053,
+          -23.20737,
+          5.3637
+        ]
+      ]
+    },
+    {
+      "id": "m03_H23",
+      "name": "白い妻壁と錆色の庇の長い棟",
+      "source_group": "houses",
+      "lat": 35.4154188,
+      "lon": 139.2285693,
+      "east_m": 6.2937,
+      "north_m": -32.3061,
+      "ground_m": -4.096,
+      "heading": 15.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[23]"
+      ],
+      "source_photos": [
+        "h23",
+        "m050_left",
+        "yard25"
+      ],
+      "basis": "道に白い妻を向けた横長の棟。手前の赤茶の小庇の下に開口がある。奥側は低い屋根として簡略。",
+      "survey_id": "H23",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/23",
+      "height_m": 4.2837,
+      "reference_footprint_en_m": [
+        [
+          20.12,
+          -32.368
+        ],
+        [
+          -5.627,
+          -25.301
+        ],
+        [
+          -7.533,
+          -32.244
+        ],
+        [
+          18.215,
+          -39.311
+        ],
+        [
+          20.12,
+          -32.368
+        ]
+      ],
+      "objects": [
+        "m03_H23_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -7.54567,
+          -39.59566,
+          -4.096
+        ],
+        [
+          21.00395,
+          -25.24389,
+          0.1877
+        ]
+      ]
+    },
+    {
+      "id": "m03_H25",
+      "name": "坂の西のベージュの段違い寄棟",
+      "source_group": "houses",
+      "lat": 35.415310599118456,
+      "lon": 139.2287311194862,
+      "east_m": 20.99,
+      "north_m": -44.31,
+      "ground_m": -3.74,
+      "heading": 12.99,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[25]"
+      ],
+      "source_photos": [
+        "m050_left",
+        "yard25",
+        "h23",
+        "h26_28",
+        "h21_drive"
+      ],
+      "basis": "一階の黒い寄棟が道路側に張り出し、上階は道路から一段奥。戸袋とすだれ、室外機は路上写真の見える面に作った。",
+      "survey_id": "H25",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/25",
+      "height_m": 6.5237,
+      "reference_footprint_en_m": [
+        [
+          10.274,
+          -47.687
+        ],
+        [
+          25.715,
+          -51.039
+        ],
+        [
+          27.942,
+          -40.778
+        ],
+        [
+          12.502,
+          -37.426
+        ],
+        [
+          10.274,
+          -47.687
+        ]
+      ],
+      "objects": [
+        "m03_H25_01_主棟",
+        "m03_H25_02_奥に載る二階棟",
+        "m03_H25_03_上階東の張り出し"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          13.02885,
+          -50.82309,
+          -3.74
+        ],
+        [
+          28.05552,
+          -37.71675,
+          2.78369
+        ]
+      ]
+    },
+    {
+      "id": "m03_H26",
+      "name": "生け垣の切れ目にある赤錆の小屋",
+      "source_group": "houses",
+      "lat": 35.41517919999999,
+      "lon": 139.2288212,
+      "east_m": 29.1711,
+      "north_m": -58.8876,
+      "ground_m": -7.769,
+      "heading": 78.449,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[26]"
+      ],
+      "source_photos": [
+        "yard26",
+        "h26_28",
+        "m080_left"
+      ],
+      "basis": "細い濃灰の縦板、錆色の切妻。県道側は開口が生垣に隠れる。",
+      "survey_id": "H26",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/26",
+      "height_m": 3.3537,
+      "reference_footprint_en_m": [
+        [
+          24.674,
+          -55.112
+        ],
+        [
+          26.516,
+          -64.125
+        ],
+        [
+          33.668,
+          -62.664
+        ],
+        [
+          31.826,
+          -53.65
+        ],
+        [
+          24.674,
+          -55.112
+        ]
+      ],
+      "objects": [
+        "m03_H26_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          24.62716,
+          -64.13487,
+          -7.769
+        ],
+        [
+          33.72609,
+          -53.63807,
+          -4.41531
+        ]
+      ]
+    },
+    {
+      "id": "m03_H28",
+      "name": "刈り込みの奥の赤い屋根",
+      "source_group": "houses",
+      "lat": 35.4151517,
+      "lon": 139.2287021,
+      "east_m": 18.3545,
+      "north_m": -61.9385,
+      "ground_m": -8.038,
+      "heading": 341.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[28]"
+      ],
+      "source_photos": [
+        "h26_28",
+        "yard26",
+        "m080_left"
+      ],
+      "basis": "赤い主屋の妻と低い手前の庇が小屋の後ろから見える。",
+      "survey_id": "H28",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/28",
+      "height_m": 4.1937,
+      "reference_footprint_en_m": [
+        [
+          14.403,
+          -68.58
+        ],
+        [
+          25.502,
+          -64.877
+        ],
+        [
+          22.306,
+          -55.297
+        ],
+        [
+          11.207,
+          -58.999
+        ],
+        [
+          14.403,
+          -68.58
+        ]
+      ],
+      "objects": [
+        "m03_H28_01_主棟",
+        "m03_H28_02_庭向きの庇"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          11.18826,
+          -68.62567,
+          -8.038
+        ],
+        [
+          25.51718,
+          -55.24064,
+          -3.84431
+        ]
+      ]
+    },
+    {
+      "id": "m03_H29",
+      "name": "東の黒い柵の奥の板張りの家",
+      "source_group": "houses",
+      "lat": 35.41511199999999,
+      "lon": 139.2291178,
+      "east_m": 56.108,
+      "north_m": -66.3427,
+      "ground_m": -6.1,
+      "heading": 10.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[29]"
+      ],
+      "source_photos": [
+        "h29",
+        "m080_right",
+        "m080_f"
+      ],
+      "basis": "茶の縦板の道路側張出しと灰色の小さい下屋。上の壁は白く、正面の引違いに小庇がある。",
+      "survey_id": "H29",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/29",
+      "height_m": 5.9637,
+      "reference_footprint_en_m": [
+        [
+          47.041,
+          -69.515
+        ],
+        [
+          63.469,
+          -72.515
+        ],
+        [
+          65.175,
+          -63.17
+        ],
+        [
+          48.747,
+          -60.17
+        ],
+        [
+          47.041,
+          -69.515
+        ]
+      ],
+      "objects": [
+        "m03_H29_01_主棟",
+        "m03_H29_02_県道側の低い張出し",
+        "m03_H29_03_庭側の灰板の下屋"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          47.23359,
+          -71.82387,
+          -6.1
+        ],
+        [
+          63.6153,
+          -60.75715,
+          -0.1363
+        ]
+      ]
+    },
+    {
+      "id": "m03_H32",
+      "name": "庭の青い板金屋根の小屋",
+      "source_group": "houses",
+      "lat": 35.41500249999999,
+      "lon": 139.2288179,
+      "east_m": 28.8714,
+      "north_m": -78.4909,
+      "ground_m": -9.482,
+      "heading": 1.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[32]"
+      ],
+      "source_photos": [
+        "m080_left",
+        "yard26"
+      ],
+      "basis": "生け垣の左に青い切妻と明るい妻壁、庭への開口が見える。",
+      "survey_id": "H32",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/32",
+      "height_m": 3.3337,
+      "reference_footprint_en_m": [
+        [
+          32.064,
+          -76.56
+        ],
+        [
+          25.766,
+          -76.423
+        ],
+        [
+          25.679,
+          -80.422
+        ],
+        [
+          31.977,
+          -80.559
+        ],
+        [
+          32.064,
+          -76.56
+        ]
+      ],
+      "objects": [
+        "m03_H32_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          25.67751,
+          -80.60964,
+          -9.482
+        ],
+        [
+          32.1955,
+          -76.36372,
+          -6.14831
+        ]
+      ]
+    },
+    {
+      "id": "m03_H33",
+      "name": "白い箱形の家の北に接する小棟",
+      "source_group": "houses",
+      "lat": 35.41491920000001,
+      "lon": 139.2288817,
+      "east_m": 34.6657,
+      "north_m": -87.7323,
+      "ground_m": -10.861,
+      "heading": 68.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[33]"
+      ],
+      "source_photos": [
+        "m110_left",
+        "h31",
+        "m080_b"
+      ],
+      "basis": "道路脇から薄い外壁と縦長の開口・低い黒い手すりが見える。",
+      "survey_id": "H33",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/33",
+      "height_m": 3.1437,
+      "reference_footprint_en_m": [
+        [
+          31.235,
+          -85.866
+        ],
+        [
+          33.449,
+          -91.443
+        ],
+        [
+          38.096,
+          -89.598
+        ],
+        [
+          35.883,
+          -84.022
+        ],
+        [
+          31.235,
+          -85.866
+        ]
+      ],
+      "objects": [
+        "m03_H33_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          31.19086,
+          -91.46063,
+          -10.861
+        ],
+        [
+          38.19841,
+          -83.98099,
+          -7.71731
+        ]
+      ]
+    },
+    {
+      "id": "m03_H35",
+      "name": "白い横張りと青い塔屋の住宅",
+      "source_group": "houses",
+      "lat": 35.41484,
+      "lon": 139.228924,
+      "east_m": 38.5074,
+      "north_m": -96.5188,
+      "ground_m": -10.67,
+      "heading": 326.4,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[35]"
+      ],
+      "source_photos": [
+        "h35",
+        "h31",
+        "m110_left"
+      ],
+      "basis": "道路側は連続した白い横張り。東寄りの面に低い窓、上部に青い笠木の小さな突起。外壁の水平線が曲がる角を写真に合わせた。",
+      "survey_id": "H35",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/35",
+      "height_m": 4.77,
+      "reference_footprint_en_m": [
+        [
+          40.32,
+          -91.306
+        ],
+        [
+          32.987,
+          -95.987
+        ],
+        [
+          37.022,
+          -102.309
+        ],
+        [
+          44.355,
+          -97.628
+        ],
+        [
+          40.32,
+          -91.306
+        ]
+      ],
+      "objects": [
+        "m03_H35_01_主棟",
+        "m03_H35_02_青の笠木の塔屋"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          32.59633,
+          -102.32516,
+          -10.67
+        ],
+        [
+          44.41224,
+          -90.70305,
+          -5.9
+        ]
+      ]
+    },
+    {
+      "id": "m03_H38",
+      "name": "白い横張りの西奥のバルコニー付きの家",
+      "source_group": "houses",
+      "lat": 35.41476260000001,
+      "lon": 139.2288051,
+      "east_m": 27.709,
+      "north_m": -105.1057,
+      "ground_m": -12.816,
+      "heading": 310.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[38]"
+      ],
+      "source_photos": [
+        "h39",
+        "south_side",
+        "h35",
+        "south_cross"
+      ],
+      "basis": "南の敷地から上階の連続した引違い、手すり、赤みのある一階庇が見える。",
+      "survey_id": "H38",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/38",
+      "height_m": 6.7337,
+      "reference_footprint_en_m": [
+        [
+          26.261,
+          -112.602
+        ],
+        [
+          34.872,
+          -102.466
+        ],
+        [
+          29.157,
+          -97.61
+        ],
+        [
+          20.546,
+          -107.746
+        ],
+        [
+          26.261,
+          -112.602
+        ]
+      ],
+      "objects": [
+        "m03_H38_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          20.50062,
+          -113.04193,
+          -12.816
+        ],
+        [
+          35.39066,
+          -97.57153,
+          -6.0823
+        ]
+      ]
+    },
+    {
+      "id": "m03_H39",
+      "name": "石敷きの庭の弓形車庫",
+      "source_group": "houses",
+      "lat": 35.41472550000001,
+      "lon": 139.22895160000002,
+      "east_m": 41.0141,
+      "north_m": -109.2215,
+      "ground_m": -12.839,
+      "heading": 67.849,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[39]"
+      ],
+      "source_photos": [
+        "h39",
+        "south_yard",
+        "south_side"
+      ],
+      "basis": "入口の奥に金属の弓形屋根、側面は開放。車庫下の車は写真の参照のみ。",
+      "survey_id": "H39",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/39",
+      "height_m": 2.5697,
+      "reference_footprint_en_m": [
+        [
+          37.792,
+          -107.672
+        ],
+        [
+          39.79,
+          -112.581
+        ],
+        [
+          44.236,
+          -110.771
+        ],
+        [
+          42.238,
+          -105.862
+        ],
+        [
+          37.792,
+          -107.672
+        ]
+      ],
+      "material_substitutions": {
+        "metal": "woodboard"
+      },
+      "objects": [
+        "m03_H39_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          37.82011,
+          -111.81911,
+          -12.839
+        ],
+        [
+          44.20809,
+          -106.62388,
+          -10.2693
+        ]
+      ]
+    },
+    {
+      "id": "m03_H02",
+      "name": "境内奥の灰屋根",
+      "source_group": "houses",
+      "lat": 35.4164202,
+      "lon": 139.2279166,
+      "east_m": -52.983,
+      "north_m": 78.7906,
+      "ground_m": 7.071,
+      "heading": 271.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[2]"
+      ],
+      "source_photos": [
+        "h2",
+        "p080_right"
+      ],
+      "basis": "木立に隠れた大きな灰色の屋根。地理院では四方へ流れ、東に小さな張出し。外壁と玄関の位置は未確認。",
+      "survey_id": "H02",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/2",
+      "height_m": 6.3537,
+      "reference_footprint_en_m": [
+        [
+          -59.254,
+          87.079
+        ],
+        [
+          -59.609,
+          70.783
+        ],
+        [
+          -46.712,
+          70.502
+        ],
+        [
+          -46.357,
+          86.798
+        ],
+        [
+          -59.254,
+          87.079
+        ]
+      ],
+      "objects": [
+        "m03_H02_01_主棟",
+        "m03_H02_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -59.66821,
+          70.49591,
+          7.071
+        ],
+        [
+          -46.37619,
+          87.08054,
+          13.42469
+        ]
+      ]
+    },
+    {
+      "id": "m03_H05",
+      "name": "高台の段違いの灰屋根",
+      "source_group": "houses",
+      "lat": 35.4161686,
+      "lon": 139.2282374,
+      "east_m": -23.8488,
+      "north_m": 50.8777,
+      "ground_m": 6.705,
+      "heading": 28.649,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[5]"
+      ],
+      "source_photos": [
+        "p050_right",
+        "p025_right"
+      ],
+      "basis": "斜面の高木と手前の棟に隠れ、県道から外壁を特定できない。空中写真では灰色で段違いの棟。",
+      "survey_id": "H05",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/5",
+      "height_m": 5.3937,
+      "reference_footprint_en_m": [
+        [
+          -12.386,
+          54.13
+        ],
+        [
+          -27.305,
+          62.281
+        ],
+        [
+          -35.312,
+          47.625
+        ],
+        [
+          -20.393,
+          39.475
+        ],
+        [
+          -12.386,
+          54.13
+        ]
+      ],
+      "objects": [
+        "m03_H05_01_主棟",
+        "m03_H05_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -35.33879,
+          41.23312,
+          6.705
+        ],
+        [
+          -12.3578,
+          62.33487,
+          12.09869
+        ]
+      ]
+    },
+    {
+      "id": "m03_H10",
+      "name": "低地の赤い小屋根",
+      "source_group": "houses",
+      "lat": 35.41570529999999,
+      "lon": 139.2277273,
+      "east_m": -70.1754,
+      "north_m": -0.5212,
+      "ground_m": -0.587,
+      "heading": 27.149,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[10]"
+      ],
+      "source_photos": [
+        "p050_left",
+        "p080_left"
+      ],
+      "basis": "道路より低い住宅地。北西から南東へ赤い小屋根と灰青の下屋が並ぶ。夏の県道から下部と階数は判別できない。",
+      "survey_id": "H10",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/10",
+      "height_m": 3.4437,
+      "reference_footprint_en_m": [
+        [
+          -64.429,
+          -0.602
+        ],
+        [
+          -73.594,
+          4.098
+        ],
+        [
+          -75.922,
+          -0.44
+        ],
+        [
+          -66.756,
+          -5.14
+        ],
+        [
+          -64.429,
+          -0.602
+        ]
+      ],
+      "objects": [
+        "m03_H10_01_主棟",
+        "m03_H10_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -75.9478,
+          -4.44576,
+          -0.587
+        ],
+        [
+          -64.40231,
+          4.15261,
+          2.85669
+        ]
+      ]
+    },
+    {
+      "id": "m03_H11",
+      "name": "低地奥の青灰の屋根",
+      "source_group": "houses",
+      "lat": 35.41571710000001,
+      "lon": 139.2274831,
+      "east_m": -92.3532,
+      "north_m": 0.7882,
+      "ground_m": 0.056,
+      "heading": 356.949,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[11]"
+      ],
+      "source_photos": [
+        "west_h08",
+        "p080_left"
+      ],
+      "basis": "敷地奥。青灰の主屋根と南の明るい下屋。住宅と樹木が前にあるので玄関や壁の確認不可。",
+      "survey_id": "H11",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/11",
+      "height_m": 5.1337,
+      "reference_footprint_en_m": [
+        [
+          -98.782,
+          -5.413
+        ],
+        [
+          -85.301,
+          -4.694
+        ],
+        [
+          -85.924,
+          6.989
+        ],
+        [
+          -99.405,
+          6.271
+        ],
+        [
+          -98.782,
+          -5.413
+        ]
+      ],
+      "objects": [
+        "m03_H11_01_主棟",
+        "m03_H11_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -99.40314,
+          -5.46017,
+          0.056
+        ],
+        [
+          -85.68496,
+          7.04809,
+          5.18969
+        ]
+      ]
+    },
+    {
+      "id": "m03_H13",
+      "name": "低地南の板金の切妻",
+      "source_group": "houses",
+      "lat": 35.4156064,
+      "lon": 139.2276906,
+      "east_m": -73.5085,
+      "north_m": -11.4932,
+      "ground_m": -0.653,
+      "heading": 30.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[13]"
+      ],
+      "source_photos": [
+        "p050_left",
+        "p025_left"
+      ],
+      "basis": "赤い小屋根H10の南。空中では明るい板金と青灰色の長い切妻。県道からは段差・植生で壁を識別できない。",
+      "survey_id": "H13",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/13",
+      "height_m": 4.5137,
+      "reference_footprint_en_m": [
+        [
+          -64.687,
+          -9.865
+        ],
+        [
+          -76.436,
+          -3.014
+        ],
+        [
+          -82.33,
+          -13.121
+        ],
+        [
+          -70.581,
+          -19.972
+        ],
+        [
+          -64.687,
+          -9.865
+        ]
+      ],
+      "objects": [
+        "m03_H13_01_主棟",
+        "m03_H13_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -82.34936,
+          -18.91277,
+          -0.653
+        ],
+        [
+          -64.65765,
+          -2.9657,
+          3.86069
+        ]
+      ]
+    },
+    {
+      "id": "m03_H22",
+      "name": "東の枝道の赤い棟",
+      "source_group": "houses",
+      "lat": 35.415503699999995,
+      "lon": 139.2292906,
+      "east_m": 71.8012,
+      "north_m": -22.8869,
+      "ground_m": 0.808,
+      "heading": 69.049,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[22]"
+      ],
+      "source_photos": [
+        "east_h22",
+        "east_back",
+        "m050_right"
+      ],
+      "basis": "東奥樹林内。枝道から薄い砂色の壁と赤茶の屋根の一部。地理院で複数の赤い妻屋根が連なり、県道からは夏の葉で見えない。",
+      "survey_id": "H22",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/22",
+      "height_m": 4.4337,
+      "reference_footprint_en_m": [
+        [
+          63.139,
+          -15.924
+        ],
+        [
+          70.004,
+          -33.855
+        ],
+        [
+          80.464,
+          -29.85
+        ],
+        [
+          73.598,
+          -11.919
+        ],
+        [
+          63.139,
+          -15.924
+        ]
+      ],
+      "objects": [
+        "m03_H22_01_主棟",
+        "m03_H22_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          63.09598,
+          -31.86928,
+          0.808
+        ],
+        [
+          80.51873,
+          -11.90277,
+          5.2417
+        ]
+      ]
+    },
+    {
+      "id": "m03_H24",
+      "name": "高台の小屋",
+      "source_group": "houses",
+      "lat": 35.415352,
+      "lon": 139.2293405,
+      "east_m": 76.3332,
+      "north_m": -39.7166,
+      "ground_m": 0.528,
+      "heading": 80.049,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[24]"
+      ],
+      "source_photos": [
+        "m050_right",
+        "east_back"
+      ],
+      "basis": "H22の南の小さな物置。赤紫系の暗い小屋根は上空で確認。県道からは藪・高い壁に隠れる。",
+      "survey_id": "H24",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/24",
+      "height_m": 2.67,
+      "reference_footprint_en_m": [
+        [
+          78.643,
+          -41.596
+        ],
+        [
+          77.865,
+          -37.164
+        ],
+        [
+          74.024,
+          -37.837
+        ],
+        [
+          74.801,
+          -42.27
+        ],
+        [
+          78.643,
+          -41.596
+        ]
+      ],
+      "objects": [
+        "m03_H24_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          73.97671,
+          -42.27797,
+          0.528
+        ],
+        [
+          78.70079,
+          -37.15328,
+          3.198
+        ]
+      ]
+    },
+    {
+      "id": "m03_H27",
+      "name": "東の段上の淡い屋根",
+      "source_group": "houses",
+      "lat": 35.41517220000001,
+      "lon": 139.2293905,
+      "east_m": 80.8743,
+      "north_m": -59.6638,
+      "ground_m": -1.998,
+      "heading": 351.749,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[27]"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "東の段上の建物。上空では淡灰・水色の平行な二つの小屋根。県道からは手前のH29・木に遮られる。",
+      "survey_id": "H27",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/27",
+      "height_m": 4.1137,
+      "reference_footprint_en_m": [
+        [
+          89.057,
+          -53.728
+        ],
+        [
+          71.342,
+          -56.297
+        ],
+        [
+          72.691,
+          -65.6
+        ],
+        [
+          90.406,
+          -63.031
+        ],
+        [
+          89.057,
+          -53.728
+        ]
+      ],
+      "objects": [
+        "m03_H27_01_主棟",
+        "m03_H27_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          71.33893,
+          -65.64608,
+          -1.998
+        ],
+        [
+          90.06226,
+          -53.66965,
+          2.11569
+        ]
+      ]
+    },
+    {
+      "id": "m03_H30",
+      "name": "赤い小屋の奥の灰屋根",
+      "source_group": "houses",
+      "lat": 35.4150942,
+      "lon": 139.2284933,
+      "east_m": -0.6085,
+      "north_m": -68.3176,
+      "ground_m": -8.283,
+      "heading": 0.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[30]"
+      ],
+      "source_photos": [
+        "m080_left",
+        "h26_28"
+      ],
+      "basis": "西の奥に暗い灰色の主屋根と薄桃色の小屋根。緑の庭木・H26の奥なので窓、玄関は識別できない。",
+      "survey_id": "H30",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/30",
+      "height_m": 4.4337,
+      "reference_footprint_en_m": [
+        [
+          7.53,
+          -64.345
+        ],
+        [
+          -8.669,
+          -64.19
+        ],
+        [
+          -8.747,
+          -72.29
+        ],
+        [
+          7.452,
+          -72.445
+        ],
+        [
+          7.53,
+          -64.345
+        ]
+      ],
+      "objects": [
+        "m03_H30_01_主棟",
+        "m03_H30_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -8.74739,
+          -72.4642,
+          -8.283
+        ],
+        [
+          7.5305,
+          -64.13117,
+          -3.8493
+        ]
+      ]
+    },
+    {
+      "id": "m03_H31",
+      "name": "畑の奥の褐灰色の長屋根",
+      "source_group": "houses",
+      "lat": 35.4150388,
+      "lon": 139.2293767,
+      "east_m": 79.6211,
+      "north_m": -74.4634,
+      "ground_m": -3.662,
+      "heading": 0.449,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[31]"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "県道東の私有地奥の褐灰色の長い屋根。段上の畑と樹木に遮られ、道から外壁を識別できない。",
+      "survey_id": "H31",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/31",
+      "height_m": 4.1037,
+      "reference_footprint_en_m": [
+        [
+          86.606,
+          -70.018
+        ],
+        [
+          72.707,
+          -69.909
+        ],
+        [
+          72.636,
+          -78.909
+        ],
+        [
+          86.536,
+          -79.018
+        ],
+        [
+          86.606,
+          -70.018
+        ]
+      ],
+      "objects": [
+        "m03_H31_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          72.63567,
+          -79.06546,
+          -3.662
+        ],
+        [
+          86.60661,
+          -69.85007,
+          0.4417
+        ]
+      ]
+    },
+    {
+      "id": "m03_H34",
+      "name": "上段の青灰の小屋根",
+      "source_group": "houses",
+      "lat": 35.41488769999999,
+      "lon": 139.2293278,
+      "east_m": 75.1802,
+      "north_m": -91.2266,
+      "ground_m": -6.371,
+      "heading": 5.949,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[34]"
+      ],
+      "source_photos": [
+        "m110_right",
+        "south_east"
+      ],
+      "basis": "東の上段、地理院では青系の細長い切妻。県道は黒い石垣と茂みで遮られる。",
+      "survey_id": "H34",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/34",
+      "height_m": 3.4137,
+      "reference_footprint_en_m": [
+        [
+          79.056,
+          -88.765
+        ],
+        [
+          71.895,
+          -88.019
+        ],
+        [
+          71.304,
+          -93.688
+        ],
+        [
+          78.465,
+          -94.434
+        ],
+        [
+          79.056,
+          -88.765
+        ]
+      ],
+      "objects": [
+        "m03_H34_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          71.29926,
+          -94.48184,
+          -6.371
+        ],
+        [
+          79.06231,
+          -87.96015,
+          -2.95731
+        ]
+      ]
+    },
+    {
+      "id": "m03_H36",
+      "name": "白い陸屋根の奥の寄棟",
+      "source_group": "houses",
+      "lat": 35.414877800000006,
+      "lon": 139.2286833,
+      "east_m": 16.6472,
+      "north_m": -92.3253,
+      "ground_m": -12.016,
+      "heading": 315.849,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[36]"
+      ],
+      "source_photos": [
+        "h35",
+        "south_cross",
+        "m110_left"
+      ],
+      "basis": "H35の後方、航空写真に淡灰〜濃灰の寄棟と明るい付属屋根。県道からは写真のH35・H38に重なる。玄関・個々の窓を断定できない。",
+      "survey_id": "H36",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/36",
+      "height_m": 5.3137,
+      "reference_footprint_en_m": [
+        [
+          13.716,
+          -101.652
+        ],
+        [
+          26.057,
+          -89.671
+        ],
+        [
+          19.579,
+          -82.999
+        ],
+        [
+          7.238,
+          -94.979
+        ],
+        [
+          13.716,
+          -101.652
+        ]
+      ],
+      "objects": [
+        "m03_H36_01_主棟",
+        "m03_H36_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          7.19299,
+          -101.68978,
+          -12.016
+        ],
+        [
+          24.21369,
+          -82.95622,
+          -6.7023
+        ]
+      ]
+    },
+    {
+      "id": "m03_H37",
+      "name": "東の柵の奥の赤屋根",
+      "source_group": "houses",
+      "lat": 35.414777,
+      "lon": 139.2293,
+      "east_m": 72.6555,
+      "north_m": -103.5079,
+      "ground_m": -7.153,
+      "heading": 3.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[37]"
+      ],
+      "source_photos": [
+        "m110_right",
+        "south_east",
+        "south_side_e"
+      ],
+      "basis": "濃赤の主屋根と小屋根が東段上にある。白い壁が柵越しにわずかに見えるが、道路から屋根の全体は地形・葉に隠れる。",
+      "survey_id": "H37",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/37",
+      "height_m": 5.3237,
+      "reference_footprint_en_m": [
+        [
+          79.175,
+          -98.552
+        ],
+        [
+          66.799,
+          -97.784
+        ],
+        [
+          66.136,
+          -108.464
+        ],
+        [
+          78.512,
+          -109.231
+        ],
+        [
+          79.175,
+          -98.552
+        ]
+      ],
+      "objects": [
+        "m03_H37_01_主棟",
+        "m03_H37_02_段の低い棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          66.12827,
+          -109.14815,
+          -7.153
+        ],
+        [
+          79.17844,
+          -97.72517,
+          -1.82931
+        ]
+      ]
+    },
+    {
+      "id": "m03_g855_m1482",
+      "name": "南西の砂利庭の奥の総二階",
+      "source_group": "houses",
+      "lat": 35.414504966637196,
+      "lon": 139.2288513150596,
+      "east_m": 31.9063,
+      "north_m": -133.6878,
+      "ground_m": -13.357,
+      "heading": 321.516,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g855_m1482"
+      ],
+      "source_photos": [
+        "m150_left",
+        "south_cross",
+        "h39"
+      ],
+      "basis": "南端の西、空いた砂利区画の奥。灰茶色の横板2階建て、黒い寄棟。東側上階に引違い窓が二枚、東南の出隅に屋根のあるベランダ。",
+      "survey_id": "g855_m1482",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g855_m1482",
+      "height_m": 7.1237,
+      "reference_footprint_en_m": [
+        [
+          24.503,
+          -133.862
+        ],
+        [
+          33.658,
+          -126.584
+        ],
+        [
+          38.998,
+          -133.296
+        ],
+        [
+          36.773,
+          -135.06
+        ],
+        [
+          37.327,
+          -135.759
+        ],
+        [
+          33.449,
+          -138.854
+        ],
+        [
+          32.959,
+          -138.222
+        ],
+        [
+          30.688,
+          -140.03
+        ],
+        [
+          30.116,
+          -139.309
+        ],
+        [
+          29.326,
+          -139.93
+        ],
+        [
+          24.503,
+          -133.862
+        ]
+      ],
+      "objects": [
+        "m03_g855_m1482_01_主棟",
+        "m03_g855_m1482_02_ベランダの上の小切妻"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          24.34374,
+          -141.77052,
+          -13.357
+        ],
+        [
+          40.11887,
+          -126.21382,
+          -6.23331
+        ]
+      ]
+    },
+    {
+      "id": "m03_g846_m1471",
+      "name": "南西二列目の白い切妻",
+      "source_group": "houses",
+      "lat": 35.414605803605504,
+      "lon": 139.2287534328887,
+      "east_m": 23.0167,
+      "north_m": -122.5009,
+      "ground_m": -13.676,
+      "heading": 304.53,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g846_m1471"
+      ],
+      "source_photos": [
+        "south_cross",
+        "h39",
+        "south_side"
+      ],
+      "basis": "道路から2列奥。白の板壁、浅い灰色切妻の2階建て。窓が少なく東妻上階に黒い引違い2枚。",
+      "survey_id": "g846_m1471",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g846_m1471",
+      "height_m": 6.6637,
+      "reference_footprint_en_m": [
+        [
+          22.523,
+          -117.609
+        ],
+        [
+          27.764,
+          -121.214
+        ],
+        [
+          23.504,
+          -127.394
+        ],
+        [
+          18.273,
+          -123.788
+        ],
+        [
+          22.523,
+          -117.609
+        ],
+        [
+          22.523,
+          -117.609
+        ]
+      ],
+      "objects": [
+        "m03_g846_m1471_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          18.21984,
+          -127.42398,
+          -13.676
+        ],
+        [
+          27.80428,
+          -117.57143,
+          -7.01231
+        ]
+      ]
+    },
+    {
+      "id": "m03_g901_m1479",
+      "name": "坂の上の西に妻を向けた二階家",
+      "source_group": "houses",
+      "lat": 35.414535750295784,
+      "lon": 139.22937647613924,
+      "east_m": 79.6013,
+      "north_m": -130.2723,
+      "ground_m": -11.36,
+      "heading": 3.0,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g901_m1479"
+      ],
+      "source_photos": [
+        "fit_south_east_0",
+        "fit_south_east_1",
+        "fit_south_east_2",
+        "m150_right",
+        "south_east_home"
+      ],
+      "basis": "西向きの白い妻と、格子のある小窓、頂部の細いアンテナが見える。妻の軒幅は県道の3撮影点の交会で約6.56 m、反対側の壁は外周を参考にした。",
+      "survey_id": "g901_m1479",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g901_m1479",
+      "height_m": 7.59,
+      "reference_footprint_en_m": [
+        [
+          82.973,
+          -126.14
+        ],
+        [
+          82.937,
+          -126.517
+        ],
+        [
+          84.517,
+          -126.694
+        ],
+        [
+          83.999,
+          -131.11
+        ],
+        [
+          82.655,
+          -130.955
+        ],
+        [
+          82.192,
+          -134.86
+        ],
+        [
+          72.801,
+          -133.75
+        ],
+        [
+          72.928,
+          -132.696
+        ],
+        [
+          71.048,
+          -132.475
+        ],
+        [
+          71.748,
+          -126.584
+        ],
+        [
+          74.917,
+          -126.972
+        ],
+        [
+          75.135,
+          -125.208
+        ],
+        [
+          82.973,
+          -126.14
+        ]
+      ],
+      "objects": [
+        "m03_g901_m1479_06_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          73.08186,
+          -133.9278,
+          -11.36
+        ],
+        [
+          86.11735,
+          -126.60532,
+          -3.77
+        ]
+      ]
+    },
+    {
+      "id": "m03_g825_m1457",
+      "name": "低地の緑屋根",
+      "source_group": "houses",
+      "lat": 35.41473197235907,
+      "lon": 139.2285229606521,
+      "east_m": 2.0853,
+      "north_m": -108.5036,
+      "ground_m": -13.156,
+      "heading": 41.611,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g825_m1457"
+      ],
+      "source_photos": [
+        "south_cross",
+        "h39"
+      ],
+      "basis": "斜面の下、H38の左奥に緑色屋根の一部。地理院の淡緑屋根区画に対応。外壁不明。",
+      "survey_id": "g825_m1457",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g825_m1457",
+      "height_m": 4.7337,
+      "reference_footprint_en_m": [
+        [
+          -2.461,
+          -101.434
+        ],
+        [
+          -0.073,
+          -98.749
+        ],
+        [
+          2.952,
+          -101.434
+        ],
+        [
+          12.07,
+          -109.532
+        ],
+        [
+          5.004,
+          -117.476
+        ],
+        [
+          0.854,
+          -113.792
+        ],
+        [
+          -1.281,
+          -116.189
+        ],
+        [
+          -4.468,
+          -113.36
+        ],
+        [
+          -2.243,
+          -110.841
+        ],
+        [
+          -5.195,
+          -108.223
+        ],
+        [
+          -5.785,
+          -108.9
+        ],
+        [
+          -7.629,
+          -107.247
+        ],
+        [
+          -2.461,
+          -101.434
+        ]
+      ],
+      "objects": [
+        "m03_g825_m1457_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -8.61658,
+          -119.10873,
+          -13.156
+        ],
+        [
+          12.79467,
+          -97.89004,
+          -8.42231
+        ]
+      ]
+    },
+    {
+      "id": "m03_g796_m1379",
+      "name": "折り返し場の南西奥の灰屋根",
+      "source_group": "houses",
+      "lat": 35.41543393557767,
+      "lon": 139.22819737877154,
+      "east_m": -27.4837,
+      "north_m": -30.6269,
+      "ground_m": -2.296,
+      "heading": 303.106,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g796_m1379"
+      ],
+      "source_photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "basis": "折り返し場の南西、道路から二列奥の濃灰の屋根。H14と庭木に隠れる。",
+      "survey_id": "g796_m1379",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g796_m1379",
+      "height_m": 4.5537,
+      "reference_footprint_en_m": [
+        [
+          -27.954,
+          -28.257
+        ],
+        [
+          -25.13,
+          -30.098
+        ],
+        [
+          -27.019,
+          -32.994
+        ],
+        [
+          -29.834,
+          -31.163
+        ],
+        [
+          -27.954,
+          -28.257
+        ]
+      ],
+      "objects": [
+        "m03_g796_m1379_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -29.88949,
+          -33.02245,
+          -2.296
+        ],
+        [
+          -25.08735,
+          -28.22519,
+          2.25769
+        ]
+      ]
+    },
+    {
+      "id": "m03_g797_m1389",
+      "name": "奥の細道の濃灰屋根",
+      "source_group": "houses",
+      "lat": 35.41534420177721,
+      "lon": 139.22821136944646,
+      "east_m": -26.2131,
+      "north_m": -40.5821,
+      "ground_m": -5.238,
+      "heading": 8.874,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g797_m1389"
+      ],
+      "source_photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "basis": "上記の南の暗い屋根。県道側は建物や木の陰、外壁を確認できない。",
+      "survey_id": "g797_m1389",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g797_m1389",
+      "height_m": 4.9037,
+      "reference_footprint_en_m": [
+        [
+          -29.026,
+          -34.736
+        ],
+        [
+          -16.52,
+          -36.688
+        ],
+        [
+          -17.955,
+          -45.885
+        ],
+        [
+          -21.533,
+          -45.308
+        ],
+        [
+          -21.797,
+          -47.05
+        ],
+        [
+          -26.537,
+          -46.307
+        ],
+        [
+          -26.456,
+          -45.852
+        ],
+        [
+          -32.994,
+          -44.831
+        ],
+        [
+          -32.913,
+          -44.365
+        ],
+        [
+          -36.019,
+          -43.877
+        ],
+        [
+          -34.602,
+          -34.858
+        ],
+        [
+          -29.18,
+          -35.701
+        ],
+        [
+          -29.026,
+          -34.736
+        ],
+        [
+          -29.026,
+          -34.736
+        ]
+      ],
+      "objects": [
+        "m03_g797_m1389_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          -36.04407,
+          -47.48883,
+          -5.238
+        ],
+        [
+          -16.38039,
+          -33.66424,
+          -0.3343
+        ]
+      ]
+    },
+    {
+      "id": "m03_g838_m1304",
+      "name": "沢の上流側の白壁の棟",
+      "source_group": "houses",
+      "lat": 35.41611368950057,
+      "lon": 139.22865900418634,
+      "east_m": 14.4404,
+      "north_m": 44.7858,
+      "ground_m": 5.425,
+      "heading": 25.423,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g838_m1304"
+      ],
+      "source_photos": [
+        "h15",
+        "river_15"
+      ],
+      "basis": "H15の北、川沿いの奥に白色の壁、濃灰の軒と下屋。狭い路地で個々の建物境は推定。",
+      "survey_id": "g838_m1304",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g838_m1304",
+      "height_m": 4.03,
+      "reference_footprint_en_m": [
+        [
+          13.178,
+          48.725
+        ],
+        [
+          15.811,
+          47.472
+        ],
+        [
+          17.619,
+          42.468
+        ],
+        [
+          16.938,
+          41.037
+        ],
+        [
+          10.889,
+          43.911
+        ],
+        [
+          13.178,
+          48.725
+        ]
+      ],
+      "objects": [
+        "m03_g838_m1304_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          10.25023,
+          40.89761,
+          5.425
+        ],
+        [
+          18.6354,
+          48.68417,
+          9.455
+        ]
+      ]
+    },
+    {
+      "id": "m03_g853_m1301",
+      "name": "沢の奥の薄色屋根",
+      "source_group": "houses",
+      "lat": 35.41614133308519,
+      "lon": 139.22881807328747,
+      "east_m": 28.8867,
+      "north_m": 47.8527,
+      "ground_m": 6.052,
+      "heading": 10.135,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g853_m1301"
+      ],
+      "source_photos": [
+        "h15",
+        "river_15"
+      ],
+      "basis": "川沿い東側の敷地奥に灰白色の屋根が見える。手前の建物と電柱に重なり、外壁は推定。",
+      "survey_id": "g853_m1301",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g853_m1301",
+      "height_m": 4.6237,
+      "reference_footprint_en_m": [
+        [
+          25.983,
+          52.52
+        ],
+        [
+          33.802,
+          51.122
+        ],
+        [
+          32.44,
+          43.511
+        ],
+        [
+          28.553,
+          44.199
+        ],
+        [
+          28.417,
+          43.411
+        ],
+        [
+          26.346,
+          43.789
+        ],
+        [
+          26.492,
+          44.598
+        ],
+        [
+          23.622,
+          45.12
+        ],
+        [
+          24.303,
+          48.969
+        ],
+        [
+          25.311,
+          48.781
+        ],
+        [
+          25.983,
+          52.52
+        ]
+      ],
+      "objects": [
+        "m03_g853_m1301_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          23.7119,
+          42.81313,
+          6.052
+        ],
+        [
+          34.06348,
+          52.90337,
+          10.6757
+        ]
+      ]
+    },
+    {
+      "id": "m03_g862_m1511",
+      "name": "南端の倉庫の奥に続く赤屋根",
+      "source_group": "houses",
+      "lat": 35.41424864826884,
+      "lon": 139.22893263003448,
+      "east_m": 39.2915,
+      "north_m": -162.1241,
+      "ground_m": -17.368,
+      "heading": 85.358,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g862_m1511"
+      ],
+      "source_photos": [
+        "south_red_twin",
+        "south_red_front",
+        "m150_b"
+      ],
+      "basis": "道路際の赤切妻の棟の背面に赤茶の長い屋根が重なる。地理院の長軸は南北。正面側からの戸口は隣棟に隠れる。",
+      "survey_id": "g862_m1511",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g862_m1511",
+      "height_m": 4.1337,
+      "reference_footprint_en_m": [
+        [
+          34.711,
+          -165.48
+        ],
+        [
+          33.894,
+          -155.395
+        ],
+        [
+          41.26,
+          -154.785
+        ],
+        [
+          41.596,
+          -158.979
+        ],
+        [
+          45.001,
+          -158.701
+        ],
+        [
+          45.664,
+          -166.867
+        ],
+        [
+          40.769,
+          -167.255
+        ],
+        [
+          40.851,
+          -168.287
+        ],
+        [
+          37.972,
+          -168.52
+        ],
+        [
+          38.117,
+          -170.306
+        ],
+        [
+          35.756,
+          -170.483
+        ],
+        [
+          35.347,
+          -165.424
+        ],
+        [
+          34.711,
+          -165.48
+        ]
+      ],
+      "objects": [
+        "m03_g862_m1511_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          33.24576,
+          -170.15002,
+          -17.368
+        ],
+        [
+          45.34847,
+          -154.09726,
+          -13.2343
+        ]
+      ]
+    },
+    {
+      "id": "m03_g862_m1496",
+      "name": "庭木の奥の赤屋根の母屋",
+      "source_group": "houses",
+      "lat": 35.41437920556334,
+      "lon": 139.22893396155325,
+      "east_m": 39.4123,
+      "north_m": -147.6399,
+      "ground_m": -17.07,
+      "heading": 348.16,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g862_m1496"
+      ],
+      "source_photos": [
+        "south_red_front",
+        "south_red_twin",
+        "m150_b",
+        "south_red_front",
+        "south_red_twin"
+      ],
+      "basis": "赤い大屋根と低い下屋・庭の戸袋を確認。手前に重なって見える赤い切妻倉庫は別棟。",
+      "survey_id": "g862_m1496",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g862_m1496",
+      "height_m": 6.6137,
+      "reference_footprint_en_m": [
+        [
+          31.315,
+          -143.469
+        ],
+        [
+          34.757,
+          -142.748
+        ],
+        [
+          34.611,
+          -142.038
+        ],
+        [
+          38.88,
+          -141.15
+        ],
+        [
+          38.816,
+          -140.851
+        ],
+        [
+          43.103,
+          -139.952
+        ],
+        [
+          43.848,
+          -143.558
+        ],
+        [
+          45.283,
+          -143.258
+        ],
+        [
+          46.137,
+          -147.285
+        ],
+        [
+          47.036,
+          -147.097
+        ],
+        [
+          47.935,
+          -151.335
+        ],
+        [
+          46.255,
+          -151.679
+        ],
+        [
+          46.427,
+          -152.533
+        ],
+        [
+          35.774,
+          -154.763
+        ],
+        [
+          35.547,
+          -153.709
+        ],
+        [
+          34.121,
+          -154.009
+        ],
+        [
+          33.549,
+          -151.302
+        ],
+        [
+          32.977,
+          -151.424
+        ],
+        [
+          31.315,
+          -143.469
+        ]
+      ],
+      "objects": [
+        "m03_g862_m1496_01_主棟",
+        "m03_g862_m1496_02_庭の瓦葺きの下屋"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          30.89248,
+          -155.55229,
+          -17.07
+        ],
+        [
+          47.92981,
+          -139.71648,
+          -10.4563
+        ]
+      ]
+    },
+    {
+      "id": "m03_g908_m1450",
+      "name": "樹林奥の小屋",
+      "source_group": "houses",
+      "lat": 35.414798900945094,
+      "lon": 139.22943683791638,
+      "east_m": 85.0831,
+      "north_m": -101.078,
+      "ground_m": -6.274,
+      "heading": 358.752,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g908_m1450"
+      ],
+      "source_photos": [
+        "m110_right",
+        "south_east"
+      ],
+      "basis": "東の樹木の奥で上空から灰色の小さな屋根を確認。建物の道路側外壁は樹木に隠れる。",
+      "survey_id": "g908_m1450",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g908_m1450",
+      "height_m": 2.81,
+      "reference_footprint_en_m": [
+        [
+          82.255,
+          -99.702
+        ],
+        [
+          87.859,
+          -99.58
+        ],
+        [
+          87.886,
+          -101.433
+        ],
+        [
+          87.913,
+          -102.454
+        ],
+        [
+          82.31,
+          -102.576
+        ],
+        [
+          82.291,
+          -101.433
+        ],
+        [
+          82.255,
+          -99.702
+        ],
+        [
+          82.255,
+          -99.702
+        ]
+      ],
+      "objects": [
+        "m03_g908_m1450_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          82.24622,
+          -102.62148,
+          -6.274
+        ],
+        [
+          87.91973,
+          -99.52326,
+          -3.464
+        ]
+      ]
+    },
+    {
+      "id": "m03_g908_m1390",
+      "name": "枝道の奥の赤い切妻",
+      "source_group": "houses",
+      "lat": 35.41533916978843,
+      "lon": 139.22943628499328,
+      "east_m": 85.0323,
+      "north_m": -41.14,
+      "ground_m": 0.883,
+      "heading": 77.745,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g908_m1390"
+      ],
+      "source_photos": [
+        "m050_right",
+        "east_back"
+      ],
+      "basis": "H24の東、上空から赤い切妻。道路からはH22や夏の樹木に隠れる。",
+      "survey_id": "g908_m1390",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g908_m1390",
+      "height_m": 3.5537,
+      "reference_footprint_en_m": [
+        [
+          80.384,
+          -36.943
+        ],
+        [
+          87.522,
+          -35.39
+        ],
+        [
+          89.684,
+          -45.341
+        ],
+        [
+          82.536,
+          -46.883
+        ],
+        [
+          80.384,
+          -36.943
+        ],
+        [
+          80.384,
+          -36.943
+        ]
+      ],
+      "objects": [
+        "m03_g908_m1390_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          80.33353,
+          -46.89996,
+          0.883
+        ],
+        [
+          89.74209,
+          -35.37764,
+          4.4367
+        ]
+      ]
+    },
+    {
+      "id": "m03_g920_m1415",
+      "name": "畑の奥の灰茶の小屋",
+      "source_group": "houses",
+      "lat": 35.4151176500009,
+      "lon": 139.22956950000017,
+      "east_m": 97.131,
+      "north_m": -65.7155,
+      "ground_m": -2.374,
+      "heading": 354.055,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g920_m1415"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "H27の東に灰茶の小棟、県道側は見えない。",
+      "survey_id": "g920_m1415",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g920_m1415",
+      "height_m": 3.02,
+      "reference_footprint_en_m": [
+        [
+          94.724,
+          -63.78
+        ],
+        [
+          99.093,
+          -63.325
+        ],
+        [
+          99.538,
+          -67.651
+        ],
+        [
+          95.169,
+          -68.106
+        ],
+        [
+          94.724,
+          -63.78
+        ],
+        [
+          94.724,
+          -63.78
+        ]
+      ],
+      "objects": [
+        "m03_g920_m1415_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          94.71145,
+          -68.15414,
+          -2.374
+        ],
+        [
+          99.54938,
+          -63.26565,
+          0.646
+        ]
+      ]
+    },
+    {
+      "id": "m03_g920_m1425",
+      "name": "畑東の細長い屋根",
+      "source_group": "houses",
+      "lat": 35.41502795104506,
+      "lon": 139.22956825768156,
+      "east_m": 97.0182,
+      "north_m": -75.6668,
+      "ground_m": -3.71,
+      "heading": 4.448,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g920_m1425"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "H31の東に褐灰色の細長い屋根。畑奥で県道側からの開口は未確認。",
+      "survey_id": "g920_m1425",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g920_m1425",
+      "height_m": 4.0337,
+      "reference_footprint_en_m": [
+        [
+          96.886,
+          -78.868
+        ],
+        [
+          87.695,
+          -78.158
+        ],
+        [
+          88.285,
+          -70.569
+        ],
+        [
+          99.974,
+          -71.479
+        ],
+        [
+          100.01,
+          -70.98
+        ],
+        [
+          104.288,
+          -71.312
+        ],
+        [
+          103.906,
+          -76.305
+        ],
+        [
+          105.232,
+          -76.405
+        ],
+        [
+          104.751,
+          -82.628
+        ],
+        [
+          99.256,
+          -82.196
+        ],
+        [
+          99.565,
+          -78.246
+        ],
+        [
+          96.94,
+          -78.036
+        ],
+        [
+          96.886,
+          -78.868
+        ]
+      ],
+      "objects": [
+        "m03_g920_m1425_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          87.92939,
+          -81.99523,
+          -3.71
+        ],
+        [
+          106.10789,
+          -69.32714,
+          0.3237
+        ]
+      ]
+    },
+    {
+      "id": "m03_g886_m1360",
+      "name": "枝道の樹木の下の小屋根",
+      "source_group": "houses",
+      "lat": 35.415608471977265,
+      "lon": 139.2291834843779,
+      "east_m": 62.073,
+      "north_m": -11.2634,
+      "ground_m": 1.34,
+      "heading": 350.415,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g886_m1360"
+      ],
+      "source_photos": [
+        "east_h22",
+        "east_back",
+        "m050_right"
+      ],
+      "basis": "東の枝道沿いの高木の下。上空で暗い屋根が断片的に見える。",
+      "survey_id": "g886_m1360",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g886_m1360",
+      "height_m": 3.1137,
+      "reference_footprint_en_m": [
+        [
+          60.195,
+          -12.936
+        ],
+        [
+          59.749,
+          -10.295
+        ],
+        [
+          63.954,
+          -9.596
+        ],
+        [
+          64.399,
+          -12.225
+        ],
+        [
+          60.195,
+          -12.936
+        ]
+      ],
+      "objects": [
+        "m03_g886_m1360_01_主棟"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          59.73979,
+          -12.98643,
+          1.34
+        ],
+        [
+          64.40434,
+          -9.52926,
+          4.45369
+        ]
+      ]
+    },
+    {
+      "id": "m03_g873_m1513",
+      "name": "南の道路脇の赤切妻の倉庫",
+      "source_group": "houses",
+      "lat": 35.41423489408757,
+      "lon": 139.22905157661134,
+      "east_m": 50.0942,
+      "north_m": -163.6499,
+      "ground_m": -17.346,
+      "heading": 0,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g873_m1513"
+      ],
+      "source_photos": [
+        "m150_b",
+        "south_red_twin",
+        "south_red_beyond"
+      ],
+      "basis": "上階の妻に黒い横連窓。低い赤い庇と暗い柱・横架材が外壁に現れる。",
+      "survey_id": "g873_m1513",
+      "visibility": "明瞭",
+      "height_m": 6.3137,
+      "source_path": "data/manual/track_buildings.json#g873_m1513",
+      "objects": [
+        "m03_g873_m1513_01_黒い横連窓と赤い屋根の倉庫"
+      ],
+      "category": "建物・付属棟",
+      "bbox_en_z_m": [
+        [
+          45.7142,
+          -167.57764,
+          -17.346
+        ],
+        [
+          55.3042,
+          -159.71091,
+          -11.03231
+        ]
+      ]
+    },
+    {
+      "id": "m03_g866_m1468",
+      "name": "白い柵の奥の家庭菜園",
+      "source_group": "houses",
+      "lat": 35.41463609112645,
+      "lon": 139.22897142305536,
+      "east_m": 42.8145,
+      "north_m": -119.1407,
+      "ground_m": -13.701,
+      "heading": 326.142,
+      "collision": false,
+      "preview_only": false,
+      "replaces": [
+        "g866_m1468"
+      ],
+      "source_photos": [
+        "south_cross",
+        "south_side"
+      ],
+      "basis": "古い建物外周の場所に低い畝と緑の作物を複数の撮影点で確認。作物の品種・株数は推定。",
+      "survey_id": "g866_m1468",
+      "visibility": "明瞭",
+      "category": "家庭菜園",
+      "height_m": 0.4499,
+      "source_path": "data/manual/track_buildings.json#g866_m1468",
+      "objects": [
+        "m03_g866_m1468_01_低い畝と野菜の株"
+      ],
+      "bbox_en_z_m": [
+        [
+          39.67777,
+          -122.38674,
+          -13.671
+        ],
+        [
+          45.95123,
+          -115.89466,
+          -13.22105
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_low",
+      "name": "手前東・緑金網下の谷積み",
+      "category": "擁壁の見本",
+      "lat": 35.41459656,
+      "lon": 139.2291489,
+      "yaw_deg": 348.0138,
+      "height_m": 3.55,
+      "width_m": 0.0,
+      "ground_z": -14.1965,
+      "base_z_m": -14.1965,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_east_low 手前東・緑金網下の谷積み",
+      "photos": "m150_right・m150_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41454245,
+          139.22916304,
+          0
+        ],
+        [
+          35.41459656,
+          139.2291489,
+          0
+        ],
+        [
+          35.41466216,
+          139.22913199,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41454245,
+          139.22916304,
+          2.49
+        ],
+        [
+          35.41459656,
+          139.2291489,
+          3.15
+        ],
+        [
+          35.41466216,
+          139.22913199,
+          3.55
+        ]
+      ],
+      "wall_texture": "textures/m03_dark_stone.png",
+      "source_group": "garden",
+      "heading": 348.0138,
+      "ground_m": -14.1965,
+      "east_m": 58.93216,
+      "north_m": -123.52632,
+      "objects": [
+        "m03_g_east_low 手前東・緑金網下の谷積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m150_right",
+        "m150_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          57.38741,
+          -129.54872,
+          -14.96675
+        ],
+        [
+          60.86215,
+          -116.1119,
+          -9.64358
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_drive_return",
+      "name": "砂利の上り口へ折れる東の谷積み",
+      "category": "擁壁の見本",
+      "lat": 35.41451944,
+      "lon": 139.22919101,
+      "yaw_deg": 320.1186,
+      "height_m": 3.47,
+      "width_m": 0.0,
+      "ground_z": -15.2421,
+      "base_z_m": -15.2421,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_east_drive_return 砂利の上り口へ折れる東の谷積み",
+      "photos": "south_east_home・garden_drive_near・garden_drive_far",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41447204,
+          139.22923491,
+          0
+        ],
+        [
+          35.41448866,
+          139.22922195,
+          0
+        ],
+        [
+          35.41451944,
+          139.22919101,
+          0
+        ],
+        [
+          35.41454245,
+          139.22916304,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41447204,
+          139.22923491,
+          2.61
+        ],
+        [
+          35.41448866,
+          139.22922195,
+          3.47
+        ],
+        [
+          35.41451944,
+          139.22919101,
+          3.04
+        ],
+        [
+          35.41454245,
+          139.22916304,
+          2.49
+        ]
+      ],
+      "wall_texture": "textures/m03_dark_stone.png",
+      "wall_base_road_offset_m": [
+        2.47,
+        1.74,
+        0.78,
+        -0.05
+      ],
+      "source_group": "garden",
+      "heading": 320.1186,
+      "ground_m": -15.2421,
+      "east_m": 62.75607,
+      "north_m": -132.08247,
+      "objects": [
+        "m03_g_east_drive_return 砂利の上り口へ折れる東の谷積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "south_east_home",
+        "garden_drive_near",
+        "garden_drive_far"
+      ],
+      "bbox_en_z_m": [
+        [
+          60.21626,
+          -137.5321,
+          -14.96675
+        ],
+        [
+          67.54038,
+          -128.99709,
+          -12.19706
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_high",
+      "name": "手前東・高い谷積み",
+      "category": "擁壁の見本",
+      "lat": 35.41482827,
+      "lon": 139.22909311,
+      "yaw_deg": 348.9153,
+      "height_m": 3.68,
+      "width_m": 0.0,
+      "ground_z": -10.6778,
+      "base_z_m": -10.6778,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_east_high 手前東・高い谷積み",
+      "photos": "m110_right・m110_b・m150_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41466216,
+          139.22913199,
+          0
+        ],
+        [
+          35.41475249,
+          139.22910968,
+          0
+        ],
+        [
+          35.41482827,
+          139.22909311,
+          0
+        ],
+        [
+          35.41486822,
+          139.22908516,
+          0
+        ],
+        [
+          35.41493064,
+          139.22906774,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41466216,
+          139.22913199,
+          3.55
+        ],
+        [
+          35.41475249,
+          139.22910968,
+          3.45
+        ],
+        [
+          35.41482827,
+          139.22909311,
+          3.68
+        ],
+        [
+          35.41486822,
+          139.22908516,
+          2.23
+        ],
+        [
+          35.41493064,
+          139.22906774,
+          0.31
+        ]
+      ],
+      "wall_texture": "textures/m03_dark_stone.png",
+      "source_group": "garden",
+      "heading": 348.9153,
+      "ground_m": -10.6778,
+      "east_m": 53.86547,
+      "north_m": -97.82069,
+      "objects": [
+        "m03_g_east_high 手前東・高い谷積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m110_right",
+        "m110_b",
+        "m150_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          51.50014,
+          -116.26011,
+          -13.24542
+        ],
+        [
+          58.14025,
+          -86.31449,
+          -6.99792
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_old",
+      "name": "茶板の物置前・苔の石積み",
+      "category": "擁壁の見本",
+      "lat": 35.41518011,
+      "lon": 139.22898536,
+      "yaw_deg": 343.7078,
+      "height_m": 3.03,
+      "width_m": 0.0,
+      "ground_z": -7.1447,
+      "base_z_m": -7.1447,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_east_old 茶板の物置前・苔の石積み",
+      "photos": "m080_right・m080_b・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41495697,
+          139.22906299,
+          0
+        ],
+        [
+          35.41498807,
+          139.22904909,
+          0
+        ],
+        [
+          35.41507123,
+          139.22902395,
+          0
+        ],
+        [
+          35.41510791,
+          139.22901291,
+          0
+        ],
+        [
+          35.41518011,
+          139.22898536,
+          0
+        ],
+        [
+          35.41522678,
+          139.22896975,
+          0
+        ],
+        [
+          35.41529971,
+          139.2289411,
+          0
+        ],
+        [
+          35.41531376,
+          139.2289356,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41495697,
+          139.22906299,
+          0.36
+        ],
+        [
+          35.41498807,
+          139.22904909,
+          1.43
+        ],
+        [
+          35.41507123,
+          139.22902395,
+          1.97
+        ],
+        [
+          35.41510791,
+          139.22901291,
+          1.56
+        ],
+        [
+          35.41518011,
+          139.22898536,
+          1.08
+        ],
+        [
+          35.41522678,
+          139.22896975,
+          3.03
+        ],
+        [
+          35.41529971,
+          139.2289411,
+          1.48
+        ],
+        [
+          35.41531376,
+          139.2289356,
+          1.13
+        ]
+      ],
+      "wall_texture": "textures/m03_dark_stone.png",
+      "source_group": "garden",
+      "heading": 343.7078,
+      "ground_m": -7.1447,
+      "east_m": 44.08002,
+      "north_m": -58.78666,
+      "objects": [
+        "m03_g_east_old 茶板の物置前・苔の石積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_right",
+        "m080_b",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          39.32333,
+          -83.61312,
+          -9.15265
+        ],
+        [
+          51.92671,
+          -43.71298,
+          -3.59867
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_lip",
+      "name": "坂の折れ目・草に覆われる石積み",
+      "category": "擁壁の見本",
+      "lat": 35.41547135,
+      "lon": 139.22884565,
+      "yaw_deg": 333.0302,
+      "height_m": 2.02,
+      "width_m": 0.0,
+      "ground_z": -3.5017,
+      "base_z_m": -3.5017,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_east_lip 坂の折れ目・草に覆われる石積み",
+      "photos": "m050_right・m025_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41538907,
+          139.22889867,
+          0
+        ],
+        [
+          35.41542402,
+          139.2288812,
+          0
+        ],
+        [
+          35.41547135,
+          139.22884565,
+          0
+        ],
+        [
+          35.41551511,
+          139.22881878,
+          0
+        ],
+        [
+          35.41555055,
+          139.2287983,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41538907,
+          139.22889867,
+          0.64
+        ],
+        [
+          35.41542402,
+          139.2288812,
+          1.73
+        ],
+        [
+          35.41547135,
+          139.22884565,
+          2.02
+        ],
+        [
+          35.41551511,
+          139.22881878,
+          1.32
+        ],
+        [
+          35.41555055,
+          139.2287983,
+          0.46
+        ]
+      ],
+      "wall_texture": "textures/m03_dark_stone.png",
+      "source_group": "garden",
+      "heading": 333.0302,
+      "ground_m": -3.5017,
+      "east_m": 31.39167,
+      "north_m": -26.47571,
+      "objects": [
+        "m03_g_east_lip 坂の折れ目・草に覆われる石積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m050_right",
+        "m025_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          26.94833,
+          -35.68084,
+          -4.69284
+        ],
+        [
+          36.80259,
+          -17.37394,
+          -1.48174
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_low",
+      "name": "手前西・砂利際の低い石積み",
+      "category": "擁壁の見本",
+      "lat": 35.41453101,
+      "lon": 139.22907661,
+      "yaw_deg": 346.7599,
+      "height_m": 0.52,
+      "width_m": 0.0,
+      "ground_z": -14.9014,
+      "base_z_m": -14.9014,
+      "road_surface_offset_m": 0.0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_west_low 手前西・砂利際の低い石積み",
+      "photos": "m150_left・m150_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41451894,
+          139.22908008,
+          0
+        ],
+        [
+          35.41454308,
+          139.22907314,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41451894,
+          139.22908008,
+          0.52
+        ],
+        [
+          35.41454308,
+          139.22907314,
+          0.27
+        ]
+      ],
+      "wall_texture": "textures/m03_warm_stone.png",
+      "source_group": "garden",
+      "heading": 346.7599,
+      "ground_m": -14.9014,
+      "east_m": 52.36652,
+      "north_m": -130.7988,
+      "objects": [
+        "m03_g_west_low 手前西・砂利際の低い石積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m150_left",
+        "m150_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          51.95741,
+          -132.15996,
+          -15.10236
+        ],
+        [
+          52.68162,
+          -129.45714,
+          -14.47996
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_hedge",
+      "name": "西の刈り込み下の自然石",
+      "category": "擁壁の見本",
+      "lat": 35.41502598,
+      "lon": 139.22894131,
+      "yaw_deg": 346.9767,
+      "height_m": 0.51,
+      "width_m": 0.0,
+      "ground_z": -8.261,
+      "base_z_m": -8.261,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_west_hedge 西の刈り込み下の自然石",
+      "photos": "m080_left・m110_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41497762,
+          139.22895416,
+          0
+        ],
+        [
+          35.41502598,
+          139.22894131,
+          0
+        ],
+        [
+          35.41507002,
+          139.22892805,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41497762,
+          139.22895416,
+          0.25
+        ],
+        [
+          35.41502598,
+          139.22894131,
+          0.46
+        ],
+        [
+          35.41507002,
+          139.22892805,
+          0.51
+        ]
+      ],
+      "wall_texture": "textures/m03_rubble.png",
+      "source_group": "garden",
+      "heading": 346.9767,
+      "ground_m": -8.261,
+      "east_m": 40.07862,
+      "north_m": -75.88577,
+      "objects": [
+        "m03_g_west_hedge 西の刈り込み下の自然石"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_left",
+        "m110_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          38.78297,
+          -81.27327,
+          -8.74155
+        ],
+        [
+          41.31607,
+          -70.98357,
+          -7.40432
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_red",
+      "name": "赤屋根側の低い庭石",
+      "category": "擁壁の見本",
+      "lat": 35.41530313,
+      "lon": 139.22883681,
+      "yaw_deg": 341.6651,
+      "height_m": 0.89,
+      "width_m": 0.0,
+      "ground_z": -5.3679,
+      "base_z_m": -5.3679,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_west_red 赤屋根側の低い庭石",
+      "photos": "m080_f・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.4151182,
+          139.22890967,
+          0
+        ],
+        [
+          35.41521164,
+          139.22887303,
+          0
+        ],
+        [
+          35.41530313,
+          139.22883681,
+          0
+        ],
+        [
+          35.415333,
+          139.22882271,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.4151182,
+          139.22890967,
+          0.28
+        ],
+        [
+          35.41521164,
+          139.22887303,
+          0.67
+        ],
+        [
+          35.41530313,
+          139.22883681,
+          0.89
+        ],
+        [
+          35.415333,
+          139.22882271,
+          0.62
+        ]
+      ],
+      "wall_texture": "textures/m03_warm_stone.png",
+      "source_group": "garden",
+      "heading": 341.6651,
+      "ground_m": -5.3679,
+      "east_m": 30.58838,
+      "north_m": -45.13852,
+      "objects": [
+        "m03_g_west_red 赤屋根側の低い庭石"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_f",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          29.1995,
+          -65.69086,
+          -7.62028
+        ],
+        [
+          37.36934,
+          -41.77058,
+          -4.36023
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_gatefoot",
+      "name": "門柱と古い塀の基部",
+      "category": "擁壁の見本",
+      "lat": 35.41549381,
+      "lon": 139.22872395,
+      "yaw_deg": 328.7801,
+      "height_m": 1.54,
+      "width_m": 0.0,
+      "ground_z": -2.66,
+      "base_z_m": -2.66,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_west_gatefoot 門柱と古い塀の基部",
+      "photos": "m050_left・m050_f・m025_left",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41542487,
+          139.22877502,
+          0
+        ],
+        [
+          35.41545553,
+          139.22875117,
+          0
+        ],
+        [
+          35.41549381,
+          139.22872395,
+          0
+        ],
+        [
+          35.41551768,
+          139.2287063,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41542487,
+          139.22877502,
+          1.54
+        ],
+        [
+          35.41545553,
+          139.22875117,
+          1.24
+        ],
+        [
+          35.41549381,
+          139.22872395,
+          0.48
+        ],
+        [
+          35.41551768,
+          139.2287063,
+          0.25
+        ]
+      ],
+      "wall_texture": "textures/m03_warm_stone.png",
+      "source_group": "garden",
+      "heading": 328.7801,
+      "ground_m": -2.66,
+      "east_m": 20.33848,
+      "north_m": -23.98393,
+      "objects": [
+        "m03_g_west_gatefoot 門柱と古い塀の基部"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m050_left",
+        "m050_f",
+        "m025_left"
+      ],
+      "bbox_en_z_m": [
+        [
+          18.46319,
+          -31.79819,
+          -3.75769
+        ],
+        [
+          24.9769,
+          -21.33574,
+          -1.9957
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_stream_bank",
+      "name": "橋を出た右の自然石",
+      "category": "擁壁の見本",
+      "lat": 35.41596095,
+      "lon": 139.22806877,
+      "yaw_deg": 292.6108,
+      "height_m": 0.96,
+      "width_m": 0.0,
+      "ground_z": 3.0177,
+      "base_z_m": 3.0177,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_stream_bank 橋を出た右の自然石",
+      "photos": "p050_right・p050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41593997,
+          139.22813455,
+          0
+        ],
+        [
+          35.41596095,
+          139.22806877,
+          0
+        ],
+        [
+          35.41597651,
+          139.22802738,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41593997,
+          139.22813455,
+          0.96
+        ],
+        [
+          35.41596095,
+          139.22806877,
+          0.72
+        ],
+        [
+          35.41597651,
+          139.22802738,
+          0.31
+        ]
+      ],
+      "wall_texture": "textures/m03_rubble.png",
+      "source_group": "garden",
+      "heading": 292.6108,
+      "ground_m": 3.0177,
+      "east_m": -39.16395,
+      "north_m": 27.84023,
+      "objects": [
+        "m03_g_stream_bank 橋を出た右の自然石"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p050_right",
+        "p050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -42.97989,
+          25.37344,
+          2.56745
+        ],
+        [
+          -33.11547,
+          29.7309,
+          3.73772
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_parking_low",
+      "name": "駐車場の砂利手前の乱積み",
+      "category": "擁壁の見本",
+      "lat": 35.41615281,
+      "lon": 139.22743897,
+      "yaw_deg": 280.8553,
+      "height_m": 0.93,
+      "width_m": 0.0,
+      "ground_z": 6.4534,
+      "base_z_m": 6.4534,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_parking_low 駐車場の砂利手前の乱積み",
+      "photos": "p110_right・p110_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41613895,
+          139.22749374,
+          0
+        ],
+        [
+          35.41615281,
+          139.22743897,
+          0
+        ],
+        [
+          35.41615706,
+          139.22737838,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41613895,
+          139.22749374,
+          0.93
+        ],
+        [
+          35.41615281,
+          139.22743897,
+          0.83
+        ],
+        [
+          35.41615706,
+          139.22737838,
+          0.72
+        ]
+      ],
+      "wall_texture": "textures/m03_rubble.png",
+      "source_group": "garden",
+      "heading": 280.8553,
+      "ground_m": 6.4534,
+      "east_m": -96.36124,
+      "north_m": 49.12556,
+      "objects": [
+        "m03_g_parking_low 駐車場の砂利手前の乱積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p110_right",
+        "p110_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -101.86372,
+          47.58473,
+          6.11573
+        ],
+        [
+          -91.2294,
+          50.30988,
+          7.45312
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_parking_rear",
+      "name": "駐車場奥の谷積み",
+      "category": "擁壁の見本",
+      "lat": 35.41623338,
+      "lon": 139.22733262,
+      "yaw_deg": 255.0363,
+      "height_m": 3.19,
+      "width_m": 0.0,
+      "ground_z": 7.0547,
+      "base_z_m": 7.0547,
+      "road_surface_offset_m": 0,
+      "collision": false,
+      "preview_only": true,
+      "replace_ids": [],
+      "object": "m03_g_parking_rear 駐車場奥の谷積み",
+      "photos": "p110_right・p110_f・p150_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41624844,
+          139.22745567,
+          0
+        ],
+        [
+          35.41623338,
+          139.22733262,
+          0
+        ],
+        [
+          35.41619966,
+          139.22723273,
+          0
+        ]
+      ],
+      "wall_profile_lat_lon_height_m": [
+        [
+          35.41624844,
+          139.22745567,
+          3.15
+        ],
+        [
+          35.41623338,
+          139.22733262,
+          3.19
+        ],
+        [
+          35.41619966,
+          139.22723273,
+          2.16
+        ]
+      ],
+      "wall_texture": "textures/m03_warm_stone.png",
+      "wall_base_road_offset_m": [
+        1.8,
+        1.11,
+        0.56
+      ],
+      "source_group": "garden",
+      "heading": 255.0363,
+      "ground_m": 7.0547,
+      "east_m": -106.01986,
+      "north_m": 58.06491,
+      "objects": [
+        "m03_g_parking_rear 駐車場奥の谷積み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p110_right",
+        "p110_f",
+        "p150_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -115.55916,
+          54.32394,
+          8.05293
+        ],
+        [
+          -94.55293,
+          61.56248,
+          10.24472
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_mesh",
+      "name": "手前東・緑のひし形金網",
+      "category": "柵",
+      "lat": 35.41459761,
+      "lon": 139.22915583,
+      "yaw_deg": 348.9004,
+      "height_m": 0.78,
+      "width_m": 0.065,
+      "ground_z": -14.196,
+      "base_z_m": -11.046,
+      "road_surface_offset_m": 3.15,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_mesh 手前東・緑のひし形金網",
+      "photos": "m150_right・m150_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41454315,
+          139.22916803,
+          2.49
+        ],
+        [
+          35.41459761,
+          139.22915583,
+          3.15
+        ],
+        [
+          35.41466335,
+          139.22913922,
+          3.55
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 348.9004,
+      "ground_m": -11.046,
+      "east_m": 59.56133,
+      "north_m": -123.4095,
+      "objects": [
+        "m03_g_east_mesh 手前東・緑のひし形金網"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m150_right",
+        "m150_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          58.01534,
+          -129.48932,
+          -12.42705
+        ],
+        [
+          60.78179,
+          -116.06396,
+          -8.86354
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_return_mesh",
+      "name": "砂利入口の斜面の上の緑の金網",
+      "category": "柵",
+      "lat": 35.41451996,
+      "lon": 139.22919481,
+      "yaw_deg": 319.4219,
+      "height_m": 0.69,
+      "width_m": 0.065,
+      "ground_z": -15.2426,
+      "base_z_m": -12.2026,
+      "road_surface_offset_m": 3.04,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_return_mesh 砂利入口の斜面の上の緑の金網",
+      "photos": "south_east_home・garden_drive_near",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41448902,
+          139.22922467,
+          3.47
+        ],
+        [
+          35.41451996,
+          139.22919481,
+          3.04
+        ],
+        [
+          35.41454315,
+          139.22916803,
+          2.49
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 319.4219,
+      "ground_m": -12.2026,
+      "east_m": 63.10121,
+      "north_m": -132.02461,
+      "objects": [
+        "m03_g_east_return_mesh 砂利入口の斜面の上の緑の金網"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "south_east_home",
+        "garden_drive_near"
+      ],
+      "bbox_en_z_m": [
+        [
+          60.63409,
+          -135.49248,
+          -12.42705
+        ],
+        [
+          65.97987,
+          -129.30338,
+          -11.50624
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_white_a",
+      "name": "東の白い縦格子・下の坂",
+      "category": "柵",
+      "lat": 35.41486913,
+      "lon": 139.22908965,
+      "yaw_deg": 345.5643,
+      "height_m": 1.04,
+      "width_m": 0.065,
+      "ground_z": -10.1484,
+      "base_z_m": -7.9184,
+      "road_surface_offset_m": 2.23,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_white_a 東の白い縦格子・下の坂",
+      "photos": "m110_right・m110_b・m110_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41482971,
+          139.2291005,
+          3.68
+        ],
+        [
+          35.41486913,
+          139.22908965,
+          2.23
+        ],
+        [
+          35.41493084,
+          139.2290687,
+          0.31
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 345.5643,
+      "ground_m": -7.9184,
+      "east_m": 53.55135,
+      "north_m": -93.28716,
+      "objects": [
+        "m03_g_east_white_a 東の白い縦格子・下の坂"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m110_right",
+        "m110_b",
+        "m110_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          51.60959,
+          -97.69964,
+          -9.07544
+        ],
+        [
+          54.70737,
+          -86.36854,
+          -5.95792
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_black",
+      "name": "物置前の黒い鉄柵",
+      "category": "柵",
+      "lat": 35.41510858,
+      "lon": 139.22901634,
+      "yaw_deg": 343.095,
+      "height_m": 0.79,
+      "width_m": 0.065,
+      "ground_z": -7.7961,
+      "base_z_m": -6.2361,
+      "road_surface_offset_m": 1.56,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_black 物置前の黒い鉄柵",
+      "photos": "m080_right・m080_f・m080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41507208,
+          139.22902823,
+          1.97
+        ],
+        [
+          35.41510858,
+          139.22901634,
+          1.56
+        ],
+        [
+          35.4151807,
+          139.22898791,
+          1.08
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 343.095,
+      "ground_m": -6.2361,
+      "east_m": 46.89322,
+      "north_m": -66.72224,
+      "objects": [
+        "m03_g_east_black 物置前の黒い鉄柵"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_right",
+        "m080_f",
+        "m080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          44.27147,
+          -70.81135,
+          -6.23606
+        ],
+        [
+          48.15065,
+          -58.63978,
+          -5.2741
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_white_b",
+      "name": "東の白い縦格子・上の坂",
+      "category": "柵",
+      "lat": 35.41530065,
+      "lon": 139.22894431,
+      "yaw_deg": 340.3244,
+      "height_m": 1.05,
+      "width_m": 0.065,
+      "ground_z": -5.7692,
+      "base_z_m": -4.2892,
+      "road_surface_offset_m": 1.48,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_white_b 東の白い縦格子・上の坂",
+      "photos": "m080_f・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41522836,
+          139.22897595,
+          3.03
+        ],
+        [
+          35.41530065,
+          139.22894431,
+          1.48
+        ],
+        [
+          35.41531457,
+          139.22893829,
+          1.13
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 340.3244,
+      "ground_m": -4.2892,
+      "east_m": 40.35154,
+      "north_m": -45.41357,
+      "objects": [
+        "m03_g_east_white_b 東の白い縦格子・上の坂"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_f",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          39.76033,
+          -53.47471,
+          -4.46894
+        ],
+        [
+          43.26432,
+          -43.82983,
+          -2.54867
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_white_a",
+      "name": "西の白い縦格子・下側",
+      "category": "柵",
+      "lat": 35.41466309,
+      "lon": 139.22904279,
+      "yaw_deg": 349.0752,
+      "height_m": 1.06,
+      "width_m": 0.065,
+      "ground_z": -12.9807,
+      "base_z_m": -12.8607,
+      "road_surface_offset_m": 0.12,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_white_a 西の白い縦格子・下側",
+      "photos": "m150_f・m110_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41464359,
+          139.22904703,
+          0.14
+        ],
+        [
+          35.41466309,
+          139.22904279,
+          0.12
+        ],
+        [
+          35.41471432,
+          139.22903035,
+          0.12
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 349.0752,
+      "ground_m": -12.8607,
+      "east_m": 49.29498,
+      "north_m": -116.14561,
+      "objects": [
+        "m03_g_west_white_a 西の白い縦格子・下側"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m150_f",
+        "m110_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          48.12787,
+          -118.34689,
+          -13.14787
+        ],
+        [
+          49.74934,
+          -110.41855,
+          -10.98625
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_white_b",
+      "name": "西の白い縦格子・平屋の前",
+      "category": "柵",
+      "lat": 35.41485031,
+      "lon": 139.22899678,
+      "yaw_deg": 347.0571,
+      "height_m": 1.06,
+      "width_m": 0.065,
+      "ground_z": -10.1423,
+      "base_z_m": -10.0223,
+      "road_surface_offset_m": 0.12,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_white_b 西の白い縦格子・平屋の前",
+      "photos": "m110_left・m110_f・m110_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41475785,
+          139.22901978,
+          0.14
+        ],
+        [
+          35.41485031,
+          139.22899678,
+          0.12
+        ],
+        [
+          35.41492402,
+          139.22897312,
+          0.12
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 347.0571,
+      "ground_m": -10.0223,
+      "east_m": 45.1169,
+      "north_m": -95.37465,
+      "objects": [
+        "m03_g_west_white_b 西の白い縦格子・平屋の前"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m110_left",
+        "m110_f",
+        "m110_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          42.92989,
+          -105.67126,
+          -11.34177
+        ],
+        [
+          47.49945,
+          -87.10024,
+          -8.06673
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_house_gate",
+      "name": "西の低い門柱と伸縮門扉",
+      "category": "柵",
+      "lat": 35.41537514,
+      "lon": 139.22880416,
+      "yaw_deg": 341.3494,
+      "height_m": 0.97,
+      "width_m": 0.065,
+      "ground_z": -4.4167,
+      "base_z_m": -4.2967,
+      "road_surface_offset_m": 0.12,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_house_gate 西の低い門柱と伸縮門扉",
+      "photos": "m050_left・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.4153631,
+          139.22880912,
+          0.1
+        ],
+        [
+          35.41537514,
+          139.22880416,
+          0.12
+        ],
+        [
+          35.4153893,
+          139.22879832,
+          0.12
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 341.3494,
+      "ground_m": -4.2967,
+      "east_m": 27.62298,
+      "north_m": -37.14992,
+      "objects": [
+        "m03_g_west_house_gate 西の低い門柱と伸縮門扉"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m050_left",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          27.05312,
+          -38.52486,
+          -4.47658
+        ],
+        [
+          28.11345,
+          -35.53926,
+          -3.13616
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_drive_side",
+      "name": "門扉の下手の縦桟",
+      "category": "柵",
+      "lat": 35.41534424,
+      "lon": 139.22881673,
+      "yaw_deg": 341.7115,
+      "height_m": 0.65,
+      "width_m": 0.065,
+      "ground_z": -4.8259,
+      "base_z_m": -4.4809,
+      "road_surface_offset_m": 0.345,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_drive_side 門扉の下手の縦桟",
+      "photos": "m050_left・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41532549,
+          139.22882431,
+          0.32
+        ],
+        [
+          35.415363,
+          139.22880916,
+          0.37
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 341.7115,
+      "ground_m": -4.4809,
+      "east_m": 28.76513,
+      "north_m": -40.57769,
+      "objects": [
+        "m03_g_west_drive_side 門扉の下手の縦桟"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m050_left",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          28.03803,
+          -42.69799,
+          -4.75014
+        ],
+        [
+          29.49273,
+          -38.45682,
+          -3.5579
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_gate_panel",
+      "name": "二階家の玄関の門扉",
+      "category": "柵",
+      "lat": 35.41552146,
+      "lon": 139.22869847,
+      "yaw_deg": 320.3227,
+      "height_m": 1.15,
+      "width_m": 0.065,
+      "ground_z": -2.2301,
+      "base_z_m": -2.1751,
+      "road_surface_offset_m": 0.055,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_gate_panel 二階家の玄関の門扉",
+      "photos": "m025_left・m025_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41551707,
+          139.22870182,
+          0.05
+        ],
+        [
+          35.41552724,
+          139.22869151,
+          0.06
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 320.3227,
+      "ground_m": -2.1751,
+      "east_m": 18.02433,
+      "north_m": -20.91731,
+      "objects": [
+        "m03_g_west_gate_panel 二階家の玄関の門扉"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m025_left",
+        "m025_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          17.35725,
+          -21.4401,
+          -2.24666
+        ],
+        [
+          18.36483,
+          -20.24018,
+          -0.9209
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_bridge_yard",
+      "name": "橋の脇の住宅の庭先の白い柵",
+      "category": "柵",
+      "lat": 35.41575777,
+      "lon": 139.22818584,
+      "yaw_deg": 201.5864,
+      "height_m": 0.8,
+      "width_m": 0.065,
+      "ground_z": 1.7949,
+      "base_z_m": 2.0549,
+      "road_surface_offset_m": 0.26,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_bridge_yard 橋の脇の住宅の庭先の白い柵",
+      "photos": "p025_left・p025_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41580823,
+          139.22821151,
+          0.15
+        ],
+        [
+          35.41575777,
+          139.22818584,
+          0.26
+        ],
+        [
+          35.41571246,
+          139.22816522,
+          0.22
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 201.5864,
+      "ground_m": 2.0549,
+      "east_m": -28.53111,
+      "north_m": 5.29943,
+      "objects": [
+        "m03_g_bridge_yard 橋の脇の住宅の庭先の白い柵"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p025_left",
+        "p025_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -30.54387,
+          0.23342,
+          1.97326
+        ],
+        [
+          -26.16036,
+          10.9774,
+          2.85488
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_stream_mesh",
+      "name": "大木の前の薄緑の金網",
+      "category": "柵",
+      "lat": 35.41596313,
+      "lon": 139.22774885,
+      "yaw_deg": 290.1097,
+      "height_m": 0.76,
+      "width_m": 0.065,
+      "ground_z": 4.5002,
+      "base_z_m": 4.6602,
+      "road_surface_offset_m": 0.16,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_stream_mesh 大木の前の薄緑の金網",
+      "photos": "p080_left・p080_b・p080_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41593868,
+          139.22783308,
+          0.13
+        ],
+        [
+          35.41596313,
+          139.22774885,
+          0.16
+        ],
+        [
+          35.4159979,
+          139.2276355,
+          0.15
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 290.1097,
+      "ground_m": 4.6602,
+      "east_m": -68.21799,
+      "north_m": 28.08297,
+      "objects": [
+        "m03_g_west_stream_mesh 大木の前の薄緑の金網"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_left",
+        "p080_b",
+        "p080_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -78.58025,
+          25.25266,
+          4.20066
+        ],
+        [
+          -60.5284,
+          31.97946,
+          6.02084
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_curve_mesh",
+      "name": "奥のカーブの木の前の金網",
+      "category": "柵",
+      "lat": 35.41609115,
+      "lon": 139.22701662,
+      "yaw_deg": 273.2339,
+      "height_m": 0.78,
+      "width_m": 0.065,
+      "ground_z": 8.8044,
+      "base_z_m": 8.9844,
+      "road_surface_offset_m": 0.18,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_curve_mesh 奥のカーブの木の前の金網",
+      "photos": "p150_left・p150_f・p150_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41608517,
+          139.22711939,
+          0.14
+        ],
+        [
+          35.41609115,
+          139.22701662,
+          0.18
+        ],
+        [
+          35.41609305,
+          139.22694901,
+          0.12
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 273.2339,
+      "ground_m": 8.9844,
+      "east_m": -134.71829,
+      "north_m": 42.28534,
+      "objects": [
+        "m03_g_west_curve_mesh 奥のカーブの木の前の金網"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p150_left",
+        "p150_f",
+        "p150_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -140.89359,
+          41.58732,
+          8.25189
+        ],
+        [
+          -125.34192,
+          42.66662,
+          10.15507
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_parking_pipe",
+      "name": "駐車場手前の低い管柵",
+      "category": "柵",
+      "lat": 35.41615436,
+      "lon": 139.22743956,
+      "yaw_deg": 280.7556,
+      "height_m": 0.67,
+      "width_m": 0.065,
+      "ground_z": 6.4536,
+      "base_z_m": 7.2836,
+      "road_surface_offset_m": 0.83,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_parking_pipe 駐車場手前の低い管柵",
+      "photos": "p110_right・p110_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41614067,
+          139.22749442,
+          0.93
+        ],
+        [
+          35.41615436,
+          139.22743956,
+          0.83
+        ],
+        [
+          35.41615864,
+          139.22737883,
+          0.72
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 280.7556,
+      "ground_m": 7.2836,
+      "east_m": -96.30769,
+      "north_m": 49.29741,
+      "objects": [
+        "m03_g_parking_pipe 駐車場手前の低い管柵"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p110_right",
+        "p110_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -101.86037,
+          47.7423,
+          7.09584
+        ],
+        [
+          -91.18263,
+          50.36176,
+          8.12328
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_entry_l",
+      "name": "東の枝道・平屋の門左袖の折れ",
+      "category": "塀",
+      "lat": 35.41565518,
+      "lon": 139.22876546,
+      "yaw_deg": 91.6553,
+      "height_m": 0.89,
+      "width_m": 0.15,
+      "ground_z": -1.5221,
+      "base_z_m": -0.4621,
+      "road_surface_offset_m": 1.06,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_entry_l 東の枝道・平屋の門左袖の折れ",
+      "photos": "fit18_0・fit18_2・fit18_8・h18_entrance",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41566949,
+          139.22875449,
+          0.92
+        ],
+        [
+          35.41565518,
+          139.22876546,
+          1.06
+        ],
+        [
+          35.41566879,
+          139.22878447,
+          1.49
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 91.6553,
+      "ground_m": -0.4621,
+      "east_m": 24.10825,
+      "north_m": -6.08138,
+      "objects": [
+        "m03_g_east_entry_l 東の枝道・平屋の門左袖の折れ"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "fit18_0",
+        "fit18_2",
+        "fit18_8",
+        "h18_entrance"
+      ],
+      "bbox_en_z_m": [
+        [
+          22.99109,
+          -6.19775,
+          -0.46504
+        ],
+        [
+          25.89824,
+          -4.42552,
+          1.01791
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_entry_r",
+      "name": "東の枝道・平屋の門右袖",
+      "category": "塀",
+      "lat": 35.41562565,
+      "lon": 139.22880177,
+      "yaw_deg": 126.6477,
+      "height_m": 0.89,
+      "width_m": 0.15,
+      "ground_z": -1.875,
+      "base_z_m": -0.565,
+      "road_surface_offset_m": 1.31,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_entry_r 東の枝道・平屋の門右袖",
+      "photos": "fit18_0・fit18_2・h18_entrance",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41562928,
+          139.22879699,
+          1.23
+        ],
+        [
+          35.41562565,
+          139.22880177,
+          1.31
+        ],
+        [
+          35.41562043,
+          139.22881153,
+          1.67
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 126.6477,
+      "ground_m": -0.565,
+      "east_m": 27.40665,
+      "north_m": -9.35751,
+      "objects": [
+        "m03_g_east_entry_r 東の枝道・平屋の門右袖"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "fit18_0",
+        "fit18_2",
+        "h18_entrance"
+      ],
+      "bbox_en_z_m": [
+        [
+          26.87322,
+          -10.06374,
+          -0.58913
+        ],
+        [
+          28.35061,
+          -8.87747,
+          0.61112
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_garden_edge",
+      "name": "東の枝道の植え込みの丸石",
+      "category": "塀",
+      "lat": 35.41569225,
+      "lon": 139.22902781,
+      "yaw_deg": 17.8377,
+      "height_m": 0.5,
+      "width_m": 0.15,
+      "ground_z": -2.289,
+      "base_z_m": 1.751,
+      "road_surface_offset_m": 4.04,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_garden_edge 東の枝道の植え込みの丸石",
+      "photos": "east_h18・east_h19・fit18_7",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41567615,
+          139.22901897,
+          4.0
+        ],
+        [
+          35.41569225,
+          139.22902781,
+          4.04
+        ],
+        [
+          35.41570742,
+          139.22903126,
+          4.11
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 17.8377,
+      "ground_m": 1.751,
+      "east_m": 47.93459,
+      "north_m": -1.96874,
+      "objects": [
+        "m03_g_east_garden_edge 東の枝道の植え込みの丸石"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "east_h18",
+        "east_h19",
+        "fit18_7"
+      ],
+      "bbox_en_z_m": [
+        [
+          46.8166,
+          -3.91864,
+          1.62956
+        ],
+        [
+          48.701,
+          -0.19253,
+          2.3146
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_gravel",
+      "name": "手前西・砂利の奥の化粧塀",
+      "category": "塀",
+      "lat": 35.41455119,
+      "lon": 139.22902574,
+      "yaw_deg": 69.0873,
+      "height_m": 0.92,
+      "width_m": 0.15,
+      "ground_z": -14.5617,
+      "base_z_m": -14.5117,
+      "road_surface_offset_m": 0.05,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_gravel 手前西・砂利の奥の化粧塀",
+      "photos": "m150_left・m150_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41453868,
+          139.22898556,
+          0.05
+        ],
+        [
+          35.41456381,
+          139.2290659,
+          0.05
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 69.0873,
+      "ground_m": -14.5117,
+      "east_m": 47.74702,
+      "north_m": -128.55936,
+      "objects": [
+        "m03_g_west_gravel 手前西・砂利の奥の化粧塀"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m150_left",
+        "m150_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          44.07118,
+          -130.01799,
+          -14.59532
+        ],
+        [
+          51.42093,
+          -127.08987,
+          -13.50419
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_drive_lower",
+      "name": "伸縮門扉下手の低い根石",
+      "category": "塀",
+      "lat": 35.41534424,
+      "lon": 139.22881673,
+      "yaw_deg": 341.7115,
+      "height_m": 0.32,
+      "width_m": 0.15,
+      "ground_z": -4.8259,
+      "base_z_m": -4.8059,
+      "road_surface_offset_m": 0.02,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_drive_lower 伸縮門扉下手の低い根石",
+      "photos": "m050_left・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41532549,
+          139.22882431,
+          0.02
+        ],
+        [
+          35.415363,
+          139.22880916,
+          0.02
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 341.7115,
+      "ground_m": -4.8059,
+      "east_m": 28.76513,
+      "north_m": -40.57769,
+      "objects": [
+        "m03_g_west_drive_lower 伸縮門扉下手の低い根石"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m050_left",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          28.0064,
+          -42.68195,
+          -5.05014
+        ],
+        [
+          29.52435,
+          -38.47286,
+          -4.2379
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_drive_upper",
+      "name": "門扉上手の低いブロック塀",
+      "category": "塀",
+      "lat": 35.41540226,
+      "lon": 139.2287897,
+      "yaw_deg": 329.6453,
+      "height_m": 0.57,
+      "width_m": 0.15,
+      "ground_z": -4.0373,
+      "base_z_m": -3.9873,
+      "road_surface_offset_m": 0.05,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_drive_upper 門扉上手の低いブロック塀",
+      "photos": "m050_left・m050_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.4153893,
+          139.22879832,
+          0.04
+        ],
+        [
+          35.41541323,
+          139.2287812,
+          0.06
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 329.6453,
+      "ground_m": -3.9873,
+      "east_m": 26.30992,
+      "north_m": -34.14079,
+      "objects": [
+        "m03_g_west_drive_upper 門扉上手の低いブロック塀"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m050_left",
+        "m050_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          25.47331,
+          -35.61679,
+          -4.18616
+        ],
+        [
+          27.15761,
+          -32.88596,
+          -3.24274
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_plaster",
+      "name": "二階家前・郵便口のある塀",
+      "category": "塀",
+      "lat": 35.41549272,
+      "lon": 139.22872219,
+      "yaw_deg": 330.0232,
+      "height_m": 1.12,
+      "width_m": 0.15,
+      "ground_z": -2.6624,
+      "base_z_m": -2.1824,
+      "road_surface_offset_m": 0.48,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_plaster 二階家前・郵便口のある塀",
+      "photos": "m050_left・m025_left・m025_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41542326,
+          139.22877133,
+          1.55
+        ],
+        [
+          35.41545395,
+          139.22874809,
+          1.24
+        ],
+        [
+          35.41549272,
+          139.22872219,
+          0.48
+        ],
+        [
+          35.41551724,
+          139.2287051,
+          0.25
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 330.0232,
+      "ground_m": -2.1824,
+      "east_m": 20.17915,
+      "north_m": -24.10478,
+      "objects": [
+        "m03_g_west_plaster 二階家前・郵便口のある塀"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m050_left",
+        "m025_left",
+        "m025_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          18.45211,
+          -31.91443,
+          -2.18238
+        ],
+        [
+          24.83073,
+          -21.2758,
+          -0.87654
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_pier_lower",
+      "name": "車庫門・下手の濃い門柱と袖",
+      "category": "塀",
+      "lat": 35.41471457,
+      "lon": 139.22900942,
+      "yaw_deg": 252.0988,
+      "height_m": 1.37,
+      "width_m": 0.15,
+      "ground_z": -12.1138,
+      "base_z_m": -12.0238,
+      "road_surface_offset_m": 0.09,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_pier_lower 車庫門・下手の濃い門柱と袖",
+      "photos": "h39・south_yard・garden_south・m110_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41471496,
+          139.22902302,
+          0.09
+        ],
+        [
+          35.41471457,
+          139.22900942,
+          0.09
+        ],
+        [
+          35.41471038,
+          139.22900572,
+          0.09
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 252.0988,
+      "ground_m": -12.0238,
+      "east_m": 46.26514,
+      "north_m": -110.4342,
+      "objects": [
+        "m03_g_west_pier_lower 車庫門・下手の濃い門柱と袖"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "h39",
+        "south_yard",
+        "garden_south",
+        "m110_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          45.63166,
+          -111.14539,
+          -12.08029
+        ],
+        [
+          47.62488,
+          -109.84417,
+          -10.58378
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_pier_upper",
+      "name": "車庫門・上手の濃い門柱",
+      "category": "塀",
+      "lat": 35.41475901,
+      "lon": 139.22900918,
+      "yaw_deg": 254.5554,
+      "height_m": 1.36,
+      "width_m": 0.15,
+      "ground_z": -11.4354,
+      "base_z_m": -11.3354,
+      "road_surface_offset_m": 0.1,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_pier_upper 車庫門・上手の濃い門柱",
+      "photos": "h39・south_yard・garden_south・m110_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41475995,
+          139.22901333,
+          0.1
+        ],
+        [
+          35.41475807,
+          139.22900503,
+          0.1
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 254.5554,
+      "ground_m": -11.3354,
+      "east_m": 46.24268,
+      "north_m": -105.50368,
+      "objects": [
+        "m03_g_west_pier_upper 車庫門・上手の濃い門柱"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "h39",
+        "south_yard",
+        "garden_south",
+        "m110_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          45.80597,
+          -105.82463,
+          -11.33889
+        ],
+        [
+          46.67938,
+          -105.18269,
+          -9.90191
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_return",
+      "name": "二階家前・門の袖と折れ",
+      "category": "塀",
+      "lat": 35.41553637,
+      "lon": 139.22868394,
+      "yaw_deg": 264.3369,
+      "height_m": 1.12,
+      "width_m": 0.15,
+      "ground_z": -1.9982,
+      "base_z_m": -1.8782,
+      "road_surface_offset_m": 0.12,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_return 二階家前・門の袖と折れ",
+      "photos": "m025_left・m025_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41552934,
+          139.22869315,
+          0.12
+        ],
+        [
+          35.41553637,
+          139.22868394,
+          0.12
+        ],
+        [
+          35.41552715,
+          139.22866616,
+          0.12
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 264.3369,
+      "ground_m": -1.8782,
+      "east_m": 16.70481,
+      "north_m": -19.26295,
+      "objects": [
+        "m03_g_west_return 二階家前・門の袖と折れ"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m025_left",
+        "m025_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          14.96568,
+          -20.35588,
+          -2.00009
+        ],
+        [
+          17.60448,
+          -19.11611,
+          -0.73116
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_fork_block",
+      "name": "枝道入口右側の生け垣下の塀",
+      "category": "塀",
+      "lat": 35.4157657,
+      "lon": 139.22853276,
+      "yaw_deg": 329.6373,
+      "height_m": 0.48,
+      "width_m": 0.15,
+      "ground_z": 0.1969,
+      "base_z_m": 0.1969,
+      "road_surface_offset_m": 0.0,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_fork_block 枝道入口右側の生け垣下の塀",
+      "photos": "p000_right・p000_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41573642,
+          139.2285755,
+          0.0
+        ],
+        [
+          35.4157657,
+          139.22853276,
+          0.0
+        ],
+        [
+          35.41578652,
+          139.22853965,
+          0.02
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 329.6373,
+      "ground_m": 0.1969,
+      "east_m": 2.97552,
+      "north_m": 6.17974,
+      "objects": [
+        "m03_g_fork_block 枝道入口右側の生け垣下の塀"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p000_right",
+        "p000_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          2.0403,
+          2.01112,
+          -0.14653
+        ],
+        [
+          6.93051,
+          8.57072,
+          0.75427
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_parking_block",
+      "name": "駐車場の奥の透かし格子の敷地塀",
+      "category": "塀",
+      "lat": 35.41624456,
+      "lon": 139.22737916,
+      "yaw_deg": 261.9414,
+      "height_m": 0.89,
+      "width_m": 0.15,
+      "ground_z": 6.8689,
+      "base_z_m": 10.0389,
+      "road_surface_offset_m": 3.17,
+      "collision": true,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_parking_block 駐車場の奥の透かし格子の敷地塀",
+      "photos": "p110_right・p110_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41624881,
+          139.22742067,
+          3.16
+        ],
+        [
+          35.41624456,
+          139.22737916,
+          3.17
+        ],
+        [
+          35.41623872,
+          139.22733366,
+          3.19
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 261.9414,
+      "ground_m": 10.0389,
+      "east_m": -101.79289,
+      "north_m": 59.305,
+      "objects": [
+        "m03_g_parking_block 駐車場の奥の透かし格子の敷地塀"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p110_right",
+        "p110_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -105.94529,
+          58.58292,
+          9.85895
+        ],
+        [
+          -98.01138,
+          59.91194,
+          11.13472
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_shed",
+      "name": "平屋前の平らに刈った高い生け垣",
+      "category": "生け垣",
+      "lat": 35.41479994,
+      "lon": 139.22899559,
+      "yaw_deg": 348.9654,
+      "height_m": 2.32,
+      "width_m": 1.4,
+      "ground_z": -10.8052,
+      "base_z_m": -11.1002,
+      "road_surface_offset_m": -0.295,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_shed 平屋前の平らに刈った高い生け垣",
+      "photos": "m110_left・m110_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41476997,
+          139.22900273,
+          -0.3
+        ],
+        [
+          35.41482991,
+          139.22898845,
+          -0.29
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 348.9654,
+      "ground_m": -11.1002,
+      "east_m": 45.00887,
+      "north_m": -100.96352,
+      "objects": [
+        "m03_g_west_shed 平屋前の平らに刈った高い生け垣"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m110_left",
+        "m110_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          43.60198,
+          -104.4401,
+          -11.46958
+        ],
+        [
+          46.39935,
+          -97.48164,
+          -8.41832
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_garden1",
+      "name": "庭の入口下側の刈り込み",
+      "category": "生け垣",
+      "lat": 35.41502209,
+      "lon": 139.22893664,
+      "yaw_deg": 345.9938,
+      "height_m": 0.68,
+      "width_m": 1.26,
+      "ground_z": -8.2844,
+      "base_z_m": -7.8794,
+      "road_surface_offset_m": 0.405,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_garden1 庭の入口下側の刈り込み",
+      "photos": "m080_left・m110_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41497687,
+          139.22895042,
+          0.31
+        ],
+        [
+          35.4150673,
+          139.22892286,
+          0.5
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 345.9938,
+      "ground_m": -7.8794,
+      "east_m": 39.65475,
+      "north_m": -76.31789,
+      "objects": [
+        "m03_g_west_garden1 庭の入口下側の刈り込み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_left",
+        "m110_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          37.51194,
+          -81.83579,
+          -8.30509
+        ],
+        [
+          41.83137,
+          -70.75371,
+          -6.74331
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_garden2",
+      "name": "赤い屋根前の刈り込み",
+      "category": "生け垣",
+      "lat": 35.41519992,
+      "lon": 139.22887093,
+      "yaw_deg": 341.3977,
+      "height_m": 0.92,
+      "width_m": 1.46,
+      "ground_z": -6.6485,
+      "base_z_m": -5.9985,
+      "road_surface_offset_m": 0.65,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_garden2 赤い屋根前の刈り込み",
+      "photos": "m080_left・m080_f・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.415119,
+          139.22890307,
+          0.25
+        ],
+        [
+          35.41519992,
+          139.22887093,
+          0.65
+        ],
+        [
+          35.4153197,
+          139.22882055,
+          0.69
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 341.3977,
+      "ground_m": -5.9985,
+      "east_m": 33.68704,
+      "north_m": -56.58865,
+      "objects": [
+        "m03_g_west_garden2 赤い屋根前の刈り込み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_left",
+        "m080_f",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          28.0761,
+          -66.29571,
+          -7.1964
+        ],
+        [
+          37.79445,
+          -42.73307,
+          -3.58051
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_gate",
+      "name": "門を覆う長い生け垣と伸びた梢",
+      "category": "生け垣",
+      "lat": 35.41552021,
+      "lon": 139.22868145,
+      "yaw_deg": 322.0851,
+      "height_m": 4.38,
+      "width_m": 1.8,
+      "ground_z": -2.1429,
+      "base_z_m": -1.9129,
+      "road_surface_offset_m": 0.23,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_gate 門を覆う長い生け垣と伸びた梢",
+      "photos": "m025_left・m025_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41547605,
+          139.22871874,
+          0.31
+        ],
+        [
+          35.41549933,
+          139.22870079,
+          0.27
+        ],
+        [
+          35.41552021,
+          139.22868145,
+          0.23
+        ],
+        [
+          35.41553615,
+          139.22866368,
+          0.18
+        ],
+        [
+          35.41556088,
+          139.22863803,
+          0.15
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 322.0851,
+      "ground_m": -1.9129,
+      "east_m": 16.47942,
+      "north_m": -21.05587,
+      "objects": [
+        "m03_g_west_gate 門を覆う長い生け垣と伸びた梢"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m025_left",
+        "m025_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          11.3969,
+          -26.94864,
+          -2.46971
+        ],
+        [
+          21.28889,
+          -15.30045,
+          2.79689
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_fork_island",
+      "name": "枝道の二股の手前から奥へ高くなる灌木",
+      "category": "生け垣",
+      "lat": 35.41558017,
+      "lon": 139.228824,
+      "yaw_deg": 87.6913,
+      "height_m": 2.97,
+      "width_m": 1.93,
+      "ground_z": -2.3135,
+      "base_z_m": -1.9435,
+      "road_surface_offset_m": 0.37,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_fork_island 枝道の二股の手前から奥へ高くなる灌木",
+      "photos": "m025_right・m025_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41557598,
+          139.22880135,
+          0.25
+        ],
+        [
+          35.41558017,
+          139.228824,
+          0.37
+        ],
+        [
+          35.4155779,
+          139.22885952,
+          0.55
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 87.6913,
+      "ground_m": -1.9435,
+      "east_m": 29.42513,
+      "north_m": -14.40395,
+      "objects": [
+        "m03_g_fork_island 枝道の二股の手前から奥へ高くなる灌木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m025_right",
+        "m025_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          26.92902,
+          -15.90824,
+          -1.98624
+        ],
+        [
+          33.1614,
+          -13.37951,
+          0.40606
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_entry_hedge",
+      "name": "東の平屋の門から右奥へ続く刈り込み",
+      "category": "生け垣",
+      "lat": 35.41564013,
+      "lon": 139.22883691,
+      "yaw_deg": 61.3666,
+      "height_m": 2.26,
+      "width_m": 1.78,
+      "ground_z": -1.9155,
+      "base_z_m": 0.3345,
+      "road_surface_offset_m": 2.25,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_entry_hedge 東の平屋の門から右奥へ続く刈り込み",
+      "photos": "h18_entrance・fit18_0・fit18_2・h18_door",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41563193,
+          139.22880629,
+          1.57
+        ],
+        [
+          35.41564013,
+          139.22883691,
+          2.25
+        ],
+        [
+          35.41565545,
+          139.22885891,
+          2.46
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 61.3666,
+      "ground_m": 0.3345,
+      "east_m": 30.59768,
+      "north_m": -7.75112,
+      "objects": [
+        "m03_g_east_entry_hedge 東の平屋の門から右奥へ続く刈り込み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "h18_entrance",
+        "fit18_0",
+        "fit18_2",
+        "h18_door"
+      ],
+      "bbox_en_z_m": [
+        [
+          27.004,
+          -10.17007,
+          -0.22224
+        ],
+        [
+          33.64482,
+          -5.01348,
+          2.90525
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_lane_hedge",
+      "name": "東の枝道の桜の後ろの刈り込み",
+      "category": "生け垣",
+      "lat": 35.41570792,
+      "lon": 139.22902714,
+      "yaw_deg": 1.1322,
+      "height_m": 1.88,
+      "width_m": 1.28,
+      "ground_z": -2.1861,
+      "base_z_m": 2.1539,
+      "road_surface_offset_m": 4.34,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_lane_hedge 東の枝道の桜の後ろの刈り込み",
+      "photos": "east_h18・fit18_4・fit18_7・fit18_5",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41567783,
+          139.22901195,
+          4.41
+        ],
+        [
+          35.41570792,
+          139.22902714,
+          4.34
+        ],
+        [
+          35.41572992,
+          139.2290132,
+          4.13
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 1.1322,
+      "ground_m": 2.1539,
+      "east_m": 47.87437,
+      "north_m": -0.23074,
+      "objects": [
+        "m03_g_east_lane_hedge 東の枝道の桜の後ろの刈り込み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "east_h18",
+        "fit18_4",
+        "fit18_7",
+        "fit18_5"
+      ],
+      "bbox_en_z_m": [
+        [
+          45.87236,
+          -4.01363,
+          2.02688
+        ],
+        [
+          48.5594,
+          2.67911,
+          4.26584
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_fork_privet",
+      "name": "枝道入口の高い生け垣",
+      "category": "生け垣",
+      "lat": 35.41577569,
+      "lon": 139.22854036,
+      "yaw_deg": 317.5243,
+      "height_m": 2.41,
+      "width_m": 2.13,
+      "ground_z": 0.2057,
+      "base_z_m": 0.4557,
+      "road_surface_offset_m": 0.25,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_fork_privet 枝道入口の高い生け垣",
+      "photos": "p000_right・p000_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41574394,
+          139.22859103,
+          0.13
+        ],
+        [
+          35.41577569,
+          139.22854036,
+          0.25
+        ],
+        [
+          35.41579436,
+          139.22853464,
+          0.15
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 317.5243,
+      "ground_m": 0.4557,
+      "east_m": 3.66584,
+      "north_m": 7.28734,
+      "objects": [
+        "m03_g_fork_privet 枝道入口の高い生け垣"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p000_right",
+        "p000_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          1.37539,
+          2.00547,
+          0.00696
+        ],
+        [
+          9.3249,
+          10.30114,
+          2.873
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_bridge_box",
+      "name": "橋の先の二階家の低い生け垣",
+      "category": "生け垣",
+      "lat": 35.41585466,
+      "lon": 139.22812758,
+      "yaw_deg": 291.4814,
+      "height_m": 1.2,
+      "width_m": 0.94,
+      "ground_z": 2.4108,
+      "base_z_m": 2.4108,
+      "road_surface_offset_m": 0.0,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_bridge_box 橋の先の二階家の低い生け垣",
+      "photos": "p025_f・p050_left・p050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41584155,
+          139.22816832,
+          0.0
+        ],
+        [
+          35.41586779,
+          139.22808684,
+          0.0
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 291.4814,
+      "ground_m": 2.4108,
+      "east_m": -33.82279,
+      "north_m": 16.04914,
+      "objects": [
+        "m03_g_bridge_box 橋の先の二階家の低い生け垣"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p025_f",
+        "p050_left",
+        "p050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -37.98836,
+          13.73514,
+          2.19783
+        ],
+        [
+          -29.39275,
+          18.27396,
+          3.75044
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_red_front",
+      "name": "南の赤屋根の宅地前の生け垣",
+      "category": "生け垣",
+      "lat": 35.41439871,
+      "lon": 139.22906199,
+      "yaw_deg": 348.803,
+      "height_m": 1.74,
+      "width_m": 1.19,
+      "ground_z": -16.4579,
+      "base_z_m": -16.4479,
+      "road_surface_offset_m": 0.01,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_red_front 南の赤屋根の宅地前の生け垣",
+      "photos": "south_red_front・south_red_rear・south_red_twin",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41438084,
+          139.22906632,
+          -0.05
+        ],
+        [
+          35.41441658,
+          139.22905767,
+          0.07
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 348.803,
+      "ground_m": -16.4479,
+      "east_m": 51.03944,
+      "north_m": -145.47594,
+      "objects": [
+        "m03_g_red_front 南の赤屋根の宅地前の生け垣"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "south_red_front",
+        "south_red_rear",
+        "south_red_twin"
+      ],
+      "bbox_en_z_m": [
+        [
+          49.72788,
+          -148.03088,
+          -16.63519
+        ],
+        [
+          52.29941,
+          -142.88719,
+          -14.59207
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_fruit_patch",
+      "name": "手前西の畑際の小さな株",
+      "category": "生け垣",
+      "lat": 35.41452829,
+      "lon": 139.22902537,
+      "yaw_deg": 330.1338,
+      "height_m": 0.52,
+      "width_m": 0.83,
+      "ground_z": -14.8437,
+      "base_z_m": -14.6287,
+      "road_surface_offset_m": 0.215,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_fruit_patch 手前西の畑際の小さな株",
+      "photos": "m150_left・m150_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41452036,
+          139.22903093,
+          0.23
+        ],
+        [
+          35.41453621,
+          139.22901982,
+          0.2
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 330.1338,
+      "ground_m": -14.6287,
+      "east_m": 47.71362,
+      "north_m": -131.10042,
+      "objects": [
+        "m03_g_fruit_patch 手前西の畑際の小さな株"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m150_left",
+        "m150_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          46.48198,
+          -132.57411,
+          -14.67803
+        ],
+        [
+          48.854,
+          -129.60931,
+          -13.98389
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_stone_topiary",
+      "name": "木立入口の丸い刈り込み",
+      "category": "生け垣",
+      "lat": 35.41604322,
+      "lon": 139.22783573,
+      "yaw_deg": 292.9656,
+      "height_m": 0.81,
+      "width_m": 1.24,
+      "ground_z": 4.2528,
+      "base_z_m": 4.3878,
+      "road_surface_offset_m": 0.135,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_stone_topiary 木立入口の丸い刈り込み",
+      "photos": "p080_right・p080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41603086,
+          139.22787135,
+          0.08
+        ],
+        [
+          35.41605559,
+          139.22780006,
+          0.19
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 292.9656,
+      "ground_m": 4.3878,
+      "east_m": -60.32833,
+      "north_m": 36.96816,
+      "objects": [
+        "m03_g_stone_topiary 木立入口の丸い刈り込み"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_right",
+        "p080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -64.31032,
+          34.70378,
+          4.2036
+        ],
+        [
+          -56.31583,
+          39.34062,
+          5.4297
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_grass_bend",
+      "name": "奥の空地の道寄りの草株",
+      "category": "草株",
+      "lat": 35.41605139,
+      "lon": 139.22741513,
+      "yaw_deg": 262.5678,
+      "height_m": 1.34,
+      "width_m": 2.12,
+      "ground_z": 6.3704,
+      "base_z_m": 6.7104,
+      "road_surface_offset_m": 0.34,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_grass_bend 奥の空地の道寄りの草株",
+      "photos": "p110_left・p110_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41605181,
+          139.22743235,
+          0.2
+        ],
+        [
+          35.41605139,
+          139.22741513,
+          0.34
+        ],
+        [
+          35.41604811,
+          139.22739767,
+          0.48
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 262.5678,
+      "ground_m": 6.7104,
+      "east_m": -98.52654,
+      "north_m": 37.87449,
+      "objects": [
+        "m03_g_grass_bend 奥の空地の道寄りの草株"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p110_left",
+        "p110_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -101.29868,
+          36.4334,
+          6.49002
+        ],
+        [
+          -95.88221,
+          39.12726,
+          8.20928
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_grass_gravel",
+      "name": "砂利の向こうの垂れた草株",
+      "category": "草株",
+      "lat": 35.41622962,
+      "lon": 139.22748611,
+      "yaw_deg": 100.094,
+      "height_m": 1.14,
+      "width_m": 1.97,
+      "ground_z": 6.382,
+      "base_z_m": 7.452,
+      "road_surface_offset_m": 1.07,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_grass_gravel 砂利の向こうの垂れた草株",
+      "photos": "p110_right・h01",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "path_lat_lon_offset_m": [
+        [
+          35.41623072,
+          139.22747857,
+          1.11
+        ],
+        [
+          35.41622852,
+          139.22749366,
+          1.03
+        ]
+      ],
+      "source_group": "garden",
+      "heading": 100.094,
+      "ground_m": 7.452,
+      "east_m": -92.07962,
+      "north_m": 57.64708,
+      "objects": [
+        "m03_g_grass_gravel 砂利の向こうの垂れた草株"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p110_right",
+        "h01"
+      ],
+      "bbox_en_z_m": [
+        [
+          -93.77037,
+          56.47263,
+          7.3749
+        ],
+        [
+          -90.31427,
+          58.96276,
+          8.53143
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_front_pine",
+      "name": "手前の庭の段に刈った松状の木",
+      "category": "庭木・大木",
+      "lat": 35.41457188,
+      "lon": 139.22898653,
+      "yaw_deg": 0.0,
+      "height_m": 4.4,
+      "width_m": 3.8,
+      "ground_z": -14.2074,
+      "base_z_m": -14.1274,
+      "road_surface_offset_m": 0.08,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_front_pine 手前の庭の段に刈った松状の木",
+      "photos": "m150_left・m150_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "pine",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -14.1274,
+      "east_m": 44.18606,
+      "north_m": -126.26424,
+      "objects": [
+        "m03_g_front_pine 手前の庭の段に刈った松状の木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m150_left",
+        "m150_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          42.49868,
+          -127.88621,
+          -14.13711
+        ],
+        [
+          46.29868,
+          -124.43688,
+          -9.72745
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_front_fruit",
+      "name": "南の赤屋根前の高い広葉樹",
+      "category": "庭木・大木",
+      "lat": 35.41446533,
+      "lon": 139.22905094,
+      "yaw_deg": 0.0,
+      "height_m": 4.23,
+      "width_m": 3.55,
+      "ground_z": -15.6439,
+      "base_z_m": -15.1639,
+      "road_surface_offset_m": 0.48,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_front_fruit 南の赤屋根前の高い広葉樹",
+      "photos": "south_red_front・south_red_rear・m150_left",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "round",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -15.1639,
+      "east_m": 50.03576,
+      "north_m": -138.08507,
+      "objects": [
+        "m03_g_front_fruit 南の赤屋根前の高い広葉樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "south_red_front",
+        "south_red_rear",
+        "m150_left"
+      ],
+      "bbox_en_z_m": [
+        [
+          48.48097,
+          -139.819,
+          -15.16988
+        ],
+        [
+          52.03097,
+          -136.64494,
+          -10.93391
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_red_fruit",
+      "name": "南の赤屋根前の小さい広葉樹",
+      "category": "庭木・大木",
+      "lat": 35.41444356,
+      "lon": 139.22906809,
+      "yaw_deg": 0.0,
+      "height_m": 3.03,
+      "width_m": 2.56,
+      "ground_z": -15.9346,
+      "base_z_m": -15.5546,
+      "road_surface_offset_m": 0.38,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_red_fruit 南の赤屋根前の小さい広葉樹",
+      "photos": "south_red_front・south_red_rear",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "maple",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -15.5546,
+      "east_m": 51.59271,
+      "north_m": -140.50049,
+      "objects": [
+        "m03_g_red_fruit 南の赤屋根前の小さい広葉樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "south_red_front",
+        "south_red_rear"
+      ],
+      "bbox_en_z_m": [
+        [
+          50.58224,
+          -141.62709,
+          -15.56357
+        ],
+        [
+          53.14225,
+          -139.30737,
+          -12.5246
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_round_high",
+      "name": "西庭の太い幹の丸い大木",
+      "category": "庭木・大木",
+      "lat": 35.41504431,
+      "lon": 139.22891039,
+      "yaw_deg": 0.0,
+      "height_m": 8.7,
+      "width_m": 7.47,
+      "ground_z": -8.0687,
+      "base_z_m": -7.4687,
+      "road_surface_offset_m": 0.6,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_round_high 西庭の太い幹の丸い大木",
+      "photos": "m080_left・m110_f・m080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "round",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -7.4687,
+      "east_m": 37.2711,
+      "north_m": -73.85275,
+      "objects": [
+        "m03_g_round_high 西庭の太い幹の丸い大木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_left",
+        "m110_f",
+        "m080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          33.71281,
+          -77.2075,
+          -7.47478
+        ],
+        [
+          41.18281,
+          -70.59559,
+          1.23127
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_round_center",
+      "name": "西庭の奥の丸い刈込木",
+      "category": "庭木・大木",
+      "lat": 35.4151042,
+      "lon": 139.22885403,
+      "yaw_deg": 0.0,
+      "height_m": 5.34,
+      "width_m": 4.07,
+      "ground_z": -7.5925,
+      "base_z_m": -7.1125,
+      "road_surface_offset_m": 0.48,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_round_center 西庭の奥の丸い刈込木",
+      "photos": "m080_left・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "round",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -7.1125,
+      "east_m": 32.15284,
+      "north_m": -67.20785,
+      "objects": [
+        "m03_g_round_center 西庭の奥の丸い刈込木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_left",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          30.22393,
+          -68.9528,
+          -7.11843
+        ],
+        [
+          34.29393,
+          -65.45948,
+          -1.77247
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_round_upper",
+      "name": "赤屋根の前の傘形の庭木",
+      "category": "庭木・大木",
+      "lat": 35.41513577,
+      "lon": 139.2288791,
+      "yaw_deg": 0.0,
+      "height_m": 5.0,
+      "width_m": 3.58,
+      "ground_z": -7.3627,
+      "base_z_m": -6.7127,
+      "road_surface_offset_m": 0.65,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_round_upper 赤屋根の前の傘形の庭木",
+      "photos": "m080_left・m080_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "round",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -6.7127,
+      "east_m": 34.42923,
+      "north_m": -63.70527,
+      "objects": [
+        "m03_g_round_upper 赤屋根の前の傘形の庭木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_left",
+        "m080_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          32.75522,
+          -65.30936,
+          -6.7187
+        ],
+        [
+          36.33522,
+          -61.9817,
+          -1.71272
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_red_yard",
+      "name": "赤い屋根裏の背の高い庭木",
+      "category": "庭木・大木",
+      "lat": 35.41525009,
+      "lon": 139.22877219,
+      "yaw_deg": 0.0,
+      "height_m": 5.65,
+      "width_m": 4.38,
+      "ground_z": -5.729,
+      "base_z_m": -5.219,
+      "road_surface_offset_m": 0.51,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_red_yard 赤い屋根裏の背の高い庭木",
+      "photos": "m080_f・m050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -5.219,
+      "east_m": 24.71963,
+      "north_m": -51.0234,
+      "objects": [
+        "m03_g_red_yard 赤い屋根裏の背の高い庭木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_f",
+        "m050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          22.70593,
+          -52.80493,
+          -5.22735
+        ],
+        [
+          27.08593,
+          -49.10708,
+          0.43103
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_old_shed",
+      "name": "東の物置の脇の広葉樹",
+      "category": "庭木・大木",
+      "lat": 35.41507187,
+      "lon": 139.22905505,
+      "yaw_deg": 0.0,
+      "height_m": 8.1,
+      "width_m": 5.9,
+      "ground_z": -8.0866,
+      "base_z_m": -6.3066,
+      "road_surface_offset_m": 1.78,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_old_shed 東の物置の脇の広葉樹",
+      "photos": "m080_right・m080_b・m080_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -6.3066,
+      "east_m": 50.40911,
+      "north_m": -70.79439,
+      "objects": [
+        "m03_g_old_shed 東の物置の脇の広葉樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_right",
+        "m080_b",
+        "m080_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          47.45437,
+          -73.47234,
+          -6.31493
+        ],
+        [
+          53.35437,
+          -68.33929,
+          1.79344
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_old_shed_north",
+      "name": "東の黒柵の端の木",
+      "category": "庭木・大木",
+      "lat": 35.41514491,
+      "lon": 139.22902729,
+      "yaw_deg": 0.0,
+      "height_m": 8.7,
+      "width_m": 6.47,
+      "ground_z": -7.5453,
+      "base_z_m": -6.0553,
+      "road_surface_offset_m": 1.49,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_old_shed_north 東の黒柵の端の木",
+      "photos": "m080_right・m080_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -6.0553,
+      "east_m": 47.8877,
+      "north_m": -62.69166,
+      "objects": [
+        "m03_g_old_shed_north 東の黒柵の端の木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m080_right",
+        "m080_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          44.7357,
+          -65.12574,
+          -6.06366
+        ],
+        [
+          51.2057,
+          -59.97416,
+          2.64465
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_gable_yard",
+      "name": "西門の枝が張り出す庭木",
+      "category": "庭木・大木",
+      "lat": 35.41552815,
+      "lon": 139.22866804,
+      "yaw_deg": 0.0,
+      "height_m": 4.25,
+      "width_m": 4.65,
+      "ground_z": -1.9726,
+      "base_z_m": -1.7526,
+      "road_surface_offset_m": 0.22,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_gable_yard 西門の枝が張り出す庭木",
+      "photos": "m025_left・m025_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -1.7526,
+      "east_m": 15.26134,
+      "north_m": -20.17456,
+      "objects": [
+        "m03_g_gable_yard 西門の枝が張り出す庭木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m025_left",
+        "m025_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          13.05297,
+          -22.48426,
+          -1.7612
+        ],
+        [
+          17.70297,
+          -18.1855,
+          2.49738
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_fork_yard",
+      "name": "枝道の二股の奥の細長い針葉樹",
+      "category": "庭木・大木",
+      "lat": 35.41558288,
+      "lon": 139.22886346,
+      "yaw_deg": 0.0,
+      "height_m": 8.08,
+      "width_m": 3.85,
+      "ground_z": -2.4773,
+      "base_z_m": -1.8673,
+      "road_surface_offset_m": 0.61,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_fork_yard 枝道の二股の奥の細長い針葉樹",
+      "photos": "m025_right・m025_b・east_h18",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "conifer",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -1.8673,
+      "east_m": 33.00864,
+      "north_m": -14.10297,
+      "objects": [
+        "m03_g_fork_yard 枝道の二股の奥の細長い針葉樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "m025_right",
+        "m025_b",
+        "east_h18"
+      ],
+      "bbox_en_z_m": [
+        [
+          31.16086,
+          -16.00037,
+          -1.86886
+        ],
+        [
+          34.89546,
+          -12.15037,
+          6.21267
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_shop_tree",
+      "name": "板張りの店先で屋根より高く伸びた木",
+      "category": "庭木・大木",
+      "lat": 35.41555467,
+      "lon": 139.22856613,
+      "yaw_deg": 0.0,
+      "height_m": 7.92,
+      "width_m": 4.86,
+      "ground_z": -1.09,
+      "base_z_m": -1.44,
+      "road_surface_offset_m": -0.35,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_shop_tree 板張りの店先で屋根より高く伸びた木",
+      "photos": "h20_bus・facilities/sv/return_bus・facilities/sv/bus_nose",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "maple",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -1.44,
+      "east_m": 6.00625,
+      "north_m": -17.23285,
+      "objects": [
+        "m03_g_shop_tree 板張りの店先で屋根より高く伸びた木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "h20_bus",
+        "facilities/sv/return_bus",
+        "facilities/sv/bus_nose"
+      ],
+      "bbox_en_z_m": [
+        [
+          3.83002,
+          -19.66938,
+          -1.44911
+        ],
+        [
+          8.69001,
+          -15.36789,
+          6.47996
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_shop_drive_tree",
+      "name": "店脇の通路際・バスの前端の上の木",
+      "category": "庭木・大木",
+      "lat": 35.41552907,
+      "lon": 139.22843235,
+      "yaw_deg": 0.0,
+      "height_m": 5.91,
+      "width_m": 6.12,
+      "ground_z": -0.5032,
+      "base_z_m": -1.0532,
+      "road_surface_offset_m": -0.55,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_shop_drive_tree 店脇の通路際・バスの前端の上の木",
+      "photos": "h20_bus・facilities/sv/return_bus・facilities/sv/bus_nose",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": -1.0532,
+      "east_m": -6.14366,
+      "north_m": -20.07261,
+      "objects": [
+        "m03_g_shop_drive_tree 店脇の通路際・バスの前端の上の木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "h20_bus",
+        "facilities/sv/return_bus",
+        "facilities/sv/bus_nose"
+      ],
+      "bbox_en_z_m": [
+        [
+          -9.11336,
+          -23.00354,
+          -1.0615
+        ],
+        [
+          -2.99336,
+          -17.16393,
+          4.85683
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_lane_cherry",
+      "name": "東の枝道の桜状の太い木・夏葉",
+      "category": "庭木・大木",
+      "lat": 35.41568694,
+      "lon": 139.22901169,
+      "yaw_deg": 0.0,
+      "height_m": 7.4,
+      "width_m": 7.03,
+      "ground_z": -2.2888,
+      "base_z_m": 2.3912,
+      "road_surface_offset_m": 4.68,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_lane_cherry 東の枝道の桜状の太い木・夏葉",
+      "photos": "fit18_4・fit18_7・east_h18",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "cherry",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 2.3912,
+      "east_m": 46.47042,
+      "north_m": -2.55869,
+      "objects": [
+        "m03_g_east_lane_cherry 東の枝道の桜状の太い木・夏葉"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "fit18_4",
+        "fit18_7",
+        "east_h18"
+      ],
+      "bbox_en_z_m": [
+        [
+          43.05244,
+          -6.03817,
+          2.34064
+        ],
+        [
+          49.9779,
+          0.99183,
+          9.7912
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_lane_lawn",
+      "name": "東の枝道の芝で低く枝分かれする木",
+      "category": "庭木・大木",
+      "lat": 35.41573559,
+      "lon": 139.22903771,
+      "yaw_deg": 0.0,
+      "height_m": 5.29,
+      "width_m": 5.22,
+      "ground_z": -2.0851,
+      "base_z_m": 2.8149,
+      "road_surface_offset_m": 4.9,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_lane_lawn 東の枝道の芝で低く枝分かれする木",
+      "photos": "east_yard・fit18_7・fit18_4",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "lawn",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 2.8149,
+      "east_m": 48.83417,
+      "north_m": 2.83851,
+      "objects": [
+        "m03_g_east_lane_lawn 東の枝道の芝で低く枝分かれする木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "east_yard",
+        "fit18_7",
+        "fit18_4"
+      ],
+      "bbox_en_z_m": [
+        [
+          46.39687,
+          0.26871,
+          2.75299
+        ],
+        [
+          51.16904,
+          5.48871,
+          8.10494
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_east_entry_sprout",
+      "name": "東の平屋の刈り込みから伸びた若木",
+      "category": "庭木・大木",
+      "lat": 35.41563699,
+      "lon": 139.22884279,
+      "yaw_deg": 0.0,
+      "height_m": 3.68,
+      "width_m": 2.27,
+      "ground_z": -1.9742,
+      "base_z_m": 0.2258,
+      "road_surface_offset_m": 2.2,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_east_entry_sprout 東の平屋の刈り込みから伸びた若木",
+      "photos": "h18_entrance・fit18_0・fit18_2",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "maple",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 0.2258,
+      "east_m": 31.13173,
+      "north_m": -8.09992,
+      "objects": [
+        "m03_g_east_entry_sprout 東の平屋の刈り込みから伸びた若木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "h18_entrance",
+        "fit18_0",
+        "fit18_2"
+      ],
+      "bbox_en_z_m": [
+        [
+          30.06125,
+          -9.20342,
+          0.21659
+        ],
+        [
+          32.33125,
+          -7.22392,
+          3.9058
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_fork_pine",
+      "name": "枝道入口・高い生け垣から出る常緑樹",
+      "category": "庭木・大木",
+      "lat": 35.41577512,
+      "lon": 139.22856564,
+      "yaw_deg": 0.0,
+      "height_m": 6.14,
+      "width_m": 4.3,
+      "ground_z": 0.0819,
+      "base_z_m": 0.4119,
+      "road_surface_offset_m": 0.33,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_fork_pine 枝道入口・高い生け垣から出る常緑樹",
+      "photos": "p000_right・p000_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "pine",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 0.4119,
+      "east_m": 5.96119,
+      "north_m": 7.22415,
+      "objects": [
+        "m03_g_fork_pine 枝道入口・高い生け垣から出る常緑樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p000_right",
+        "p000_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          3.95131,
+          5.11257,
+          0.40231
+        ],
+        [
+          8.25131,
+          9.23957,
+          6.55186
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_bridge_tree",
+      "name": "橋際の川岸を覆う広葉樹",
+      "category": "庭木・大木",
+      "lat": 35.41592064,
+      "lon": 139.22826338,
+      "yaw_deg": 0.0,
+      "height_m": 6.45,
+      "width_m": 5.3,
+      "ground_z": 1.9088,
+      "base_z_m": 1.1888,
+      "road_surface_offset_m": -0.72,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_bridge_tree 橋際の川岸を覆う広葉樹",
+      "photos": "p025_right・p025_f・p050_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 1.1888,
+      "east_m": -21.48926,
+      "north_m": 23.36813,
+      "objects": [
+        "m03_g_bridge_tree 橋際の川岸を覆う広葉樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p025_right",
+        "p025_f",
+        "p050_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -23.85308,
+          21.05787,
+          1.18035
+        ],
+        [
+          -18.55307,
+          26.12618,
+          7.63884
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_parking_pine",
+      "name": "橋上の駐車場奥の庭木",
+      "category": "庭木・大木",
+      "lat": 35.41583719,
+      "lon": 139.22797086,
+      "yaw_deg": 0.0,
+      "height_m": 6.6,
+      "width_m": 4.9,
+      "ground_z": 3.1812,
+      "base_z_m": 2.5312,
+      "road_surface_offset_m": -0.65,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_parking_pine 橋上の駐車場奥の庭木",
+      "photos": "p050_left・p080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "pine",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 2.5312,
+      "east_m": -48.05595,
+      "north_m": 14.11015,
+      "objects": [
+        "m03_g_parking_pine 橋上の駐車場奥の庭木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p050_left",
+        "p080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -50.23392,
+          11.75544,
+          2.52158
+        ],
+        [
+          -45.33392,
+          16.01124,
+          9.1312
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_shrine_palm",
+      "name": "カーブミラー奥の扇形のヤシ",
+      "category": "庭木・大木",
+      "lat": 35.41599672,
+      "lon": 139.22799798,
+      "yaw_deg": 0.0,
+      "height_m": 5.4,
+      "width_m": 4.0,
+      "ground_z": 3.4251,
+      "base_z_m": 3.7051,
+      "road_surface_offset_m": 0.28,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_shrine_palm カーブミラー奥の扇形のヤシ",
+      "photos": "p050_f・p080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "palm",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 3.7051,
+      "east_m": -45.59245,
+      "north_m": 31.80865,
+      "objects": [
+        "m03_g_shrine_palm カーブミラー奥の扇形のヤシ"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p050_f",
+        "p080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -47.34545,
+          30.04157,
+          3.69563
+        ],
+        [
+          -43.39451,
+          34.04157,
+          9.10512
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_cedar_rise",
+      "name": "ミラー後方の濃い針葉樹",
+      "category": "庭木・大木",
+      "lat": 35.41602966,
+      "lon": 139.22795794,
+      "yaw_deg": 0.0,
+      "height_m": 11.8,
+      "width_m": 5.3,
+      "ground_z": 3.6664,
+      "base_z_m": 4.5764,
+      "road_surface_offset_m": 0.91,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_cedar_rise ミラー後方の濃い針葉樹",
+      "photos": "p080_b・p050_right・p050_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "conifer",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 4.5764,
+      "east_m": -49.22923,
+      "north_m": 35.46375,
+      "objects": [
+        "m03_g_cedar_rise ミラー後方の濃い針葉樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_b",
+        "p050_right",
+        "p050_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -51.59497,
+          32.81007,
+          4.57486
+        ],
+        [
+          -46.80608,
+          38.11008,
+          16.37638
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_canopy",
+      "name": "金網の後ろの枝を広げた大木",
+      "category": "庭木・大木",
+      "lat": 35.41593537,
+      "lon": 139.22781025,
+      "yaw_deg": 0.0,
+      "height_m": 12.0,
+      "width_m": 9.8,
+      "ground_z": 4.1702,
+      "base_z_m": 4.2002,
+      "road_surface_offset_m": 0.03,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_canopy 金網の後ろの枝を広げた大木",
+      "photos": "p080_left・p080_b・p050_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 4.2002,
+      "east_m": -62.64187,
+      "north_m": 25.00283,
+      "objects": [
+        "m03_g_west_canopy 金網の後ろの枝を広げた大木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_left",
+        "p080_b",
+        "p050_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -67.04193,
+          20.4467,
+          4.19179
+        ],
+        [
+          -57.24193,
+          29.91602,
+          16.20017
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_small_palm",
+      "name": "金網越しの低い扇葉の庭木",
+      "category": "庭木・大木",
+      "lat": 35.41594138,
+      "lon": 139.2277673,
+      "yaw_deg": 0.0,
+      "height_m": 4.45,
+      "width_m": 3.23,
+      "ground_z": 4.3767,
+      "base_z_m": 4.1567,
+      "road_surface_offset_m": -0.22,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_small_palm 金網越しの低い扇葉の庭木",
+      "photos": "p080_left・p080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "palm",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 4.1567,
+      "east_m": -66.54243,
+      "north_m": 25.66917,
+      "objects": [
+        "m03_g_small_palm 金網越しの低い扇葉の庭木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_left",
+        "p080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -67.9613,
+          24.18053,
+          4.14524
+        ],
+        [
+          -64.7366,
+          27.41054,
+          8.60673
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_cedar",
+      "name": "金網の後ろの直立する針葉樹",
+      "category": "庭木・大木",
+      "lat": 35.41594477,
+      "lon": 139.22773969,
+      "yaw_deg": 0.0,
+      "height_m": 14.9,
+      "width_m": 5.2,
+      "ground_z": 4.5082,
+      "base_z_m": 4.1082,
+      "road_surface_offset_m": -0.4,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_cedar 金網の後ろの直立する針葉樹",
+      "photos": "p080_left・p110_b・p050_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "conifer",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 4.1082,
+      "east_m": -69.05041,
+      "north_m": 26.04519,
+      "objects": [
+        "m03_g_west_cedar 金網の後ろの直立する針葉樹"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_left",
+        "p110_b",
+        "p050_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -71.50874,
+          23.52006,
+          4.1067
+        ],
+        [
+          -66.48412,
+          28.72005,
+          19.00822
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_west_canopy2",
+      "name": "金網の北端の太い木",
+      "category": "庭木・大木",
+      "lat": 35.41597536,
+      "lon": 139.22767473,
+      "yaw_deg": 0.0,
+      "height_m": 10.3,
+      "width_m": 7.8,
+      "ground_z": 4.8703,
+      "base_z_m": 5.0003,
+      "road_surface_offset_m": 0.13,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_west_canopy2 金網の北端の太い木",
+      "photos": "p080_left・p080_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 5.0003,
+      "east_m": -74.94994,
+      "north_m": 29.4389,
+      "objects": [
+        "m03_g_west_canopy2 金網の北端の太い木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_left",
+        "p080_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -78.35498,
+          25.86199,
+          4.99192
+        ],
+        [
+          -70.55499,
+          32.86087,
+          15.30027
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_stone_maple",
+      "name": "石の脇の枝分かれした庭木",
+      "category": "庭木・大木",
+      "lat": 35.41606563,
+      "lon": 139.22776399,
+      "yaw_deg": 0.0,
+      "height_m": 4.05,
+      "width_m": 3.51,
+      "ground_z": 4.6204,
+      "base_z_m": 4.7004,
+      "road_surface_offset_m": 0.08,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_stone_maple 石の脇の枝分かれした庭木",
+      "photos": "p080_right・p080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "maple",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 4.7004,
+      "east_m": -66.84345,
+      "north_m": 39.45356,
+      "objects": [
+        "m03_g_stone_maple 石の脇の枝分かれした庭木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_right",
+        "p080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -68.43627,
+          37.94838,
+          4.69114
+        ],
+        [
+          -64.92627,
+          40.71393,
+          8.75037
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_stone_cloud",
+      "name": "段に丸く刈られた庭木",
+      "category": "庭木・大木",
+      "lat": 35.41606679,
+      "lon": 139.22780464,
+      "yaw_deg": 0.0,
+      "height_m": 3.55,
+      "width_m": 2.44,
+      "ground_z": 4.4368,
+      "base_z_m": 4.6168,
+      "road_surface_offset_m": 0.18,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_stone_cloud 段に丸く刈られた庭木",
+      "photos": "p080_right・p080_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "pine",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 4.6168,
+      "east_m": -63.15124,
+      "north_m": 39.58266,
+      "objects": [
+        "m03_g_stone_cloud 段に丸く刈られた庭木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p080_right",
+        "p080_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -64.14722,
+          38.67225,
+          4.60716
+        ],
+        [
+          -61.70721,
+          40.76086,
+          8.1668
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_curve_fork",
+      "name": "カーブ左の太い二股の木",
+      "category": "庭木・大木",
+      "lat": 35.4160692,
+      "lon": 139.22703476,
+      "yaw_deg": 0.0,
+      "height_m": 13.1,
+      "width_m": 9.3,
+      "ground_z": 8.7221,
+      "base_z_m": 8.7721,
+      "road_surface_offset_m": 0.05,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_curve_fork カーブ左の太い二股の木",
+      "photos": "p150_left・p150_b",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "broad",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 8.7721,
+      "east_m": -133.07039,
+      "north_m": 39.85013,
+      "objects": [
+        "m03_g_curve_fork カーブ左の太い二股の木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p150_left",
+        "p150_b"
+      ],
+      "bbox_en_z_m": [
+        [
+          -137.1322,
+          35.95444,
+          8.76378
+        ],
+        [
+          -127.83221,
+          44.33998,
+          21.87209
+        ]
+      ]
+    },
+    {
+      "id": "m03_g_curve_wood",
+      "name": "カーブ右の砂利際の若木",
+      "category": "庭木・大木",
+      "lat": 35.41618213,
+      "lon": 139.22694437,
+      "yaw_deg": 0.0,
+      "height_m": 4.9,
+      "width_m": 3.58,
+      "ground_z": 9.0647,
+      "base_z_m": 9.3147,
+      "road_surface_offset_m": 0.25,
+      "collision": false,
+      "preview_only": false,
+      "replace_ids": [],
+      "object": "m03_g_curve_wood カーブ右の砂利際の若木",
+      "photos": "p150_right・p150_f",
+      "dimensions_basis": "実写に写る柵高・石の寸法・庭木の輪郭に基づく推定",
+      "tree_shape": "maple",
+      "species_confidence": "樹形からの大分類。樹種・株数は現地未確認",
+      "source_group": "garden",
+      "heading": 0.0,
+      "ground_m": 9.3147,
+      "east_m": -141.28011,
+      "north_m": 52.37901,
+      "objects": [
+        "m03_g_curve_wood カーブ右の砂利際の若木"
+      ],
+      "replaces": [],
+      "source_photos": [
+        "p150_right",
+        "p150_f"
+      ],
+      "bbox_en_z_m": [
+        [
+          -142.8111,
+          50.6146,
+          9.30541
+        ],
+        [
+          -139.23109,
+          54.17581,
+          14.21473
+        ]
+      ]
+    }
+  ],
+  "assessed_without_mesh": [
+    {
+      "id": "H03",
+      "reason": "旧外周は広い駐車場奥の高台。現在は低いブロック塀と背の低い目隠し。住宅の屋根は地理院にもなく、緑屋根は後ろのH01。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "h01",
+        "p110_right"
+      ],
+      "source": "data/manual/s2_minoge.json#/buildings/3"
+    },
+    {
+      "id": "H07",
+      "reason": "斜面の樹林に埋もれ、旧外周3.8 mほぼ全体が樹冠内。屋根・外壁の現況を識別できない。",
+      "visibility": "航空",
+      "photos": [
+        "p150_left",
+        "p110_left"
+      ],
+      "source": "data/manual/s2_minoge.json#/buildings/7"
+    },
+    {
+      "id": "H12",
+      "reason": "折り返し場の丸太造施設。川の手前、板葺き調の暗褐色屋根と三連のアーチ。M01制作対象。",
+      "visibility": "M01",
+      "photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "source": "data/manual/s2_minoge.json#/buildings/12"
+    },
+    {
+      "id": "g870_m1477",
+      "reason": "旧外周位置は県道際の白砂利の空地。中央に見えるベージュの2階建てはさらに奥の g855_m1482。",
+      "visibility": "更地",
+      "photos": [
+        "m150_left",
+        "south_side",
+        "south_cross"
+      ],
+      "source": "data/manual/track_buildings.json#g870_m1477"
+    },
+    {
+      "id": "g895_m1472",
+      "reason": "GSIの道路際の小区画。現在は網柵・草木の向こうにg901_m1479の白い妻が見える。別の上屋は確認できない。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "south_side_e",
+        "m150_right"
+      ],
+      "source": "data/manual/track_buildings.json#g895_m1472"
+    },
+    {
+      "id": "g900_m1464",
+      "reason": "2025年夏の県道からは切土・庭木・柵に隠れる。空中写真でも屋根が明瞭でない。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "m150_right",
+        "south_side_e"
+      ],
+      "source": "data/manual/track_buildings.json#g900_m1464"
+    },
+    {
+      "id": "g868_m1405",
+      "reason": "道路から5mの小区画。県道際は石壁・柵・樹木。H29の北西に重なる独立建物を確認できない。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "h29",
+        "m080_right",
+        "m080_f"
+      ],
+      "source": "data/manual/track_buildings.json#g868_m1405"
+    },
+    {
+      "id": "g688_m1322",
+      "reason": "境内の樹下。枝のすき間から屋根・壁を個別に確認できず。",
+      "visibility": "航空",
+      "photos": [
+        "p150_left"
+      ],
+      "source": "data/manual/track_buildings.json#g688_m1322"
+    }
+  ]
+}

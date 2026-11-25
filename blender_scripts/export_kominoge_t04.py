@@ -18,10 +18,11 @@ def digest(array):
     return sha256(np.ascontiguousarray(array)).hexdigest()
 
 
-def snapshot(path):
+def snapshot(path, *, all_scenes=False):
     bpy.ops.wm.open_mainfile(filepath=str(path))
     result = {"objects": {}, "images": {}}
-    for obj in sorted(bpy.context.scene.objects, key=lambda item: item.name):
+    objects = bpy.data.objects if all_scenes else bpy.context.scene.objects
+    for obj in sorted(objects, key=lambda item: item.name):
         info = {"matrix": [list(row) for row in obj.matrix_world], "type": obj.type}
         if obj.type == "MESH":
             mesh = obj.data
@@ -59,18 +60,19 @@ def compare_save(output):
          "packed_images": len(before["images"]), "equal": True}, indent=2) + "\n")
 
 
-def material_info(mat, output, images):
+def material_info(mat, output, images, prefix="t04", *, image_scope="", procedural=False):
     bsdf = next(n for n in mat.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
 
     def picture(node):
         image = node.image
-        if image.name not in images:
+        identity = image_scope + image.name
+        if identity not in images:
             if not image.packed_file:
                 raise ValueError(f"封入画像がありません: {image.name}")
-            name = f"t04_img_{len(images):02d}.png"
+            name = f"{prefix}_img_{len(images):02d}.png"
             (output / name).write_bytes(image.packed_file.data)
-            images[image.name] = {"filename": name, "source": Path(image.filepath).name, "size": list(image.size)}
-        return images[image.name]["filename"]
+            images[identity] = {"filename": name, "source": Path(image.filepath).name, "size": list(image.size)}
+        return images[identity]["filename"]
 
     base = bsdf.inputs["Base Color"]
     alpha = bsdf.inputs["Alpha"]
@@ -82,11 +84,15 @@ def material_info(mat, output, images):
     if normal.is_linked:
         node = normal.links[0].from_node
         source = node.inputs["Color" if node.type == "NORMAL_MAP" else "Height"].links[0].from_node
-        detail = {"texture": picture(source), "kind": node.type, "strength": node.inputs["Strength"].default_value}
-        if node.type == "BUMP":
+        if not procedural or source.type == "TEX_IMAGE":
+            detail = {"texture": picture(source), "kind": node.type, "strength": node.inputs["Strength"].default_value}
+        if detail and node.type == "BUMP":
             detail["distance"] = node.inputs["Distance"].default_value
+    color_node = base.links[0].from_node if base.is_linked else None
+    texture = picture(color_node) if color_node and (not procedural or color_node.type == "TEX_IMAGE") else None
     return {"source": mat.name, "color": list(base.default_value[:3]),
-            "texture": picture(base.links[0].from_node) if base.is_linked else None,
+            "texture": texture,
+            **({"procedural_color": True} if color_node and texture is None else {}),
             "alpha_cutoff": cutoff if alpha.is_linked else None, "opacity": alpha.default_value,
             "detail": detail}
 

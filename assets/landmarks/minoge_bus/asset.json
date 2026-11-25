@@ -1,0 +1,84 @@
+{
+  "id": "minoge_bus",
+  "title": "蓑毛バス停の施設・神奈中バス・蓑毛橋・大日堂の入口",
+  "source": "minoge_bus.blend",
+  "layout": "layout.json",
+  "unit": "m",
+  "axes": "メートル。X真東、Y真北、Z上。Zは原点付近の県道路面を基準にした写真からの推定で、設置時には接地面を再確認。方位は真北から時計回り。",
+  "origin": {
+    "lat": 35.41571,
+    "lon": 139.2285,
+    "reference_profile_elevation_m": 318.4854
+  },
+  "generator": "blender_scripts/minoge_bus.py",
+  "build_command": "/opt/homebrew/bin/blender -b --factory-startup --python-exit-code 1 --python blender_scripts/minoge_bus.py",
+  "modules": [
+    "blender_scripts/minoge_bus_stone.py",
+    "blender_scripts/minoge_bus_stone_art.py",
+    "blender_scripts/minoge_bus_terminal.py",
+    "blender_scripts/minoge_bus_terminal_art.py",
+    "blender_scripts/minoge_bus_vehicle.py",
+    "blender_scripts/minoge_bus_vehicle_art.py"
+  ],
+  "shared_geometry": "blender_scripts/s1_bus_stop.py",
+  "art": [
+    "artwork/bus_door_side.png",
+    "artwork/bus_driver_side.png",
+    "artwork/bus_front.png",
+    "artwork/bus_rear.png",
+    "artwork/bus_wheel.png",
+    "artwork/stone_boy_title.png",
+    "artwork/stone_concrete.png",
+    "artwork/stone_foliage.png",
+    "artwork/stone_granite.png",
+    "artwork/stone_horen_title.png",
+    "artwork/stone_leaf_spray.png",
+    "artwork/stone_limestone.png",
+    "artwork/stone_rock.png",
+    "artwork/stone_roof.png",
+    "artwork/stone_step.png",
+    "artwork/terminal_alight.png",
+    "artwork/terminal_community.png",
+    "artwork/terminal_cone_notice.png",
+    "artwork/terminal_female.png",
+    "artwork/terminal_fishing_banner.png",
+    "artwork/terminal_hiking_map.png",
+    "artwork/terminal_log.png",
+    "artwork/terminal_male.png",
+    "artwork/terminal_notice.png",
+    "artwork/terminal_park_map.png",
+    "artwork/terminal_park_stone.png",
+    "artwork/terminal_prohibition.png",
+    "artwork/terminal_schedule.png",
+    "artwork/terminal_shingles.png",
+    "artwork/terminal_stop_name.png",
+    "artwork/terminal_toilet_title.png",
+    "artwork/terminal_vending.png"
+  ],
+  "art_note": "作者が形・材質・絵を制作。各写真は照合用。PNGをBlenderファイルに封入。",
+  "scenes": [
+    "神奈中バス　車両単体",
+    "蓑毛　折り返し場から大日堂まで"
+  ],
+  "vehicle": "車両の前は+Y。車体中央直下・タイヤ接地面を原点に保存。緯度経度と方位は空欄。M02が4ピットの位置を基に停車位置を決める。",
+  "counts": {
+    "groups": 38,
+    "mesh_objects": 111,
+    "faces": 14783,
+    "triangles": 28979,
+    "triangles_by_group": {
+      "折り返し場と停留所": 9892,
+      "神奈中の路線バス": 4180,
+      "東の石垣・記念像・石仏": 9167,
+      "蓑毛橋": 384,
+      "大日堂と宝蓮寺の入口": 5356
+    },
+    "budget": 30000,
+    "packed_images": 32
+  },
+  "handoff": {
+    "校正した撮影点": "export/compare/minoge_bus/facilities/work/m01_calibration.json",
+    "物の表": "export/compare/minoge_bus/facilities/objects_table.md",
+    "検査": "export/compare/minoge_bus/facilities/work/check_m01.json"
+  }
+}

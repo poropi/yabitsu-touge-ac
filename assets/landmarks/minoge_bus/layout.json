@@ -1,0 +1,2109 @@
+{
+  "origin": {
+    "lat": 35.41571,
+    "lon": 139.2285,
+    "reference_profile_elevation_m": 318.4854
+  },
+  "axes": "メートル。X真東、Y真北、Z上。Zは原点付近の県道路面を基準にした写真からの推定で、設置時には接地面を再確認。方位は真北から時計回り。",
+  "collision_note": "当たりは組み込み時の提案。独立したバスには現地の配置情報を持たせない。",
+  "objects": [
+    {
+      "id": "bridge_ne",
+      "name_ja": "蓑毛橋・上流側欄干と親柱",
+      "lat": 35.41587367,
+      "lon": 139.22830125,
+      "heading_deg": 298.84941,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 1.5442,
+      "bottom_elevation_relative_m": 1.5777,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -18.049801,
+        18.158131,
+        1.897294
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -2.0743134021759033
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "蓑毛橋・上流側欄干と親柱",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 0,
+        "dimensions_m": [
+          0.34,
+          14.0,
+          0.95
+        ],
+        "photos": [
+          "p025_f",
+          "p025_b",
+          "p050_b",
+          "bridge_e",
+          "bridge_w",
+          "bridge_post",
+          "bridge_date",
+          "bridge_plaque_e",
+          "bridge_plaque_w"
+        ],
+        "sources": [
+          "https://www.pref.kanagawa.jp/documents/114236/kyouryou_tenkenkekka.pdf#page=4"
+        ],
+        "basis": "神奈川県・橋梁定期点検結果等一覧（4頁242番）は1964年、橋長14m。橋上と両岸から親柱頂部および上桟を照合。縦断勾配3.92%。道路側銘板は下流側南東端の接写で位置と寸法を測った。",
+        "limitations": "橋名「蓑毛橋」は台帳で確認。銘板の文字列は写真で不明瞭のため無地。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/sv/p025_f.png",
+        "export/compare/minoge_bus/sv/p025_b.png",
+        "export/compare/minoge_bus/sv/p050_b.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_e.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_w.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_post.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_date.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_plaque_e.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_plaque_w.png"
+      ],
+      "replacement_note": "県道路面は保持する。旧欄干専用の置換IDは特定できず、統合時に有無を確認。"
+    },
+    {
+      "id": "bridge_sw",
+      "name_ja": "蓑毛橋・下流側欄干と親柱",
+      "lat": 35.41581686,
+      "lon": 139.22826267,
+      "heading_deg": 298.90525,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 1.5442,
+      "bottom_elevation_relative_m": 1.4389,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -21.55401,
+        11.85562,
+        1.758543
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -2.0752880573272705
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "蓑毛橋・下流側欄干と親柱",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 0,
+        "dimensions_m": [
+          0.34,
+          14.0,
+          0.95
+        ],
+        "photos": [
+          "p025_f",
+          "p025_b",
+          "p050_b",
+          "bridge_e",
+          "bridge_w",
+          "bridge_post",
+          "bridge_date",
+          "bridge_plaque_e",
+          "bridge_plaque_w"
+        ],
+        "sources": [
+          "https://www.pref.kanagawa.jp/documents/114236/kyouryou_tenkenkekka.pdf#page=4"
+        ],
+        "basis": "神奈川県・橋梁定期点検結果等一覧（4頁242番）は1964年、橋長14m。橋上と両岸から親柱頂部および上桟を照合。縦断勾配3.92%。道路側銘板は下流側南東端の接写で位置と寸法を測った。",
+        "limitations": "橋名「蓑毛橋」は台帳で確認。銘板の文字列は写真で不明瞭のため無地。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/sv/p025_f.png",
+        "export/compare/minoge_bus/sv/p025_b.png",
+        "export/compare/minoge_bus/sv/p050_b.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_e.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_w.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_post.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_date.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_plaque_e.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_plaque_w.png"
+      ],
+      "replacement_note": "県道路面は保持する。旧欄干専用の置換IDは特定できず、統合時に有無を確認。"
+    },
+    {
+      "id": "dainichi_gate",
+      "name_ja": "蓑毛大日堂仁王門",
+      "lat": 35.4161012,
+      "lon": 139.22789825,
+      "heading_deg": 180.8,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 7.23,
+      "bottom_elevation_relative_m": 6.12,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -54.650002,
+        43.400002,
+        6.18
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.013962633907794952
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "蓑毛大日堂仁王門",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 1.92,
+        "dimensions_m": [
+          9.34,
+          5.96,
+          7.16
+        ],
+        "photos": [
+          "nio_summer",
+          "nio_roof",
+          "nio_front",
+          "temple_earlier"
+        ],
+        "sources": [
+          "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/5/3/2/1295.html",
+          "https://online.bunka.go.jp/heritages/detail/245858",
+          "https://kodo.jac1.or.jp/kodo120_detail/sousyuuooyama/"
+        ],
+        "basis": "文化庁登録23㎡・三間一戸八脚門・入母屋造鉄板葺。柱間外寸を5.70×4.04mと推定。平時の色と部材は2021年8月と市の正面写真。地理院の朱屋根と門内2016年の撮影点で照合し、2021年夏の3撮影点から棟両端7.19m・柱脚から棟7.16mを求めた。",
+        "limitations": "2025年7月写真は修理の幕で隠れており、平時の姿を作成。彫刻と格子内の仁王像は運転席からの陰影を簡略化。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/nio_summer.png",
+        "export/compare/minoge_bus/facilities/sv/nio_roof.png",
+        "export/compare/minoge_bus/facilities/sv/nio_front.png",
+        "export/compare/minoge_bus/facilities/sv/temple_earlier.png"
+      ]
+    },
+    {
+      "id": "dainichi_markers",
+      "name_ja": "仁王門石段両脇の石碑",
+      "lat": 35.4160564,
+      "lon": 139.22789726,
+      "heading_deg": 180.8,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 1.51,
+      "bottom_elevation_relative_m": 6.15,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -54.740002,
+        38.43,
+        6.15
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.013962633907794952
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "仁王門石段両脇の石碑",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 1.67,
+        "dimensions_m": [
+          5.9,
+          1.12,
+          1.54
+        ],
+        "photos": [
+          "nio_summer",
+          "nio_roof",
+          "nio_front",
+          "gate_north",
+          "gate_scan_080e"
+        ],
+        "sources": [
+          "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/5/3/2/1295.html"
+        ],
+        "basis": "2021年の覆いのない正面、2025年の斜めの写真で、参道の左右に1基ずつあることを確認。",
+        "limitations": "刻字は風化と植生に隠れるため再現していない。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/nio_summer.png",
+        "export/compare/minoge_bus/facilities/sv/nio_roof.png",
+        "export/compare/minoge_bus/facilities/sv/nio_front.png",
+        "export/compare/minoge_bus/facilities/sv/gate_north.png",
+        "export/compare/minoge_bus/facilities/sv/gate_scan_080e.png"
+      ]
+    },
+    {
+      "id": "dainichi_side_stones",
+      "name_ja": "門の西・路端の石仏二基",
+      "lat": 35.41606785,
+      "lon": 139.22779386,
+      "heading_deg": 204,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 0.84,
+      "bottom_elevation_relative_m": 4.3919,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -64.129997,
+        39.700001,
+        4.39193
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.41887903213500977
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "門の西・路端の石仏二基",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 0,
+        "dimensions_m": [
+          1.61,
+          0.42,
+          0.86
+        ],
+        "photos": [
+          "gate_scan_080e",
+          "p080_f"
+        ],
+        "sources": [
+          "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/5/3/2/1295.html"
+        ],
+        "basis": "石段の西を別方向から拡大し、板状の石の上に並ぶ舟形の石が2基あることを確認。",
+        "limitations": "尊名、前面の細部、刻字は未特定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/gate_scan_080e.png",
+        "export/compare/minoge_bus/sv/p080_f.png"
+      ]
+    },
+    {
+      "id": "dainichi_steps",
+      "name_ja": "大日堂仁王門の石段",
+      "lat": 35.4160143,
+      "lon": 139.22789351,
+      "heading_deg": 185,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 1.92,
+      "bottom_elevation_relative_m": 3.98,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -55.080002,
+        33.759998,
+        3.98
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.0872664600610733
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "大日堂仁王門の石段",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 0,
+        "dimensions_m": [
+          2.51,
+          7.68,
+          1.92
+        ],
+        "photos": [
+          "nio_summer",
+          "nio_roof",
+          "nio_front",
+          "gate_north",
+          "gate_scan_080e"
+        ],
+        "sources": [
+          "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/5/3/2/1295.html"
+        ],
+        "basis": "2021年・2025年の左右から数えた石段は約12段。下端から上の参道端までの水平距離を三角測量から推定。",
+        "limitations": "側端の土と苔の形は簡略。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/nio_summer.png",
+        "export/compare/minoge_bus/facilities/sv/nio_roof.png",
+        "export/compare/minoge_bus/facilities/sv/nio_front.png",
+        "export/compare/minoge_bus/facilities/sv/gate_north.png",
+        "export/compare/minoge_bus/facilities/sv/gate_scan_080e.png"
+      ]
+    },
+    {
+      "id": "east_boulder",
+      "name_ja": "石碑手前の丸い自然石",
+      "lat": 35.41581907,
+      "lon": 139.22847666,
+      "heading_deg": 219,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 0.89,
+      "bottom_elevation_relative_m": 2.68,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -2.12,
+        12.1,
+        2.68
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.6806784272193909
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "石碑手前の丸い自然石",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 1.34,
+        "dimensions_m": [
+          0.96,
+          0.6,
+          0.89
+        ],
+        "photos": [
+          "statue",
+          "statue_text"
+        ],
+        "sources": [
+          "https://840.gnpp.jp/tokyoshonen-camp-rengo/"
+        ],
+        "basis": "前景の石は隣の盛石から離して実像の外周を参照。",
+        "limitations": "刻みは判読できない。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/statue.png",
+        "export/compare/minoge_bus/facilities/sv/statue_text.png"
+      ]
+    },
+    {
+      "id": "east_boy",
+      "name_ja": "東京少年キャンプ連合発祥の地・敬礼する少年像",
+      "lat": 35.41583106,
+      "lon": 139.22845067,
+      "heading_deg": 187,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 2.1671,
+      "bottom_elevation_relative_m": 2.68,
+      "collision": true,
+      "replaces": [
+        "s2_minoge.json:monuments[0]",
+        "1WALL_s2_monuments"
+      ],
+      "root_enu_m": [
+        -4.48,
+        13.43,
+        2.68
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.12217304855585098
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "東京少年キャンプ連合発祥の地・敬礼する少年像",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 1.34,
+        "dimensions_m": [
+          0.63,
+          0.61,
+          2.17
+        ],
+        "photos": [
+          "statue",
+          "statue_return",
+          "p000_f"
+        ],
+        "sources": [
+          "https://840.gnpp.jp/tokyoshonen-camp-rengo/"
+        ],
+        "basis": "頭頂と靴の交会差1.11m。台座は反対側の写真の靴底から据え付け面までの比で1.06m。",
+        "limitations": "台座背面の長文と顔の細部は省略。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/statue.png",
+        "export/compare/minoge_bus/facilities/sv/statue_return.png",
+        "export/compare/minoge_bus/sv/p000_f.png"
+      ],
+      "replacement_note": "旧メッシュに2件をまとめて格納。少年像と隣の石碑を同時に置換する。"
+    },
+    {
+      "id": "east_planting",
+      "name_ja": "少年像の石垣上・丸く刈られた植え込みと下草",
+      "lat": 35.41582628,
+      "lon": 139.22845706,
+      "heading_deg": 180,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 2.0646,
+      "bottom_elevation_relative_m": 2.675,
+      "collision": false,
+      "replaces": [],
+      "root_enu_m": [
+        -3.9,
+        12.9,
+        2.68
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "少年像の石垣上・丸く刈られた植え込みと下草",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 1.34,
+        "dimensions_m": [
+          4.3,
+          4,
+          2.1
+        ],
+        "photos": [
+          "statue",
+          "stone_side",
+          "p025_b"
+        ],
+        "sources": [
+          "https://840.gnpp.jp/tokyoshonen-camp-rengo/"
+        ],
+        "basis": "石碑に半分重なる夏の広葉低木、石碑前の細い下草を写真から配置。",
+        "limitations": "葉は房ごと、枝の奥は簡略。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/statue.png",
+        "export/compare/minoge_bus/facilities/sv/stone_side.png",
+        "export/compare/minoge_bus/sv/p025_b.png"
+      ]
+    },
+    {
+      "id": "east_stele",
+      "name_ja": "円形の肖像と銘板のある石碑",
+      "lat": 35.41582853,
+      "lon": 139.22846432,
+      "heading_deg": 187,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 2.405,
+      "bottom_elevation_relative_m": 2.68,
+      "collision": true,
+      "replaces": [
+        "s2_minoge.json:monuments[1]",
+        "1WALL_s2_monuments"
+      ],
+      "root_enu_m": [
+        -3.24,
+        13.15,
+        2.68
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.12217304855585098
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "円形の肖像と銘板のある石碑",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 1.34,
+        "dimensions_m": [
+          1.25,
+          0.96,
+          2.41
+        ],
+        "photos": [
+          "statue",
+          "statue_text",
+          "statue_return"
+        ],
+        "sources": [
+          "https://840.gnpp.jp/tokyoshonen-camp-rengo/"
+        ],
+        "basis": "黒い自然石の盛石、灰色の台石、上が丸い白花崗岩を別に形成。少年像と石碑の頭頂差約0.24m。",
+        "limitations": "丸い肖像の個人名と銘板の本文は写真から判読できない。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/statue.png",
+        "export/compare/minoge_bus/facilities/sv/statue_text.png",
+        "export/compare/minoge_bus/facilities/sv/statue_return.png"
+      ],
+      "replacement_note": "旧メッシュに2件をまとめて格納。少年像と隣の石碑を同時に置換する。"
+    },
+    {
+      "id": "east_stop_stones",
+      "name_ja": "秦野駅行き停留所背後の石仏二体・供花・石棚",
+      "lat": 35.41568783,
+      "lon": 139.22870436,
+      "heading_deg": 218,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 1.9233,
+      "bottom_elevation_relative_m": -0.44,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        18.559999,
+        -2.46,
+        -0.2
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.6632251143455505
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "秦野駅行き停留所背後の石仏二体・供花・石棚",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 0,
+        "dimensions_m": [
+          8.67,
+          1.48,
+          1.86
+        ],
+        "photos": [
+          "east_jizo_south",
+          "east_stop_face",
+          "stops_e"
+        ],
+        "sources": [
+          "https://4travel.jp/travelogue/11419295"
+        ],
+        "basis": "見通しが異なる南からの停留所写真と現地訪問記で、丸石の石棚、花のある立像、その右の小像を識別。位置は隣の電柱への二視点の交会と道路から見た相対距離による推定。",
+        "limitations": "各石仏の尊名、刻字、供花の品種は未確認。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/east_jizo_south.png",
+        "export/compare/minoge_bus/facilities/sv/east_stop_face.png",
+        "export/compare/minoge_bus/facilities/sv/stops_e.png"
+      ]
+    },
+    {
+      "id": "east_terrace",
+      "name_ja": "横断歩道東側・少年像の石垣",
+      "lat": 35.41582628,
+      "lon": 139.22845706,
+      "heading_deg": 180,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 2.944,
+      "bottom_elevation_relative_m": -0.26,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -3.9,
+        12.9,
+        1.34
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "横断歩道東側・少年像の石垣",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 0,
+        "dimensions_m": [
+          8.9,
+          7.6,
+          2.9400000000000004
+        ],
+        "photos": [
+          "p000_f",
+          "statue",
+          "statue_return",
+          "stone_front"
+        ],
+        "sources": [
+          "https://840.gnpp.jp/tokyoshonen-camp-rengo/"
+        ],
+        "basis": "写真の角と石垣上面を交会し、横断歩道沿いと林道側に折れる平面を推定。壁上面は共通の設置面。壁本体は傾斜路で下端がのぞかないよう1.60m埋め込む。",
+        "limitations": "奥の土の輪郭・個々の石の配列は推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/sv/p000_f.png",
+        "export/compare/minoge_bus/facilities/sv/statue.png",
+        "export/compare/minoge_bus/facilities/sv/statue_return.png",
+        "export/compare/minoge_bus/facilities/sv/stone_front.png"
+      ]
+    },
+    {
+      "id": "horen_pillar",
+      "name_ja": "宝蓮寺本堂参道の寺号標",
+      "lat": 35.41593769,
+      "lon": 139.22781721,
+      "heading_deg": 109,
+      "heading_basis": "ローカル−Yが向く方位、北0°時計回り",
+      "height_m": 2.01,
+      "bottom_elevation_relative_m": 4.0457,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -62.009998,
+        25.26,
+        4.045723
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.239183783531189
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name_ja": "宝蓮寺本堂参道の寺号標",
+        "heading_definition": "ローカル−Yが向く方位、北0°時計回り",
+        "base_agl_m": 0,
+        "dimensions_m": [
+          0.66,
+          0.62,
+          2.01
+        ],
+        "photos": [
+          "horen_column",
+          "p050_f",
+          "bridge_post"
+        ],
+        "sources": [
+          "https://butsuzoua.blogspot.com/2018/05/blog-post_10.html",
+          "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/5/3/2/1295.html"
+        ],
+        "basis": "対面の本堂側入口。上り側と道路正面の視線交会で位置を定め、撮影者の正面写真の外形比で制作。",
+        "limitations": "側面の細字、右の小さな宗派名は省略。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/horen_column.png",
+        "export/compare/minoge_bus/sv/p050_f.png",
+        "export/compare/minoge_bus/facilities/sv/bridge_post.png"
+      ]
+    },
+    {
+      "id": "kanachu_bus",
+      "name_ja": "神奈川中央交通の中型路線バス（は45）",
+      "lat": null,
+      "lon": null,
+      "heading_deg": null,
+      "heading_basis": "組み込み時にM02で決定",
+      "height_m": 3.0455,
+      "bottom_elevation_relative_m": null,
+      "collision": false,
+      "replaces": [],
+      "root_enu_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "id": "kanachu_bus",
+        "name_ja": "神奈川中央交通の中型路線バス（は45）",
+        "label": "神奈中バス・は45",
+        "kind": "vehicle",
+        "status": "制作済み・車両単体",
+        "front_axis": "+Y",
+        "z_up": true,
+        "ground_m": null,
+        "height_m": 3.046,
+        "physical_size_m": {
+          "body_length": 8.99,
+          "body_width": 2.3,
+          "wheelbase": 4.4,
+          "nominal_height": 3.045,
+          "including_mirrors_length": 9.065,
+          "including_mirrors_width": 2.942
+        },
+        "collision_note": "部品は表示用。停車位置とピット4か所の離隔、当たりを設ける場合の簡略形はM02で判断する。",
+        "placement": "M02担当。単体シーンの原点は車体の長さ・幅の中心直下、タイヤ接地面。比較撮影時だけ現地の一時位置を使う。",
+        "reference_views": [
+          "return_bus",
+          "bus",
+          "bus_rear",
+          "bus_nose",
+          "entry",
+          "m025_f",
+          "p000_l"
+        ],
+        "basis": "2025年7月の後部・右側面の別撮影点で「は45」を判読。右側方からの窓枠・塗装線・車軸の比、後の窓・灯具・空の広告枠を採寸。いすゞエルガミオの後年同系列の諸元で縮尺を定めた。寸法は現車の実測値ではない。",
+        "built": "切り欠いたホイールアーチ、タイヤ4輪、車体の肩の丸み、窓の向こうの座席と握り棒、左側の前・中央の扉、屋根の冷房機・二つの換気口、左右の鏡、後部広告枠、銀のバンパーを制作。",
+        "text_read": "は45、Kanachu、Non-Step Bus、神奈川中央交通。車椅子の印を自作。右側面の漢字は前から後ろに並べた。",
+        "simplified": "行先・系統番号はLEDの点が途切れ、登録番号は画像処理で読めないため無地。注意書きは地色のみ。反対側の扉、車内の席と握り棒、屋根上の格子は外観と同系列の仕様による簡略形。屋根の丸み・細帯の幅・広告枠の厚み・ミラーの張り出しは写真推定。",
+        "sources": [
+          {
+            "title": "いすゞ自動車「中型路線バス『エルガミオ』をフルモデルチェンジ」2016年4月5日、pp.1–2",
+            "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20160405_01.pdf",
+            "use": "SKG-LR290J2の型式、ノンステップ、側面の窓と灯具の一般仕様。"
+          },
+          {
+            "title": "2017年4月の秦野営業所車両の撮影記録（撮影者Y@K）",
+            "url": "https://minkara.carview.co.jp/userid/2450612/blog/c1012990/",
+            "use": "社番は45といすゞSKG-LR290J2の対応。同車を撮影した個人の記録と現地画像を照合。"
+          },
+          {
+            "title": "いすゞ自動車「エルガミオ　主要諸元表」LR290J5、p.1",
+            "url": "https://www.isuzu.co.jp/product/bus/ergamio_rt/common/pdf/ergamio_rt_syogen.pdf",
+            "use": "同系列後年式の全長8.990m、全幅2.300m、全高3.045m、軸距4.400m、タイヤ245/70R19.5。全高は冷房機上端まで。"
+          },
+          {
+            "title": "いすゞ自動車「旋回軌跡図」LR290J6、p.1",
+            "url": "https://www.isuzu.co.jp/support/data/pdf/bus/05kiseki.pdf",
+            "use": "同じ軸距の前端から前輪1.810m、後輪から後端2.780mの関係。"
+          }
+        ],
+        "triangles": 4180,
+        "mesh_objects": 66,
+        "verification": "bus_check.json。別起動で上下寸法、車体の前後左右・上の外向き、縮退面0、5枚の自作テクスチャ内蔵を確認。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/return_bus.png",
+        "export/compare/minoge_bus/facilities/sv/bus.png",
+        "export/compare/minoge_bus/facilities/sv/bus_rear.png",
+        "export/compare/minoge_bus/facilities/sv/bus_nose.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png",
+        "export/compare/minoge_bus/sv/m025_f.png",
+        "export/compare/minoge_bus/sv/p000_l.png"
+      ]
+    },
+    {
+      "id": "terminal_alight",
+      "name_ja": "商店前・降車場の角型標柱",
+      "lat": 35.41555307,
+      "lon": 139.22855803,
+      "heading_deg": 8,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 2.06,
+      "bottom_elevation_relative_m": -1.3846,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        5.27,
+        -17.41,
+        -1.38456
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        3.0019662380218506
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "商店前・降車場の角型標柱",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "shop_inside.png",
+          "return_bus.png"
+        ],
+        "dimension_basis": "2022年の正面写真の黄色い角丸面板と自販機の高さの比較。2025年はバスに隠れる。",
+        "limitations": "黄色い降車場の文字を再現。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.46,
+          0.35,
+          2.06
+        ],
+        "height_m": 2.06,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/shop_inside.png",
+        "export/compare/minoge_bus/facilities/sv/return_bus.png"
+      ]
+    },
+    {
+      "id": "terminal_bins",
+      "name_ja": "化粧処の南側の青い蓋付き収納箱2台",
+      "lat": 35.41559408,
+      "lon": 139.22840068,
+      "heading_deg": 64,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 0.771,
+      "bottom_elevation_relative_m": -0.2899,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -9.02,
+        -12.86,
+        -0.28992
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        2.0245819091796875
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "化粧処の南側の青い蓋付き収納箱2台",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "terminal_reverse.png",
+          "terminal_middle.png",
+          "entry.png"
+        ],
+        "dimension_basis": "正面・広場内で中央の境とそれぞれの蓋を確認。長辺2台計約3.0m。",
+        "limitations": "収集日の袋の山は省略。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          3.06,
+          0.78,
+          0.771
+        ],
+        "height_m": 0.771,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/terminal_reverse.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png"
+      ]
+    },
+    {
+      "id": "terminal_cone_1",
+      "name_ja": "バス側のコーン1",
+      "lat": 35.41563023,
+      "lon": 139.22853314,
+      "heading_deg": 118,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 0.65,
+      "bottom_elevation_relative_m": -0.8273,
+      "collision": false,
+      "replaces": [],
+      "root_enu_m": [
+        3.01,
+        -8.85,
+        -0.82726
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.0821040868759155
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "バス側のコーン1",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "terminal_middle.png",
+          "entry.png",
+          "return_bus.png"
+        ],
+        "dimension_basis": "複数点の底位置の方位交点。高さは標柱・停車中のバスとの比。",
+        "limitations": "赤いコーンは設置位置が変わり得る。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          1.796,
+          0.689,
+          0.65
+        ],
+        "height_m": 0.65,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png",
+        "export/compare/minoge_bus/facilities/sv/return_bus.png"
+      ]
+    },
+    {
+      "id": "terminal_cone_2",
+      "name_ja": "バス側のコーン2",
+      "lat": 35.41564501,
+      "lon": 139.22853678,
+      "heading_deg": 118,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 0.65,
+      "bottom_elevation_relative_m": -0.767,
+      "collision": false,
+      "replaces": [],
+      "root_enu_m": [
+        3.34,
+        -7.21,
+        -0.76703
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.0821040868759155
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "バス側のコーン2",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "terminal_middle.png",
+          "entry.png",
+          "return_bus.png"
+        ],
+        "dimension_basis": "複数点の底位置の方位交点。高さは標柱・停車中のバスとの比。",
+        "limitations": "赤いコーンは設置位置が変わり得る。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.37,
+          0.37,
+          0.65
+        ],
+        "height_m": 0.65,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png",
+        "export/compare/minoge_bus/facilities/sv/return_bus.png"
+      ]
+    },
+    {
+      "id": "terminal_cone_3",
+      "name_ja": "バス側のコーン3",
+      "lat": 35.41564573,
+      "lon": 139.2284946,
+      "heading_deg": 118,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 0.65,
+      "bottom_elevation_relative_m": -0.5295,
+      "collision": false,
+      "replaces": [],
+      "root_enu_m": [
+        -0.49,
+        -7.13,
+        -0.52948
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.0821040868759155
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "バス側のコーン3",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "terminal_middle.png",
+          "entry.png",
+          "return_bus.png"
+        ],
+        "dimension_basis": "複数点の底位置の方位交点。高さは標柱・停車中のバスとの比。",
+        "limitations": "赤いコーンは設置位置が変わり得る。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.37,
+          0.37,
+          0.65
+        ],
+        "height_m": 0.65,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png",
+        "export/compare/minoge_bus/facilities/sv/return_bus.png"
+      ]
+    },
+    {
+      "id": "terminal_cone_4",
+      "name_ja": "案内札つきのコーン",
+      "lat": 35.41571288,
+      "lon": 139.22838945,
+      "heading_deg": 118,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 0.65,
+      "bottom_elevation_relative_m": 0.82,
+      "collision": false,
+      "replaces": [],
+      "root_enu_m": [
+        -10.04,
+        0.32,
+        0.82
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.0821040868759155
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "案内札つきのコーン",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "terminal_middle.png",
+          "entry.png",
+          "return_bus.png"
+        ],
+        "dimension_basis": "複数点の底位置の方位交点。高さは標柱・停車中のバスとの比。",
+        "limitations": "赤いコーンは設置位置が変わり得る。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.37,
+          0.37,
+          0.65
+        ],
+        "height_m": 0.65,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png",
+        "export/compare/minoge_bus/facilities/sv/return_bus.png"
+      ]
+    },
+    {
+      "id": "terminal_east_community",
+      "name_ja": "東の掲示板（蓑毛）",
+      "lat": 35.41571712,
+      "lon": 139.22861055,
+      "heading_deg": 214,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 2.056,
+      "bottom_elevation_relative_m": -0.18,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        10.04,
+        0.79,
+        -0.18
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.593411922454834
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "東の掲示板（蓑毛）",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "east_boards.png",
+          "east_stop_face.png",
+          "stops_e.png",
+          "../sv/p000_b.png"
+        ],
+        "dimension_basis": "掲示板の脚と天端の交点を県道の2点から算出。掲示の薄い銀色の枠と、注意板の青い上段を正面写真で照合。",
+        "limitations": "読めた「蓑毛」「秦野名水」「フェスティバル」と色・位置を描き起こし。細字は省略。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          1.78,
+          0.19,
+          2.056
+        ],
+        "height_m": 2.056,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/east_boards.png",
+        "export/compare/minoge_bus/facilities/sv/east_stop_face.png",
+        "export/compare/minoge_bus/facilities/sv/stops_e.png",
+        "export/compare/minoge_bus/sv/p000_b.png"
+      ]
+    },
+    {
+      "id": "terminal_east_prohibition",
+      "name_ja": "東の横長の注意板",
+      "lat": 35.41571045,
+      "lon": 139.22862883,
+      "heading_deg": 214,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 1.88,
+      "bottom_elevation_relative_m": -0.146,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        11.7,
+        0.05,
+        -0.146
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.593411922454834
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "東の横長の注意板",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "east_boards.png",
+          "east_stop_face.png",
+          "stops_e.png",
+          "../sv/p000_b.png"
+        ],
+        "dimension_basis": "掲示板の脚と天端の交点を県道の2点から算出。掲示の薄い銀色の枠と、注意板の青い上段を正面写真で照合。",
+        "limitations": "赤い禁止図と青い帯を描き起こし。小さな本文は判読できず省略。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          1.5,
+          0.076,
+          1.88
+        ],
+        "height_m": 1.88,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/east_boards.png",
+        "export/compare/minoge_bus/facilities/sv/east_stop_face.png",
+        "export/compare/minoge_bus/facilities/sv/stops_e.png",
+        "export/compare/minoge_bus/sv/p000_b.png"
+      ]
+    },
+    {
+      "id": "terminal_enclosure",
+      "name_ja": "青い箱と化粧処の間の低いコンクリート囲い",
+      "lat": 35.41561608,
+      "lon": 139.22838031,
+      "heading_deg": 61,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 1.0825,
+      "bottom_elevation_relative_m": -0.25,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -10.87,
+        -10.42,
+        -0.25
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        2.076941728591919
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "青い箱と化粧処の間の低いコンクリート囲い",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "shelter.png",
+          "terminal_middle.png",
+          "entry.png"
+        ],
+        "dimension_basis": "青い箱と入口手すりの間に続く囲いを3視点で照合。",
+        "limitations": "",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          3.55,
+          1.078,
+          1.082
+        ],
+        "height_m": 1.082,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/shelter.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png"
+      ]
+    },
+    {
+      "id": "terminal_lantern",
+      "name_ja": "化粧処の脇の石灯籠",
+      "lat": 35.41567327,
+      "lon": 139.22836273,
+      "heading_deg": 110,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 2.365,
+      "bottom_elevation_relative_m": 0.349,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -12.467,
+        -4.075,
+        0.349
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.2217304706573486
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "化粧処の脇の石灯籠",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "shelter.png",
+          "entry.png",
+          "terminal_inside.png"
+        ],
+        "dimension_basis": "2方向で台座中心を交差。石灯籠の頂と基壇を3方向で交会し、高さ2.365m。",
+        "limitations": "竿の刻字は判読できず石面のみ。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.918,
+          0.918,
+          2.365
+        ],
+        "height_m": 2.365,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/shelter.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_inside.png"
+      ]
+    },
+    {
+      "id": "terminal_notice",
+      "name_ja": "化粧処脇の青い掲示板",
+      "lat": 35.41567791,
+      "lon": 139.22835333,
+      "heading_deg": 26,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 1.7,
+      "bottom_elevation_relative_m": 0.36,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -13.32,
+        -3.56,
+        0.36
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        2.687807083129883
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "化粧処脇の青い掲示板",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "shelter.png",
+          "entry.png"
+        ],
+        "dimension_basis": "2撮影点の板中央への方位交点、化粧処の横板を尺度にした推定。",
+        "limitations": "地図と本文は色面・線で略記。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.707,
+          0.1,
+          1.7
+        ],
+        "height_m": 1.7,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/shelter.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png"
+      ]
+    },
+    {
+      "id": "terminal_park_map",
+      "name_ja": "国定公園の地図板",
+      "lat": 35.41570957,
+      "lon": 139.22833337,
+      "heading_deg": 100.8,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 2.36,
+      "bottom_elevation_relative_m": 1.158,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -15.133,
+        -0.0475,
+        1.158
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.3823007345199585
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "国定公園の地図板",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "park_board.png",
+          "terminal_middle.png"
+        ],
+        "dimension_basis": "石積み左半分の地図面。標柱・銘板との写真比。",
+        "limitations": "読める見出しのみ記入。退色した地図の地名は略した。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          1.58,
+          0.126,
+          2.36
+        ],
+        "height_m": 2.36,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/park_board.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png"
+      ]
+    },
+    {
+      "id": "terminal_park_notice",
+      "name_ja": "石積み左端の白い掲示",
+      "lat": 35.41569703,
+      "lon": 139.22831451,
+      "heading_deg": 102,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 1.725,
+      "bottom_elevation_relative_m": 1.158,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -16.846001,
+        -1.439,
+        1.158
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.3613568544387817
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "石積み左端の白い掲示",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "park_board.png",
+          "shelter.png"
+        ],
+        "dimension_basis": "石垣左端と地図との寸法比。",
+        "limitations": "掲示本文は判読できず色面のみ。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.84,
+          0.046,
+          1.725
+        ],
+        "height_m": 1.725,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/park_board.png",
+        "export/compare/minoge_bus/facilities/sv/shelter.png"
+      ]
+    },
+    {
+      "id": "terminal_park_wall",
+      "name_ja": "丹沢大山国定公園の石名板と段違いの石積み",
+      "lat": 35.41571735,
+      "lon": 139.22833572,
+      "heading_deg": 104.7,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 2.2702,
+      "bottom_elevation_relative_m": 1.1871,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -14.92,
+        0.815,
+        1.24
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.3142329454421997
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "丹沢大山国定公園の石名板と段違いの石積み",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "park_board.png",
+          "terminal_middle.png",
+          "terminal_inside.png"
+        ],
+        "dimension_basis": "石名板と左の地図板の中心を各3方向から求め、その距離2.08mと欄干・標柱との比で採寸。",
+        "limitations": "石面の割れ・刻字の深さと背面は近似。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          5.601,
+          1.442,
+          2.27
+        ],
+        "height_m": 2.217,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/park_board.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_middle.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_inside.png"
+      ]
+    },
+    {
+      "id": "terminal_postbox",
+      "name_ja": "商店のシャッター脇の赤い郵便差出箱",
+      "lat": 35.41555361,
+      "lon": 139.22857168,
+      "heading_deg": 6,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 1.345,
+      "bottom_elevation_relative_m": -1.59,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        6.51,
+        -17.35,
+        -1.59
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        3.0368728637695312
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "商店のシャッター脇の赤い郵便差出箱",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "return_bus.png",
+          "shop_inside.png"
+        ],
+        "dimension_basis": "赤い箱は2025年に店先で確認。寸法はシャッターと隣の自販機との比。",
+        "limitations": "郵便案内の細字は判読できず略記。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.36,
+          0.272,
+          1.345
+        ],
+        "height_m": 1.345,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/return_bus.png",
+        "export/compare/minoge_bus/facilities/sv/shop_inside.png"
+      ]
+    },
+    {
+      "id": "terminal_register",
+      "name_ja": "電話脇の屋根付き登山届入れ・マス釣りセンターの縦案内",
+      "lat": 35.41575985,
+      "lon": 139.22835598,
+      "heading_deg": 117,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 3.9454,
+      "bottom_elevation_relative_m": 1.5,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -13.08,
+        5.53,
+        1.5
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.0995573997497559
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "電話脇の屋根付き登山届入れ・マス釣りセンターの縦案内",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "stops.png",
+          "west_stop_back.png",
+          "west_stop_upper.png",
+          "terminal_inside.png",
+          "../sv/p000_f.png"
+        ],
+        "dimension_basis": "電話箱と電柱の間の茶色い投函箱。登山届ポストの存在は丹沢・大山エリアナビで照合。隣の白い縦案内の四隅をstopsとwest_stop_backの別撮影点で交会し、幅0.42m・高さ1.58mと推定。",
+        "limitations": "票の文字・様式は略記。",
+        "sources": [
+          "https://tanzawa-oyama.jp/climb/route/minoge-afuri/"
+        ],
+        "dimensions_m": [
+          1.315,
+          1.81,
+          3.945
+        ],
+        "height_m": 3.945,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/stops.png",
+        "export/compare/minoge_bus/facilities/sv/west_stop_back.png",
+        "export/compare/minoge_bus/facilities/sv/west_stop_upper.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_inside.png",
+        "export/compare/minoge_bus/sv/p000_f.png"
+      ]
+    },
+    {
+      "id": "terminal_route_map",
+      "name_ja": "化粧処脇の横長の案内図",
+      "lat": 35.41568125,
+      "lon": 139.22834089,
+      "heading_deg": 26,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 1.67,
+      "bottom_elevation_relative_m": 0.36,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -14.45,
+        -3.19,
+        0.36
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        2.687807083129883
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "化粧処脇の横長の案内図",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "shelter.png",
+          "entry.png"
+        ],
+        "dimension_basis": "2撮影点の板中央への方位交点、化粧処の横板を尺度にした推定。",
+        "limitations": "地図と本文は色面・線で略記。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          1.417,
+          0.1,
+          1.67
+        ],
+        "height_m": 1.67,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/shelter.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png"
+      ]
+    },
+    {
+      "id": "terminal_shop_eave",
+      "name_ja": "商店前の緑色の庇とシャッター",
+      "lat": 35.4155446,
+      "lon": 139.22858941,
+      "heading_deg": 6,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 3.0944,
+      "bottom_elevation_relative_m": -1.5445,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        8.12,
+        -18.35,
+        -1.60447
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        3.0368728637695312
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "商店前の緑色の庇とシャッター",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "return_bus.png",
+          "../sv/p000_b.png",
+          "entry.png"
+        ],
+        "dimension_basis": "東西の軒先を県道の2地点から見通し、軒高は隣の自販機との比で推定。",
+        "limitations": "M03の南側住宅本体と接続する庇・店先だけを制作。待合所・切符売場・独立したベンチの用途を示すものは撮影範囲で確認できない。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          8.65,
+          2.04,
+          3.094
+        ],
+        "height_m": 3.154,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/return_bus.png",
+        "export/compare/minoge_bus/sv/p000_b.png",
+        "export/compare/minoge_bus/facilities/sv/entry.png"
+      ]
+    },
+    {
+      "id": "terminal_stop_e",
+      "name_ja": "蓑毛・秦野駅方面の標柱",
+      "lat": 35.4156962,
+      "lon": 139.22866611,
+      "heading_deg": 199,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 2.3493,
+      "bottom_elevation_relative_m": -0.234,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        15.086,
+        -1.531,
+        -0.234
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        -0.33161255717277527
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "蓑毛・秦野駅方面の標柱",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "stops_e.png",
+          "east_stop_face.png",
+          "round_stools.png",
+          "../sv/p000_b.png"
+        ],
+        "dimension_basis": "白百合型のアーチ頭部と細く絞った脚が一致。既存s1_bus_stopの本体・台座形状を再利用。実物面板565×388mmが基準。写真2点から得た地面～頭頂2.35mに合わせ高さのみ0.955倍。",
+        "limitations": "神奈中2番・秦野駅行。2022年の現地記録で下りカーブと照合。時刻は罫線。横断歩道脇の1番方面の古い標柱は2017年に確認、2025年7月は同位置の台座が写らず配置を保留。",
+        "sources": [
+          "https://busmaniax.com/view/item/000000000262?category_page_id=ct81",
+          "https://transfer-cloud.navitime.biz/kanachu/courses?busstop=00021598",
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.523,
+          0.477,
+          2.349
+        ],
+        "height_m": 2.349,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/stops_e.png",
+        "export/compare/minoge_bus/facilities/sv/east_stop_face.png",
+        "export/compare/minoge_bus/facilities/sv/round_stools.png",
+        "export/compare/minoge_bus/sv/p000_b.png"
+      ]
+    },
+    {
+      "id": "terminal_stump_1",
+      "name_ja": "東標柱脇の丸太1",
+      "lat": 35.41569427,
+      "lon": 139.22867804,
+      "heading_deg": 160,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 0.3558,
+      "bottom_elevation_relative_m": -0.193,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        16.169001,
+        -1.745,
+        -0.193
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        0.3490658402442932
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "東標柱脇の丸太1",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "east_stop_face.png",
+          "round_stools.png",
+          "stops_e.png"
+        ],
+        "dimension_basis": "両撮影点で独立した2本を確認。木口と底の画像座標を交差させ高さを推定。",
+        "limitations": "腰掛けとしての利用は未確認。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.345,
+          0.335,
+          0.356
+        ],
+        "height_m": 0.356,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/east_stop_face.png",
+        "export/compare/minoge_bus/facilities/sv/round_stools.png",
+        "export/compare/minoge_bus/facilities/sv/stops_e.png"
+      ]
+    },
+    {
+      "id": "terminal_stump_2",
+      "name_ja": "東標柱脇の丸太2",
+      "lat": 35.41569204,
+      "lon": 139.22868763,
+      "heading_deg": 160,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 0.4009,
+      "bottom_elevation_relative_m": -0.259,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        17.040001,
+        -1.993,
+        -0.259
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        0.3490658402442932
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "東標柱脇の丸太2",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "east_stop_face.png",
+          "round_stools.png",
+          "stops_e.png"
+        ],
+        "dimension_basis": "両撮影点で独立した2本を確認。木口と底の画像座標を交差させ高さを推定。",
+        "limitations": "腰掛けとしての利用は未確認。",
+        "sources": [
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          0.351,
+          0.336,
+          0.401
+        ],
+        "height_m": 0.401,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/east_stop_face.png",
+        "export/compare/minoge_bus/facilities/sv/round_stools.png",
+        "export/compare/minoge_bus/facilities/sv/stops_e.png"
+      ]
+    },
+    {
+      "id": "terminal_telephone",
+      "name_ja": "切妻屋根の公衆電話ボックス",
+      "lat": 35.41574848,
+      "lon": 139.22835624,
+      "heading_deg": 126,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 2.64,
+      "bottom_elevation_relative_m": 1.547,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        -13.056,
+        4.269,
+        1.547
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        0.942477822303772
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "切妻屋根の公衆電話ボックス",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "park_board.png",
+          "stops.png",
+          "terminal_inside.png"
+        ],
+        "dimension_basis": "県道路占用許可基準p75の一般型幅85cm・奥行96cm・高さ226cmを尺度に、現地の切妻・基壇を写真比で加えた。",
+        "limitations": "現地型の製作寸法は未確認。",
+        "sources": [
+          "https://www.pref.kanagawa.jp/documents/28917/170honbun.pdf",
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          1.17,
+          1.23,
+          2.64
+        ],
+        "height_m": 2.64,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/park_board.png",
+        "export/compare/minoge_bus/facilities/sv/stops.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_inside.png"
+      ]
+    },
+    {
+      "id": "terminal_toilet",
+      "name_ja": "公衆トイレ「蓑毛化粧処」",
+      "lat": 35.41565278,
+      "lon": 139.2283306,
+      "heading_deg": 115,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 4.08,
+      "bottom_elevation_relative_m": 0.69,
+      "collision": true,
+      "replaces": [
+        "data/manual/s2_minoge.json#shrine",
+        "1WALL_s2_shrine",
+        "s2_shrine_gables",
+        "s2_shrine_roof"
+      ],
+      "root_enu_m": [
+        -15.385,
+        -6.348,
+        0.69
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        1.1344640254974365
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "公衆トイレ「蓑毛化粧処」",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "shelter.png",
+          "terminal_inside.png",
+          "shelter_front.png",
+          "../sv/p025_l.png"
+        ],
+        "dimension_basis": "棟端を上り・横・橋から見通した交点の距離5.98m。幅は妻面の両軒の間隔と標柱2.46mの写真比。",
+        "limitations": "外観のみ。建物内の区画と裏の配管は推定対象外。",
+        "sources": [
+          "https://www.city.hadano.kanagawa.jp/material/files/group/3/R021118_shiryou1-6.pdf",
+          "https://jnr103.seesaa.net/article/202209article_2.html",
+          "https://tanzawa-oyama.jp/climb/route/minoge-afuri/"
+        ],
+        "dimensions_m": [
+          5.95,
+          6.83,
+          4.08
+        ],
+        "height_m": 4.08,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/shelter.png",
+        "export/compare/minoge_bus/facilities/sv/terminal_inside.png",
+        "export/compare/minoge_bus/facilities/sv/shelter_front.png",
+        "export/compare/minoge_bus/sv/p025_l.png"
+      ],
+      "replacement_note": "建物表の buildings[12] は既存ビルダーで重複除外済み。屋根・妻の裏面を含めて旧小屋を一括で置換する。"
+    },
+    {
+      "id": "terminal_vending",
+      "name_ja": "商店前の飲料自動販売機の列",
+      "lat": 35.41554766,
+      "lon": 139.22852973,
+      "heading_deg": 6,
+      "heading_basis": "正面（局所−Y）を真北から時計回り",
+      "height_m": 1.8365,
+      "bottom_elevation_relative_m": -1.2572,
+      "collision": true,
+      "replaces": [],
+      "root_enu_m": [
+        2.7,
+        -18.01,
+        -1.25719
+      ],
+      "root_rotation_xyz_rad": [
+        0.0,
+        0.0,
+        3.0368728637695312
+      ],
+      "root_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reference": {
+        "name": "商店前の飲料自動販売機の列",
+        "heading_basis": "正面（局所−Y）を真北から時計回り",
+        "photos": [
+          "shop_inside.png",
+          "return_bus.png"
+        ],
+        "dimension_basis": "2017年の広場内で赤・白・青・青の順に4台。富士電機の同種機の公表外寸1.830×1.027×0.756mを尺度にした。",
+        "limitations": "2025年は停車したバスが正面を遮る。台数・外装は2017年の配置を採用し、商品名は省略。",
+        "sources": [
+          "https://www.fujielectric.co.jp/products/food/vending/product_series/c02_1.html",
+          "https://jnr103.seesaa.net/article/202209article_2.html"
+        ],
+        "dimensions_m": [
+          4.207,
+          0.815,
+          1.837
+        ],
+        "height_m": 1.837,
+        "placement_basis": "県道の複数撮影点の見通し・施設同士の位置関係による推定。"
+      },
+      "photos": [
+        "export/compare/minoge_bus/facilities/sv/shop_inside.png",
+        "export/compare/minoge_bus/facilities/sv/return_bus.png"
+      ]
+    }
+  ]
+}

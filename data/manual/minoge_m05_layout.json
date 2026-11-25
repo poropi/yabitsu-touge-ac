@@ -1,0 +1,23 @@
+{
+  "boundary_houses": [
+    "m03_H00", "m03_g855_m1482", "m03_g862_m1496",
+    "m03_g862_m1511", "m03_g873_m1513", "m03_g901_m1479"
+  ],
+  "north_vegetation_s2_m": [217, 285],
+  "gate_background_house": {
+    "old_id": "g823_m1271",
+    "roof": "#54545B",
+    "wall": "#A2987D",
+    "photo": "nio_summer"
+  },
+  "existing_paved_access": {
+    "east_incline": "1ROAD_side_stub_020",
+    "east_fork": "1ROAD_side_stub_044"
+  },
+  "south_gravel_access": {
+    "station_lateral_m": [[-19.2, -3.4], [-14.95, -3.4], [-16.0, -6.8], [-24.6, -10.1], [-28.0, -8.6], [-23.1, -6.3]],
+    "center_station_lateral_m": [[-16.8, -4.1], [-19.7, -6.9], [-26.5, -9.15]],
+    "height_above_road_m": [-0.03, 1.1, 2.45],
+    "photos": ["m110_f", "m110_b", "m150_b"]
+  }
+}

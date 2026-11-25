@@ -6,6 +6,7 @@ import numpy as np
 import pytest
 
 from yabitsu import acdata, config, kn5, kn5_patch, layouts, nagoki, town_objects
+from yabitsu import kominoge_stage
 from yabitsu import s1_roadside as roadside
 from yabitsu import s1_roadside_asset as asset
 
@@ -169,10 +170,14 @@ def test_optional_kn5s_preserve_all_current_model_inis(tmp_path):
         acdata.write_models_ini(path, layouts.kn5_files(name, track_dir=tmp_path))
         before = formal_ini.read_bytes()
         without_roadside[name] = path.read_bytes()
-        if roadside.FILENAME in roadside.model_files(before):
-            assert roadside.add_model(without_roadside[name]) == before
-        else:
-            assert without_roadside[name] == before
+        registered = roadside.model_files(before)
+        expected = without_roadside[name]
+        if roadside.FILENAME in registered:
+            expected = roadside.add_model(expected)
+        if kominoge_stage.MODEL in registered:
+            # The local formal install appends Kominoge after the base layout build.
+            expected = kominoge_stage.register_model(expected)
+        assert expected == before
 
     (tmp_path / roadside.FILENAME).touch()
     for name in names:

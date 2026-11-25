@@ -16,9 +16,8 @@ spec = json.loads((source / "scene.json").read_text(encoding="utf-8"))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 scene.render.engine = "BLENDER_EEVEE"
-scene.eevee.taa_render_samples = 16
-scene.render.resolution_x = 900
-scene.render.resolution_y = 600
+scene.eevee.taa_render_samples = spec.get("samples", 16)
+scene.render.resolution_x, scene.render.resolution_y = spec.get("view_size", [900, 600])
 scene.render.resolution_percentage = 100
 scene.render.image_settings.file_format = "PNG"
 scene.view_settings.view_transform = "AgX"
@@ -103,3 +102,10 @@ view.location = 0, 0, 90
 view.rotation_euler = 0, 0, 0
 scene.render.filepath = str(output / "top.png")
 bpy.ops.render.render(write_still=True)
+
+for detail in spec.get("top_details", []):
+    view.location.x, view.location.y = detail["offset_xy_m"]
+    cam.ortho_scale = detail["width_m"]
+    scene.render.resolution_x = scene.render.resolution_y = detail["pixels"]
+    scene.render.filepath = str(output / detail["filename"])
+    bpy.ops.render.render(write_still=True)

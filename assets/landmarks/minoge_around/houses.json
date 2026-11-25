@@ -1,0 +1,5903 @@
+{
+  "objects": [
+    {
+      "id": "m03_H00",
+      "name": "林の下に見える宝珠付きの堂屋根",
+      "source_group": "houses",
+      "lat": 35.415772,
+      "lon": 139.2268709,
+      "east_m": -147.9521,
+      "north_m": 6.8796,
+      "ground_m": 2.766,
+      "heading": 87.849,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[0]"
+      ],
+      "source_photos": [
+        "p150_left",
+        "west_temple",
+        "temple_roof",
+        "temple_side"
+      ],
+      "basis": "北側の路上から樹間に方形の屋根と宝珠が見える。航空写真の南に連続する赤い小屋根を分けた。堂名と隠れた壁面は未同定。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            15.5,
+            16.1
+          ],
+          "eave_m": 4.05,
+          "rise_m": 5.0,
+          "shape": "temple",
+          "wall": "wooddark",
+          "cover": "graytile",
+          "offset_m": [
+            -6.95,
+            -0.7,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        },
+        {
+          "name": "南の続き屋根",
+          "size_m": [
+            11.5,
+            13
+          ],
+          "eave_m": 3.65,
+          "rise_m": 2.05,
+          "shape": "hip",
+          "wall": "woodboard",
+          "cover": "redroof",
+          "offset_m": [
+            6.2,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H00",
+      "visibility": "屋根",
+      "source_path": "data/manual/s2_minoge.json#/buildings/0",
+      "height_m": 9.05,
+      "reference_footprint_en_m": [
+        [
+          -139.281,
+          -6.855
+        ],
+        [
+          -140.335,
+          21.226
+        ],
+        [
+          -156.624,
+          20.614
+        ],
+        [
+          -155.569,
+          -7.466
+        ],
+        [
+          -139.281,
+          -6.855
+        ]
+      ]
+    },
+    {
+      "id": "m03_H01",
+      "name": "北の駐車場の上の平屋",
+      "source_group": "houses",
+      "lat": 35.41645539999999,
+      "lon": 139.22724050000002,
+      "east_m": -114.3847,
+      "north_m": 82.6963,
+      "ground_m": 15.55,
+      "heading": 352.049,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[1]"
+      ],
+      "source_photos": [
+        "h01",
+        "p110_right",
+        "fit01_0",
+        "fit01_2"
+      ],
+      "basis": "淡い外壁、灰緑の低い屋根。塀越しに見える道路側の窓を付けた。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            13.9,
+            9.1
+          ],
+          "eave_m": 3.0,
+          "rise_m": 0.94,
+          "shape": "hip",
+          "wall": "ivory",
+          "cover": "greenroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "back": [
+              [
+                -0.19,
+                1.0,
+                1.69,
+                1.17,
+                "window"
+              ],
+              [
+                0.16,
+                0.91,
+                1.5,
+                1.18,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H01",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/1",
+      "height_m": 4.08,
+      "reference_footprint_en_m": [
+        [
+          -120.639,
+          77.229
+        ],
+        [
+          -106.872,
+          79.151
+        ],
+        [
+          -108.131,
+          88.164
+        ],
+        [
+          -121.897,
+          86.241
+        ],
+        [
+          -120.639,
+          77.229
+        ]
+      ]
+    },
+    {
+      "id": "m03_H04",
+      "name": "鳥居脇の木越しの妻棟",
+      "source_group": "houses",
+      "lat": 35.4160866,
+      "lon": 139.2280597,
+      "east_m": -39.9871,
+      "north_m": 41.7806,
+      "ground_m": 5.712,
+      "heading": 297.949,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[4]"
+      ],
+      "source_photos": [
+        "p050_right",
+        "h2",
+        "west_back_n"
+      ],
+      "basis": "生垣越しに北東側の白灰の妻壁と小さい窓を確認。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            11.1,
+            9.3
+          ],
+          "eave_m": 3.03,
+          "rise_m": 1.55,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "left": [
+              [
+                0.13,
+                1.3,
+                0.84,
+                0.8,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H04",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/4",
+      "height_m": 4.58,
+      "reference_footprint_en_m": [
+        [
+          -41.494,
+          48.863
+        ],
+        [
+          -46.696,
+          39.057
+        ],
+        [
+          -38.481,
+          34.698
+        ],
+        [
+          -33.278,
+          44.504
+        ],
+        [
+          -41.494,
+          48.863
+        ]
+      ]
+    },
+    {
+      "id": "m03_H06",
+      "name": "境内手前の養生幕のある棟",
+      "source_group": "houses",
+      "lat": 35.416085100000004,
+      "lon": 139.2279019,
+      "east_m": -54.3182,
+      "north_m": 41.6142,
+      "ground_m": 5.484,
+      "heading": 89.649,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[6]"
+      ],
+      "source_photos": [
+        "h06",
+        "p080_right"
+      ],
+      "basis": "切妻と軒先は露出、手前側は黒灰の養生幕と仮設の枠で覆われる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            9.2,
+            8.9
+          ],
+          "eave_m": 3.24,
+          "rise_m": 1.96,
+          "shape": "gable",
+          "wall": "wooddark",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "scaffolding": true
+        }
+      ],
+      "survey_id": "H06",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/6",
+      "height_m": 5.2,
+      "reference_footprint_en_m": [
+        [
+          -49.84,
+          37.042
+        ],
+        [
+          -49.896,
+          46.241
+        ],
+        [
+          -58.796,
+          46.187
+        ],
+        [
+          -58.74,
+          36.987
+        ],
+        [
+          -49.84,
+          37.042
+        ]
+      ]
+    },
+    {
+      "id": "m03_H08",
+      "name": "橋の先の枝道脇の寄棟",
+      "source_group": "houses",
+      "lat": 35.4158287,
+      "lon": 139.2277963,
+      "east_m": -63.9088,
+      "north_m": 13.169,
+      "ground_m": 1.252,
+      "heading": 353.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[8]"
+      ],
+      "source_photos": [
+        "west_h08",
+        "p050_left",
+        "west_back"
+      ],
+      "basis": "木越しの青みを帯びた屋根と薄茶の外壁、上階に戸袋。道からは敷地が低い。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            9.7,
+            7.9
+          ],
+          "eave_m": 4.95,
+          "rise_m": 1.56,
+          "shape": "hip",
+          "wall": "buff",
+          "cover": "bluetile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "front": [
+              [
+                -0.15,
+                3.15,
+                1.7,
+                1.24,
+                "shutter"
+              ]
+            ]
+          },
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H08",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/8",
+      "height_m": 6.51,
+      "reference_footprint_en_m": [
+        [
+          -68.261,
+          8.676
+        ],
+        [
+          -58.628,
+          9.816
+        ],
+        [
+          -59.557,
+          17.662
+        ],
+        [
+          -69.189,
+          16.521
+        ],
+        [
+          -68.261,
+          8.676
+        ]
+      ]
+    },
+    {
+      "id": "m03_H09",
+      "name": "橋のたもとの赤い雨戸と緑の手すりの家",
+      "source_group": "houses",
+      "lat": 35.41582,
+      "lon": 139.228099,
+      "east_m": -36.4181,
+      "north_m": 12.2036,
+      "ground_m": 1.85,
+      "heading": 295.6,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[9]"
+      ],
+      "source_photos": [
+        "bridge_house",
+        "p025_left",
+        "p050_left",
+        "p080_b"
+      ],
+      "basis": "川側は紅い戸袋と緑の金属ベランダ、下階に引戸が並ぶ。県道側は小窓と妻付きの玄関庇。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            8.6,
+            6.0
+          ],
+          "eave_m": 6.75,
+          "rise_m": 0.88,
+          "shape": "hip",
+          "wall": "buff",
+          "cover": "greenroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "back": [
+              [
+                -0.28,
+                0.4,
+                1.9,
+                1.76,
+                "window"
+              ],
+              [
+                0.14,
+                0.4,
+                2.21,
+                1.75,
+                "window"
+              ],
+              [
+                -0.19,
+                3.88,
+                2.5,
+                1.87,
+                "shutter"
+              ],
+              [
+                0.19,
+                3.88,
+                1.8,
+                1.87,
+                "shutter_right"
+              ]
+            ],
+            "right": [
+              [
+                0.16,
+                4.27,
+                1.72,
+                0.96,
+                "shutter_right"
+              ],
+              [
+                -0.23,
+                1.37,
+                1.35,
+                0.55,
+                "window"
+              ]
+            ],
+            "front": [
+              [
+                0.24,
+                4.33,
+                1.8,
+                0.93,
+                "shutter_right"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "back",
+              "kind": "balcony",
+              "width": 7.95,
+              "z": 3.6100000000000003,
+              "depth": 0.87,
+              "x": 0,
+              "color": "tealrail"
+            },
+            {
+              "side": "back",
+              "kind": "awning",
+              "width": 8.9,
+              "z": 2.86,
+              "depth": 0.74,
+              "x": 0,
+              "color": "greenroof"
+            },
+            {
+              "side": "front",
+              "kind": "awning",
+              "width": 7.2,
+              "z": 2.86,
+              "depth": 0.82,
+              "x": 0.28,
+              "color": "greenroof"
+            },
+            {
+              "side": "back",
+              "kind": "shutter_slats",
+              "width": 0.81,
+              "z": 3.83,
+              "depth": 0.08,
+              "x": -2.7,
+              "color": "brickred",
+              "height": 1.74
+            },
+            {
+              "side": "back",
+              "kind": "shutter_slats",
+              "width": 0.81,
+              "z": 3.83,
+              "depth": 0.08,
+              "x": 2.3,
+              "color": "brickred",
+              "height": 1.74
+            }
+          ]
+        },
+        {
+          "name": "西側の玄関と庇",
+          "size_m": [
+            3.45,
+            3.65
+          ],
+          "eave_m": 2.65,
+          "rise_m": 0.57,
+          "shape": "gable",
+          "wall": "khaki",
+          "cover": "greenroof",
+          "offset_m": [
+            1.05,
+            3.58,
+            0
+          ],
+          "yaw_local_deg": 90,
+          "openings": {
+            "left": [
+              [
+                0.0,
+                0.3,
+                1.18,
+                2.03,
+                "door"
+              ]
+            ],
+            "front": [
+              [
+                0.14,
+                0.76,
+                1.29,
+                1.25,
+                "shutter"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "left",
+              "kind": "awning",
+              "width": 3.7,
+              "z": 2.53,
+              "depth": 0.66,
+              "x": 0,
+              "color": "greenroof"
+            }
+          ]
+        },
+        {
+          "name": "川下側の平屋部分",
+          "size_m": [
+            4.9,
+            6.15
+          ],
+          "eave_m": 4.03,
+          "rise_m": 0.55,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "greenroof",
+          "offset_m": [
+            -6.18,
+            -0.08,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "back": [
+              [
+                0.05,
+                0.45,
+                2.15,
+                1.75,
+                "shutter"
+              ]
+            ]
+          },
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H09",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/9",
+      "height_m": 6.7,
+      "reference_footprint_en_m": [
+        [
+          -39.576,
+          17.838
+        ],
+        [
+          -45.102,
+          5.85
+        ],
+        [
+          -35.93,
+          1.622
+        ],
+        [
+          -30.404,
+          13.609
+        ],
+        [
+          -39.576,
+          17.838
+        ]
+      ],
+      "material_substitutions": {
+        "shutter": "brickred"
+      }
+    },
+    {
+      "id": "m03_H14",
+      "name": "折り返し場の奥の緑屋根の家",
+      "source_group": "houses",
+      "lat": 35.415542,
+      "lon": 139.2283048,
+      "east_m": -17.7278,
+      "north_m": -18.6381,
+      "ground_m": -1.362,
+      "heading": 281.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[14]"
+      ],
+      "source_photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "basis": "トイレの左奥。庭木越しに薄茶の妻壁、緑の板金屋根と段違いの下屋が見える。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            10.6,
+            10.5
+          ],
+          "eave_m": 5.05,
+          "rise_m": 1.76,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "greenroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "back": [
+              [
+                0.05,
+                3.24,
+                1.64,
+                1.08,
+                "shutter"
+              ]
+            ]
+          },
+          "fixtures": []
+        },
+        {
+          "name": "庭側の下屋",
+          "size_m": [
+            4.8,
+            4.1
+          ],
+          "eave_m": 2.58,
+          "rise_m": 0.75,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "greenroof",
+          "offset_m": [
+            3.65,
+            3.5,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H14",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/14",
+      "height_m": 6.81,
+      "reference_footprint_en_m": [
+        [
+          -21.81,
+          -12.394
+        ],
+        [
+          -23.933,
+          -22.78
+        ],
+        [
+          -13.645,
+          -24.882
+        ],
+        [
+          -11.523,
+          -14.497
+        ],
+        [
+          -21.81,
+          -12.394
+        ]
+      ]
+    },
+    {
+      "id": "m03_H15",
+      "name": "沢沿いのアイボリーの二階家",
+      "source_group": "houses",
+      "lat": 35.41601649999999,
+      "lon": 139.2286232,
+      "east_m": 11.1888,
+      "north_m": 34.0035,
+      "ground_m": 4.393,
+      "heading": 292.649,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[15]"
+      ],
+      "source_photos": [
+        "river_15",
+        "h15_front",
+        "h15",
+        "p025_right"
+      ],
+      "basis": "正面に引戸、金属の物干しベランダと半透明の覆い。沢沿いの道路に沿う。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            14.5,
+            7.3
+          ],
+          "eave_m": 5.49,
+          "rise_m": 1.68,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "front": [
+              [
+                -0.22,
+                0.42,
+                2.1,
+                1.75,
+                "shutter"
+              ],
+              [
+                0.18,
+                0.3,
+                1.18,
+                2.03,
+                "door"
+              ],
+              [
+                -0.21,
+                3.23,
+                1.69,
+                1.75,
+                "shutter"
+              ],
+              [
+                0.12,
+                3.17,
+                2.22,
+                1.75,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "front",
+              "kind": "balcony",
+              "width": 6.7,
+              "z": 3.0,
+              "depth": 1.03,
+              "x": 0
+            },
+            {
+              "side": "front",
+              "kind": "awning",
+              "width": 6.85,
+              "z": 5.33,
+              "depth": 1.24,
+              "x": 0,
+              "color": "silvertin"
+            },
+            {
+              "side": "front",
+              "kind": "drying",
+              "width": 4.0,
+              "z": 4.76,
+              "depth": 0.68,
+              "x": 0
+            }
+          ]
+        }
+      ],
+      "survey_id": "H15",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/15",
+      "height_m": 7.17,
+      "reference_footprint_en_m": [
+        [
+          10.612,
+          42.1
+        ],
+        [
+          5.028,
+          28.718
+        ],
+        [
+          11.765,
+          25.907
+        ],
+        [
+          17.349,
+          39.289
+        ],
+        [
+          10.612,
+          42.1
+        ]
+      ]
+    },
+    {
+      "id": "m03_H16",
+      "name": "沢に沿う水色と白の二階家",
+      "source_group": "houses",
+      "lat": 35.4159138,
+      "lon": 139.2285326,
+      "east_m": 2.9607,
+      "north_m": 22.6098,
+      "ground_m": 2.13,
+      "heading": 297.72,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[16]"
+      ],
+      "source_photos": [
+        "h15",
+        "river_16",
+        "p025_r",
+        "h15_front",
+        "back_h17",
+        "approach_h17"
+      ],
+      "basis": "川沿いの壁は上下二色、黒い水切り、横長の小窓。南西の妻面に黒い玄関とその庇、二階に腰手すり。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            8.18,
+            5.24
+          ],
+          "eave_m": 5.52,
+          "rise_m": 1.53,
+          "shape": "gable",
+          "wall": "whiteplank",
+          "cover": "silvertin",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "front": [
+              [
+                -0.25,
+                0.94,
+                0.8,
+                0.82,
+                "window"
+              ],
+              [
+                0.16,
+                0.9,
+                0.83,
+                0.79,
+                "window"
+              ],
+              [
+                0.02,
+                3.81,
+                0.82,
+                0.67,
+                "window"
+              ],
+              [
+                0.18,
+                3.81,
+                0.75,
+                0.67,
+                "window"
+              ]
+            ],
+            "left": [
+              [
+                0.05,
+                0.3,
+                1.18,
+                2.03,
+                "door"
+              ],
+              [
+                0.02,
+                3.25,
+                1.69,
+                1.5,
+                "rail"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "left",
+              "kind": "awning",
+              "width": 2.03,
+              "z": 2.68,
+              "depth": 0.64,
+              "x": 0,
+              "color": "graytile"
+            },
+            {
+              "side": "left",
+              "kind": "ac",
+              "width": 0.77,
+              "z": 0.06,
+              "depth": 0.34,
+              "x": 1.48
+            },
+            {
+              "side": "left",
+              "kind": "mailbox",
+              "width": 0.32,
+              "z": 0.88,
+              "depth": 0.19,
+              "x": 1.56
+            },
+            {
+              "side": "left",
+              "kind": "entry_glass",
+              "width": 1.01,
+              "z": 0.29,
+              "depth": 0.07,
+              "x": 0.22
+            },
+            {
+              "side": "front",
+              "kind": "fascia",
+              "width": 8.1,
+              "z": 2.8,
+              "depth": 0.03,
+              "x": 0,
+              "color": "trim",
+              "height": 0.14
+            },
+            {
+              "side": "left",
+              "kind": "fascia",
+              "width": 4.28,
+              "z": 2.8,
+              "depth": 0.03,
+              "x": 0,
+              "color": "trim",
+              "height": 0.14
+            },
+            {
+              "side": "back",
+              "kind": "fascia",
+              "width": 8.1,
+              "z": 2.8,
+              "depth": 0.03,
+              "x": 0,
+              "color": "trim",
+              "height": 0.14
+            },
+            {
+              "side": "right",
+              "kind": "fascia",
+              "width": 4.28,
+              "z": 2.8,
+              "depth": 0.03,
+              "x": 0,
+              "color": "trim",
+              "height": 0.14
+            }
+          ],
+          "lower_color": "aqua",
+          "color_break_m": 2.84,
+          "overhang": 0.42
+        }
+      ],
+      "survey_id": "H16",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/16",
+      "height_m": 7.05,
+      "reference_footprint_en_m": [
+        [
+          2.683,
+          27.052
+        ],
+        [
+          -0.779,
+          19.509
+        ],
+        [
+          3.402,
+          17.59
+        ],
+        [
+          6.864,
+          25.134
+        ],
+        [
+          2.683,
+          27.052
+        ]
+      ],
+      "material_substitutions": {
+        "door": "blackdoor",
+        "wood": "trim"
+      }
+    },
+    {
+      "id": "m03_H17",
+      "name": "像の奥の赤錆色の平屋と板張りの棟",
+      "source_group": "houses",
+      "lat": 35.4158179,
+      "lon": 139.228629,
+      "east_m": 11.7156,
+      "north_m": 11.9706,
+      "ground_m": 0.816,
+      "heading": 351.449,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[17]"
+      ],
+      "source_photos": [
+        "river_h17",
+        "approach_h17",
+        "h17"
+      ],
+      "basis": "像の背後。古い赤錆色の寄棟の脇に、灰色の板を張った高い棟と低い青い庇が見える。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            8.5,
+            7.5
+          ],
+          "eave_m": 2.84,
+          "rise_m": 1.33,
+          "shape": "hip",
+          "wall": "sand",
+          "cover": "redroof",
+          "offset_m": [
+            2.1,
+            -1.0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "left": [
+              [
+                0.1,
+                0.73,
+                1.5,
+                1.23,
+                "shutter"
+              ]
+            ]
+          },
+          "fixtures": []
+        },
+        {
+          "name": "北側の波板棟",
+          "size_m": [
+            7.1,
+            5.3
+          ],
+          "eave_m": 4.3,
+          "rise_m": 0.78,
+          "shape": "gable",
+          "wall": "weatherboard",
+          "cover": "palerust",
+          "offset_m": [
+            -2.2,
+            3,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "left": [
+              [
+                -0.05,
+                2.96,
+                1.9,
+                0.83,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "left",
+              "kind": "awning",
+              "width": 4.9,
+              "z": 2.17,
+              "depth": 1.25,
+              "x": 0,
+              "color": "bluetin"
+            }
+          ]
+        }
+      ],
+      "survey_id": "H17",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/17",
+      "height_m": 5.08,
+      "reference_footprint_en_m": [
+        [
+          17.076,
+          18.692
+        ],
+        [
+          4.616,
+          16.819
+        ],
+        [
+          6.355,
+          5.249
+        ],
+        [
+          18.815,
+          7.122
+        ],
+        [
+          17.076,
+          18.692
+        ]
+      ],
+      "material_substitutions": {
+        "sand": "pinkrender"
+      }
+    },
+    {
+      "id": "m03_H18",
+      "name": "東の枝道の引戸の平屋",
+      "source_group": "houses",
+      "lat": 35.4157911235116,
+      "lon": 139.22885367330258,
+      "east_m": 32.12,
+      "north_m": 9.0,
+      "ground_m": 0.6,
+      "heading": 352.3,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[18]"
+      ],
+      "source_photos": [
+        "east_h18",
+        "m025_right",
+        "east_h19",
+        "fit18_0",
+        "fit18_1",
+        "fit18_2",
+        "fit18_4",
+        "fit18_5",
+        "fit18_7",
+        "h18_entrance"
+      ],
+      "basis": "南西向きの玄関、左右に大きい引違いと戸袋。屋根に見える細長い銀色の部材と軒先の庇。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            14.1,
+            9.4
+          ],
+          "eave_m": 4.02,
+          "rise_m": 1.45,
+          "shape": "hip",
+          "wall": "ivory",
+          "cover": "bluetile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "back": [
+              [
+                0.299,
+                0.28,
+                1.76,
+                2.46,
+                "window"
+              ],
+              [
+                0.119,
+                0.22,
+                1.68,
+                2.06,
+                "door"
+              ],
+              [
+                -0.125,
+                0.41,
+                1.64,
+                2.25,
+                "window"
+              ]
+            ],
+            "right": [
+              [
+                -0.16,
+                0.32,
+                2.21,
+                1.82,
+                "shutter_right"
+              ],
+              [
+                0.16,
+                0.43,
+                1.58,
+                1.67,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "back",
+              "kind": "awning",
+              "width": 2.89,
+              "z": 2.79,
+              "depth": 0.79,
+              "x": 1.54,
+              "color": "graytile"
+            },
+            {
+              "side": "back",
+              "kind": "fascia",
+              "width": 13.14,
+              "z": 3.72,
+              "depth": 0.03,
+              "x": 0,
+              "color": "weatherboard",
+              "height": 0.13
+            },
+            {
+              "side": "back",
+              "kind": "sliding_entry",
+              "width": 1.67,
+              "z": 0.22,
+              "depth": 0.06,
+              "x": 1.58
+            },
+            {
+              "side": "back",
+              "kind": "shutter_slats",
+              "width": 0.88,
+              "z": 0.46,
+              "depth": 0.075,
+              "x": 5.27,
+              "color": "khaki",
+              "height": 1.8
+            },
+            {
+              "side": "back",
+              "kind": "shutter_slats",
+              "width": 0.94,
+              "z": 0.43,
+              "depth": 0.075,
+              "x": -0.37,
+              "color": "khaki",
+              "height": 1.99
+            },
+            {
+              "side": "back",
+              "kind": "fascia",
+              "width": 1.76,
+              "z": 2.36,
+              "depth": 0.04,
+              "x": 3.97,
+              "color": "trim",
+              "height": 0.057
+            },
+            {
+              "side": "back",
+              "kind": "fascia",
+              "width": 1.64,
+              "z": 2.36,
+              "depth": 0.04,
+              "x": -1.66,
+              "color": "trim",
+              "height": 0.057
+            }
+          ],
+          "roof_heater": true,
+          "lower_color": "charcoalboard",
+          "color_break_m": 0.81
+        }
+      ],
+      "survey_id": "H18",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/18",
+      "height_m": 4.4,
+      "reference_footprint_en_m": [
+        [
+          38.169,
+          15.097
+        ],
+        [
+          25.201,
+          13.24
+        ],
+        [
+          26.803,
+          2.054
+        ],
+        [
+          39.771,
+          3.912
+        ],
+        [
+          38.169,
+          15.097
+        ]
+      ],
+      "material_substitutions": {
+        "door": "blackdoor",
+        "wood": "trim",
+        "shutter": "khaki"
+      }
+    },
+    {
+      "id": "m03_H19",
+      "name": "枝道の平屋の前にある錆びた波板の小屋",
+      "source_group": "houses",
+      "lat": 35.41569990000001,
+      "lon": 139.2289493,
+      "east_m": 40.8047,
+      "north_m": -1.1204,
+      "ground_m": 0.74,
+      "heading": 344.5,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[19]"
+      ],
+      "source_photos": [
+        "measure19_0",
+        "measure19_2",
+        "measure19_3",
+        "fit18_5"
+      ],
+      "basis": "枝道から確認した濃茶の壁と波打つ赤錆の屋根。西端は一段低い波板の下屋、道沿いには白い網と細い支柱。奥行は古い外周からの推定。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            5.86,
+            6.77
+          ],
+          "eave_m": 1.96,
+          "rise_m": 0.36,
+          "shape": "shed",
+          "wall": "brownmetal",
+          "cover": "rustsheet",
+          "offset_m": [
+            0.7,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [
+            {
+              "side": "back",
+              "kind": "garden_net",
+              "width": 7.18,
+              "z": 0.04,
+              "depth": 0.47,
+              "x": 0.59,
+              "height": 0.82
+            }
+          ],
+          "weathered_eave": true
+        },
+        {
+          "name": "西側の一段低い波板の下屋",
+          "size_m": [
+            1.75,
+            5.91
+          ],
+          "eave_m": 1.65,
+          "rise_m": 0.38,
+          "shape": "shed",
+          "wall": "weatherboard",
+          "cover": "palerust",
+          "offset_m": [
+            -3.0,
+            0.19,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H19",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/19",
+      "height_m": 2.95,
+      "reference_footprint_en_m": [
+        [
+          38.222,
+          -5.388
+        ],
+        [
+          45.245,
+          -3.394
+        ],
+        [
+          43.387,
+          3.147
+        ],
+        [
+          36.365,
+          1.153
+        ],
+        [
+          38.222,
+          -5.388
+        ]
+      ]
+    },
+    {
+      "id": "m03_H20",
+      "name": "折り返し場の南に面する風化した板張りの棟",
+      "source_group": "houses",
+      "lat": 35.4155036,
+      "lon": 139.2285389,
+      "east_m": 3.5328,
+      "north_m": -22.8983,
+      "ground_m": -1.45,
+      "heading": 6,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[20]"
+      ],
+      "source_photos": [
+        "h20_bus",
+        "p000_left",
+        "p000_b"
+      ],
+      "basis": "北向きの妻面に横板、白い破風、横長の窓と縦長の建具。東に接する商店前の緑の庇とシャッターは施設担当M01の部品。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            8.82,
+            8.65
+          ],
+          "eave_m": 5.12,
+          "rise_m": 1.27,
+          "shape": "gable",
+          "wall": "flakingplank",
+          "cover": "blacktile",
+          "offset_m": [
+            0,
+            -0.45,
+            0
+          ],
+          "yaw_local_deg": 90,
+          "openings": {
+            "left": [
+              [
+                -0.25,
+                3.32,
+                2.3,
+                0.9,
+                "window"
+              ],
+              [
+                0.16,
+                3.12,
+                1.2,
+                1.45,
+                "rail"
+              ],
+              [
+                -0.22,
+                0.5,
+                1.7,
+                1.5,
+                "window"
+              ]
+            ],
+            "front": [
+              [
+                -0.23,
+                3.56,
+                1.5,
+                1.09,
+                "shutter"
+              ],
+              [
+                0.18,
+                3.61,
+                1.53,
+                1.02,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [],
+          "gable_finish": "ivory"
+        },
+        {
+          "name": "店舗の奥で母屋に接する低い棟",
+          "size_m": [
+            5.4,
+            4.55
+          ],
+          "eave_m": 2.74,
+          "rise_m": 0.28,
+          "shape": "shed",
+          "wall": "weatherboard",
+          "cover": "graytile",
+          "offset_m": [
+            4.75,
+            1.96,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H20",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/20",
+      "height_m": 6.39,
+      "reference_footprint_en_m": [
+        [
+          11.423,
+          -19.612
+        ],
+        [
+          -3.493,
+          -18.031
+        ],
+        [
+          -4.357,
+          -26.185
+        ],
+        [
+          10.559,
+          -27.766
+        ],
+        [
+          11.423,
+          -19.612
+        ]
+      ]
+    },
+    {
+      "id": "m03_H21",
+      "name": "坂の石垣に沿う細長いクリーム色の二階家",
+      "source_group": "houses",
+      "lat": 35.415466,
+      "lon": 139.228676,
+      "east_m": 15.9841,
+      "north_m": -27.0696,
+      "ground_m": -0.46,
+      "heading": 14.5,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[21]"
+      ],
+      "source_photos": [
+        "m025_left",
+        "h21_drive",
+        "h23",
+        "m050_f",
+        "h20_bus"
+      ],
+      "basis": "道路に妻を向ける。上下に茶色の戸袋、下屋にも小さい妻、長手に細長いベランダ。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            9.7,
+            4.93
+          ],
+          "eave_m": 4.96,
+          "rise_m": 0.81,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "wine",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                0.02,
+                3.23,
+                1.53,
+                1.53,
+                "shutter_right"
+              ],
+              [
+                0.03,
+                0.98,
+                1.75,
+                1.23,
+                "shutter"
+              ]
+            ],
+            "front": [
+              [
+                -0.029,
+                3.32,
+                1.78,
+                0.98,
+                "window"
+              ],
+              [
+                0.055,
+                0.3,
+                1.18,
+                2.03,
+                "door"
+              ],
+              [
+                0.405,
+                0.15,
+                1.05,
+                0.88,
+                "window"
+              ]
+            ],
+            "back": [
+              [
+                -0.24,
+                3.23,
+                1.68,
+                1.6,
+                "window"
+              ],
+              [
+                0.12,
+                3.23,
+                1.68,
+                1.6,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "back",
+              "kind": "balcony",
+              "width": 8.0,
+              "z": 2.98,
+              "depth": 0.87,
+              "x": 0
+            },
+            {
+              "side": "back",
+              "kind": "drying",
+              "width": 4.9,
+              "z": 4.75,
+              "depth": 0.56,
+              "x": 0
+            },
+            {
+              "side": "right",
+              "kind": "awning",
+              "width": 2.4,
+              "z": 4.84,
+              "depth": 0.39,
+              "x": 0,
+              "color": "greenroof"
+            },
+            {
+              "side": "right",
+              "kind": "shutter_slats",
+              "width": 0.78,
+              "z": 3.31,
+              "depth": 0.09,
+              "x": 0.38,
+              "color": "khaki",
+              "height": 1.43
+            },
+            {
+              "side": "front",
+              "kind": "awning",
+              "width": 3.06,
+              "z": 2.66,
+              "depth": 0.69,
+              "x": 1.94,
+              "color": "greenroof"
+            },
+            {
+              "side": "front",
+              "kind": "awning",
+              "width": 1.93,
+              "z": 4.44,
+              "depth": 0.2,
+              "x": -0.25,
+              "color": "greenroof"
+            },
+            {
+              "side": "front",
+              "kind": "wall_unit",
+              "width": 0.51,
+              "z": 4.38,
+              "depth": 0.2,
+              "x": 2.26
+            },
+            {
+              "side": "front",
+              "kind": "downpipe",
+              "width": 0.073,
+              "z": 0.13,
+              "depth": 0.09,
+              "x": 3.03,
+              "height": 4.73
+            },
+            {
+              "side": "front",
+              "kind": "downpipe",
+              "width": 0.065,
+              "z": 0.13,
+              "depth": 0.09,
+              "x": -1.38,
+              "height": 4.73
+            }
+          ]
+        },
+        {
+          "name": "道路向きの低い妻",
+          "size_m": [
+            2.95,
+            4.68
+          ],
+          "eave_m": 2.58,
+          "rise_m": 0.82,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "wine",
+          "offset_m": [
+            4.78,
+            0.0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                0,
+                0.72,
+                1.67,
+                1.34,
+                "shutter_right"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "right",
+              "kind": "awning",
+              "width": 2.75,
+              "z": 2.19,
+              "depth": 0.41,
+              "x": 0,
+              "color": "greenroof"
+            },
+            {
+              "side": "right",
+              "kind": "shutter_slats",
+              "width": 0.79,
+              "z": 0.75,
+              "depth": 0.09,
+              "x": 0.42,
+              "color": "khaki",
+              "height": 1.29
+            }
+          ]
+        }
+      ],
+      "survey_id": "H21",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/21",
+      "height_m": 6.8,
+      "reference_footprint_en_m": [
+        [
+          22.15,
+          -24.55
+        ],
+        [
+          12.858,
+          -22.138
+        ],
+        [
+          10.999,
+          -29.301
+        ],
+        [
+          20.291,
+          -31.713
+        ],
+        [
+          22.15,
+          -24.55
+        ]
+      ],
+      "material_substitutions": {
+        "shutter": "khaki"
+      }
+    },
+    {
+      "id": "m03_H23",
+      "name": "白い妻壁と錆色の庇の長い棟",
+      "source_group": "houses",
+      "lat": 35.4154188,
+      "lon": 139.2285693,
+      "east_m": 6.2937,
+      "north_m": -32.3061,
+      "ground_m": -4.096,
+      "heading": 15.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[23]"
+      ],
+      "source_photos": [
+        "h23",
+        "m050_left",
+        "yard25"
+      ],
+      "basis": "道に白い妻を向けた横長の棟。手前の赤茶の小庇の下に開口がある。奥側は低い屋根として簡略。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            26.7,
+            7.2
+          ],
+          "eave_m": 2.98,
+          "rise_m": 1.25,
+          "shape": "gable",
+          "wall": "whiteplank",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                0.1,
+                0.34,
+                2.4,
+                1.95,
+                "door"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "right",
+              "kind": "awning",
+              "width": 5.8,
+              "z": 2.5,
+              "depth": 1.32,
+              "x": 0,
+              "color": "wine"
+            }
+          ]
+        }
+      ],
+      "survey_id": "H23",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/23",
+      "height_m": 4.23,
+      "reference_footprint_en_m": [
+        [
+          20.12,
+          -32.368
+        ],
+        [
+          -5.627,
+          -25.301
+        ],
+        [
+          -7.533,
+          -32.244
+        ],
+        [
+          18.215,
+          -39.311
+        ],
+        [
+          20.12,
+          -32.368
+        ]
+      ]
+    },
+    {
+      "id": "m03_H25",
+      "name": "坂の西のベージュの段違い寄棟",
+      "source_group": "houses",
+      "lat": 35.415310599118456,
+      "lon": 139.2287311194862,
+      "east_m": 20.99,
+      "north_m": -44.31,
+      "ground_m": -3.74,
+      "heading": 12.99,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[25]"
+      ],
+      "source_photos": [
+        "m050_left",
+        "yard25",
+        "h23",
+        "h26_28",
+        "h21_drive"
+      ],
+      "basis": "一階の黒い寄棟が道路側に張り出し、上階は道路から一段奥。戸袋とすだれ、室外機は路上写真の見える面に作った。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            12.02,
+            10.5
+          ],
+          "eave_m": 2.44,
+          "rise_m": 1.0,
+          "shape": "hip",
+          "wall": "putty",
+          "cover": "blacktile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "front": [
+              [
+                0.4083,
+                0.314,
+                1.627,
+                1.309,
+                "shutter"
+              ],
+              [
+                0.0851,
+                0.878,
+                1.721,
+                0.629,
+                "window"
+              ],
+              [
+                -0.32,
+                0.3,
+                1.18,
+                2.03,
+                "door"
+              ]
+            ],
+            "right": [
+              [
+                -0.2,
+                0.73,
+                1.62,
+                1.34,
+                "shutter"
+              ],
+              [
+                0.18,
+                0.73,
+                1.7,
+                1.34,
+                "shutter_right"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "right",
+              "kind": "ac",
+              "width": 0.77,
+              "z": 0.08,
+              "depth": 0.35,
+              "x": -2.2
+            },
+            {
+              "side": "front",
+              "kind": "reed",
+              "width": 0.6670699999999999,
+              "z": 0.339,
+              "depth": 0.09,
+              "x": 4.109234,
+              "height": 1.259
+            },
+            {
+              "side": "front",
+              "kind": "awning",
+              "width": 2.007,
+              "z": 1.713,
+              "depth": 0.3,
+              "x": 4.564794,
+              "color": "blacktile"
+            },
+            {
+              "side": "front",
+              "kind": "awning",
+              "width": 1.981,
+              "z": 1.5970000000000002,
+              "depth": 0.25,
+              "x": 0.9514179999999999,
+              "color": "blacktile"
+            }
+          ]
+        },
+        {
+          "name": "奥に載る二階棟",
+          "size_m": [
+            9.8,
+            7.37
+          ],
+          "eave_m": 2.59,
+          "rise_m": 1.13,
+          "shape": "hip",
+          "wall": "putty",
+          "cover": "blacktile",
+          "offset_m": [
+            -2.19,
+            -0.95,
+            2.75
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "front": [
+              [
+                -0.19,
+                0.55,
+                1.69,
+                1.25,
+                "window"
+              ],
+              [
+                0.21,
+                0.55,
+                1.67,
+                1.22,
+                "window"
+              ]
+            ],
+            "right": [
+              [
+                -0.13,
+                0.58,
+                1.57,
+                1.18,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "front",
+              "kind": "ac",
+              "width": 0.75,
+              "z": 0.25,
+              "depth": 0.34,
+              "x": 3.4
+            }
+          ]
+        },
+        {
+          "name": "上階東の張り出し",
+          "size_m": [
+            2.75,
+            7.37
+          ],
+          "eave_m": 2.58,
+          "rise_m": 0.8,
+          "shape": "hip",
+          "wall": "putty",
+          "cover": "blacktile",
+          "offset_m": [
+            2.23,
+            -1.14,
+            2.75
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                -0.22,
+                0.63,
+                1.25,
+                1.1,
+                "window"
+              ],
+              [
+                0.18,
+                0.73,
+                0.84,
+                0.87,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H25",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/25",
+      "height_m": 6.88,
+      "reference_footprint_en_m": [
+        [
+          10.274,
+          -47.687
+        ],
+        [
+          25.715,
+          -51.039
+        ],
+        [
+          27.942,
+          -40.778
+        ],
+        [
+          12.502,
+          -37.426
+        ],
+        [
+          10.274,
+          -47.687
+        ]
+      ]
+    },
+    {
+      "id": "m03_H26",
+      "name": "生け垣の切れ目にある赤錆の小屋",
+      "source_group": "houses",
+      "lat": 35.41517919999999,
+      "lon": 139.2288212,
+      "east_m": 29.1711,
+      "north_m": -58.8876,
+      "ground_m": -7.769,
+      "heading": 78.449,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[26]"
+      ],
+      "source_photos": [
+        "yard26",
+        "h26_28",
+        "m080_left"
+      ],
+      "basis": "細い濃灰の縦板、錆色の切妻。県道側は開口が生垣に隠れる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            9.2,
+            7.3
+          ],
+          "eave_m": 2.4,
+          "rise_m": 0.9,
+          "shape": "gable",
+          "wall": "charcoalboard",
+          "cover": "redroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H26",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/26",
+      "height_m": 3.3,
+      "reference_footprint_en_m": [
+        [
+          24.674,
+          -55.112
+        ],
+        [
+          26.516,
+          -64.125
+        ],
+        [
+          33.668,
+          -62.664
+        ],
+        [
+          31.826,
+          -53.65
+        ],
+        [
+          24.674,
+          -55.112
+        ]
+      ]
+    },
+    {
+      "id": "m03_H28",
+      "name": "刈り込みの奥の赤い屋根",
+      "source_group": "houses",
+      "lat": 35.4151517,
+      "lon": 139.2287021,
+      "east_m": 18.3545,
+      "north_m": -61.9385,
+      "ground_m": -8.038,
+      "heading": 341.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[28]"
+      ],
+      "source_photos": [
+        "h26_28",
+        "yard26",
+        "m080_left"
+      ],
+      "basis": "赤い主屋の妻と低い手前の庇が小屋の後ろから見える。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            11.7,
+            10.1
+          ],
+          "eave_m": 2.86,
+          "rise_m": 1.28,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "redroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                0.05,
+                0.5,
+                1.67,
+                1.76,
+                "shutter"
+              ]
+            ]
+          },
+          "fixtures": []
+        },
+        {
+          "name": "庭向きの庇",
+          "size_m": [
+            7.1,
+            1.8
+          ],
+          "eave_m": 2.5,
+          "rise_m": 0.21,
+          "shape": "cantilever",
+          "wall": "woodboard",
+          "cover": "wine",
+          "offset_m": [
+            0,
+            4.43,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H28",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/28",
+      "height_m": 4.14,
+      "reference_footprint_en_m": [
+        [
+          14.403,
+          -68.58
+        ],
+        [
+          25.502,
+          -64.877
+        ],
+        [
+          22.306,
+          -55.297
+        ],
+        [
+          11.207,
+          -58.999
+        ],
+        [
+          14.403,
+          -68.58
+        ]
+      ]
+    },
+    {
+      "id": "m03_H29",
+      "name": "東の黒い柵の奥の板張りの家",
+      "source_group": "houses",
+      "lat": 35.41511199999999,
+      "lon": 139.2291178,
+      "east_m": 56.108,
+      "north_m": -66.3427,
+      "ground_m": -6.1,
+      "heading": 10.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[29]"
+      ],
+      "source_photos": [
+        "h29",
+        "m080_right",
+        "m080_f"
+      ],
+      "basis": "茶の縦板の道路側張出しと灰色の小さい下屋。上の壁は白く、正面の引違いに小庇がある。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            12.2,
+            8.55
+          ],
+          "eave_m": 4.95,
+          "rise_m": 0.96,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "graytile",
+          "offset_m": [
+            0.74,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "lower_color": "woodboard",
+          "color_break_m": 3.57
+        },
+        {
+          "name": "県道側の低い張出し",
+          "size_m": [
+            6.05,
+            7.75
+          ],
+          "eave_m": 2.95,
+          "rise_m": 0.48,
+          "shape": "shed",
+          "wall": "woodboard",
+          "cover": "blacktile",
+          "offset_m": [
+            -5.32,
+            0.22,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "left": [
+              [
+                0.14,
+                0.74,
+                1.21,
+                1.28,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "left",
+              "kind": "awning",
+              "width": 1.5,
+              "z": 2.2,
+              "depth": 0.33,
+              "x": 0
+            },
+            {
+              "side": "left",
+              "kind": "vent",
+              "width": 0.4,
+              "z": 2.15,
+              "depth": 0.23,
+              "x": -2.2
+            },
+            {
+              "side": "left",
+              "kind": "vent",
+              "width": 0.35,
+              "z": 2.45,
+              "depth": 0.27,
+              "x": -1.85
+            }
+          ]
+        },
+        {
+          "name": "庭側の灰板の下屋",
+          "size_m": [
+            3.7,
+            2.7
+          ],
+          "eave_m": 2.41,
+          "rise_m": 0.43,
+          "shape": "shed",
+          "wall": "weatherboard",
+          "cover": "graytile",
+          "offset_m": [
+            -4.45,
+            -4.12,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H29",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/29",
+      "height_m": 5.24,
+      "reference_footprint_en_m": [
+        [
+          47.041,
+          -69.515
+        ],
+        [
+          63.469,
+          -72.515
+        ],
+        [
+          65.175,
+          -63.17
+        ],
+        [
+          48.747,
+          -60.17
+        ],
+        [
+          47.041,
+          -69.515
+        ]
+      ]
+    },
+    {
+      "id": "m03_H32",
+      "name": "庭の青い板金屋根の小屋",
+      "source_group": "houses",
+      "lat": 35.41500249999999,
+      "lon": 139.2288179,
+      "east_m": 28.8714,
+      "north_m": -78.4909,
+      "ground_m": -9.482,
+      "heading": 1.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[32]"
+      ],
+      "source_photos": [
+        "m080_left",
+        "yard26"
+      ],
+      "basis": "生け垣の左に青い切妻と明るい妻壁、庭への開口が見える。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            6.3,
+            4.0
+          ],
+          "eave_m": 2.43,
+          "rise_m": 0.85,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "bluetin",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                0.09,
+                0.45,
+                1.64,
+                1.67,
+                "door"
+              ]
+            ]
+          },
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H32",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/32",
+      "height_m": 3.28,
+      "reference_footprint_en_m": [
+        [
+          32.064,
+          -76.56
+        ],
+        [
+          25.766,
+          -76.423
+        ],
+        [
+          25.679,
+          -80.422
+        ],
+        [
+          31.977,
+          -80.559
+        ],
+        [
+          32.064,
+          -76.56
+        ]
+      ]
+    },
+    {
+      "id": "m03_H33",
+      "name": "白い箱形の家の北に接する小棟",
+      "source_group": "houses",
+      "lat": 35.41491920000001,
+      "lon": 139.2288817,
+      "east_m": 34.6657,
+      "north_m": -87.7323,
+      "ground_m": -10.861,
+      "heading": 68.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[33]"
+      ],
+      "source_photos": [
+        "m110_left",
+        "h31",
+        "m080_b"
+      ],
+      "basis": "道路脇から薄い外壁と縦長の開口・低い黒い手すりが見える。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            6.0,
+            5.0
+          ],
+          "eave_m": 2.76,
+          "rise_m": 0.33,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "bluetile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "front": [
+              [
+                0.08,
+                0.66,
+                0.86,
+                1.61,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "front",
+              "kind": "balcony",
+              "width": 4.4,
+              "z": 0.36,
+              "depth": 0.53,
+              "x": 0
+            }
+          ]
+        }
+      ],
+      "survey_id": "H33",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/33",
+      "height_m": 3.09,
+      "reference_footprint_en_m": [
+        [
+          31.235,
+          -85.866
+        ],
+        [
+          33.449,
+          -91.443
+        ],
+        [
+          38.096,
+          -89.598
+        ],
+        [
+          35.883,
+          -84.022
+        ],
+        [
+          31.235,
+          -85.866
+        ]
+      ]
+    },
+    {
+      "id": "m03_H35",
+      "name": "白い横張りと青い塔屋の住宅",
+      "source_group": "houses",
+      "lat": 35.41484,
+      "lon": 139.228924,
+      "east_m": 38.5074,
+      "north_m": -96.5188,
+      "ground_m": -10.67,
+      "heading": 326.4,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[35]"
+      ],
+      "source_photos": [
+        "h35",
+        "h31",
+        "m110_left"
+      ],
+      "basis": "道路側は連続した白い横張り。東寄りの面に低い窓、上部に青い笠木の小さな突起。外壁の水平線が曲がる角を写真に合わせた。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            8.8,
+            8.0
+          ],
+          "eave_m": 3.64,
+          "rise_m": 0.06,
+          "shape": "flat",
+          "wall": "whiteplank",
+          "cover": "silvertin",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                0.11,
+                0.39,
+                2.19,
+                1.11,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [],
+          "overhang": 0.12
+        },
+        {
+          "name": "青の笠木の塔屋",
+          "size_m": [
+            2.83,
+            2.62
+          ],
+          "eave_m": 1.02,
+          "rise_m": 0.07,
+          "shape": "flat",
+          "wall": "ivory",
+          "cover": "bluetin",
+          "offset_m": [
+            2.68,
+            2.17,
+            3.68
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "left": [
+              [
+                0,
+                0.35,
+                0.72,
+                0.49,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [],
+          "overhang": 0.13
+        }
+      ],
+      "survey_id": "H35",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/35",
+      "height_m": 5.45,
+      "reference_footprint_en_m": [
+        [
+          40.32,
+          -91.306
+        ],
+        [
+          32.987,
+          -95.987
+        ],
+        [
+          37.022,
+          -102.309
+        ],
+        [
+          44.355,
+          -97.628
+        ],
+        [
+          40.32,
+          -91.306
+        ]
+      ]
+    },
+    {
+      "id": "m03_H38",
+      "name": "白い横張りの西奥のバルコニー付きの家",
+      "source_group": "houses",
+      "lat": 35.41476260000001,
+      "lon": 139.2288051,
+      "east_m": 27.709,
+      "north_m": -105.1057,
+      "ground_m": -12.816,
+      "heading": 310.349,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[38]"
+      ],
+      "source_photos": [
+        "h39",
+        "south_side",
+        "h35",
+        "south_cross"
+      ],
+      "basis": "南の敷地から上階の連続した引違い、手すり、赤みのある一階庇が見える。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            13.3,
+            7.5
+          ],
+          "eave_m": 5.38,
+          "rise_m": 1.3,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "bluetile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "back": [
+              [
+                -0.26,
+                3.16,
+                1.85,
+                1.64,
+                "window"
+              ],
+              [
+                0.0,
+                3.16,
+                1.75,
+                1.64,
+                "window"
+              ],
+              [
+                0.25,
+                3.16,
+                1.73,
+                1.64,
+                "shutter_right"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "back",
+              "kind": "balcony",
+              "width": 9.3,
+              "z": 2.92,
+              "depth": 0.94,
+              "x": 0
+            },
+            {
+              "side": "back",
+              "kind": "awning",
+              "width": 6.3,
+              "z": 2.63,
+              "depth": 1.1,
+              "x": 0,
+              "color": "redroof"
+            }
+          ]
+        }
+      ],
+      "survey_id": "H38",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/38",
+      "height_m": 6.68,
+      "reference_footprint_en_m": [
+        [
+          26.261,
+          -112.602
+        ],
+        [
+          34.872,
+          -102.466
+        ],
+        [
+          29.157,
+          -97.61
+        ],
+        [
+          20.546,
+          -107.746
+        ],
+        [
+          26.261,
+          -112.602
+        ]
+      ]
+    },
+    {
+      "id": "m03_H39",
+      "name": "石敷きの庭の弓形車庫",
+      "source_group": "houses",
+      "lat": 35.41472550000001,
+      "lon": 139.22895160000002,
+      "east_m": 41.0141,
+      "north_m": -109.2215,
+      "ground_m": -12.839,
+      "heading": 67.849,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[39]"
+      ],
+      "source_photos": [
+        "h39",
+        "south_yard",
+        "south_side"
+      ],
+      "basis": "入口の奥に金属の弓形屋根、側面は開放。車庫下の車は写真の参照のみ。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            5.45,
+            3.25
+          ],
+          "eave_m": 2.04,
+          "rise_m": 0.5,
+          "shape": "bowcarport",
+          "wall": "woodboard",
+          "cover": "smoke",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 90,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H39",
+      "visibility": "明瞭",
+      "source_path": "data/manual/s2_minoge.json#/buildings/39",
+      "height_m": 2.54,
+      "reference_footprint_en_m": [
+        [
+          37.792,
+          -107.672
+        ],
+        [
+          39.79,
+          -112.581
+        ],
+        [
+          44.236,
+          -110.771
+        ],
+        [
+          42.238,
+          -105.862
+        ],
+        [
+          37.792,
+          -107.672
+        ]
+      ],
+      "material_substitutions": {
+        "metal": "woodboard"
+      }
+    },
+    {
+      "id": "m03_H02",
+      "name": "境内奥の灰屋根",
+      "source_group": "houses",
+      "lat": 35.4164202,
+      "lon": 139.2279166,
+      "east_m": -52.983,
+      "north_m": 78.7906,
+      "ground_m": 7.071,
+      "heading": 271.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[2]"
+      ],
+      "source_photos": [
+        "h2",
+        "p080_right"
+      ],
+      "basis": "木立に隠れた大きな灰色の屋根。地理院では四方へ流れ、東に小さな張出し。外壁と玄関の位置は未確認。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            13.23,
+            12.9
+          ],
+          "eave_m": 3.5,
+          "rise_m": 2.8,
+          "shape": "hip",
+          "wall": "khaki",
+          "cover": "graytile",
+          "offset_m": [
+            -1.54,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            6.683000000000132,
+            3.9989999999999988
+          ],
+          "eave_m": 2.7,
+          "rise_m": 1.7639999999999998,
+          "shape": "gable",
+          "wall": "khaki",
+          "cover": "graytile",
+          "offset_m": [
+            4.808500000000096,
+            4.450499999999998,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H02",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/2",
+      "height_m": 6.3,
+      "reference_footprint_en_m": [
+        [
+          -59.254,
+          87.079
+        ],
+        [
+          -59.609,
+          70.783
+        ],
+        [
+          -46.712,
+          70.502
+        ],
+        [
+          -46.357,
+          86.798
+        ],
+        [
+          -59.254,
+          87.079
+        ]
+      ]
+    },
+    {
+      "id": "m03_H05",
+      "name": "高台の段違いの灰屋根",
+      "source_group": "houses",
+      "lat": 35.4161686,
+      "lon": 139.2282374,
+      "east_m": -23.8488,
+      "north_m": 50.8777,
+      "ground_m": 6.705,
+      "heading": 28.649,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[5]"
+      ],
+      "source_photos": [
+        "p050_right",
+        "p025_right"
+      ],
+      "basis": "斜面の高木と手前の棟に隠れ、県道から外壁を特定できない。空中写真では灰色で段違いの棟。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            13.25,
+            16.7
+          ],
+          "eave_m": 3.55,
+          "rise_m": 1.79,
+          "shape": "hip",
+          "wall": "buff",
+          "cover": "graytile",
+          "offset_m": [
+            -1.88,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            8.160000000000002,
+            6.680000000000006
+          ],
+          "eave_m": 2.9,
+          "rise_m": 1.1277,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "graytile",
+          "offset_m": [
+            4.420000000000001,
+            5.010000000000004,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H05",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/5",
+      "height_m": 5.34,
+      "reference_footprint_en_m": [
+        [
+          -12.386,
+          54.13
+        ],
+        [
+          -27.305,
+          62.281
+        ],
+        [
+          -35.312,
+          47.625
+        ],
+        [
+          -20.393,
+          39.475
+        ],
+        [
+          -12.386,
+          54.13
+        ]
+      ]
+    },
+    {
+      "id": "m03_H10",
+      "name": "低地の赤い小屋根",
+      "source_group": "houses",
+      "lat": 35.41570529999999,
+      "lon": 139.2277273,
+      "east_m": -70.1754,
+      "north_m": -0.5212,
+      "ground_m": -0.587,
+      "heading": 27.149,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[10]"
+      ],
+      "source_photos": [
+        "p050_left",
+        "p080_left"
+      ],
+      "basis": "道路より低い住宅地。北西から南東へ赤い小屋根と灰青の下屋が並ぶ。夏の県道から下部と階数は判別できない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            8.69,
+            5.1
+          ],
+          "eave_m": 2.52,
+          "rise_m": 0.87,
+          "shape": "gable",
+          "wall": "woodboard",
+          "cover": "redroof",
+          "offset_m": [
+            -0.81,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            3.5020000000000007,
+            2.345999999999992
+          ],
+          "eave_m": 2.2,
+          "rise_m": 0.5481,
+          "shape": "gable",
+          "wall": "woodboard",
+          "cover": "bluetile",
+          "offset_m": [
+            3.399,
+            1.3769999999999953,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H10",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/10",
+      "height_m": 3.39,
+      "reference_footprint_en_m": [
+        [
+          -64.429,
+          -0.602
+        ],
+        [
+          -73.594,
+          4.098
+        ],
+        [
+          -75.922,
+          -0.44
+        ],
+        [
+          -66.756,
+          -5.14
+        ],
+        [
+          -64.429,
+          -0.602
+        ]
+      ]
+    },
+    {
+      "id": "m03_H11",
+      "name": "低地奥の青灰の屋根",
+      "source_group": "houses",
+      "lat": 35.41571710000001,
+      "lon": 139.2274831,
+      "east_m": -92.3532,
+      "north_m": 0.7882,
+      "ground_m": 0.056,
+      "heading": 356.949,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[11]"
+      ],
+      "source_photos": [
+        "west_h08",
+        "p080_left"
+      ],
+      "basis": "敷地奥。青灰の主屋根と南の明るい下屋。住宅と樹木が前にあるので玄関や壁の確認不可。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            9.09,
+            11.7
+          ],
+          "eave_m": 3.6,
+          "rise_m": 1.48,
+          "shape": "hip",
+          "wall": "ivory",
+          "cover": "bluetile",
+          "offset_m": [
+            -2.2,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            9.585000000000013,
+            4.446000000000021
+          ],
+          "eave_m": 2.72,
+          "rise_m": 0.9324,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "silvertin",
+          "offset_m": [
+            1.9575000000000031,
+            3.6270000000000175,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H11",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/11",
+      "height_m": 5.08,
+      "reference_footprint_en_m": [
+        [
+          -98.782,
+          -5.413
+        ],
+        [
+          -85.301,
+          -4.694
+        ],
+        [
+          -85.924,
+          6.989
+        ],
+        [
+          -99.405,
+          6.271
+        ],
+        [
+          -98.782,
+          -5.413
+        ]
+      ]
+    },
+    {
+      "id": "m03_H13",
+      "name": "低地南の板金の切妻",
+      "source_group": "houses",
+      "lat": 35.4156064,
+      "lon": 139.2276906,
+      "east_m": -73.5085,
+      "north_m": -11.4932,
+      "ground_m": -0.653,
+      "heading": 30.249,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[13]"
+      ],
+      "source_photos": [
+        "p050_left",
+        "p025_left"
+      ],
+      "basis": "赤い小屋根H10の南。空中では明るい板金と青灰色の長い切妻。県道からは段差・植生で壁を識別できない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            11.41,
+            11.7
+          ],
+          "eave_m": 3.1,
+          "rise_m": 1.36,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "silvertin",
+          "offset_m": [
+            -1.09,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            4.7600000000000025,
+            5.265
+          ],
+          "eave_m": 2.58,
+          "rise_m": 0.8568000000000001,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "bluetile",
+          "offset_m": [
+            4.420000000000003,
+            3.2175000000000002,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H13",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/13",
+      "height_m": 4.46,
+      "reference_footprint_en_m": [
+        [
+          -64.687,
+          -9.865
+        ],
+        [
+          -76.436,
+          -3.014
+        ],
+        [
+          -82.33,
+          -13.121
+        ],
+        [
+          -70.581,
+          -19.972
+        ],
+        [
+          -64.687,
+          -9.865
+        ]
+      ]
+    },
+    {
+      "id": "m03_H22",
+      "name": "東の枝道の赤い棟",
+      "source_group": "houses",
+      "lat": 35.415503699999995,
+      "lon": 139.2292906,
+      "east_m": 71.8012,
+      "north_m": -22.8869,
+      "ground_m": 0.808,
+      "heading": 69.049,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[22]"
+      ],
+      "source_photos": [
+        "east_h22",
+        "east_back",
+        "m050_right"
+      ],
+      "basis": "東奥樹林内。枝道から薄い砂色の壁と赤茶の屋根の一部。地理院で複数の赤い妻屋根が連なり、県道からは夏の葉で見えない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            14.87,
+            11.2
+          ],
+          "eave_m": 3.0,
+          "rise_m": 1.38,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "redroof",
+          "offset_m": [
+            -2.16,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": false
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            9.408000000000005,
+            5.600000000000034
+          ],
+          "eave_m": 2.53,
+          "rise_m": 0.8694,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "wine",
+          "offset_m": [
+            4.896000000000003,
+            2.800000000000017,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H22",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/22",
+      "height_m": 4.38,
+      "reference_footprint_en_m": [
+        [
+          63.139,
+          -15.924
+        ],
+        [
+          70.004,
+          -33.855
+        ],
+        [
+          80.464,
+          -29.85
+        ],
+        [
+          73.598,
+          -11.919
+        ],
+        [
+          63.139,
+          -15.924
+        ]
+      ]
+    },
+    {
+      "id": "m03_H24",
+      "name": "高台の小屋",
+      "source_group": "houses",
+      "lat": 35.415352,
+      "lon": 139.2293405,
+      "east_m": 76.3332,
+      "north_m": -39.7166,
+      "ground_m": 0.528,
+      "heading": 80.049,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[24]"
+      ],
+      "source_photos": [
+        "m050_right",
+        "east_back"
+      ],
+      "basis": "H22の南の小さな物置。赤紫系の暗い小屋根は上空で確認。県道からは藪・高い壁に隠れる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            4.5,
+            3.9
+          ],
+          "eave_m": 2.13,
+          "rise_m": 0.54,
+          "shape": "shed",
+          "wall": "woodboard",
+          "cover": "wine",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "H24",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/24",
+      "height_m": 2.67,
+      "reference_footprint_en_m": [
+        [
+          78.643,
+          -41.596
+        ],
+        [
+          77.865,
+          -37.164
+        ],
+        [
+          74.024,
+          -37.837
+        ],
+        [
+          74.801,
+          -42.27
+        ],
+        [
+          78.643,
+          -41.596
+        ]
+      ]
+    },
+    {
+      "id": "m03_H27",
+      "name": "東の段上の淡い屋根",
+      "source_group": "houses",
+      "lat": 35.41517220000001,
+      "lon": 139.2293905,
+      "east_m": 80.8743,
+      "north_m": -59.6638,
+      "ground_m": -1.998,
+      "heading": 351.749,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[27]"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "東の段上の建物。上空では淡灰・水色の平行な二つの小屋根。県道からは手前のH29・木に遮られる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            14.19,
+            9.4
+          ],
+          "eave_m": 2.84,
+          "rise_m": 1.22,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "bluetin",
+          "offset_m": [
+            -1.85,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            8.0549999999999,
+            6.956000000000011
+          ],
+          "eave_m": 2.53,
+          "rise_m": 0.7686,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "silvertin",
+          "offset_m": [
+            4.922499999999939,
+            1.222000000000002,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H27",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/27",
+      "height_m": 4.06,
+      "reference_footprint_en_m": [
+        [
+          89.057,
+          -53.728
+        ],
+        [
+          71.342,
+          -56.297
+        ],
+        [
+          72.691,
+          -65.6
+        ],
+        [
+          90.406,
+          -63.031
+        ],
+        [
+          89.057,
+          -53.728
+        ]
+      ]
+    },
+    {
+      "id": "m03_H30",
+      "name": "赤い小屋の奥の灰屋根",
+      "source_group": "houses",
+      "lat": 35.4150942,
+      "lon": 139.2284933,
+      "east_m": -0.6085,
+      "north_m": -68.3176,
+      "ground_m": -8.283,
+      "heading": 0.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[30]"
+      ],
+      "source_photos": [
+        "m080_left",
+        "h26_28"
+      ],
+      "basis": "西の奥に暗い灰色の主屋根と薄桃色の小屋根。緑の庭木・H26の奥なので窓、玄関は識別できない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            13.22,
+            8.1
+          ],
+          "eave_m": 2.91,
+          "rise_m": 1.47,
+          "shape": "gable",
+          "wall": "woodboard",
+          "cover": "graytile",
+          "offset_m": [
+            -1.49,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": false
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            6.480000000000003,
+            3.4020000000000032
+          ],
+          "eave_m": 2.38,
+          "rise_m": 0.9261,
+          "shape": "gable",
+          "wall": "woodboard",
+          "cover": "palerust",
+          "offset_m": [
+            4.860000000000002,
+            2.349000000000003,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H30",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/30",
+      "height_m": 4.38,
+      "reference_footprint_en_m": [
+        [
+          7.53,
+          -64.345
+        ],
+        [
+          -8.669,
+          -64.19
+        ],
+        [
+          -8.747,
+          -72.29
+        ],
+        [
+          7.452,
+          -72.445
+        ],
+        [
+          7.53,
+          -64.345
+        ]
+      ]
+    },
+    {
+      "id": "m03_H31",
+      "name": "畑の奥の褐灰色の長屋根",
+      "source_group": "houses",
+      "lat": 35.4150388,
+      "lon": 139.2293767,
+      "east_m": 79.6211,
+      "north_m": -74.4634,
+      "ground_m": -3.662,
+      "heading": 0.449,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[31]"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "県道東の私有地奥の褐灰色の長い屋根。段上の畑と樹木に遮られ、道から外壁を識別できない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            13.9,
+            9.0
+          ],
+          "eave_m": 2.79,
+          "rise_m": 1.26,
+          "shape": "gable",
+          "wall": "khaki",
+          "cover": "palerust",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "H31",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/31",
+      "height_m": 4.05,
+      "reference_footprint_en_m": [
+        [
+          86.606,
+          -70.018
+        ],
+        [
+          72.707,
+          -69.909
+        ],
+        [
+          72.636,
+          -78.909
+        ],
+        [
+          86.536,
+          -79.018
+        ],
+        [
+          86.606,
+          -70.018
+        ]
+      ]
+    },
+    {
+      "id": "m03_H34",
+      "name": "上段の青灰の小屋根",
+      "source_group": "houses",
+      "lat": 35.41488769999999,
+      "lon": 139.2293278,
+      "east_m": 75.1802,
+      "north_m": -91.2266,
+      "ground_m": -6.371,
+      "heading": 5.949,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[34]"
+      ],
+      "source_photos": [
+        "m110_right",
+        "south_east"
+      ],
+      "basis": "東の上段、地理院では青系の細長い切妻。県道は黒い石垣と茂みで遮られる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            7.2,
+            5.7
+          ],
+          "eave_m": 2.43,
+          "rise_m": 0.93,
+          "shape": "gable",
+          "wall": "weatherboard",
+          "cover": "bluetin",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "H34",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/34",
+      "height_m": 3.36,
+      "reference_footprint_en_m": [
+        [
+          79.056,
+          -88.765
+        ],
+        [
+          71.895,
+          -88.019
+        ],
+        [
+          71.304,
+          -93.688
+        ],
+        [
+          78.465,
+          -94.434
+        ],
+        [
+          79.056,
+          -88.765
+        ]
+      ]
+    },
+    {
+      "id": "m03_H36",
+      "name": "白い陸屋根の奥の寄棟",
+      "source_group": "houses",
+      "lat": 35.414877800000006,
+      "lon": 139.2286833,
+      "east_m": 16.6472,
+      "north_m": -92.3253,
+      "ground_m": -12.016,
+      "heading": 315.849,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[36]"
+      ],
+      "source_photos": [
+        "h35",
+        "south_cross",
+        "m110_left"
+      ],
+      "basis": "H35の後方、航空写真に淡灰〜濃灰の寄棟と明るい付属屋根。県道からは写真のH35・H38に重なる。玄関・個々の窓を断定できない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            14.59,
+            9.3
+          ],
+          "eave_m": 3.32,
+          "rise_m": 1.94,
+          "shape": "hip",
+          "wall": "buff",
+          "cover": "graytile",
+          "offset_m": [
+            -1.31,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            5.6759999999999815,
+            4.649999999999987
+          ],
+          "eave_m": 2.64,
+          "rise_m": 1.2222,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "silvertin",
+          "offset_m": [
+            5.76199999999998,
+            2.3249999999999935,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H36",
+      "visibility": "航空",
+      "source_path": "data/manual/s2_minoge.json#/buildings/36",
+      "height_m": 5.26,
+      "reference_footprint_en_m": [
+        [
+          13.716,
+          -101.652
+        ],
+        [
+          26.057,
+          -89.671
+        ],
+        [
+          19.579,
+          -82.999
+        ],
+        [
+          7.238,
+          -94.979
+        ],
+        [
+          13.716,
+          -101.652
+        ]
+      ]
+    },
+    {
+      "id": "m03_H37",
+      "name": "東の柵の奥の赤屋根",
+      "source_group": "houses",
+      "lat": 35.414777,
+      "lon": 139.2293,
+      "east_m": 72.6555,
+      "north_m": -103.5079,
+      "ground_m": -7.153,
+      "heading": 3.549,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "s2_minoge.buildings[37]"
+      ],
+      "source_photos": [
+        "m110_right",
+        "south_east",
+        "south_side_e"
+      ],
+      "basis": "濃赤の主屋根と小屋根が東段上にある。白い壁が柵越しにわずかに見えるが、道路から屋根の全体は地形・葉に隠れる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            10.29,
+            10.7
+          ],
+          "eave_m": 3.65,
+          "rise_m": 1.62,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "redroof",
+          "offset_m": [
+            -1.06,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": false
+        },
+        {
+          "name": "段の低い棟",
+          "size_m": [
+            4.588000000000288,
+            4.601000000000197
+          ],
+          "eave_m": 2.89,
+          "rise_m": 1.0206000000000002,
+          "shape": "gable",
+          "wall": "ivory",
+          "cover": "redroof",
+          "offset_m": [
+            3.9060000000002453,
+            3.049500000000131,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "H37",
+      "visibility": "一部",
+      "source_path": "data/manual/s2_minoge.json#/buildings/37",
+      "height_m": 5.27,
+      "reference_footprint_en_m": [
+        [
+          79.175,
+          -98.552
+        ],
+        [
+          66.799,
+          -97.784
+        ],
+        [
+          66.136,
+          -108.464
+        ],
+        [
+          78.512,
+          -109.231
+        ],
+        [
+          79.175,
+          -98.552
+        ]
+      ]
+    },
+    {
+      "id": "m03_g855_m1482",
+      "name": "南西の砂利庭の奥の総二階",
+      "source_group": "houses",
+      "lat": 35.414504966637196,
+      "lon": 139.2288513150596,
+      "east_m": 31.9063,
+      "north_m": -133.6878,
+      "ground_m": -13.357,
+      "heading": 321.516,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g855_m1482"
+      ],
+      "source_photos": [
+        "m150_left",
+        "south_cross",
+        "h39"
+      ],
+      "basis": "南端の西、空いた砂利区画の奥。灰茶色の横板2階建て、黒い寄棟。東側上階に引違い窓が二枚、東南の出隅に屋根のあるベランダ。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            11.7,
+            9.47
+          ],
+          "eave_m": 5.62,
+          "rise_m": 1.45,
+          "shape": "hip",
+          "wall": "putty",
+          "cover": "blacktile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                -0.24,
+                3.48,
+                1.58,
+                1.43,
+                "window"
+              ],
+              [
+                0.19,
+                3.48,
+                1.59,
+                1.43,
+                "window"
+              ],
+              [
+                -0.14,
+                0.73,
+                1.72,
+                1.49,
+                "window"
+              ],
+              [
+                0.27,
+                0.3,
+                1.18,
+                2.03,
+                "door"
+              ],
+              [
+                0.05,
+                0.93,
+                0.55,
+                0.73,
+                "window"
+              ]
+            ],
+            "back": [
+              [
+                0.06,
+                3.14,
+                2.18,
+                1.76,
+                "shutter"
+              ],
+              [
+                -0.2,
+                0.54,
+                1.74,
+                1.59,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "back",
+              "kind": "solid_balcony",
+              "width": 4.3,
+              "z": 2.98,
+              "depth": 1.24,
+              "x": 0
+            },
+            {
+              "side": "back",
+              "kind": "awning",
+              "width": 4.5,
+              "z": 5.32,
+              "depth": 1.36,
+              "x": 0
+            }
+          ],
+          "low_detail": false
+        },
+        {
+          "name": "ベランダの上の小切妻",
+          "size_m": [
+            3.7,
+            2.3
+          ],
+          "eave_m": 5.44,
+          "rise_m": 0.75,
+          "shape": "gablecanopy",
+          "wall": "wooddark",
+          "cover": "blacktile",
+          "offset_m": [
+            0,
+            -5.019100000000001,
+            0
+          ],
+          "yaw_local_deg": 90,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "g855_m1482",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g855_m1482",
+      "height_m": 7.07,
+      "reference_footprint_en_m": [
+        [
+          24.503,
+          -133.862
+        ],
+        [
+          33.658,
+          -126.584
+        ],
+        [
+          38.998,
+          -133.296
+        ],
+        [
+          36.773,
+          -135.06
+        ],
+        [
+          37.327,
+          -135.759
+        ],
+        [
+          33.449,
+          -138.854
+        ],
+        [
+          32.959,
+          -138.222
+        ],
+        [
+          30.688,
+          -140.03
+        ],
+        [
+          30.116,
+          -139.309
+        ],
+        [
+          29.326,
+          -139.93
+        ],
+        [
+          24.503,
+          -133.862
+        ]
+      ]
+    },
+    {
+      "id": "m03_g846_m1471",
+      "name": "南西二列目の白い切妻",
+      "source_group": "houses",
+      "lat": 35.414605803605504,
+      "lon": 139.2287534328887,
+      "east_m": 23.0167,
+      "north_m": -122.5009,
+      "ground_m": -13.676,
+      "heading": 304.53,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g846_m1471"
+      ],
+      "source_photos": [
+        "south_cross",
+        "h39",
+        "south_side"
+      ],
+      "basis": "道路から2列奥。白の板壁、浅い灰色切妻の2階建て。窓が少なく東妻上階に黒い引違い2枚。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            7.51,
+            6.36
+          ],
+          "eave_m": 5.33,
+          "rise_m": 1.28,
+          "shape": "gable",
+          "wall": "whiteplank",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "back": [
+              [
+                0.12,
+                3.4,
+                1.69,
+                1.17,
+                "window"
+              ]
+            ],
+            "left": [
+              [
+                -0.17,
+                3.49,
+                1.47,
+                0.94,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [],
+          "low_detail": false
+        }
+      ],
+      "survey_id": "g846_m1471",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g846_m1471",
+      "height_m": 6.61,
+      "reference_footprint_en_m": [
+        [
+          22.523,
+          -117.609
+        ],
+        [
+          27.764,
+          -121.214
+        ],
+        [
+          23.504,
+          -127.394
+        ],
+        [
+          18.273,
+          -123.788
+        ],
+        [
+          22.523,
+          -117.609
+        ],
+        [
+          22.523,
+          -117.609
+        ]
+      ]
+    },
+    {
+      "id": "m03_g901_m1479",
+      "name": "坂の上の西に妻を向けた二階家",
+      "source_group": "houses",
+      "lat": 35.414535750295784,
+      "lon": 139.22937647613924,
+      "east_m": 79.6013,
+      "north_m": -130.2723,
+      "ground_m": -11.36,
+      "heading": 3.0,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g901_m1479"
+      ],
+      "source_photos": [
+        "fit_south_east_0",
+        "fit_south_east_1",
+        "fit_south_east_2",
+        "m150_right",
+        "south_east_home"
+      ],
+      "basis": "西向きの白い妻と、格子のある小窓、頂部の細いアンテナが見える。妻の軒幅は県道の3撮影点の交会で約6.56 m、反対側の壁は外周を参考にした。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            12.7,
+            6.56
+          ],
+          "eave_m": 5.46,
+          "rise_m": 1.3,
+          "shape": "gable",
+          "wall": "whiteplank",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "left": [
+              [
+                -0.1492,
+                3.82,
+                1.741,
+                1.02,
+                "rail"
+              ]
+            ],
+            "back": [
+              [
+                0.22,
+                3.48,
+                1.3,
+                1.04,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "left",
+              "kind": "awning",
+              "width": 1.921,
+              "z": 4.91,
+              "depth": 0.19,
+              "x": -0.853424,
+              "color": "graytile"
+            }
+          ],
+          "low_detail": false,
+          "aerial": true
+        }
+      ],
+      "survey_id": "g901_m1479",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g901_m1479",
+      "height_m": 7.05,
+      "reference_footprint_en_m": [
+        [
+          82.973,
+          -126.14
+        ],
+        [
+          82.937,
+          -126.517
+        ],
+        [
+          84.517,
+          -126.694
+        ],
+        [
+          83.999,
+          -131.11
+        ],
+        [
+          82.655,
+          -130.955
+        ],
+        [
+          82.192,
+          -134.86
+        ],
+        [
+          72.801,
+          -133.75
+        ],
+        [
+          72.928,
+          -132.696
+        ],
+        [
+          71.048,
+          -132.475
+        ],
+        [
+          71.748,
+          -126.584
+        ],
+        [
+          74.917,
+          -126.972
+        ],
+        [
+          75.135,
+          -125.208
+        ],
+        [
+          82.973,
+          -126.14
+        ]
+      ]
+    },
+    {
+      "id": "m03_g825_m1457",
+      "name": "低地の緑屋根",
+      "source_group": "houses",
+      "lat": 35.41473197235907,
+      "lon": 139.2285229606521,
+      "east_m": 2.0853,
+      "north_m": -108.5036,
+      "ground_m": -13.156,
+      "heading": 41.611,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g825_m1457"
+      ],
+      "source_photos": [
+        "south_cross",
+        "h39"
+      ],
+      "basis": "斜面の下、H38の左奥に緑色屋根の一部。地理院の淡緑屋根区画に対応。外壁不明。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            16.25,
+            13.84
+          ],
+          "eave_m": 3.28,
+          "rise_m": 1.4,
+          "shape": "hip",
+          "wall": "buff",
+          "cover": "greenroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": false
+        }
+      ],
+      "survey_id": "g825_m1457",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g825_m1457",
+      "height_m": 4.68,
+      "reference_footprint_en_m": [
+        [
+          -2.461,
+          -101.434
+        ],
+        [
+          -0.073,
+          -98.749
+        ],
+        [
+          2.952,
+          -101.434
+        ],
+        [
+          12.07,
+          -109.532
+        ],
+        [
+          5.004,
+          -117.476
+        ],
+        [
+          0.854,
+          -113.792
+        ],
+        [
+          -1.281,
+          -116.189
+        ],
+        [
+          -4.468,
+          -113.36
+        ],
+        [
+          -2.243,
+          -110.841
+        ],
+        [
+          -5.195,
+          -108.223
+        ],
+        [
+          -5.785,
+          -108.9
+        ],
+        [
+          -7.629,
+          -107.247
+        ],
+        [
+          -2.461,
+          -101.434
+        ]
+      ]
+    },
+    {
+      "id": "m03_g796_m1379",
+      "name": "折り返し場の南西奥の灰屋根",
+      "source_group": "houses",
+      "lat": 35.41543393557767,
+      "lon": 139.22819737877154,
+      "east_m": -27.4837,
+      "north_m": -30.6269,
+      "ground_m": -2.296,
+      "heading": 303.106,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g796_m1379"
+      ],
+      "source_photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "basis": "折り返し場の南西、道路から二列奥の濃灰の屋根。H14と庭木に隠れる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            3.46,
+            3.37
+          ],
+          "eave_m": 2.95,
+          "rise_m": 1.55,
+          "shape": "hip",
+          "wall": "khaki",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "g796_m1379",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g796_m1379",
+      "height_m": 4.5,
+      "reference_footprint_en_m": [
+        [
+          -27.954,
+          -28.257
+        ],
+        [
+          -25.13,
+          -30.098
+        ],
+        [
+          -27.019,
+          -32.994
+        ],
+        [
+          -29.834,
+          -31.163
+        ],
+        [
+          -27.954,
+          -28.257
+        ]
+      ]
+    },
+    {
+      "id": "m03_g797_m1389",
+      "name": "奥の細道の濃灰屋根",
+      "source_group": "houses",
+      "lat": 35.41534420177721,
+      "lon": 139.22821136944646,
+      "east_m": -26.2131,
+      "north_m": -40.5821,
+      "ground_m": -5.238,
+      "heading": 8.874,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g797_m1389"
+      ],
+      "source_photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "basis": "上記の南の暗い屋根。県道側は建物や木の陰、外壁を確認できない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            18.16,
+            11.05
+          ],
+          "eave_m": 3.22,
+          "rise_m": 1.63,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "blacktile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "g797_m1389",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g797_m1389",
+      "height_m": 4.85,
+      "reference_footprint_en_m": [
+        [
+          -29.026,
+          -34.736
+        ],
+        [
+          -16.52,
+          -36.688
+        ],
+        [
+          -17.955,
+          -45.885
+        ],
+        [
+          -21.533,
+          -45.308
+        ],
+        [
+          -21.797,
+          -47.05
+        ],
+        [
+          -26.537,
+          -46.307
+        ],
+        [
+          -26.456,
+          -45.852
+        ],
+        [
+          -32.994,
+          -44.831
+        ],
+        [
+          -32.913,
+          -44.365
+        ],
+        [
+          -36.019,
+          -43.877
+        ],
+        [
+          -34.602,
+          -34.858
+        ],
+        [
+          -29.18,
+          -35.701
+        ],
+        [
+          -29.026,
+          -34.736
+        ],
+        [
+          -29.026,
+          -34.736
+        ]
+      ]
+    },
+    {
+      "id": "m03_g838_m1304",
+      "name": "沢の上流側の白壁の棟",
+      "source_group": "houses",
+      "lat": 35.41611368950057,
+      "lon": 139.22865900418634,
+      "east_m": 14.4404,
+      "north_m": 44.7858,
+      "ground_m": 5.425,
+      "heading": 25.423,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g838_m1304"
+      ],
+      "source_photos": [
+        "h15",
+        "river_15"
+      ],
+      "basis": "H15の北、川沿いの奥に白色の壁、濃灰の軒と下屋。狭い路地で個々の建物境は推定。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            6.7,
+            5.33
+          ],
+          "eave_m": 3.25,
+          "rise_m": 0.78,
+          "shape": "shed",
+          "wall": "ivory",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "left": [
+              [
+                0.17,
+                1.05,
+                1.4,
+                0.85,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [],
+          "low_detail": false
+        }
+      ],
+      "survey_id": "g838_m1304",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g838_m1304",
+      "height_m": 4.03,
+      "reference_footprint_en_m": [
+        [
+          13.178,
+          48.725
+        ],
+        [
+          15.811,
+          47.472
+        ],
+        [
+          17.619,
+          42.468
+        ],
+        [
+          16.938,
+          41.037
+        ],
+        [
+          10.889,
+          43.911
+        ],
+        [
+          13.178,
+          48.725
+        ]
+      ]
+    },
+    {
+      "id": "m03_g853_m1301",
+      "name": "沢の奥の薄色屋根",
+      "source_group": "houses",
+      "lat": 35.41614133308519,
+      "lon": 139.22881807328747,
+      "east_m": 28.8867,
+      "north_m": 47.8527,
+      "ground_m": 6.052,
+      "heading": 10.135,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g853_m1301"
+      ],
+      "source_photos": [
+        "h15",
+        "river_15"
+      ],
+      "basis": "川沿い東側の敷地奥に灰白色の屋根が見える。手前の建物と電柱に重なり、外壁は推定。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            8.97,
+            8.54
+          ],
+          "eave_m": 3.6,
+          "rise_m": 0.97,
+          "shape": "gable",
+          "wall": "whiteplank",
+          "cover": "silvertin",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": false
+        }
+      ],
+      "survey_id": "g853_m1301",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g853_m1301",
+      "height_m": 4.57,
+      "reference_footprint_en_m": [
+        [
+          25.983,
+          52.52
+        ],
+        [
+          33.802,
+          51.122
+        ],
+        [
+          32.44,
+          43.511
+        ],
+        [
+          28.553,
+          44.199
+        ],
+        [
+          28.417,
+          43.411
+        ],
+        [
+          26.346,
+          43.789
+        ],
+        [
+          26.492,
+          44.598
+        ],
+        [
+          23.622,
+          45.12
+        ],
+        [
+          24.303,
+          48.969
+        ],
+        [
+          25.311,
+          48.781
+        ],
+        [
+          25.983,
+          52.52
+        ]
+      ]
+    },
+    {
+      "id": "m03_g862_m1511",
+      "name": "南端の倉庫の奥に続く赤屋根",
+      "source_group": "houses",
+      "lat": 35.41424864826884,
+      "lon": 139.22893263003448,
+      "east_m": 39.2915,
+      "north_m": -162.1241,
+      "ground_m": -17.368,
+      "heading": 85.358,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g862_m1511"
+      ],
+      "source_photos": [
+        "south_red_twin",
+        "south_red_front",
+        "m150_b"
+      ],
+      "basis": "道路際の赤切妻の棟の背面に赤茶の長い屋根が重なる。地理院の長軸は南北。正面側からの戸口は隣棟に隠れる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            15.22,
+            10.8
+          ],
+          "eave_m": 2.79,
+          "rise_m": 1.29,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "redroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": false
+        }
+      ],
+      "survey_id": "g862_m1511",
+      "visibility": "一部",
+      "source_path": "data/manual/track_buildings.json#g862_m1511",
+      "height_m": 4.08,
+      "reference_footprint_en_m": [
+        [
+          34.711,
+          -165.48
+        ],
+        [
+          33.894,
+          -155.395
+        ],
+        [
+          41.26,
+          -154.785
+        ],
+        [
+          41.596,
+          -158.979
+        ],
+        [
+          45.001,
+          -158.701
+        ],
+        [
+          45.664,
+          -166.867
+        ],
+        [
+          40.769,
+          -167.255
+        ],
+        [
+          40.851,
+          -168.287
+        ],
+        [
+          37.972,
+          -168.52
+        ],
+        [
+          38.117,
+          -170.306
+        ],
+        [
+          35.756,
+          -170.483
+        ],
+        [
+          35.347,
+          -165.424
+        ],
+        [
+          34.711,
+          -165.48
+        ]
+      ]
+    },
+    {
+      "id": "m03_g862_m1496",
+      "name": "庭木の奥の赤屋根の母屋",
+      "source_group": "houses",
+      "lat": 35.41437920556334,
+      "lon": 139.22893396155325,
+      "east_m": 39.4123,
+      "north_m": -147.6399,
+      "ground_m": -17.07,
+      "heading": 348.16,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g862_m1496"
+      ],
+      "source_photos": [
+        "south_red_front",
+        "south_red_twin",
+        "m150_b",
+        "south_red_front",
+        "south_red_twin"
+      ],
+      "basis": "赤い大屋根と低い下屋・庭の戸袋を確認。手前に重なって見える赤い切妻倉庫は別棟。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            14.66,
+            13.0
+          ],
+          "eave_m": 4.68,
+          "rise_m": 1.88,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "redroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                -0.14,
+                3.08,
+                1.49,
+                1.12,
+                "shutter"
+              ],
+              [
+                0.15,
+                0.46,
+                1.68,
+                1.7,
+                "shutter"
+              ]
+            ]
+          },
+          "fixtures": [],
+          "low_detail": false
+        },
+        {
+          "name": "庭の瓦葺きの下屋",
+          "size_m": [
+            8.8,
+            4.7
+          ],
+          "eave_m": 2.87,
+          "rise_m": 1.04,
+          "shape": "gable",
+          "wall": "buff",
+          "cover": "wine",
+          "offset_m": [
+            0,
+            3.0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "g862_m1496",
+      "visibility": "明瞭",
+      "source_path": "data/manual/track_buildings.json#g862_m1496",
+      "height_m": 4.63,
+      "reference_footprint_en_m": [
+        [
+          31.315,
+          -143.469
+        ],
+        [
+          34.757,
+          -142.748
+        ],
+        [
+          34.611,
+          -142.038
+        ],
+        [
+          38.88,
+          -141.15
+        ],
+        [
+          38.816,
+          -140.851
+        ],
+        [
+          43.103,
+          -139.952
+        ],
+        [
+          43.848,
+          -143.558
+        ],
+        [
+          45.283,
+          -143.258
+        ],
+        [
+          46.137,
+          -147.285
+        ],
+        [
+          47.036,
+          -147.097
+        ],
+        [
+          47.935,
+          -151.335
+        ],
+        [
+          46.255,
+          -151.679
+        ],
+        [
+          46.427,
+          -152.533
+        ],
+        [
+          35.774,
+          -154.763
+        ],
+        [
+          35.547,
+          -153.709
+        ],
+        [
+          34.121,
+          -154.009
+        ],
+        [
+          33.549,
+          -151.302
+        ],
+        [
+          32.977,
+          -151.424
+        ],
+        [
+          31.315,
+          -143.469
+        ]
+      ]
+    },
+    {
+      "id": "m03_g908_m1450",
+      "name": "樹林奥の小屋",
+      "source_group": "houses",
+      "lat": 35.414798900945094,
+      "lon": 139.22943683791638,
+      "east_m": 85.0831,
+      "north_m": -101.078,
+      "ground_m": -6.274,
+      "heading": 358.752,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g908_m1450"
+      ],
+      "source_photos": [
+        "m110_right",
+        "south_east"
+      ],
+      "basis": "東の樹木の奥で上空から灰色の小さな屋根を確認。建物の道路側外壁は樹木に隠れる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            5.61,
+            2.87
+          ],
+          "eave_m": 2.28,
+          "rise_m": 0.53,
+          "shape": "shed",
+          "wall": "khaki",
+          "cover": "silvertin",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "g908_m1450",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g908_m1450",
+      "height_m": 2.81,
+      "reference_footprint_en_m": [
+        [
+          82.255,
+          -99.702
+        ],
+        [
+          87.859,
+          -99.58
+        ],
+        [
+          87.886,
+          -101.433
+        ],
+        [
+          87.913,
+          -102.454
+        ],
+        [
+          82.31,
+          -102.576
+        ],
+        [
+          82.291,
+          -101.433
+        ],
+        [
+          82.255,
+          -99.702
+        ],
+        [
+          82.255,
+          -99.702
+        ]
+      ]
+    },
+    {
+      "id": "m03_g908_m1390",
+      "name": "枝道の奥の赤い切妻",
+      "source_group": "houses",
+      "lat": 35.41533916978843,
+      "lon": 139.22943628499328,
+      "east_m": 85.0323,
+      "north_m": -41.14,
+      "ground_m": 0.883,
+      "heading": 77.745,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g908_m1390"
+      ],
+      "source_photos": [
+        "m050_right",
+        "east_back"
+      ],
+      "basis": "H24の東、上空から赤い切妻。道路からはH22や夏の樹木に隠れる。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            10.18,
+            7.31
+          ],
+          "eave_m": 2.58,
+          "rise_m": 0.92,
+          "shape": "gable",
+          "wall": "woodboard",
+          "cover": "redroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "g908_m1390",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g908_m1390",
+      "height_m": 3.5,
+      "reference_footprint_en_m": [
+        [
+          80.384,
+          -36.943
+        ],
+        [
+          87.522,
+          -35.39
+        ],
+        [
+          89.684,
+          -45.341
+        ],
+        [
+          82.536,
+          -46.883
+        ],
+        [
+          80.384,
+          -36.943
+        ],
+        [
+          80.384,
+          -36.943
+        ]
+      ]
+    },
+    {
+      "id": "m03_g920_m1415",
+      "name": "畑の奥の灰茶の小屋",
+      "source_group": "houses",
+      "lat": 35.4151176500009,
+      "lon": 139.22956950000017,
+      "east_m": 97.131,
+      "north_m": -65.7155,
+      "ground_m": -2.374,
+      "heading": 354.055,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g920_m1415"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "H27の東に灰茶の小棟、県道側は見えない。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            4.4,
+            4.35
+          ],
+          "eave_m": 2.41,
+          "rise_m": 0.61,
+          "shape": "shed",
+          "wall": "weatherboard",
+          "cover": "palerust",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "g920_m1415",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g920_m1415",
+      "height_m": 3.02,
+      "reference_footprint_en_m": [
+        [
+          94.724,
+          -63.78
+        ],
+        [
+          99.093,
+          -63.325
+        ],
+        [
+          99.538,
+          -67.651
+        ],
+        [
+          95.169,
+          -68.106
+        ],
+        [
+          94.724,
+          -63.78
+        ],
+        [
+          94.724,
+          -63.78
+        ]
+      ]
+    },
+    {
+      "id": "m03_g920_m1425",
+      "name": "畑東の細長い屋根",
+      "source_group": "houses",
+      "lat": 35.41502795104506,
+      "lon": 139.22956825768156,
+      "east_m": 97.0182,
+      "north_m": -75.6668,
+      "ground_m": -3.71,
+      "heading": 4.448,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g920_m1425"
+      ],
+      "source_photos": [
+        "m080_right",
+        "m110_right"
+      ],
+      "basis": "H31の東に褐灰色の細長い屋根。畑奥で県道側からの開口は未確認。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            17.35,
+            11.25
+          ],
+          "eave_m": 2.75,
+          "rise_m": 1.23,
+          "shape": "gable",
+          "wall": "woodboard",
+          "cover": "palerust",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "g920_m1425",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g920_m1425",
+      "height_m": 3.98,
+      "reference_footprint_en_m": [
+        [
+          96.886,
+          -78.868
+        ],
+        [
+          87.695,
+          -78.158
+        ],
+        [
+          88.285,
+          -70.569
+        ],
+        [
+          99.974,
+          -71.479
+        ],
+        [
+          100.01,
+          -70.98
+        ],
+        [
+          104.288,
+          -71.312
+        ],
+        [
+          103.906,
+          -76.305
+        ],
+        [
+          105.232,
+          -76.405
+        ],
+        [
+          104.751,
+          -82.628
+        ],
+        [
+          99.256,
+          -82.196
+        ],
+        [
+          99.565,
+          -78.246
+        ],
+        [
+          96.94,
+          -78.036
+        ],
+        [
+          96.886,
+          -78.868
+        ]
+      ]
+    },
+    {
+      "id": "m03_g886_m1360",
+      "name": "枝道の樹木の下の小屋根",
+      "source_group": "houses",
+      "lat": 35.415608471977265,
+      "lon": 139.2291834843779,
+      "east_m": 62.073,
+      "north_m": -11.2634,
+      "ground_m": 1.34,
+      "heading": 350.415,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g886_m1360"
+      ],
+      "source_photos": [
+        "east_h22",
+        "east_back",
+        "m050_right"
+      ],
+      "basis": "東の枝道沿いの高木の下。上空で暗い屋根が断片的に見える。",
+      "parts": [
+        {
+          "name": "主棟",
+          "size_m": [
+            4.26,
+            2.68
+          ],
+          "eave_m": 2.45,
+          "rise_m": 0.61,
+          "shape": "gable",
+          "wall": "woodboard",
+          "cover": "graytile",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": [],
+          "low_detail": true
+        }
+      ],
+      "survey_id": "g886_m1360",
+      "visibility": "航空",
+      "source_path": "data/manual/track_buildings.json#g886_m1360",
+      "height_m": 3.06,
+      "reference_footprint_en_m": [
+        [
+          60.195,
+          -12.936
+        ],
+        [
+          59.749,
+          -10.295
+        ],
+        [
+          63.954,
+          -9.596
+        ],
+        [
+          64.399,
+          -12.225
+        ],
+        [
+          60.195,
+          -12.936
+        ]
+      ]
+    },
+    {
+      "id": "m03_g873_m1513",
+      "name": "南の道路脇の赤切妻の倉庫",
+      "source_group": "houses",
+      "lat": 35.41423489408757,
+      "lon": 139.22905157661134,
+      "east_m": 50.0942,
+      "north_m": -163.6499,
+      "ground_m": -17.346,
+      "heading": 0,
+      "collision": true,
+      "preview_only": false,
+      "replaces": [
+        "g873_m1513"
+      ],
+      "source_photos": [
+        "m150_b",
+        "south_red_twin",
+        "south_red_beyond"
+      ],
+      "basis": "上階の妻に黒い横連窓。低い赤い庇と暗い柱・横架材が外壁に現れる。",
+      "parts": [
+        {
+          "name": "黒い横連窓と赤い屋根の倉庫",
+          "size_m": [
+            8.76,
+            7.76
+          ],
+          "eave_m": 4.58,
+          "rise_m": 1.68,
+          "shape": "gable",
+          "wall": "whiteplank",
+          "cover": "redroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {
+            "right": [
+              [
+                0,
+                3.22,
+                4.95,
+                0.92,
+                "window"
+              ]
+            ],
+            "front": [
+              [
+                0.15,
+                1.13,
+                1.69,
+                1.0,
+                "window"
+              ]
+            ]
+          },
+          "fixtures": [
+            {
+              "side": "right",
+              "kind": "awning",
+              "width": 7.378211975625584,
+              "z": 2.58,
+              "depth": 1.25,
+              "x": 0,
+              "color": "redroof"
+            },
+            {
+              "side": "right",
+              "kind": "fascia",
+              "width": 7.0282119756255845,
+              "z": 2.94,
+              "depth": 0.8,
+              "x": 0,
+              "color": "wooddark",
+              "height": 0.13
+            },
+            {
+              "side": "right",
+              "kind": "posts",
+              "width": 5.4,
+              "z": 4.58,
+              "depth": 0.8,
+              "x": 0
+            }
+          ]
+        }
+      ],
+      "survey_id": "g873_m1513",
+      "visibility": "明瞭",
+      "height_m": 6.26,
+      "source_path": "data/manual/track_buildings.json#g873_m1513"
+    },
+    {
+      "id": "m03_g866_m1468",
+      "name": "白い柵の奥の家庭菜園",
+      "source_group": "houses",
+      "lat": 35.41463609112645,
+      "lon": 139.22897142305536,
+      "east_m": 42.8145,
+      "north_m": -119.1407,
+      "ground_m": -13.701,
+      "heading": 326.142,
+      "collision": false,
+      "preview_only": false,
+      "replaces": [
+        "g866_m1468"
+      ],
+      "source_photos": [
+        "south_cross",
+        "south_side"
+      ],
+      "basis": "古い建物外周の場所に低い畝と緑の作物を複数の撮影点で確認。作物の品種・株数は推定。",
+      "parts": [
+        {
+          "name": "低い畝と野菜の株",
+          "size_m": [
+            6.5,
+            4.8
+          ],
+          "eave_m": 0.26,
+          "rise_m": 0.02,
+          "shape": "garden_plot",
+          "wall": "woodboard",
+          "cover": "greenroof",
+          "offset_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_local_deg": 0,
+          "openings": {},
+          "fixtures": []
+        }
+      ],
+      "survey_id": "g866_m1468",
+      "visibility": "明瞭",
+      "category": "家庭菜園",
+      "height_m": 0.43,
+      "source_path": "data/manual/track_buildings.json#g866_m1468"
+    }
+  ],
+  "assessed_without_mesh": [
+    {
+      "id": "H03",
+      "reason": "旧外周は広い駐車場奥の高台。現在は低いブロック塀と背の低い目隠し。住宅の屋根は地理院にもなく、緑屋根は後ろのH01。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "h01",
+        "p110_right"
+      ],
+      "source": "data/manual/s2_minoge.json#/buildings/3"
+    },
+    {
+      "id": "H07",
+      "reason": "斜面の樹林に埋もれ、旧外周3.8 mほぼ全体が樹冠内。屋根・外壁の現況を識別できない。",
+      "visibility": "航空",
+      "photos": [
+        "p150_left",
+        "p110_left"
+      ],
+      "source": "data/manual/s2_minoge.json#/buildings/7"
+    },
+    {
+      "id": "H12",
+      "reason": "折り返し場の丸太造施設。川の手前、板葺き調の暗褐色屋根と三連のアーチ。M01制作対象。",
+      "visibility": "M01",
+      "photos": [
+        "p000_left",
+        "p025_left"
+      ],
+      "source": "data/manual/s2_minoge.json#/buildings/12"
+    },
+    {
+      "id": "g870_m1477",
+      "reason": "旧外周位置は県道際の白砂利の空地。中央に見えるベージュの2階建てはさらに奥の g855_m1482。",
+      "visibility": "更地",
+      "photos": [
+        "m150_left",
+        "south_side",
+        "south_cross"
+      ],
+      "source": "data/manual/track_buildings.json#g870_m1477"
+    },
+    {
+      "id": "g895_m1472",
+      "reason": "GSIの道路際の小区画。現在は網柵・草木の向こうにg901_m1479の白い妻が見える。別の上屋は確認できない。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "south_side_e",
+        "m150_right"
+      ],
+      "source": "data/manual/track_buildings.json#g895_m1472"
+    },
+    {
+      "id": "g900_m1464",
+      "reason": "2025年夏の県道からは切土・庭木・柵に隠れる。空中写真でも屋根が明瞭でない。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "m150_right",
+        "south_side_e"
+      ],
+      "source": "data/manual/track_buildings.json#g900_m1464"
+    },
+    {
+      "id": "g868_m1405",
+      "reason": "道路から5mの小区画。県道際は石壁・柵・樹木。H29の北西に重なる独立建物を確認できない。",
+      "visibility": "建物を確認できず",
+      "photos": [
+        "h29",
+        "m080_right",
+        "m080_f"
+      ],
+      "source": "data/manual/track_buildings.json#g868_m1405"
+    },
+    {
+      "id": "g688_m1322",
+      "reason": "境内の樹下。枝のすき間から屋根・壁を個別に確認できず。",
+      "visibility": "航空",
+      "photos": [
+        "p150_left"
+      ],
+      "source": "data/manual/track_buildings.json#g688_m1322"
+    }
+  ]
+}

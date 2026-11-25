@@ -1,0 +1,110 @@
+{
+  "id": "minoge_around",
+  "title": "蓑毛バス停の周辺住宅と庭・塀・柵",
+  "source": "minoge_around.blend",
+  "layout": "layout.json",
+  "unit": "m",
+  "axes": "X 真東、Y 真北、Z 上。方位はローカル+Yが向く真北から時計回りの角度（度）。",
+  "vertical_reference": "原点の地理院標高からの比高。敷地高は写真と標高からの推定。",
+  "generator": "blender_scripts/minoge_around.py",
+  "build_command": "/opt/homebrew/bin/blender -b --factory-startup --python-exit-code 1 --python blender_scripts/minoge_around.py",
+  "generator_inputs": [
+    "houses.json",
+    "road_reference.json",
+    "textures/",
+    "export/compare/minoge_bus/work/jobs_all.json"
+  ],
+  "source_dependencies": [
+    "blender_scripts/minoge_around_houses.py",
+    "blender_scripts/minoge_around_garden.py",
+    "blender_scripts/kominoge_around_houses.py",
+    "blender_scripts/kominoge_around_roadside.py",
+    ".agents/skills/japanese-house-kit/scripts/kit.py"
+  ],
+  "art": [
+    "textures/house_aqua.png",
+    "textures/house_blackdoor.png",
+    "textures/house_blacktile.png",
+    "textures/house_bluetile.png",
+    "textures/house_bluetin.png",
+    "textures/house_brickred.png",
+    "textures/house_brownmetal.png",
+    "textures/house_buff.png",
+    "textures/house_charcoalboard.png",
+    "textures/house_flakingplank.png",
+    "textures/house_graytile.png",
+    "textures/house_greenroof.png",
+    "textures/house_ivory.png",
+    "textures/house_khaki.png",
+    "textures/house_linen.png",
+    "textures/house_palerust.png",
+    "textures/house_pinkrender.png",
+    "textures/house_putty.png",
+    "textures/house_redroof.png",
+    "textures/house_reed.png",
+    "textures/house_rustsheet.png",
+    "textures/house_scaffold.png",
+    "textures/house_shuttershadow.png",
+    "textures/house_silvertin.png",
+    "textures/house_tealrail.png",
+    "textures/house_veg_leaf.png",
+    "textures/house_veg_shade.png",
+    "textures/house_weatherboard.png",
+    "textures/house_whiteplank.png",
+    "textures/house_wine.png",
+    "textures/house_woodboard.png",
+    "textures/house_wooddark.png",
+    "textures/m03_broadleaf.png",
+    "textures/m03_clip.png",
+    "textures/m03_crown.png",
+    "textures/m03_dark_stone.png",
+    "textures/m03_dark_stone_normal.png",
+    "textures/m03_garden_block.png",
+    "textures/m03_garden_block_normal.png",
+    "textures/m03_gate_clinker.png",
+    "textures/m03_gate_clinker_normal.png",
+    "textures/m03_green_mesh.png",
+    "textures/m03_mint_mesh.png",
+    "textures/m03_needles.png",
+    "textures/m03_rubble.png",
+    "textures/m03_rubble_normal.png",
+    "textures/m03_warm_stone.png",
+    "textures/m03_warm_stone_normal.png"
+  ],
+  "texture_sources": [
+    "export/compare/minoge_bus/around/work/m03_surfaces.py",
+    "assets/landmarks/minoge_around/garden_textures.py"
+  ],
+  "counts": {
+    "placements": 135,
+    "meshes": 161,
+    "triangles": 59402,
+    "preview_triangles": 70,
+    "packed_images": 48
+  },
+  "references": {
+    "objects": "export/compare/minoge_bus/around/objects_table.md",
+    "photos": "export/compare/minoge_bus/around/work/m03_shots.json",
+    "measured_corners": [
+      "export/compare/minoge_bus/around/work/m03_measured_house_corners.json",
+      "export/compare/minoge_bus/around/work/m03_fit_01_18_19.json",
+      "export/compare/minoge_bus/around/work/m03_south_east_gable_measure.json"
+    ],
+    "trees": "export/compare/minoge_bus/around/trees_table.json",
+    "aerial": "国土地理院 全国最新写真（シームレス）",
+    "shape_check": "export/compare/minoge_bus/around/work/check_m03.json",
+    "units": [
+      "https://www.mlit.go.jp/jutakukentiku/build/content/001608641.pdf#page=30",
+      "https://cad.ykkap.co.jp/downloads/file/housing/pdf/APW330_8.pdf#page=1"
+    ]
+  },
+  "integration_notes": [
+    "collisionは後工程に渡す意図。preview_onlyの擁壁面は材質と高さの見本。正式な地形はM02で作る。",
+    "旧蓑毛の建物は個別IDを持たないため、元配列の番号と元の外周を保存した。全体の建物表は既存IDを使用。",
+    "単体の制作元。ストリートビューの画素と空中写真は比較資料だけで使用。"
+  ],
+  "limitations": [
+    "窓・玄関が植栽や別棟に隠れる敷地は屋根を中心に簡略化。",
+    "現場の実測は行っていない。樹木の枝張りと草の種類、石の個々の形は推定。"
+  ]
+}

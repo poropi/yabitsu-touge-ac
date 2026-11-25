@@ -64,7 +64,7 @@ def in_bbox(triangles, bounds):
     return ((triangles.max(1) >= bounds[:2]) & (triangles.min(1) <= bounds[2:])).all(1)
 
 
-def clip_triangles(vertices, faces, cut):
+def clip_triangles(vertices, faces, cut, *, split_boundary=False):
     """Preserve old records verbatim and re-triangulate only pieces touching the cut."""
     xy = kn5_patch.world_vertices(vertices)[:, :2]
     triangles = xy[faces]
@@ -102,9 +102,17 @@ def clip_triangles(vertices, faces, cut):
                     pt = pt[::-1]
                 u, v = np.linalg.solve(basis, (pt - p[0]).T)
                 values = np.c_[1 - u - v, u, v] @ vertices[faces[index]]
+                # Original corners survive clipping. Preserve all eleven fields
+                # exactly, including tangents too small to survive interpolation.
+                out_idx, source_idx = np.nonzero((pt[:,None,:] == p[None,:,:]).all(axis=2))
+                values[out_idx] = vertices[faces[index, source_idx]]
                 added_vertices.append(values)
                 added_faces.append(np.arange(base, base + 3))
                 base += 3
+    if split_boundary:
+        return (faces[retained], np.concatenate(added_vertices) if added_vertices else vertices[:0],
+                {"untouched_triangles": int(retained.sum()), "clipped_triangles": clips,
+                 "removed_triangles": removed, "new_triangles": len(added_faces)})
     if base > 65535:
         raise ValueError(f"既存の部品が頂点番号の上限を超えました: {base}")
     result = np.concatenate([vertices, *added_vertices]).astype("<f4") if added_vertices else vertices
@@ -340,9 +348,10 @@ def roots_inside(flat, region):
         v, f = node.mesh(flat.data)
         xyz = kn5_patch.world_vertices(v)
         # Exported cards may duplicate each corner for normals and UVs.
-        _, corners = np.unique(np.round(xyz, 4), axis=0, return_inverse=True)
+        vertices, corners = np.unique(np.round(xyz, 4), axis=0, return_inverse=True)
         tri = corners[f]
-        graph = coo_matrix((np.ones(3 * len(f), dtype=bool), (tri.ravel(), np.roll(tri, 1, axis=1).ravel())))
+        graph = coo_matrix((np.ones(3 * len(f), dtype=bool), (tri.ravel(), np.roll(tri, 1, axis=1).ravel())),
+                           shape=(len(vertices), len(vertices)))
         count, labels = connected_components(graph, directed=False)
         ids = labels[corners]
         zlo = np.full(count, np.inf)
