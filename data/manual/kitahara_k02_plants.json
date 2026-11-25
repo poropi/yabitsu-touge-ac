@@ -1,0 +1,31 @@
+{
+  "basis": {
+    "aerial_photos": [
+      "export/compare/kitahara_goal/work/aerial_goal.jpg",
+      "export/compare/kitahara_goal/work/aerial_junction.jpg"
+    ],
+    "street_view_cameras": "export/compare/kitahara_goal/work/jobs_all.json",
+    "forest_context_url": "https://www.pref.kanagawa.jp/docs/f4y/03shinrin/seibi/keneirin.html",
+    "aerial_registration": "画像上に付いた全線距離の目印を既存の中心線に合わせた二次元一次式。ゴール側22点の最大残差0.28 m、交差点側19点の最大残差0.26 m。樹冠や枝の高さの推定誤差は別。",
+    "note": "株の位置・高さ・樹種は2025年7月の写真と地理院空中写真から推定。樹種は広葉・針葉の形態まで。視廊の折れ線は下草・樹冠を選別する範囲で、水際や構造物の測量線ではない。"
+  },
+  "lake_windows": [
+    {
+      "photos": ["kg_k02_R", "kg_k03_R", "kg_k04_R"],
+      "xy_m": [[1291, 9755], [1341, 9752], [1405, 9752], [1405, 9824], [1344, 9814], [1300, 9806], [1269, 9809], [1273, 9783]]
+    },
+    {
+      "photos": ["kg_k12_R", "kg_k13_R", "kg_k14_R"],
+      "xy_m": [[1208, 9896], [1225, 9901], [1242, 9906], [1273, 9919], [1330, 9944], [1325, 9990], [1270, 9954], [1235, 9934], [1199, 9912]]
+    }
+  ],
+  "timberyard_planting": {
+    "photos": ["kg_k22_R", "kg_k23_R", "kg_k24_b", "kg_k25_R"],
+    "tree_station_offset_height_m": [[29842.5, -7.5, 5.2], [29846.4, -7.2, 6.4], [29850.4, -8.3, 6.1], [29875.5, -7.7, 4.6]]
+  },
+  "conifer_grove": {
+    "photos": ["kg_k16_R", "kg_k17_R", "kg_k18_R", "kg_k19_R", "kg_k20_R", "kg_k21_R"],
+    "station_bounds_m": [29740, 29820],
+    "offset_bounds_m": [-32, -7]
+  }
+}

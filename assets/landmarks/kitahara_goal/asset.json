@@ -1,0 +1,117 @@
+{
+  "asset_id": "kitahara_goal",
+  "title": "宮ヶ瀬北原の橋・壁・道路設備",
+  "source": "kitahara_goal.blend",
+  "layout": "layout.json",
+  "generator": "blender_scripts/kitahara_goal.py",
+  "build_from_project_root": "/opt/homebrew/bin/blender -b --factory-startup --python-exit-code 1 --python blender_scripts/kitahara_goal.py",
+  "units": "m",
+  "axes": "X東・Y北・Z上。方位は北0度・時計回り。高さは模型外接範囲。",
+  "origin_latlon": [
+    35.51690319,
+    139.23233087
+  ],
+  "origin_elevation_m": 303.0110445893737,
+  "authoring_scope": "K01単体制作。コース正式版への適用・現地の路面と壁の統合は別工程。",
+  "groups": 82,
+  "comparison_only_groups": [
+    "wall_west_entry",
+    "wall_west_between",
+    "wall_east_between",
+    "wall_west_after",
+    "wall_west_middle",
+    "wall_west_end",
+    "wall_east_bridge_end",
+    "wall_east_yard_end"
+  ],
+  "wall_library": [
+    "K01 間知ブロック 単体",
+    "K01 間知積 標準・濃灰",
+    "K01 間知積 標準・苔",
+    "K01 間知積 標準・茶",
+    "K01 間知積 端部・切り下げ"
+  ],
+  "artwork": [
+    "artwork/arrow64.png",
+    "artwork/arrow70.png",
+    "artwork/button.png",
+    "artwork/end_rule.png",
+    "artwork/guide.png",
+    "artwork/nameplate.png",
+    "artwork/no_parking.png",
+    "artwork/place70.png",
+    "artwork/width_back.png",
+    "artwork/width_e.png",
+    "artwork/winding.png",
+    "bridge_bear_kana.png",
+    "bridge_bear_kana_stone.png",
+    "bridge_bear_name.png",
+    "bridge_bear_name_stone.png",
+    "bridge_brown.png",
+    "bridge_concrete.png",
+    "bridge_granite.png",
+    "bridge_masonry.png",
+    "bridge_mount_kana.png",
+    "bridge_mount_name.png",
+    "bridge_mount_partial.png",
+    "bridge_wire.png",
+    "rail_drum_faded.png",
+    "rail_striped.png",
+    "rail_worn.png",
+    "wall_brown.png",
+    "wall_gray.png",
+    "wall_moss.png",
+    "wall_relief.png",
+    "wall_wire_front.png",
+    "wall_wire_net.png"
+  ],
+  "artwork_generators": [
+    "blender_scripts/kitahara_goal_bridge_art.py",
+    "blender_scripts/kitahara_goal_wall_art.py",
+    "blender_scripts/kitahara_goal_rail_art.py",
+    "assets/landmarks/kitahara_goal/artwork/sign_faces.py"
+  ],
+  "reused": [
+    "r70_guardrail",
+    "r70_fence",
+    "r70_construction",
+    "r70_delineator",
+    "r70_road_signs",
+    "s1_signal_uehara",
+    "r70_lights",
+    "r70_utility_pole"
+  ],
+  "appearance": "自作画像と既存の自作部品を使用。参照写真は比較専用。画像データはblendに内蔵。",
+  "geometry": {
+    "unique_meshes": 318,
+    "unique_polygons": 14898,
+    "unique_triangles": 25544,
+    "expanded_polygons": 71154,
+    "expanded_triangles": 110930
+  },
+  "references": {
+    "神奈川県・橋梁点検一覧（PDF 10頁、597～599番）": "https://www.pref.kanagawa.jp/documents/114236/kyouryou_tenkenkekka.pdf#page=10",
+    "清川村統計要覧・県道の橋梁（冊子34頁、PDF 54頁）": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/5/r3toukeiyouran.pdf#page=54",
+    "コンクリート積みブロックの製品寸法": "https://www.takacon.jp/products",
+    "横浜市・間知ブロック積擁壁構造図4・水抜き管": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/kenko-iryo/byoin/nyusatsu/kibannseibi.files/0031_20250204.pdf",
+    "川崎市・メッシュフェンス H1200": "https://www.city.kawasaki.jp/530/cmsfiles/contents/0000071/71088/R05.22.kanrisisetsu_230401.pdf",
+    "JFE建材・車両用防護柵の断面と支柱間隔": "https://jfe-kenzai.co.jp/products/safety-barrier-for-vehicles/",
+    "NOK・ポストコーンの寸法例": "https://products.nokgrp.com/rubber-pole_basicinfo.html",
+    "キタムラ産業・丸型ドラムの寸法": "https://kitamuraindustry.co.jp/relays/download/29/825/4/2299/?file=%2Ffiles%2Flibs%2F2299%2F201909190316274585.pdf",
+    "道路標識、区画線及び道路標示に関する命令・別表第二": "https://laws.e-gov.go.jp/law/335M50004002003/",
+    "川崎市・交差道路標識118の2": "https://www.city.kawasaki.jp/980/cmsfiles/contents/0000086/86925/29.05.31machi1-%281%29.pdf",
+    "札幌市・灯器の仕様例": "https://www.city.sapporo.jp/kensetsu/doroiji/nyuusatu/r6nendo/documents/4siyousyo-kitanotrafficlight-koshin.pdf",
+    "国土地理院・全国最新写真": "https://maps.gsi.go.jp/#18/35.5178/139.2313/&base=seamlessphoto"
+  },
+  "field_references": [
+    "export/compare/kitahara_goal/work/jobs_all.json",
+    "export/compare/kitahara_goal/structures/work/bridge_shots.json",
+    "export/compare/kitahara_goal/structures/work/sign_shots.json",
+    "export/compare/kitahara_goal/structures/work/rail_drum_shots.json"
+  ],
+  "limitations": [
+    "熊野橋の欄干材、各部材の型番・小字・不可視の裏面は写真の範囲で推定。",
+    "道沿いの壁8区間は比較用。現地の確定配置にはK02の設置線と標高を使う。",
+    "60 FPSは設計目標。ゲームPCでのフレームレート測定は未実施。"
+  ]
+}

@@ -1,0 +1,1685 @@
+{
+  "origin_latlon": [
+    35.51690319,
+    139.23233087
+  ],
+  "origin_elevation_m": 303.0110445893737,
+  "axes": "X東・Y北・Z上。方位は北0度・時計回り。高さは模型外接範囲。",
+  "objects": [
+    {
+      "id": "rail_entry_left",
+      "label": "山の神橋手前・山側の防護柵",
+      "station_m": 29510.588,
+      "lat": 35.515714483,
+      "lon": 139.232878054,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k00_L, k01_L。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.912,
+      "anchor_elevation_m": 302.444,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "rail_after_first_left",
+      "label": "山の神橋先・山側の防護柵",
+      "station_m": 29579.839,
+      "lat": 35.516308381,
+      "lon": 139.23264463,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k05_L, k06_L。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.958,
+      "anchor_elevation_m": 302.788,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "rail_after_first_right",
+      "label": "山の神橋先・歩道の防護柵",
+      "station_m": 29582.861,
+      "lat": 35.516357202,
+      "lon": 139.232719055,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k05_f, k06_R, k07_R。撮影高1.90 mから支持点を読取り。",
+      "height_m": 1.051,
+      "anchor_elevation_m": 302.938,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "rail_after_first_fence",
+      "label": "山の神橋先・湖側の縦格子",
+      "station_m": 29581.649,
+      "lat": 35.516351764,
+      "lon": 139.232741511,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k05_R, k06_R, k07_R。撮影高1.90 mから支持点を読取り。",
+      "height_m": 1.285,
+      "anchor_elevation_m": 302.93,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "rail_before_second_left",
+      "label": "熊野橋札掛側・壁の切れ目の防護柵",
+      "station_m": 29660.617,
+      "lat": 35.516932593,
+      "lon": 139.232251796,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k10_L, k11_L。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.91,
+      "anchor_elevation_m": 302.987,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "rail_notch_left",
+      "label": "熊野橋先・山側の沢口の防護柵",
+      "station_m": 29757.274,
+      "lat": 35.517384204,
+      "lon": 139.231332502,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k17_L。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.904,
+      "anchor_elevation_m": 302.425,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "rail_after_second_right",
+      "label": "熊野橋先・曲がり角の防護柵",
+      "station_m": 29742.218,
+      "lat": 35.517373476,
+      "lon": 139.23153268,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k16_R, k17_R, k18_R, k18_f。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.992,
+      "anchor_elevation_m": 302.62,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "rail_after_second_fence",
+      "label": "熊野橋先・曲がり角の縦格子",
+      "station_m": 29739.288,
+      "lat": 35.517378453,
+      "lon": 139.231575716,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k16_R, k17_R, k18_R, k18_f。撮影高1.90 mから支持点を読取り。",
+      "height_m": 1.218,
+      "anchor_elevation_m": 302.636,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "rail_before_yard_right",
+      "label": "製材所手前・歩道の防護柵",
+      "station_m": 29791.04,
+      "lat": 35.517709435,
+      "lon": 139.231272048,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k19_R, k20_R, k21_R。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.945,
+      "anchor_elevation_m": 302.501,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "rail_before_yard_fence",
+      "label": "製材所手前・歩道の縦格子",
+      "station_m": 29788.669,
+      "lat": 35.517692731,
+      "lon": 139.231303566,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k19_R, k20_R, k21_R。撮影高1.90 mから支持点を読取り。",
+      "height_m": 1.168,
+      "anchor_elevation_m": 302.504,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "rail_junction_left",
+      "label": "交差点手前・山側の防護柵",
+      "station_m": 29888.63,
+      "lat": 35.518564357,
+      "lon": 139.231026433,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k26_L。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.977,
+      "anchor_elevation_m": 301.786,
+      "base_offset_from_road_m": 0.1
+    },
+    {
+      "id": "rail_junction_right",
+      "label": "交差点手前・錆と反射帯の防護柵",
+      "station_m": 29888.803,
+      "lat": 35.518581822,
+      "lon": 139.23111289,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k26_R, k26_f。撮影高1.90 mから支持点を読取り。",
+      "height_m": 1.043,
+      "anchor_elevation_m": 301.824,
+      "base_offset_from_road_m": 0.14
+    },
+    {
+      "id": "rail_r64_west",
+      "label": "県道64号・山側の短い防護柵",
+      "station_m": 29903.087,
+      "lat": 35.518643652,
+      "lon": 139.230847957,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k27_L。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.907,
+      "anchor_elevation_m": 301.61,
+      "base_offset_from_road_m": 0.08
+    },
+    {
+      "id": "rail_r64_east",
+      "label": "県道64号・東の奥の防護柵",
+      "station_m": 29907.9,
+      "lat": 35.519155014,
+      "lon": 139.231377172,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "写真 k27_R。撮影高1.90 mから支持点を読取り。",
+      "height_m": 0.895,
+      "anchor_elevation_m": 301.531,
+      "base_offset_from_road_m": 0.05
+    },
+    {
+      "id": "cone_first_in",
+      "label": "山の神橋入口の三角コーン",
+      "station_m": 29516.562,
+      "lat": 35.515764087,
+      "lon": 139.232851315,
+      "heading_deg": 342.854,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k01_Lで根元を読取。",
+      "height_m": 0.685,
+      "anchor_elevation_m": 302.475,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "cone_first_out",
+      "label": "山の神橋出口の三角コーン",
+      "station_m": 29579.25,
+      "lat": 35.516301954,
+      "lon": 139.23264153,
+      "heading_deg": 342.182,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k05_Lで根元を読取。",
+      "height_m": 0.685,
+      "anchor_elevation_m": 302.784,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "cone_yard",
+      "label": "工場手前・斜面の裾の三角コーン",
+      "station_m": 29824.042,
+      "lat": 35.51800599,
+      "lon": 139.231264318,
+      "heading_deg": 352.464,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21_fで根元を読取。",
+      "height_m": 0.7,
+      "anchor_elevation_m": 302.387,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "cone_jct",
+      "label": "交差点手前の三角コーン",
+      "station_m": 29887.141,
+      "lat": 35.518551373,
+      "lon": 139.23103056,
+      "heading_deg": 347.15,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k26_Lで根元を読取。",
+      "height_m": 0.685,
+      "anchor_elevation_m": 301.782,
+      "base_offset_from_road_m": 0.08
+    },
+    {
+      "id": "drum_south",
+      "label": "歩道の赤白の緩衝ドラム",
+      "station_m": 29816.536,
+      "lat": 35.517933263,
+      "lon": 139.231219843,
+      "heading_deg": 352.191,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21_fで根元を読取。",
+      "height_m": 0.823,
+      "anchor_elevation_m": 302.427,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "orange_post_01",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29898.987,
+      "lat": 35.518641346,
+      "lon": 139.230967617,
+      "heading_deg": 341.916,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_bで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.633,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "orange_post_02",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29901.589,
+      "lat": 35.518657751,
+      "lon": 139.230940653,
+      "heading_deg": 340.597,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_bで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.605,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "orange_post_03",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29903.691,
+      "lat": 35.518662865,
+      "lon": 139.230892208,
+      "heading_deg": 339.533,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_bで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.583,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "orange_post_04",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29903.607,
+      "lat": 35.518654808,
+      "lon": 139.230868376,
+      "heading_deg": 339.575,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_bで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.584,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "orange_post_05",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29907.9,
+      "lat": 35.518803452,
+      "lon": 139.231090413,
+      "heading_deg": 337.4,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_Rで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.541,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "orange_post_06",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29907.9,
+      "lat": 35.518782473,
+      "lon": 139.231089341,
+      "heading_deg": 337.4,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_Rで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.541,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "orange_post_07",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29906.2,
+      "lat": 35.518744017,
+      "lon": 139.231080367,
+      "heading_deg": 338.262,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_Rで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.558,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "orange_post_08",
+      "label": "交差点のだいだい色のポール",
+      "station_m": 29903.635,
+      "lat": 35.518723502,
+      "lon": 139.231092699,
+      "heading_deg": 339.561,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k27_Rで根元を読取。",
+      "height_m": 0.78,
+      "anchor_elevation_m": 301.584,
+      "base_offset_from_road_m": 0.06
+    },
+    {
+      "id": "drum_sign_a",
+      "label": "注意標識脇・黄縁が広く退色したドラム",
+      "station_m": 29824.709,
+      "lat": 35.518002819,
+      "lon": 139.231209849,
+      "heading_deg": 352.482,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21・k22の拡大写真 rail_drum_shots.json。注意標識の根元を基準に相対位置を推定。",
+      "height_m": 0.823,
+      "anchor_elevation_m": 302.383,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "drum_sign_b",
+      "label": "注意標識脇・外側の赤白ドラム",
+      "station_m": 29824.709,
+      "lat": 35.518007016,
+      "lon": 139.231216733,
+      "heading_deg": 352.482,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21・k22の拡大写真 rail_drum_shots.json。注意標識の根元を基準に相対位置を推定。",
+      "height_m": 0.823,
+      "anchor_elevation_m": 302.383,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "drum_sign_c",
+      "label": "注意標識脇・奥の赤白ドラム",
+      "station_m": 29824.709,
+      "lat": 35.518009342,
+      "lon": 139.231208796,
+      "heading_deg": 352.482,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21・k22の拡大写真 rail_drum_shots.json。注意標識の根元を基準に相対位置を推定。",
+      "height_m": 0.823,
+      "anchor_elevation_m": 302.383,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "cone_sign_standing",
+      "label": "注意標識前・直立した縞のコーン",
+      "station_m": 29824.709,
+      "lat": 35.518001196,
+      "lon": 139.231217561,
+      "heading_deg": 352.482,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21・k22の拡大写真 rail_drum_shots.json。注意標識の根元を基準に相対位置を推定。",
+      "height_m": 0.588,
+      "anchor_elevation_m": 302.383,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "cone_sign_side",
+      "label": "注意標識前・横倒しの縞のコーン",
+      "station_m": 29824.709,
+      "lat": 35.517998668,
+      "lon": 139.231209296,
+      "heading_deg": 352.482,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21・k22の拡大写真 rail_drum_shots.json。注意標識の根元を基準に相対位置を推定。",
+      "height_m": 0.452,
+      "anchor_elevation_m": 302.383,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "sign_foot_weight",
+      "label": "注意標識前・緑の重し",
+      "station_m": 29824.709,
+      "lat": 35.518000146,
+      "lon": 139.231213727,
+      "heading_deg": 352.482,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k21・k22の拡大写真 rail_drum_shots.json。注意標識の根元を基準に相対位置を推定。",
+      "height_m": 0.278,
+      "anchor_elevation_m": 302.383,
+      "base_offset_from_road_m": 0.13
+    },
+    {
+      "id": "mount_l_bridge",
+      "label": "山の神橋・山側",
+      "station_m": 29519.18,
+      "lat": 35.5157866,
+      "lon": 139.2328438,
+      "heading_deg": 342.591,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_bridges.json / osm_id 131561916（該当側の欄干・親柱）"
+      ],
+      "placement": "配置候補",
+      "note": "端の親柱を実撮影位置3か所ずつから推定。",
+      "height_m": 1.731,
+      "anchor_elevation_m": 302.487,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "mount_r_bridge",
+      "label": "山の神橋・湖側",
+      "station_m": 29518.99,
+      "lat": 35.5158107,
+      "lon": 139.2329426,
+      "heading_deg": 342.1,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_bridges.json / osm_id 131561916（該当側の欄干・親柱）"
+      ],
+      "placement": "配置候補",
+      "note": "端の親柱を実撮影位置3か所ずつから推定。",
+      "height_m": 1.736,
+      "anchor_elevation_m": 302.486,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "bear_l_bridge",
+      "label": "熊野橋・山側",
+      "station_m": 29667.63,
+      "lat": 35.5169682,
+      "lon": 139.2321882,
+      "heading_deg": 300.478,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_bridges.json / osm_id 131561911（該当側の欄干・親柱）"
+      ],
+      "placement": "配置候補",
+      "note": "端の親柱を実撮影位置3か所ずつから推定。",
+      "height_m": 1.494,
+      "anchor_elevation_m": 302.959,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "bear_r_bridge",
+      "label": "熊野橋・湖側",
+      "station_m": 29668.08,
+      "lat": 35.5170312,
+      "lon": 139.2322346,
+      "heading_deg": 300.745,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_bridges.json / osm_id 131561911（該当側の欄干・親柱）"
+      ],
+      "placement": "配置候補",
+      "note": "端の親柱を実撮影位置3か所ずつから推定。",
+      "height_m": 1.49,
+      "anchor_elevation_m": 302.957,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "bear_r_bridge_outer",
+      "label": "熊野橋側道橋・湖側の欄干と歩道",
+      "station_m": 29668.08,
+      "lat": 35.517047037,
+      "lon": 139.232254866,
+      "heading_deg": 300.745,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "端の親柱を実撮影位置3か所ずつから推定。外側は側道橋の幅を写真から推定。",
+      "height_m": 1.643,
+      "anchor_elevation_m": 302.957,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "mount_mesh_south",
+      "label": "山の神橋・札掛側の白い網付き柵",
+      "station_m": 29502.9,
+      "lat": 35.515676246,
+      "lon": 139.233016898,
+      "heading_deg": 335.686,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "札掛側は依頼区間始点から。金網の高さ・幅・さびた継手は写真推定。",
+      "height_m": 1.237,
+      "anchor_elevation_m": 302.398,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "mount_mesh_north",
+      "label": "山の神橋・北原側の白い網付き柵",
+      "station_m": 29577.0,
+      "lat": 35.51631127,
+      "lon": 139.23274618,
+      "heading_deg": 342.957,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "札掛側は依頼区間始点から。金網の高さ・幅・さびた継手は写真推定。",
+      "height_m": 1.182,
+      "anchor_elevation_m": 302.77,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "mount_approach_light",
+      "label": "山の神橋手前の照明柱と箱",
+      "station_m": 29503.25,
+      "lat": 35.51567286,
+      "lon": 139.23298723,
+      "heading_deg": 343.386,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k00_b と k01_b の同じ照明柱。箱を別柱にはしない。",
+      "height_m": 7.562,
+      "anchor_elevation_m": 302.4,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_west_entry",
+      "label": "左・最初の橋の手前",
+      "station_m": 29502.9,
+      "lat": 35.515636084,
+      "lon": 139.232911125,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 343.984,
+      "wall_footline": [
+        {
+          "lat": 35.515636084,
+          "lon": 139.232911125,
+          "wall_height_m": 1.957,
+          "ground_elevation_m": 302.398
+        },
+        {
+          "lat": 35.515682979,
+          "lon": 139.232894661,
+          "wall_height_m": 1.989,
+          "ground_elevation_m": 302.423
+        },
+        {
+          "lat": 35.5157045,
+          "lon": 139.232885964,
+          "wall_height_m": 1.625,
+          "ground_elevation_m": 302.437
+        }
+      ],
+      "height_m": 2.014,
+      "anchor_elevation_m": 302.398,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_west_between",
+      "label": "左・橋と橋の間",
+      "station_m": 29583.469,
+      "lat": 35.516340083,
+      "lon": 139.232634403,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 343.991,
+      "wall_footline": [
+        {
+          "lat": 35.516340083,
+          "lon": 139.232634403,
+          "wall_height_m": 0.867,
+          "ground_elevation_m": 302.812
+        },
+        {
+          "lat": 35.516383032,
+          "lon": 139.232619331,
+          "wall_height_m": 1.957,
+          "ground_elevation_m": 302.845
+        },
+        {
+          "lat": 35.516576875,
+          "lon": 139.232539107,
+          "wall_height_m": 1.926,
+          "ground_elevation_m": 302.974
+        },
+        {
+          "lat": 35.516651778,
+          "lon": 139.232507742,
+          "wall_height_m": 1.84,
+          "ground_elevation_m": 303.006
+        },
+        {
+          "lat": 35.516756181,
+          "lon": 139.232449513,
+          "wall_height_m": 1.772,
+          "ground_elevation_m": 303.03
+        },
+        {
+          "lat": 35.516905642,
+          "lon": 139.232295988,
+          "wall_height_m": 1.821,
+          "ground_elevation_m": 303.004
+        },
+        {
+          "lat": 35.516946233,
+          "lon": 139.232220013,
+          "wall_height_m": 1.833,
+          "ground_elevation_m": 302.975
+        }
+      ],
+      "height_m": 2.087,
+      "anchor_elevation_m": 302.812,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_east_between",
+      "label": "右・橋と橋の間",
+      "station_m": 29613.495,
+      "lat": 35.516624387,
+      "lon": 139.232626453,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 336.541,
+      "wall_footline": [
+        {
+          "lat": 35.516624387,
+          "lon": 139.232626453,
+          "wall_height_m": 0.115,
+          "ground_elevation_m": 302.984
+        },
+        {
+          "lat": 35.516637081,
+          "lon": 139.232619715,
+          "wall_height_m": 2.082,
+          "ground_elevation_m": 302.99
+        },
+        {
+          "lat": 35.516682492,
+          "lon": 139.232599336,
+          "wall_height_m": 2.229,
+          "ground_elevation_m": 303.008
+        },
+        {
+          "lat": 35.516802749,
+          "lon": 139.232533322,
+          "wall_height_m": 2.153,
+          "ground_elevation_m": 303.031
+        },
+        {
+          "lat": 35.516965749,
+          "lon": 139.232366487,
+          "wall_height_m": 2.229,
+          "ground_elevation_m": 303.007
+        },
+        {
+          "lat": 35.516992913,
+          "lon": 139.232334683,
+          "wall_height_m": 2.099,
+          "ground_elevation_m": 302.994
+        }
+      ],
+      "height_m": 2.253,
+      "anchor_elevation_m": 302.984,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_west_after",
+      "label": "左・格子の橋から通路まで",
+      "station_m": 29721.895,
+      "lat": 35.517210962,
+      "lon": 139.231671414,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 300.289,
+      "wall_footline": [
+        {
+          "lat": 35.517210962,
+          "lon": 139.231671414,
+          "wall_height_m": 1.802,
+          "ground_elevation_m": 302.619
+        },
+        {
+          "lat": 35.517259281,
+          "lon": 139.231570236,
+          "wall_height_m": 2.02,
+          "ground_elevation_m": 302.549
+        },
+        {
+          "lat": 35.517304271,
+          "lon": 139.231482316,
+          "wall_height_m": 1.975,
+          "ground_elevation_m": 302.493
+        },
+        {
+          "lat": 35.517400324,
+          "lon": 139.231350691,
+          "wall_height_m": 1.799,
+          "ground_elevation_m": 302.425
+        }
+      ],
+      "height_m": 2.144,
+      "anchor_elevation_m": 302.619,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_west_middle",
+      "label": "左・通路の先",
+      "station_m": 29761.877,
+      "lat": 35.517440147,
+      "lon": 139.23130794,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 329.355,
+      "wall_footline": [
+        {
+          "lat": 35.517440147,
+          "lon": 139.23130794,
+          "wall_height_m": 1.796,
+          "ground_elevation_m": 302.411
+        },
+        {
+          "lat": 35.517505472,
+          "lon": 139.231260605,
+          "wall_height_m": 2.37,
+          "ground_elevation_m": 302.395
+        },
+        {
+          "lat": 35.51767331,
+          "lon": 139.231180046,
+          "wall_height_m": 2.219,
+          "ground_elevation_m": 302.374
+        },
+        {
+          "lat": 35.517759752,
+          "lon": 139.231163863,
+          "wall_height_m": 2.187,
+          "ground_elevation_m": 302.359
+        },
+        {
+          "lat": 35.517882019,
+          "lon": 139.231148591,
+          "wall_height_m": 1.986,
+          "ground_elevation_m": 302.318
+        },
+        {
+          "lat": 35.518081556,
+          "lon": 139.231111563,
+          "wall_height_m": 1.917,
+          "ground_elevation_m": 302.191
+        },
+        {
+          "lat": 35.518164688,
+          "lon": 139.231096303,
+          "wall_height_m": 1.866,
+          "ground_elevation_m": 302.121
+        },
+        {
+          "lat": 35.518335424,
+          "lon": 139.231066752,
+          "wall_height_m": 1.849,
+          "ground_elevation_m": 301.955
+        }
+      ],
+      "height_m": 2.81,
+      "anchor_elevation_m": 302.411,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "wall_west_end",
+      "label": "左・交差点手前",
+      "station_m": 29862.68,
+      "lat": 35.518335424,
+      "lon": 139.231066752,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 352.763,
+      "wall_footline": [
+        {
+          "lat": 35.518335424,
+          "lon": 139.231066752,
+          "wall_height_m": 1.849,
+          "ground_elevation_m": 301.955
+        },
+        {
+          "lat": 35.518380517,
+          "lon": 139.231059748,
+          "wall_height_m": 3.334,
+          "ground_elevation_m": 301.906
+        },
+        {
+          "lat": 35.518505934,
+          "lon": 139.231036899,
+          "wall_height_m": 3.088,
+          "ground_elevation_m": 301.757
+        },
+        {
+          "lat": 35.518585965,
+          "lon": 139.231011824,
+          "wall_height_m": 2.952,
+          "ground_elevation_m": 301.657
+        },
+        {
+          "lat": 35.51862259,
+          "lon": 139.230997334,
+          "wall_height_m": 1.568,
+          "ground_elevation_m": 301.605
+        }
+      ],
+      "height_m": 3.635,
+      "anchor_elevation_m": 301.955,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "wall_east_bridge_end",
+      "label": "右・格子の橋の先の切り下げ",
+      "station_m": 29719.44,
+      "lat": 35.517295221,
+      "lon": 139.231766251,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 295.014,
+      "wall_footline": [
+        {
+          "lat": 35.517295221,
+          "lon": 139.231766251,
+          "wall_height_m": 0.115,
+          "ground_elevation_m": 302.636
+        },
+        {
+          "lat": 35.517305465,
+          "lon": 139.231739399,
+          "wall_height_m": 3.831,
+          "ground_elevation_m": 302.617
+        },
+        {
+          "lat": 35.517315295,
+          "lon": 139.231711103,
+          "wall_height_m": 4.924,
+          "ground_elevation_m": 302.598
+        },
+        {
+          "lat": 35.517320407,
+          "lon": 139.231702735,
+          "wall_height_m": 5.349,
+          "ground_elevation_m": 302.592
+        },
+        {
+          "lat": 35.517340085,
+          "lon": 139.231665389,
+          "wall_height_m": 5.554,
+          "ground_elevation_m": 302.563
+        },
+        {
+          "lat": 35.517352038,
+          "lon": 139.23164335,
+          "wall_height_m": 5.641,
+          "ground_elevation_m": 302.547
+        },
+        {
+          "lat": 35.517368196,
+          "lon": 139.231612039,
+          "wall_height_m": 3.809,
+          "ground_elevation_m": 302.526
+        },
+        {
+          "lat": 35.517383328,
+          "lon": 139.231582047,
+          "wall_height_m": 1.952,
+          "ground_elevation_m": 302.507
+        },
+        {
+          "lat": 35.517400315,
+          "lon": 139.231559389,
+          "wall_height_m": 0.198,
+          "ground_elevation_m": 302.492
+        }
+      ],
+      "height_m": 5.696,
+      "anchor_elevation_m": 302.636,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "wall_east_yard_end",
+      "label": "右・製材所側の切り下げ",
+      "station_m": 29811.005,
+      "lat": 35.51789003,
+      "lon": 139.231277365,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "比較専用・K02で決定",
+      "note": "比較用の形。K02で裾の線と各節点の高さを確定する。",
+      "wall_tangent_heading_deg": 357.146,
+      "wall_footline": [
+        {
+          "lat": 35.51789003,
+          "lon": 139.231277365,
+          "wall_height_m": 0.115,
+          "ground_elevation_m": 302.321
+        },
+        {
+          "lat": 35.517930348,
+          "lon": 139.231274907,
+          "wall_height_m": 3.151,
+          "ground_elevation_m": 302.302
+        },
+        {
+          "lat": 35.517942383,
+          "lon": 139.231268312,
+          "wall_height_m": 3.672,
+          "ground_elevation_m": 302.295
+        },
+        {
+          "lat": 35.517958486,
+          "lon": 139.23126685,
+          "wall_height_m": 2.74,
+          "ground_elevation_m": 302.286
+        },
+        {
+          "lat": 35.518032475,
+          "lon": 139.231247069,
+          "wall_height_m": 1.332,
+          "ground_elevation_m": 302.238
+        }
+      ],
+      "height_m": 3.73,
+      "anchor_elevation_m": 302.321,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_junction_front",
+      "label": "県道64号・交差点正面の石積み",
+      "station_m": 29907.9,
+      "lat": 35.518647498,
+      "lon": 139.230579007,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json#/objects/0"
+      ],
+      "placement": "配置候補",
+      "note": "歩道外の壁と旧柵を一括で差替。背の高い緑の網は後方で別に立つ。",
+      "wall_tangent_heading_deg": 60.764,
+      "wall_footline": [
+        {
+          "lat": 35.518647498,
+          "lon": 139.230579007,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.518679898,
+          "lon": 139.230649807,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.518720498,
+          "lon": 139.230738307,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.518757498,
+          "lon": 139.230800307,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.518800298,
+          "lon": 139.230870507,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.518825164,
+          "lon": 139.230906001,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.518877702,
+          "lon": 139.230977091,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.518949902,
+          "lon": 139.231050791,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.519024102,
+          "lon": 139.231117991,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.519108602,
+          "lon": 139.231169491,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.519206802,
+          "lon": 139.231224091,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.519294002,
+          "lon": 139.231265291,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        },
+        {
+          "lat": 35.519372302,
+          "lon": 139.231290191,
+          "wall_height_m": 2.04,
+          "ground_elevation_m": 301.481
+        }
+      ],
+      "height_m": 2.04,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_front_fence",
+      "label": "壁の上の白い支柱と細い金網",
+      "station_m": 29907.9,
+      "lat": 35.518647498,
+      "lon": 139.230579007,
+      "heading_deg": 0.0,
+      "collision": false,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "壁の笠の上。旧柵は wall_junction_front と一緒に差し替える。",
+      "height_m": 1.17,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "wall_sports_net",
+      "label": "交差点奥・緑の防球網",
+      "station_m": 29907.9,
+      "lat": 35.518885841,
+      "lon": 139.230884828,
+      "heading_deg": 0.0,
+      "collision": false,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "k26_fとk27_fの緑の支柱上端6本を対応させて交会。草地の奥行と地盤高は推定。",
+      "posts": [
+        {
+          "lat": 35.518885841,
+          "lon": 139.230884828
+        },
+        {
+          "lat": 35.518902321,
+          "lon": 139.230911127
+        },
+        {
+          "lat": 35.518921764,
+          "lon": 139.230934356
+        },
+        {
+          "lat": 35.518940912,
+          "lon": 139.230957571
+        },
+        {
+          "lat": 35.518960822,
+          "lon": 139.230980104
+        },
+        {
+          "lat": 35.518982779,
+          "lon": 139.231003761
+        }
+      ],
+      "height_m": 5.932,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_left40",
+      "label": "最高速度40 km/h",
+      "station_m": 29585.007,
+      "lat": 35.516352261,
+      "lon": 139.232625455,
+      "heading_deg": 342.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.5,
+      "anchor_elevation_m": 302.822,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_right40",
+      "label": "最高速度40 km/h",
+      "station_m": 29618.414,
+      "lat": 35.516655444,
+      "lon": 139.232571379,
+      "heading_deg": 162.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.5,
+      "anchor_elevation_m": 303.002,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_rightbend",
+      "label": "右方屈曲の注意標識",
+      "station_m": 29579.92,
+      "lat": 35.516335,
+      "lon": 139.232740201,
+      "heading_deg": 162.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.518,
+      "anchor_elevation_m": 302.789,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_leftwinding",
+      "label": "連続した曲がりの注意標識",
+      "station_m": 29586.335,
+      "lat": 35.516363449,
+      "lon": 139.232620191,
+      "heading_deg": 342.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.518,
+      "anchor_elevation_m": 302.831,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_laterwinding",
+      "label": "連続した曲がりの注意標識",
+      "station_m": 29824.709,
+      "lat": 35.518006199,
+      "lon": 139.231212528,
+      "heading_deg": 172.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.518,
+      "anchor_elevation_m": 302.253,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_marker70",
+      "label": "県道70号と清川村宮ヶ瀬の補助板",
+      "station_m": 29877.9,
+      "lat": 35.518483316,
+      "lon": 139.231140166,
+      "heading_deg": 170.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 3.3,
+      "anchor_elevation_m": 301.802,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_uturn_e",
+      "label": "転回禁止の丸標識",
+      "station_m": 29892.9,
+      "lat": 35.518620466,
+      "lon": 139.2311027,
+      "heading_deg": 167.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.5,
+      "anchor_elevation_m": 301.639,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_uturn_w",
+      "label": "転回禁止の丸標識",
+      "station_m": 29895.249,
+      "lat": 35.518616223,
+      "lon": 139.231001277,
+      "heading_deg": 347.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 3.08,
+      "anchor_elevation_m": 301.613,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_park64",
+      "label": "県道64号西側の駐車禁止",
+      "station_m": 29901.544,
+      "lat": 35.518600979,
+      "lon": 139.230755957,
+      "heading_deg": 237.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.5,
+      "anchor_elevation_m": 301.546,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_front64",
+      "label": "県道64号の交差道路標識",
+      "station_m": 29907.9,
+      "lat": 35.518799542,
+      "lon": 139.230914392,
+      "heading_deg": 338.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.735,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_route_stack_e",
+      "label": "県道64号の交差道路標識と下段の70号",
+      "station_m": 29907.9,
+      "lat": 35.518764921,
+      "lon": 139.231061837,
+      "heading_deg": 326.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json:pole_signs[2]"
+      ],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.735,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_route_stack_w",
+      "label": "県道64号の交差道路標識と下段の70号",
+      "station_m": 29903.863,
+      "lat": 35.518672914,
+      "lon": 139.23091978,
+      "heading_deg": 326.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 2.735,
+      "anchor_elevation_m": 301.521,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_guide",
+      "label": "青い案内標識と橙色の幅員注意板（裏表）",
+      "station_m": 29860.652,
+      "lat": 35.518316966,
+      "lon": 139.231066579,
+      "heading_deg": 353.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 7.49,
+      "anchor_elevation_m": 301.974,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_width_e",
+      "label": "交差点入口のヤビツ峠方面注意標識",
+      "station_m": 29906.486,
+      "lat": 35.518732414,
+      "lon": 139.231033441,
+      "heading_deg": 330.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json:objects[2]"
+      ],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 3.51,
+      "anchor_elevation_m": 301.495,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_width_w",
+      "label": "交差点入口のヤビツ峠方面注意標識",
+      "station_m": 29895.557,
+      "lat": 35.518619416,
+      "lon": 139.231002178,
+      "heading_deg": 341.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 1.45,
+      "anchor_elevation_m": 301.61,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_lamp_bridge",
+      "label": "曲がり腕の道路照明",
+      "station_m": 29666.717,
+      "lat": 35.51702459,
+      "lon": 139.232253204,
+      "heading_deg": 55.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 7.47,
+      "anchor_elevation_m": 302.963,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_lamp_curve",
+      "label": "曲がり腕の道路照明",
+      "station_m": 29751.942,
+      "lat": 35.517368497,
+      "lon": 139.231393027,
+      "heading_deg": 220.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 7.769,
+      "anchor_elevation_m": 302.444,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_lamp_junction",
+      "label": "曲がり腕の道路照明（橙色の灯具）",
+      "station_m": 29900.317,
+      "lat": 35.518690343,
+      "lon": 139.231086966,
+      "heading_deg": 80.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 8.217,
+      "anchor_elevation_m": 301.559,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_utility_w",
+      "label": "交差点手前の電柱",
+      "station_m": 29895.557,
+      "lat": 35.518619416,
+      "lon": 139.231002178,
+      "heading_deg": 345.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 10.0,
+      "anchor_elevation_m": 301.61,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_utility_e",
+      "label": "交差点手前の電柱",
+      "station_m": 29890.911,
+      "lat": 35.518603537,
+      "lon": 139.231125202,
+      "heading_deg": 345.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 10.0,
+      "anchor_elevation_m": 301.661,
+      "base_offset_from_road_m": -0.0
+    },
+    {
+      "id": "sign_power_mill",
+      "label": "青案内板の向かいの電柱",
+      "station_m": 29850.873,
+      "lat": 35.518241044,
+      "lon": 139.231187119,
+      "heading_deg": 140.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 10.0,
+      "anchor_elevation_m": 302.181,
+      "base_offset_from_road_m": 0.12
+    },
+    {
+      "id": "sign_power_north_w",
+      "label": "交差点正面・擁壁の上の電柱",
+      "station_m": 29907.9,
+      "lat": 35.518829982,
+      "lon": 139.230899906,
+      "heading_deg": 140.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 10.0,
+      "anchor_elevation_m": 303.701,
+      "base_offset_from_road_m": 2.22
+    },
+    {
+      "id": "sign_power_north_mid",
+      "label": "擁壁の奥の細い柱",
+      "station_m": 29907.9,
+      "lat": 35.518902804,
+      "lon": 139.23096643,
+      "heading_deg": 140.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 6.2,
+      "anchor_elevation_m": 303.701,
+      "base_offset_from_road_m": 2.22
+    },
+    {
+      "id": "sign_power_north_e",
+      "label": "県道64号東側の配電柱",
+      "station_m": 29907.9,
+      "lat": 35.518903451,
+      "lon": 139.231019953,
+      "heading_deg": 140.0,
+      "collision": true,
+      "replaces": [],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 10.0,
+      "anchor_elevation_m": 301.581,
+      "base_offset_from_road_m": 0.1
+    },
+    {
+      "id": "sign_signal_center",
+      "label": "交差点の信号柱・正面中央",
+      "station_m": 29907.9,
+      "lat": 35.518826012,
+      "lon": 139.230943073,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json:crossings[2] → town.signals() の仮灯器だけ",
+        "data/manual/s5_kitahara.json:signal_plate の当該方向",
+        "data/manual/kitahara_poles.json:poles[0] の交差点内の仮しま柱"
+      ],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 6.65,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_signal_ne",
+      "label": "交差点の信号柱・北東・壁側",
+      "station_m": 29907.9,
+      "lat": 35.518872233,
+      "lon": 139.230997564,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json:crossings[1] → town.signals() の仮灯器だけ",
+        "data/manual/s5_kitahara.json:signal_plate の当該方向",
+        "data/manual/kitahara_poles.json:poles[1] の交差点内の仮しま柱"
+      ],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 6.65,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_signal_nw",
+      "label": "交差点の信号柱・南西・壁側",
+      "station_m": 29907.9,
+      "lat": 35.518736621,
+      "lon": 139.230811819,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json:crossings[0] → town.signals() の仮灯器だけ"
+      ],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 5.95,
+      "anchor_elevation_m": 301.481,
+      "base_offset_from_road_m": 0.0
+    },
+    {
+      "id": "sign_signal_e",
+      "label": "交差点の信号柱・東角",
+      "station_m": 29907.9,
+      "lat": 35.518811685,
+      "lon": 139.23107371,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json:crossings[1,2] → town.signals() の仮灯器だけ"
+      ],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 6.65,
+      "anchor_elevation_m": 301.711,
+      "base_offset_from_road_m": 0.23
+    },
+    {
+      "id": "sign_signal_w",
+      "label": "交差点の信号柱・西角",
+      "station_m": 29905.134,
+      "lat": 35.51867364,
+      "lon": 139.230882722,
+      "heading_deg": 0.0,
+      "collision": true,
+      "replaces": [
+        "data/manual/s5_kitahara.json:crossings[0,2] → town.signals() の仮灯器だけ",
+        "data/manual/s5_kitahara.json:signal_plate の当該方向",
+        "data/manual/kitahara_poles.json:poles[2] の交差点内の仮しま柱"
+      ],
+      "placement": "配置候補",
+      "note": "2025年7月の複数の写真の交点。structures/work/sign_positions.json に使用写真と画面の点。",
+      "height_m": 6.65,
+      "anchor_elevation_m": 301.738,
+      "base_offset_from_road_m": 0.23
+    },
+    {
+      "id": "sign_wires",
+      "label": "交差点の架空線",
+      "station_m": 29890.911,
+      "lat": 35.518603537,
+      "lon": 139.231125202,
+      "heading_deg": 0.0,
+      "collision": false,
+      "replaces": [
+        "scripts/dress_mountain.py:add_kitahara_details の mt_kitahara_wires"
+      ],
+      "placement": "配置候補",
+      "note": "県道64号の両側からの写真とk23・k26で見える幹線と信号柱間。線径とたるみは推定。",
+      "height_m": 4.801,
+      "anchor_elevation_m": 301.661,
+      "base_offset_from_road_m": -0.0
+    }
+  ]
+}

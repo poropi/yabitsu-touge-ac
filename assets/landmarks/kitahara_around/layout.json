@@ -1,0 +1,1284 @@
+{
+  "origin": {
+    "lat": 35.518341,
+    "lon": 139.2311223,
+    "altitude_m": 302.0,
+    "meters_per_degree_lat": 110950.09727801426,
+    "meters_per_degree_lon": 90708.76237713158
+  },
+  "axes": "真東がX、真北がY、上がZ。方位はローカル+Yを真北から時計回りに回した角度。標高は現コースに合わせた推定。",
+  "objects": [
+    {
+      "id": "mill_office",
+      "name": "茶白の二階工場",
+      "group": "mill",
+      "placed": true,
+      "lat": 35.51843525,
+      "lon": 139.23128915,
+      "east_m": 15.13475700256867,
+      "north_m": 10.457046668855167,
+      "heading_deg": 38.3,
+      "ground_relative_m": 0.07177,
+      "base_elevation_m": 302.07177,
+      "height_m": 6.615,
+      "bounds_m": [
+        [
+          10.16599,
+          5.10304,
+          0.07177
+        ],
+        [
+          19.37994,
+          14.86393,
+          6.68677
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769669296"
+      ],
+      "root": "配置_mill_office",
+      "meshes": [
+        "製材事務所_段差と張り出し",
+        "製材事務所_建具と無地看板"
+      ],
+      "photos": [
+        "k24_R",
+        "k26_b",
+        "k27_b",
+        "entrance",
+        "previous"
+      ],
+      "notes": "osm769669296。航空写真・既存輪郭と、2025年7月と2024年4月の正面を照合。文字は無地。"
+    },
+    {
+      "id": "mill_office_annex",
+      "name": "自販機奥の低い小室",
+      "group": "mill",
+      "placed": true,
+      "lat": 35.51847774,
+      "lon": 139.23126724,
+      "east_m": 13.147328017509809,
+      "north_m": 15.171316302026222,
+      "heading_deg": 38.3,
+      "ground_relative_m": 0.00152,
+      "base_elevation_m": 302.00152,
+      "height_m": 2.525,
+      "bounds_m": [
+        [
+          10.38059,
+          12.50684,
+          0.00152
+        ],
+        [
+          15.84517,
+          17.89021,
+          2.52652
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_mill_office_annex",
+      "meshes": [
+        "製材事務所_北の小室"
+      ],
+      "photos": [
+        "k24_R",
+        "k26_b"
+      ],
+      "notes": "二方向の窓の中央から推定。外側に見える面のみ作り込んだ。"
+    },
+    {
+      "id": "mill_stilt_shed",
+      "name": "高床の白い小屋と外階段",
+      "group": "mill",
+      "placed": true,
+      "lat": 35.5182598,
+      "lon": 139.23135295,
+      "east_m": 20.92197604154007,
+      "north_m": -9.009147898617925,
+      "heading_deg": 134.3,
+      "ground_relative_m": 0.32799,
+      "base_elevation_m": 302.32799,
+      "height_m": 10.02,
+      "bounds_m": [
+        [
+          13.7059,
+          -15.69682,
+          0.32799
+        ],
+        [
+          27.58418,
+          -2.40667,
+          10.34799
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769669293"
+      ],
+      "root": "配置_mill_stilt_shed",
+      "meshes": [
+        "高床の白い小屋_鋼柱と白い上屋",
+        "高床の白い小屋_縦窓と外階段"
+      ],
+      "photos": [
+        "k23_R",
+        "k24_R",
+        "k27_b",
+        "entrance",
+        "previous"
+      ],
+      "notes": "osm769669293。柱の間を通して奥が見える。南側面の鉄階段、手すり・細長い窓。"
+    },
+    {
+      "id": "mill_stair_annex",
+      "name": "外階段の奥の物置",
+      "group": "mill",
+      "placed": true,
+      "lat": 35.5182003,
+      "lon": 139.2313426,
+      "east_m": 19.98314035124461,
+      "north_m": -15.610678687336163,
+      "heading_deg": 134.3,
+      "ground_relative_m": 0.37426,
+      "base_elevation_m": 302.37426,
+      "height_m": 2.85,
+      "bounds_m": [
+        [
+          17.14293,
+          -18.44104,
+          0.37426
+        ],
+        [
+          22.82335,
+          -12.78032,
+          3.22426
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_mill_stair_annex",
+      "meshes": [
+        "高床脇の平屋物置"
+      ],
+      "photos": [
+        "k23_R",
+        "k24_R",
+        "k24_b"
+      ],
+      "notes": "外階段の奥で草地を背にする小屋。屋根奥行きは推定。"
+    },
+    {
+      "id": "mill_long_workshop",
+      "name": "赤茶の屋根の製材場",
+      "group": "mill",
+      "placed": true,
+      "lat": 35.51840571,
+      "lon": 139.23151377,
+      "east_m": 35.50975920619001,
+      "north_m": 7.1795807952755455,
+      "heading_deg": 32.7,
+      "ground_relative_m": 0.38652,
+      "base_elevation_m": 302.38652,
+      "height_m": 7.09,
+      "bounds_m": [
+        [
+          20.66122,
+          -9.41591,
+          0.38652
+        ],
+        [
+          45.08277,
+          20.17539,
+          7.47652
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769669292"
+      ],
+      "root": "配置_mill_long_workshop",
+      "meshes": [
+        "赤い屋根の製材場_長い平屋と切妻",
+        "製材場_開いた作業口と高窓"
+      ],
+      "photos": [
+        "k24_R",
+        "k26_R",
+        "k27_b",
+        "entrance",
+        "previous"
+      ],
+      "notes": "osm769669292。南と中央の段違いの屋根・加工口・高窓・東の張り出し。製材場の内部は見える範囲だけ。"
+    },
+    {
+      "id": "mill_dust_tower",
+      "name": "奥の集じん塔",
+      "group": "mill",
+      "placed": true,
+      "lat": 35.51848619,
+      "lon": 139.23161452,
+      "east_m": 44.64866701581538,
+      "north_m": 16.108844623550446,
+      "heading_deg": 134.3,
+      "ground_relative_m": 0.4341,
+      "base_elevation_m": 302.4341,
+      "height_m": 11.645,
+      "bounds_m": [
+        [
+          37.52665,
+          8.91104,
+          0.4341
+        ],
+        [
+          49.12271,
+          20.59317,
+          12.0791
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_mill_dust_tower",
+      "meshes": [
+        "製材場の奥_集じん塔と管"
+      ],
+      "photos": [
+        "k24_R",
+        "k26_R",
+        "k27_b"
+      ],
+      "notes": "3視点で照合した集じん機。中央棟の奥に独立した柱、屋根上の管と踊り場。"
+    },
+    {
+      "id": "yard_border",
+      "name": "道沿いの切り株土留めと草",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.5181995,
+      "lon": 139.2312142,
+      "east_m": 8.336135262552078,
+      "north_m": -15.699438764619138,
+      "heading_deg": 353,
+      "ground_relative_m": 0.212,
+      "base_elevation_m": 302.212,
+      "height_m": 1.2891,
+      "bounds_m": [
+        [
+          5.17118,
+          -24.6526,
+          0.15682
+        ],
+        [
+          11.11029,
+          -6.79271,
+          1.44593
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_border",
+      "meshes": [
+        "道沿いの切り株土留めと草"
+      ],
+      "photos": [
+        "k22_f",
+        "k23_R",
+        "yard_south",
+        "k24_b"
+      ],
+      "notes": "植え込み自体の盛土・草葉・前縁の短い丸太。丸太の本数は推定。"
+    },
+    {
+      "id": "yard_tree_south",
+      "name": "薪側の株立ちの木",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518135366,
+      "lon": 139.231208603,
+      "east_m": 7.828438318447547,
+      "north_m": -22.815112303304925,
+      "heading_deg": 353,
+      "ground_relative_m": 0.26893,
+      "base_elevation_m": 302.26893,
+      "height_m": 6.7535,
+      "bounds_m": [
+        [
+          3.74139,
+          -26.94172,
+          0.50827
+        ],
+        [
+          11.86462,
+          -18.54127,
+          7.26172
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_tree_south",
+      "meshes": [
+        "薪側の株立ちの木"
+      ],
+      "photos": [
+        "k22_R",
+        "k22_f",
+        "k23_R"
+      ],
+      "notes": "幹の分岐と樹冠を基準にした夏の姿。高さ・幅は写真から推定。"
+    },
+    {
+      "id": "yard_tree_center",
+      "name": "中央の太い二股の木",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518170775,
+      "lon": 139.231216084,
+      "east_m": 8.507030570830997,
+      "north_m": -18.88648030892474,
+      "heading_deg": 353,
+      "ground_relative_m": 0.24308,
+      "base_elevation_m": 302.24308,
+      "height_m": 8.342,
+      "bounds_m": [
+        [
+          2.64438,
+          -25.3883,
+          0.67533
+        ],
+        [
+          14.70698,
+          -12.30524,
+          9.01733
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_tree_center",
+      "meshes": [
+        "中央の太い二股の木"
+      ],
+      "photos": [
+        "k22_f",
+        "k23_R",
+        "k24_b"
+      ],
+      "notes": "幹の分岐と樹冠を基準にした夏の姿。高さ・幅は写真から推定。"
+    },
+    {
+      "id": "yard_tree_young",
+      "name": "看板脇の傾いた若木",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518248238,
+      "lon": 139.231215987,
+      "east_m": 8.49823182111919,
+      "north_m": -10.291952923847477,
+      "heading_deg": 353,
+      "ground_relative_m": 0.1656,
+      "base_elevation_m": 302.1656,
+      "height_m": 5.3624,
+      "bounds_m": [
+        [
+          5.32379,
+          -13.3531,
+          0.43194
+        ],
+        [
+          10.96424,
+          -7.17277,
+          5.79435
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_tree_young",
+      "meshes": [
+        "看板脇の傾いた若木"
+      ],
+      "photos": [
+        "yard_south",
+        "k23_f",
+        "k24_b"
+      ],
+      "notes": "幹の分岐と樹冠を基準にした夏の姿。高さ・幅は写真から推定。"
+    },
+    {
+      "id": "yard_tree_bush",
+      "name": "中央の低い植木",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518194601,
+      "lon": 139.231210645,
+      "east_m": 8.013665611723361,
+      "north_m": -16.242983291615552,
+      "heading_deg": 353,
+      "ground_relative_m": 0.21238,
+      "base_elevation_m": 302.21238,
+      "height_m": 2.6469,
+      "bounds_m": [
+        [
+          6.66776,
+          -17.60073,
+          0.58875
+        ],
+        [
+          9.18887,
+          -14.88721,
+          3.23562
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_tree_bush",
+      "meshes": [
+        "中央の低い植木"
+      ],
+      "photos": [
+        "yard_south",
+        "k23_R",
+        "k24_b"
+      ],
+      "notes": "幹の分岐と樹冠を基準にした夏の姿。高さ・幅は写真から推定。"
+    },
+    {
+      "id": "yard_board",
+      "name": "監視カメラ設置区域の立て札",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518242534,
+      "lon": 139.231185366,
+      "east_m": 5.7206388076784345,
+      "north_m": -10.924812278264982,
+      "heading_deg": 193,
+      "ground_relative_m": 0.13241,
+      "base_elevation_m": 302.13241,
+      "height_m": 1.255,
+      "bounds_m": [
+        [
+          5.49631,
+          -10.97753,
+          0.13241
+        ],
+        [
+          5.96139,
+          -10.80097,
+          1.38741
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_board",
+      "meshes": [
+        "監視カメラ設置区域の立て札"
+      ],
+      "photos": [
+        "yard_south",
+        "k23_f",
+        "k22_f"
+      ],
+      "notes": "明瞭な縦1行を自作。薄い文字と最下段の所属は省略。"
+    },
+    {
+      "id": "yard_stump",
+      "name": "広場入口の切り株と腰掛け",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.51828954,
+      "lon": 139.231190436,
+      "east_m": 6.180532231666248,
+      "north_m": -5.709492006111734,
+      "heading_deg": 353,
+      "ground_relative_m": 0.09191,
+      "base_elevation_m": 302.09191,
+      "height_m": 0.752,
+      "bounds_m": [
+        [
+          4.94812,
+          -6.65533,
+          0.04647
+        ],
+        [
+          7.99431,
+          -4.54353,
+          0.7985
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_stump",
+      "meshes": [
+        "広場入口の切り株と腰掛け"
+      ],
+      "photos": [
+        "k23_f",
+        "k24_b",
+        "lane_back"
+      ],
+      "notes": "道に沿う厚板の腰掛けと輪切り材を並べた。"
+    },
+    {
+      "id": "yard_woodchips",
+      "name": "南の割った薪・端材の山",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518117017,
+      "lon": 139.231245776,
+      "east_m": 11.200355143173978,
+      "north_m": -24.850935638391718,
+      "heading_deg": 81,
+      "ground_relative_m": 0.33446,
+      "base_elevation_m": 302.33446,
+      "height_m": 1.8325,
+      "bounds_m": [
+        [
+          8.67772,
+          -28.14969,
+          0.16713
+        ],
+        [
+          13.98365,
+          -21.50506,
+          1.99967
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_woodchips",
+      "meshes": [
+        "南の割った薪・端材の山"
+      ],
+      "photos": [
+        "k21_f",
+        "k22_R",
+        "k23_b"
+      ],
+      "notes": "割面・樹皮、ばらばらの木口を立体化。本数と内部の積み方は推定。"
+    },
+    {
+      "id": "yard_log_stack",
+      "name": "北の丸太置場",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518559601,
+      "lon": 139.231272746,
+      "east_m": 13.646770463877303,
+      "north_m": 24.253802215100322,
+      "heading_deg": 341,
+      "ground_relative_m": -0.07323,
+      "base_elevation_m": 301.92677,
+      "height_m": 2.2912,
+      "bounds_m": [
+        [
+          9.95971,
+          20.28649,
+          -0.16729
+        ],
+        [
+          17.92325,
+          28.56149,
+          2.12389
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_log_stack",
+      "meshes": [
+        "北の丸太置場"
+      ],
+      "photos": [
+        "k25_R",
+        "k26_R",
+        "vendor"
+      ],
+      "notes": "北側通路奥の太い丸太・短い根元を積み上げた。"
+    },
+    {
+      "id": "yard_near_logs",
+      "name": "北側通路の脇の太い丸太",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518568171,
+      "lon": 139.231172718,
+      "east_m": 4.573354381595364,
+      "north_m": 25.204644548611164,
+      "heading_deg": 330,
+      "ground_relative_m": -0.20881,
+      "base_elevation_m": 301.79119,
+      "height_m": 1.452,
+      "bounds_m": [
+        [
+          2.16103,
+          23.8021,
+          -0.20523
+        ],
+        [
+          9.98439,
+          30.76885,
+          1.24676
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_near_logs",
+      "meshes": [
+        "北側通路の脇の太い丸太"
+      ],
+      "photos": [
+        "k25_R",
+        "k26_R",
+        "vendor"
+      ],
+      "notes": "道端近くで独立して見える短い丸太。"
+    },
+    {
+      "id": "yard_tarp",
+      "name": "青いシートをかけた製材材",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518518793,
+      "lon": 139.231267511,
+      "east_m": 13.17191009253663,
+      "north_m": 19.726150645224777,
+      "heading_deg": 82,
+      "ground_relative_m": -0.03913,
+      "base_elevation_m": 301.96087,
+      "height_m": 1.7192,
+      "bounds_m": [
+        [
+          11.15934,
+          17.57954,
+          -0.03913
+        ],
+        [
+          15.23108,
+          21.87931,
+          1.68007
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_tarp",
+      "meshes": [
+        "青いシートをかけた製材材"
+      ],
+      "photos": [
+        "k26_R",
+        "k26_b",
+        "post_near"
+      ],
+      "notes": "板材の上に裾のたるんだ青いシート。端と奥行は写真による推定。"
+    },
+    {
+      "id": "yard_vending",
+      "name": "道向きの赤い自動販売機",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518410325,
+      "lon": 139.231185987,
+      "east_m": 5.776968948941476,
+      "north_m": 7.691615493614564,
+      "heading_deg": 266,
+      "ground_relative_m": -0.03435,
+      "base_elevation_m": 301.96565,
+      "height_m": 1.952,
+      "bounds_m": [
+        [
+          5.28175,
+          7.06882,
+          -0.03435
+        ],
+        [
+          6.27219,
+          8.31441,
+          1.91765
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_vending",
+      "meshes": [
+        "道向きの赤い自動販売機"
+      ],
+      "photos": [
+        "vendor",
+        "vendor_reverse",
+        "north_gate",
+        "k24_f",
+        "previous"
+      ],
+      "notes": "2025年の表と両側、前年写真の筐体は各1台。両側面は無地の赤。"
+    },
+    {
+      "id": "yard_vending_unplaced",
+      "name": "赤い自動販売機の予備部品",
+      "group": "yard",
+      "placed": false,
+      "lat": null,
+      "lon": null,
+      "east_m": null,
+      "north_m": null,
+      "heading_deg": 266,
+      "ground_relative_m": null,
+      "base_elevation_m": null,
+      "height_m": 1.952,
+      "bounds_m": null,
+      "collision": false,
+      "replaces": [],
+      "root": "配置_yard_vending_unplaced",
+      "meshes": [
+        "赤い自動販売機の予備部品"
+      ],
+      "photos": [
+        "vendor",
+        "vendor_reverse",
+        "north_gate",
+        "previous"
+      ],
+      "notes": "依頼の2台目の部品。両側の写真は1筐体で、配置対象から除外。"
+    },
+    {
+      "id": "yard_bin1",
+      "name": "空き容器の回収箱1",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.51841701,
+      "lon": 139.231179747,
+      "east_m": 5.210946271281014,
+      "north_m": 8.43331689418978,
+      "heading_deg": 266,
+      "ground_relative_m": -0.04895,
+      "base_elevation_m": 301.95105,
+      "height_m": 0.617,
+      "bounds_m": [
+        [
+          4.99138,
+          8.27452,
+          -0.04895
+        ],
+        [
+          5.42154,
+          8.59149,
+          0.56805
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_bin1",
+      "meshes": [
+        "空き容器の回収箱1"
+      ],
+      "photos": [
+        "vendor",
+        "vendor_reverse",
+        "k24_f"
+      ],
+      "notes": "灰色の箱、上部に二つの丸い口。幅と高さは自販機との比から推定。"
+    },
+    {
+      "id": "yard_bin2",
+      "name": "空き容器の回収箱2",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518420111,
+      "lon": 139.231178593,
+      "east_m": 5.106268360504583,
+      "north_m": 8.777373145541548,
+      "heading_deg": 266,
+      "ground_relative_m": -0.05351,
+      "base_elevation_m": 301.94649,
+      "height_m": 0.617,
+      "bounds_m": [
+        [
+          4.8867,
+          8.61858,
+          -0.05351
+        ],
+        [
+          5.31686,
+          8.93554,
+          0.56349
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_bin2",
+      "meshes": [
+        "空き容器の回収箱2"
+      ],
+      "photos": [
+        "vendor",
+        "vendor_reverse",
+        "k24_f"
+      ],
+      "notes": "灰色の箱、上部に二つの丸い口。幅と高さは自販機との比から推定。"
+    },
+    {
+      "id": "yard_post",
+      "name": "茂みの赤いホース格納箱形の設備",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518702049,
+      "lon": 139.231123233,
+      "east_m": 0.08463127488825488,
+      "north_m": 40.05842167196988,
+      "heading_deg": 274,
+      "ground_relative_m": -0.40534,
+      "base_elevation_m": 301.59466,
+      "height_m": 1.108,
+      "bounds_m": [
+        [
+          -0.10935,
+          39.8057,
+          -0.40534
+        ],
+        [
+          0.25617,
+          40.31271,
+          0.70266
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_post",
+      "meshes": [
+        "茂みの赤いホース格納箱形の設備"
+      ],
+      "photos": [
+        "winter_cabinet",
+        "side_cabinet",
+        "post",
+        "post_near",
+        "k26_f"
+      ],
+      "notes": "落葉期に角胴全面の点検扉と張り出す天板を確認。実際の内容物・文言は確認できず。"
+    },
+    {
+      "id": "yard_private",
+      "name": "工場の切り株上の小型受箱",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.518423579,
+      "lon": 139.231232378,
+      "east_m": 9.985039142901723,
+      "north_m": 9.162148083204206,
+      "heading_deg": 270,
+      "ground_relative_m": 0.01133,
+      "base_elevation_m": 302.01133,
+      "height_m": 0.9305,
+      "bounds_m": [
+        [
+          9.76335,
+          8.93215,
+          0.01133
+        ],
+        [
+          10.21416,
+          9.40944,
+          0.94183
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_private",
+      "meshes": [
+        "工場の切り株上の小型受箱"
+      ],
+      "photos": [
+        "vendor",
+        "k24_R"
+      ],
+      "notes": "淡色の受箱が切り株の上にあり、交差点寄りの赤箱とは別。"
+    },
+    {
+      "id": "yard_fork",
+      "name": "黄土色のフォークリフト",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.51835602,
+      "lon": 139.231287818,
+      "east_m": 15.013932930108645,
+      "north_m": 1.6664704610392835,
+      "heading_deg": 62,
+      "ground_relative_m": 0.1492,
+      "base_elevation_m": 302.1492,
+      "height_m": 2.2526,
+      "bounds_m": [
+        [
+          13.58451,
+          0.53847,
+          0.16256
+        ],
+        [
+          17.3316,
+          3.26676,
+          2.4152
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_fork",
+      "meshes": [
+        "黄土色のフォークリフト"
+      ],
+      "photos": [
+        "yard_south",
+        "k24_R",
+        "lane_back"
+      ],
+      "notes": "前方の爪と門形の支柱、屋根、座席、太い前輪。写真は近い後輪側から。"
+    },
+    {
+      "id": "yard_truck",
+      "name": "白い作業用トラック",
+      "group": "yard",
+      "placed": true,
+      "lat": 35.5183836,
+      "lon": 139.2313336,
+      "east_m": 19.16676148933349,
+      "north_m": 4.726474144093095,
+      "heading_deg": 259,
+      "ground_relative_m": 0.1798,
+      "base_elevation_m": 302.1798,
+      "height_m": 1.9842,
+      "bounds_m": [
+        [
+          16.67222,
+          3.42919,
+          0.19565
+        ],
+        [
+          21.62785,
+          6.01245,
+          2.1798
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_yard_truck",
+      "meshes": [
+        "白い作業用トラック"
+      ],
+      "photos": [
+        "k24_R",
+        "entrance",
+        "yard_south"
+      ],
+      "notes": "キャブ正面の交会点を基に荷台中央側へずらした。荷台の奥は見えないため平荷台で近似。"
+    },
+    {
+      "id": "kh_arch",
+      "name": "県道64号の二連丸屋根",
+      "group": "houses",
+      "placed": true,
+      "lat": 35.5193803,
+      "lon": 139.2314976,
+      "east_m": 34.042998520295654,
+      "north_m": 115.31043610128273,
+      "heading_deg": 356.7,
+      "ground_relative_m": -0.47507,
+      "base_elevation_m": 301.52493,
+      "height_m": 7.0389,
+      "bounds_m": [
+        [
+          29.01641,
+          110.07941,
+          -0.47507
+        ],
+        [
+          42.53588,
+          118.96838,
+          6.56378
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769682161"
+      ],
+      "root": "配置_kh_arch",
+      "meshes": [
+        "kh_arch_県道64号の二連丸屋根"
+      ],
+      "photos": [
+        "k27_R",
+        "round_roof"
+      ],
+      "notes": "白い二階と木の一階。西妻を2列に分け、北の手前は開放。"
+    },
+    {
+      "id": "kh_north_shed",
+      "name": "県道64号の銀色の倉庫",
+      "group": "houses",
+      "placed": true,
+      "lat": 35.5198688,
+      "lon": 139.2315114,
+      "east_m": 35.29477943897086,
+      "north_m": 169.50955862113724,
+      "heading_deg": 352.9,
+      "ground_relative_m": -1.46585,
+      "base_elevation_m": 300.53415,
+      "height_m": 4.2377,
+      "bounds_m": [
+        [
+          31.03327,
+          161.40361,
+          -1.46585
+        ],
+        [
+          39.55568,
+          177.62048,
+          2.77185
+        ]
+      ],
+      "collision": true,
+      "replaces": [],
+      "root": "配置_kh_north_shed",
+      "meshes": [
+        "kh_north_shed_県道64号の銀色の倉庫"
+      ],
+      "photos": [
+        "north_shed",
+        "north_shed_return",
+        "round_roof"
+      ],
+      "notes": "県道から見える西妻の頂と南西角を2撮影点で交会。奥行きは推定。"
+    },
+    {
+      "id": "kh_office",
+      "name": "県道64号の白い事務所",
+      "group": "houses",
+      "placed": true,
+      "lat": 35.5195735,
+      "lon": 139.23161,
+      "east_m": 44.23866340946216,
+      "north_m": 136.7459948951985,
+      "heading_deg": 352.8,
+      "ground_relative_m": -1.2305,
+      "base_elevation_m": 300.7695,
+      "height_m": 5.89,
+      "bounds_m": [
+        [
+          37.83134,
+          131.63356,
+          -1.2305
+        ],
+        [
+          50.34694,
+          141.83202,
+          4.6595
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769682160"
+      ],
+      "root": "配置_kh_office",
+      "meshes": [
+        "kh_office_県道64号の白い事務所"
+      ],
+      "photos": [
+        "round_roof",
+        "k27_R"
+      ],
+      "notes": "白い縦板の事務所。北・東側の開口は省略。"
+    },
+    {
+      "id": "kh_gable",
+      "name": "県道64号のクリーム色の住宅",
+      "group": "houses",
+      "placed": true,
+      "lat": 35.5196851,
+      "lon": 139.2316229,
+      "east_m": 45.40880644426655,
+      "north_m": 149.1280257510665,
+      "heading_deg": 352.0,
+      "ground_relative_m": -1.22565,
+      "base_elevation_m": 300.77435,
+      "height_m": 8.1245,
+      "bounds_m": [
+        [
+          35.24686,
+          143.13994,
+          -1.22565
+        ],
+        [
+          54.72745,
+          155.00896,
+          6.89888
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769682159"
+      ],
+      "root": "配置_kh_gable",
+      "meshes": [
+        "kh_gable_県道64号のクリーム色の住宅"
+      ],
+      "photos": [
+        "round_roof",
+        "k27_R"
+      ],
+      "notes": "濃色の切妻と二つの小屋根。妻の下は柱で支えた入口。"
+    },
+    {
+      "id": "kh_back_annex",
+      "name": "製材所裏の淡色の別棟",
+      "group": "houses",
+      "placed": true,
+      "lat": 35.5183585,
+      "lon": 139.2316805,
+      "east_m": 50.633631158950884,
+      "north_m": 1.9416267021932005,
+      "heading_deg": 37.0,
+      "ground_relative_m": 3.61749,
+      "base_elevation_m": 305.61749,
+      "height_m": 3.2337,
+      "bounds_m": [
+        [
+          45.8175,
+          -3.04771,
+          3.61749
+        ],
+        [
+          55.69613,
+          6.75942,
+          6.85119
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769669294"
+      ],
+      "root": "配置_kh_back_annex",
+      "meshes": [
+        "kh_back_annex_製材所裏の淡色の別棟"
+      ],
+      "photos": [
+        "aerial_junction",
+        "k24_R",
+        "k26_R"
+      ],
+      "notes": "淡色の屋根を空中写真で採寸。地上から外壁は隠れ、用途・軒高・開口は推定。"
+    },
+    {
+      "id": "kh_back_store",
+      "name": "製材所裏の小型付属棟",
+      "group": "houses",
+      "placed": true,
+      "lat": 35.5184031,
+      "lon": 139.2317241,
+      "east_m": 54.58853319840543,
+      "north_m": 6.890001041070428,
+      "heading_deg": 36.8,
+      "ground_relative_m": 3.11689,
+      "base_elevation_m": 305.11689,
+      "height_m": 2.57,
+      "bounds_m": [
+        [
+          51.23396,
+          3.8346,
+          3.11689
+        ],
+        [
+          57.70963,
+          10.13413,
+          5.68689
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769669295"
+      ],
+      "root": "配置_kh_back_store",
+      "meshes": [
+        "kh_back_store_製材所裏の小型付属棟"
+      ],
+      "photos": [
+        "aerial_junction",
+        "k24_R",
+        "k26_R"
+      ],
+      "notes": "隣の淡色屋根と接して見える小型の別棟。外壁と開口は推定。"
+    },
+    {
+      "id": "kh_back_east",
+      "name": "湖側の林際の家",
+      "group": "houses",
+      "placed": true,
+      "lat": 35.5186055,
+      "lon": 139.2321666,
+      "east_m": 94.72716054949169,
+      "north_m": 29.346300730047183,
+      "heading_deg": 354.6,
+      "ground_relative_m": -0.62097,
+      "base_elevation_m": 301.37903,
+      "height_m": 5.0837,
+      "bounds_m": [
+        [
+          88.5458,
+          25.35789,
+          -0.62097
+        ],
+        [
+          101.09017,
+          33.64445,
+          4.46272
+        ]
+      ],
+      "collision": true,
+      "replaces": [
+        "osm769669297"
+      ],
+      "root": "配置_kh_back_east",
+      "meshes": [
+        "kh_back_east_湖側の林際の家"
+      ],
+      "photos": [
+        "aerial_junction",
+        "east_road",
+        "rear_houses"
+      ],
+      "notes": "屋根外周と南西の張り出しは空中写真から。住宅用途・階構成・窓割りは推定。"
+    }
+  ],
+  "ground_handoff": {
+    "name": "砂利広場の入口",
+    "owner": "K02",
+    "polygon_lat_lon": [
+      [
+        35.518283316409295,
+        139.23116198745583
+      ],
+      [
+        35.51828061249098,
+        139.23118183118376
+      ],
+      [
+        35.518262586368884,
+        139.23123254293287
+      ],
+      [
+        35.51829052685813,
+        139.23126341095406
+      ],
+      [
+        35.51836263134651,
+        139.23127884496466
+      ],
+      [
+        35.51838786791745,
+        139.23122482592757
+      ],
+      [
+        35.51840949926396,
+        139.23115537287987
+      ]
+    ],
+    "notes": "道路との境界から工場前へつながる平坦な砂利。比較用背景で表現。重なる地面を配置しない。"
+  },
+  "existing_open_lot": "gsi1148_10058",
+  "inactive_spares": [
+    "yard_vending_unplaced"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "wall_styles": {
+    "left_south_approach": [
+      "wall_west_entry",
+      "gray"
+    ],
+    "left_between_bridges": [
+      "wall_west_between",
+      "gray"
+    ],
+    "right_between_bridges": [
+      "wall_east_between",
+      "gray"
+    ],
+    "left_second_bridge_north": [
+      "wall_west_after",
+      "brown"
+    ],
+    "right_second_bridge_north": [
+      "wall_east_bridge_end",
+      "moss"
+    ],
+    "left_to_town": [
+      "wall_west_middle",
+      "gray"
+    ],
+    "right_mill_approach": [
+      "wall_east_yard_end",
+      "moss"
+    ]
+  },
+  "wall_profile_changes": {
+    "right_between_bridges": {
+      "batter": 0.08,
+      "edge_extra_m": 1.98,
+      "profile_s_height_m": [
+        [
+          29605,
+          0.15
+        ],
+        [
+          29612,
+          1.7
+        ],
+        [
+          29619,
+          2.22
+        ],
+        [
+          29624,
+          2.39
+        ],
+        [
+          29634,
+          2.16
+        ],
+        [
+          29651,
+          2.26
+        ],
+        [
+          29655,
+          2.28
+        ],
+        [
+          29663,
+          0.13
+        ]
+      ]
+    },
+    "right_second_bridge_north": {
+      "batter": 0.12,
+      "edge_extra_m": 1.92,
+      "profile_s_height_m": [
+        [
+          29718,
+          0.12
+        ],
+        [
+          29721,
+          2.65
+        ],
+        [
+          29727,
+          3.4
+        ],
+        [
+          29732,
+          3.5
+        ],
+        [
+          29735,
+          2.9
+        ],
+        [
+          29739,
+          1.2
+        ],
+        [
+          29741,
+          0.1
+        ]
+      ]
+    },
+    "right_mill_approach": {
+      "batter": 0.2,
+      "profile_s_height_m": [
+        [
+          29814,
+          0.15
+        ],
+        [
+          29819,
+          2.42
+        ],
+        [
+          29823,
+          2.58
+        ],
+        [
+          29827,
+          2.62
+        ],
+        [
+          29832,
+          0.16
+        ]
+      ]
+    }
+  },
+  "additional_left_utility": [
+    "electric_l_1",
+    "electric_l_2",
+    "electric_l_3",
+    "electric_l_4",
+    "electric_l_5",
+    "electric_l_6",
+    "electric_l_7",
+    "electric_r_1"
+  ],
+  "old_polesigns": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "water_srgb": [
+    68,
+    113,
+    115
+  ],
+  "planting_seed": 40429,
+  "old_cable_join": [
+    1269.0108235677083,
+    9792.127278645834,
+    302.57509155273436
+  ]
+}

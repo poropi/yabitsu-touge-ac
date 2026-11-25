@@ -1,0 +1,33 @@
+{
+  "id": "kitahara_around",
+  "title": "宮ヶ瀬北原の製材所と交差点周辺",
+  "file": "kitahara_around.blend",
+  "build": "blender -b --factory-startup --python-exit-code 1 --python blender_scripts/kitahara_around.py",
+  "layout": "layout.json",
+  "units": "メートル",
+  "images": [
+    "textures/m03_broadleaf.png",
+    "textures/m03_crown.png",
+    "textures/yard_bark.png",
+    "textures/yard_end.png",
+    "textures/yard_grass.png",
+    "textures/yard_sign.png",
+    "textures/北原県道_archend.png",
+    "textures/北原県道_board1.png",
+    "textures/北原県道_board2.png",
+    "textures/北原県道_board3.png",
+    "textures/北原県道_board4.png",
+    "textures/北原製材_古壁.png",
+    "textures/北原製材_外壁.png",
+    "textures/北原製材_板.png",
+    "textures/北原製材_白壁.png",
+    "textures/北原製材_白小屋.png",
+    "textures/北原製材_裾.png",
+    "textures/北原製材_赤屋根.png",
+    "textures/北原製材_錆板.png"
+  ],
+  "image_source": "自作の外装、葉、文字の原画。葉の原画は同じコースの蓑毛から再使用。",
+  "reference": "export/compare/kitahara_goal/around/objects_table.md",
+  "limits": "背面・奥行き・製材所内の作業機械と駐車車両は写真による推定。図面で未確認。接触は配置予定。",
+  "integration": "Macの単体制作元。正式コースへ未組み込み。"
+}
