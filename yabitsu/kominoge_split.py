@@ -22,6 +22,8 @@ STONE_WALL_HEIGHT = 1.55
 STONE_WALL_BATTER = .60
 WALL_TOE = .75
 LANE_WIDTH = 3.0
+EXIT_SOUTH_Z, EXIT_JOIN_Z = 2261., 2204.
+EXIT_SLOPE = .0168
 
 
 def load_features(path=SURVEY):
@@ -33,6 +35,33 @@ def load_features(path=SURVEY):
 def taper(values):
     values = np.clip(values, 0., 1.)
     return values * values * (3. - 2. * values)
+
+
+def survey_x(features, key, z):
+    points = features[key]
+    order = np.argsort(-points[:, 1])
+    return np.interp(z, -points[order, 1], points[order, 0])
+
+
+def north_exit_center(features, z):
+    """Extend the native centre southwards and meet the surveyed island tip."""
+    observed = survey_x(features, "centerline_north", z)
+    original = 1045.340 + (EXIT_JOIN_Z - z) * EXIT_SLOPE
+    island_tip = -features["centerline_north"][:, 1].min()
+    return observed + taper((island_tip - z) / 4.) * (original - observed)
+
+
+def north_exit_edges(features, z, measured=None):
+    """Blend each measured pavement edge onto its parallel native extension."""
+    edges = []
+    for i, (key, join_x, start, end) in enumerate((
+        ("road_west_edge", 1041.835, 2257., 2235.),
+        ("road_east_edge", 1048.837, 2254., 2240.),
+    )):
+        observed = survey_x(features, key, z) if measured is None else measured[:, i]
+        original = join_x + (EXIT_JOIN_Z - z) * EXIT_SLOPE
+        edges.append(observed + taper((start - z) / (start - end)) * (original - observed))
+    return np.stack(edges, axis=-1)
 
 
 def road_height(z, lateral, slope, crown):
@@ -64,9 +93,10 @@ def dashes(points, length=.65, pitch=1.55):
         LINE_W * .65, cap_style="flat") for s in np.arange(.12, line.length, pitch)])
 
 
-def stripe_parts(area, angle, spacing=1.65):
-    center = np.asarray(area.centroid.coords[0])
-    extent = np.linalg.norm(np.subtract(area.bounds[2:], area.bounds[:2])) + 2.
+def stripe_parts(area, angle, spacing=1.65, *, reference=None):
+    layout = area if reference is None else reference
+    center = np.asarray(layout.centroid.coords[0])
+    extent = np.linalg.norm(np.subtract(layout.bounds[2:], layout.bounds[:2])) + 2.
     direction = np.array([np.cos(angle), np.sin(angle)])
     normal = np.array([-direction[1], direction[0]])
     stripes = []

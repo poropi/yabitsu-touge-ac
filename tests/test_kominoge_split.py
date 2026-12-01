@@ -36,3 +36,20 @@ def test_clipping_preserves_unaffected_triangle_and_vertex_records():
     assert report["untouched_triangles"] == 1
     assert report["clipped_triangles"] == 1
     assert updated[-1, 1] == pytest.approx(2 * updated[-1, 0] - 3 * updated[-1, 2])
+
+
+def test_north_exit_centres_both_lanes_on_the_native_straight():
+    from yabitsu.kominoge_split import load_features, north_exit_center, north_exit_edges, survey_x
+
+    features = load_features()
+    z = np.arange(2150., 2235.01, .25)
+    target = 1045.34 + (2204. - z) * .0168
+    centre = north_exit_center(features, z)
+    west, east = north_exit_edges(features, z).T
+    assert centre == pytest.approx(target)
+    assert centre - west == pytest.approx(np.full_like(z, 3.505))
+    assert east - centre == pytest.approx(np.full_like(z, 3.497))
+    tip = -features["centerline_north"][:, 1].min()
+    assert north_exit_center(features, tip) == pytest.approx(survey_x(features, "centerline_north", tip))
+    for side, key, start in ((0, "road_west_edge", 2257.), (1, "road_east_edge", 2254.)):
+        assert north_exit_edges(features, start)[side] == pytest.approx(survey_x(features, key, start))

@@ -465,7 +465,30 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-track", type=Path, default=FORMAL)
     parser.add_argument("--verify-rebuild", action="store_true")
+    parser.add_argument("--north-exit", type=Path, metavar="OUTPUT",
+                        help="W02完成品から小蓑毛の北出口を直線に組み直す")
+    parser.add_argument("--native-track", type=Path,
+                        help="W02で変形する前の元の中央線を持つKN5の場所")
+    parser.add_argument("--north-exit-lines", type=Path, metavar="OUTPUT",
+                        help="W04完成品の舗装に北出口の白線と斜線を引き直す")
+    parser.add_argument("--south-entry", type=Path, metavar="OUTPUT",
+                        help="W05完成品から小蓑毛の南入口を組み直す")
     args = parser.parse_args()
+    if args.south_entry:
+        from .kominoge_entry import assemble_south_entry
+
+        print(assemble_south_entry(args.source_track, args.south_entry))
+        return
+    if args.north_exit_lines:
+        from .kominoge_exit_lines import assemble_exit_lines
+
+        print(assemble_exit_lines(args.source_track, args.north_exit_lines, args.native_track))
+        return
+    if args.north_exit:
+        from .kominoge_exit import assemble_north_exit
+
+        print(assemble_north_exit(args.source_track, args.north_exit, args.native_track))
+        return
     start = perf_counter()
     stage = Path(mkdtemp(prefix=".t02_pending.", dir=WORK))
     print(f"試験版を組み立て中 {stage}", flush=True)
