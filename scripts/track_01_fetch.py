@@ -8,6 +8,8 @@ P = config.DATA_PROCESSED
 
 
 def main():
+    P.mkdir(parents=True, exist_ok=True)
+    config.DATA_RAW.mkdir(parents=True, exist_ok=True)
     route70 = osm.fetch_overpass(osm.ROUTE70_QUERY, config.DATA_RAW / "osm_route70.json")
     town = osm.fetch_overpass(osm.TOWN_QUERY.format(r=260, lat=config.NAGOKI[0], lon=config.NAGOKI[1]),
                               config.DATA_RAW / "osm_nagoki.json")
