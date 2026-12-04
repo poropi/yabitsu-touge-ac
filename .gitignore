@@ -8,3 +8,6 @@ blender/*.blend1
 *.kn5
 .claude/hooks/.check_all_state.json
 .claude/hooks/goal_state.json
+
+.claude/hooks/.codex_exec_state.json
+.DS_Store
