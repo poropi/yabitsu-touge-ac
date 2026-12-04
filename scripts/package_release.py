@@ -20,11 +20,9 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
 公開されている地図・標高データをもとに再現したコースです。
 
 ■ 入れ方
-  ・この版は、GitHub の 1 ファイルの大きさの上限（2GB）を超えるため、zip を 2 つに分けています。
-    yabitsu-touge-ac-v{version}-part1.zip と yabitsu-touge-ac-v{version}-part2.zip の両方が必要です。
-  ・手で入れる（おすすめ）：2 つの zip それぞれの中の content フォルダを、Assetto Corsa のフォルダ
-    （例：C:\\Program Files (x86)\\Steam\\steamapps\\common\\assettocorsa）に上書きでコピーします。どちらを先にしてもかまいません。
-  ・Content Manager に 2 つの zip を続けて落として入るかは、まだ確かめていません。
+  ・Content Manager：この zip をそのまま Content Manager の画面に落とすと入ります。
+  ・手で入れる：zip の中の content フォルダを、Assetto Corsa のフォルダ
+    （例：C:\\Program Files (x86)\\Steam\\steamapps\\common\\assettocorsa）に上書きでコピーします。
   ・前の版から更新するときは、content/tracks/yabitsu を消してから入れると、古いファイルが残りません。
   ・コース選択で「ヤビツ峠」を選び、レイアウトを選んでください。
 
@@ -36,10 +34,11 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   ・確かめた PC：Core i7-14700K / GeForce RTX 5070 / メモリ 64GB / Windows 11。
     5120×1440 の全画面・DLSS なしで、全線の決まった 17 か所で止めて測って、平均 約 67 FPS・最低 約 50 FPS。
     DLSS Balanced（0.58）では、最初の 6km を走って平均 約 76 FPS・最低 約 61 FPS。
-    （どれも v0.0.4 で測った値です。v0.0.5 では S1 とヤビツ峠のまわりで 2〜5 FPS 下がることを確かめました。全線は測り直していません）
+    （どれも v0.0.4 で測った値です。v0.0.5 では S1 とヤビツ峠のまわりで 2〜5 FPS 下がることを確かめました。全線は測り直していません。
+     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません）
     全線を走り通しての測定はまだしていません。
     これより弱い PC では、解像度・影・ワールドの細かさを下げてください。
-  ・ディスク：展開後 約 6.5GB。
+  ・ディスク：展開後 約 2.8GB。
 
 ■ 確かめたときの AC の設定
   ・画面：5120×1440 全画面、垂直同期 なし、アンチエイリアス 4x、異方性フィルタ 16x
@@ -52,17 +51,11 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   全線（名古木→宮ヶ瀬北原）の上り・下り。
   どれも A 地点から B 地点まで走るコース（point to point）です。
 
-■ v0.0.4 からの変更
-  ・名古木のスタート地点を作り込み、S1 の信号・バス停・横断歩道の標識をストリートビューに合わせた
-  ・小蓑毛の鳥居（大山阿夫利神社の裏参道）とそのまわりを作り込み
-  ・蓑毛のバス停（転回場・売店・仁王門への参道）とそのまわりを作り込み
-  ・宮ヶ瀬北原のゴール（湖の橋 2 本・製材所・交差点）とそのまわりを作り込み
-  ・蓑毛・小蓑毛・北原のまわりの木と生け垣、道ぎわの近くの木を作り直し（板っぽさ・ぼやけを減らした）
-  ・S1 の家の敷地・畑・土手などの地面を差し替え
-  ・S1 の道ぎわに、塀・金網・柵・生け垣・門・車止め・標識・仮囲いなどを足した。744m 付近の古い生け垣を低い塀と板の柵に
-  ・ヤビツ峠のまわりの山肌を草と低木で覆い、浮いていた青緑の帯を白いガードレールに
-  ・浮いていた信号のレンズを外した
-  ・小蓑毛の島の北と南で道が折れていた所を、まっすぐ・なめらかにつないだ（中央線を道の真ん中に）
+■ v0.0.5 からの変更
+  ・見た目を変えずに容量を減らした：展開後 約 6.5GB → 約 2.8GB、zip は 2 つで 約 2.4GB → 1 つで 約 1.4GB
+    （色と凹凸の画像を圧縮、描かれない古い部品と使われない画像を除き、AI の走行線の近くの点の表を小さくした。
+     全線 72 か所の運転席の画面を前後で並べて、見た目が変わらないことを確かめた）
+  ・zip を 1 つに戻した
 
 ■ わかっていること（v{version}）
   ・S2 324m 付近の丸い模様の舗装が白いまま
@@ -73,6 +66,8 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   ・日なたの草が少し蛍光色ぎみ
   ・家の形・色、電線、庭の地面などは、まだストリートビューと違う所があります。
   ・S1 の擁壁の一部（17 か所）が、実物の石積みと違う模様のまま
+  ・S5 の宮ヶ瀬北原から 約 2.4km の所で、AI の車が道から落ちることがある
+  ・S4 の看板 1 枚（s4_polesign_6）は、板と柱が重なっていて文字が見えないことがある
   ・菜の花台・ヤビツ峠の駐車の車は、作った PC の AC の車を使っているため、この zip には入っていません（車は表示されません）。
   ・分かれ道は工事中の柵でふさいであります（柵の向こうは走れません）。
 
@@ -107,9 +102,10 @@ built from public map and elevation data. 12 point-to-point layouts.
 Requires Custom Shaders Patch (tested with CSP 0.3.0-preview619; Pure 2.57 weather tested, optional).
 Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: about 67 FPS average, 50 FPS minimum
 (17 fixed spots along the route). With DLSS Balanced: about 76 FPS average, 61 FPS minimum over the first 6 km.
-(Measured on v0.0.4; v0.0.5 is 2-5 FPS slower around S1 and Yabitsu Pass. Not re-measured over the whole route.)
-Install: this version is split into two zips (part1 and part2) because of GitHub's 2 GB file limit. Copy the "content" folder of BOTH zips
-into your assettocorsa folder (delete content/tracks/yabitsu first when updating). Dropping the split zips into Content Manager is untested. About 6.5 GB unpacked.
+(Measured on v0.0.4; v0.0.5 is 2-5 FPS slower around S1 and Yabitsu Pass. Not re-measured over the whole route.
+v0.0.6 reduces the size from about 6.5 GB to 2.8 GB with no visible change and no FPS loss at 72 spots.)
+Install: drop the zip into Content Manager, or copy the "content" folder into your assettocorsa folder
+(delete content/tracks/yabitsu first when updating). About 2.8 GB unpacked.
 Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), (c) OpenStreetMap contributors (ODbL),
 Overture Maps Foundation buildings (ODbL), Poly Haven and ambientCG textures (CC0), Freesound recordings by cartoonrob and tomasloos (CC0).
 Spectators at Nanohanadai: Microsoft Rocketbox Avatar Library (MIT, Copyright (c) 2020 Microsoft, see LICENSE-Rocketbox.txt).
@@ -122,46 +118,37 @@ repository, do not sell it or distribute it for a fee, and keep the credits abov
 ROCKETBOX_LICENSE = config.PROJECT_ROOT / "assets" / "free" / "rocketbox" / "LICENSE.md"   # 見物客の人物（MIT）：表示を同梱する
 
 
-PART2 = ("yabitsu_main.kn5", "yabitsu_trees_light.kn5")   # GitHub の 1 ファイル 2GB 未満に収めるため、大きい 2 つを 2 つ目の zip へ
-
-
 def package(track_dir, out_dir, version, author=AUTHOR):
-    """コースを part1（大部分）と part2（PART2 の大きい kn5）の 2 つの zip にする。どちらにも README.txt を入れる。"""
+    """コースを 1 つの zip（いちばん上に README.txt と LICENSE-Rocketbox.txt）にする。戻り値は zip のパス。"""
     track_dir, out_dir = Path(track_dir), Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     base = f"content/tracks/{TRACK_NAME}"
     readme = README.format(version=version, author=author).replace("\n", "\r\n").encode("utf-8-sig")
-    paths = []
-    for part in (1, 2):
-        path = out_dir / f"yabitsu-touge-ac-v{version}-part{part}.zip"
-        with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
-            z.writestr("README.txt", readme)
-            if part == 1:
-                z.writestr("LICENSE-Rocketbox.txt", ROCKETBOX_LICENSE.read_text(encoding="utf-8").replace("\n", "\r\n"))
-            for p in sorted(track_dir.rglob("*")):
-                rel = p.relative_to(track_dir).as_posix()
-                if not p.is_file() or p.name == ".DS_Store" or any(k in rel for k in EXCLUDE):
-                    continue
-                if (rel in PART2) != (part == 2):
-                    continue
-                arc = f"{base}/{rel}"
-                if p.name == "ui_track.json":   # 入っているコースは変えず、zip の中だけ version と author を書く
-                    d = json.loads(p.read_text(encoding="utf-8"))
-                    d["version"] = version; d["author"] = author
-                    z.writestr(arc, json.dumps(d, ensure_ascii=False, indent=2).encode("utf-8"))
-                else:
-                    z.write(p, arc)
-        paths.append(path)
-    return paths
+    path = out_dir / f"yabitsu-touge-ac-v{version}.zip"
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        z.writestr("README.txt", readme)
+        z.writestr("LICENSE-Rocketbox.txt", ROCKETBOX_LICENSE.read_text(encoding="utf-8").replace("\n", "\r\n"))
+        for p in sorted(track_dir.rglob("*")):
+            rel = p.relative_to(track_dir).as_posix()
+            if not p.is_file() or p.name == ".DS_Store" or any(k in rel for k in EXCLUDE):
+                continue
+            arc = f"{base}/{rel}"
+            if p.name == "ui_track.json":   # 入っているコースは変えず、zip の中だけ version と author を書く
+                d = json.loads(p.read_text(encoding="utf-8"))
+                d["version"] = version; d["author"] = author
+                z.writestr(arc, json.dumps(d, ensure_ascii=False, indent=2).encode("utf-8"))
+            else:
+                z.write(p, arc)
+    return path
 
 
 def main():
     version = sys.argv[1]
     src = sys.argv[2] if len(sys.argv) > 2 else config.TRACK_DIR   # Mac で作るときは、ゲーム PC から写したコースのフォルダ
-    for p in package(src, config.PROJECT_ROOT / "export" / "release", version):
-        h = hashlib.sha256(p.read_bytes()).hexdigest()
-        print(f"{p}  {p.stat().st_size / 1e6:.0f} MB  sha256 {h}")
-        assert p.stat().st_size < 2 * 1024**3, "GitHub のリリースは 1 ファイル 2GiB 未満"
+    p = package(src, config.PROJECT_ROOT / "export" / "release", version)
+    h = hashlib.sha256(p.read_bytes()).hexdigest()
+    print(f"{p}  {p.stat().st_size / 1e6:.0f} MB  sha256 {h}")
+    assert p.stat().st_size < 2 * 1024**3, "GitHub のリリースは 1 ファイル 2GiB 未満"
 
 
 if __name__ == "__main__":

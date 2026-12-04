@@ -115,3 +115,30 @@ def read_fast_lane(path) -> dict:
             "id": pts["id"].copy(), "extra": extra,
             "grid": {"max": (mxx, mxy, mxz), "min": (mnx, mny, mnz), "step": step, "neighbours": nbh,
                      "cols": cols, "rows": len(cells[0]) if cells else 0, "cells": cells}}
+
+
+def thin_grid(data: bytes, keep: int) -> bytes:
+    """近傍の表の各区画を、近い順の先頭 keep 個だけにした fast_lane.ai を返す（点と点ごとの値はそのまま）。
+    表は区画の中心から近い順に並んでいるので、一番近い点は変わらない。"""
+    version, n, _, _ = struct.unpack_from("<4i", data, 0)
+    off = 16 + n * POINT.itemsize + 4 + n * 72
+    head = struct.unpack_from("<i3f3fif", data, off)
+    if head[7] < keep:
+        return data
+    out = [data[:off], struct.pack("<i3f3fif", *head[:7], keep, head[8])]
+    off += 36
+    cols, = struct.unpack_from("<i", data, off); off += 4
+    out.append(struct.pack("<i", cols))
+    for _ in range(cols):
+        rows, = struct.unpack_from("<i", data, off); off += 4
+        out.append(struct.pack("<i", rows))
+        cells = []
+        for _ in range(rows):
+            c, = struct.unpack_from("<i", data, off); off += 4
+            idx = np.frombuffer(data, "<i4", count=c, offset=off); off += 4 * c
+            k = min(keep, c)
+            cells.append(struct.pack("<i", k) + idx[:k].tobytes())
+        out.append(b"".join(cells))
+    if off != len(data):
+        raise ValueError(f"末尾に {len(data) - off} バイト余りがあります")
+    return b"".join(out)
