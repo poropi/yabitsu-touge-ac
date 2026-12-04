@@ -1,0 +1,50 @@
+{
+  "slug": "hedge_red_v2",
+  "label": "赤い新芽を含む生け垣",
+  "source": "hedge_red_v2.blend",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "origin": "地表・10m部材の始端",
+  "length_axis": "+X",
+  "length": 10,
+  "license": "CC0-1.0",
+  "generator": "blender_scripts/r04_clipped_plants.py",
+  "atlas_generator": "blender_scripts/r04_clipped_atlas.py",
+  "ref": ".playwright-mcp/s1sv/sv_3000.png",
+  "details": "R217の高さ目安2 m。赤い新芽は主に肩と天端、道路側に小さな根元の隙間。",
+  "limits": "単写真からの推定形状。奥行き、背面、枝ぶりは実測していない。",
+  "game_shader": "ksTree",
+  "properties": {
+    "ksAmbient": 0.3,
+    "ksDiffuse": 0.3,
+    "ksSpecular": 0.0,
+    "ksSpecularEXP": 1.0,
+    "ksEmissive": 0.0,
+    "ksAlphaRef": 0.3
+  },
+  "texture": "r04_hedge_red_v2_atlas.png",
+  "dds": "r04_hedge_red_v2_atlas.dds",
+  "card_counts": {
+    "Leaves_Crown": 2010
+  },
+  "triangles": 4860,
+  "bounds_m": [
+    [
+      0.0,
+      -1.0743931531906128,
+      -0.13000145554542542
+    ],
+    [
+      10.0,
+      1.1046463251113892,
+      2.0175952911376953
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    2.179039478302002,
+    2.1475967466831207
+  ],
+  "course_placement": false
+}

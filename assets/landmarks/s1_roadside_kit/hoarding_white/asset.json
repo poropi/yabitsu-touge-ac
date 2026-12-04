@@ -1,0 +1,185 @@
+{
+  "label": "白い仮囲い・濃灰基礎",
+  "group": "hoarding",
+  "ids": [
+    "R010",
+    "R022",
+    "R021"
+  ],
+  "length": 10,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_0200.png",
+  "details": "200 m右。濃灰の横目地と縦の押さえを基礎三段（計0.66 m）に、上部を幅0.5 mの白鋼板に割り付けた。細い割付のほか長い壁の区切りに幅広の隙間が見える。",
+  "limits": "パネル・背面胴縁の寸法は推定。長い壁の開口は挿入用の別部品。",
+  "require": [
+    "Panel",
+    "FoundationBlock",
+    "RearRail"
+  ],
+  "photo_u": 0.84,
+  "slug": "hoarding_white",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "hoarding_white.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.0,
+      -0.16050000488758087,
+      0.0
+    ],
+    [
+      10.0,
+      0.14000000059604645,
+      3.0
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    0.3005000054836273,
+    3.0
+  ],
+  "r01": [
+    {
+      "id": "R010",
+      "種類": "白い高い壁（仮囲い）",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "100",
+      "高さ目安_m": "3",
+      "実物の説明": "事務所の北端付近からカーブまで道路に沿う白い高壁。途中に金網・継ぎ目・門がある。100 mは壁の途中",
+      "根拠": ".playwright-mcp/s1sv/sv_0100.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0100.png ／ .playwright-mcp/s1sv/sv_0000.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0000.png ／ .playwright-mcp/sv_nagoki_start_024.png ／ data/processed/review/s3_buildings/osm1468565550.png ／ data/processed/review/s3_buildings/gsi1491_m5236.png ／ data/processed/review/s3_buildings/gsi1501_m5216.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0200_b.png ／ 空撮・同側付近の樹冠帯 s108–166（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232460/103495.jpg"
+    },
+    {
+      "id": "R022",
+      "種類": "白い高い壁（仮囲い）",
+      "side": "右",
+      "ゲームの状態": "違う",
+      "撮影地点_m": "200",
+      "高さ目安_m": "3",
+      "実物の説明": "カーブの外側に白いパネル。下に濃灰の基礎、パネル間に細い隙間",
+      "根拠": ".playwright-mcp/s1sv/sv_0200.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0200.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0250_f.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0250_b.png ／ 空撮・同側付近の樹冠帯 s201–240（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232460/103494.jpg"
+    },
+    {
+      "id": "R021",
+      "種類": "ブロック塀",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "200",
+      "高さ目安_m": "0.65",
+      "実物の説明": "仮囲いを支える黒ずんだ数段の基礎",
+      "根拠": ".playwright-mcp/s1sv/sv_0200.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0200.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_hoarding_white_surface.png",
+      "dds": "r02_hoarding_white_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "51cefe9975aaf68b3778f4157bab1a4600898097250b12c3a99425be0ce71b86"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 200,
+    "pano_id": "6vfkCLeE3F6gEUFlWfD11g",
+    "date": "2025年7月",
+    "heading_deg": 7,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vfkCLeE3F6gEUFlWfD11g&heading=7&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-13-18-299Z.yml",
+    "reference_only": true,
+    "photo_u": 0.84,
+    "rect_normalized": [
+      0.6617647058823529,
+      0.225130890052356,
+      0.9970588235294118,
+      0.581151832460733
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R010",
+      "file": ".playwright-mcp/s1sv/sv_0100.png",
+      "station_m": 100,
+      "pano_id": "6vXDaH_5QYODcImtwkJXhw",
+      "date": "2025年7月",
+      "heading_deg": 15,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vXDaH_5QYODcImtwkJXhw&heading=15&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-10-196Z.yml"
+    },
+    {
+      "id": "R022",
+      "file": ".playwright-mcp/s1sv/sv_0200.png",
+      "station_m": 200,
+      "pano_id": "6vfkCLeE3F6gEUFlWfD11g",
+      "date": "2025年7月",
+      "heading_deg": 7,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vfkCLeE3F6gEUFlWfD11g&heading=7&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-18-299Z.yml"
+    },
+    {
+      "id": "R021",
+      "file": ".playwright-mcp/s1sv/sv_0200.png",
+      "station_m": 200,
+      "pano_id": "6vfkCLeE3F6gEUFlWfD11g",
+      "date": "2025年7月",
+      "heading_deg": 7,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vfkCLeE3F6gEUFlWfD11g&heading=7&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-18-299Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

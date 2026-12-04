@@ -1,0 +1,50 @@
+{
+  "slug": "trained_pine_2000",
+  "label": "石塀内の段を仕立てた大株",
+  "source": "trained_pine_2000.blend",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "origin": "地表・株元",
+  "length_axis": "+X",
+  "length": 0,
+  "license": "CC0-1.0",
+  "generator": "blender_scripts/r04_clipped_plants.py",
+  "atlas_generator": "blender_scripts/r04_clipped_atlas.py",
+  "ref": ".playwright-mcp/s1sv/sv_2000.png",
+  "details": "R153の高さ目安1.5 m、指定幅2.8 m。裾の背面は写真で隠れる。",
+  "limits": "単写真からの推定形状。奥行き、背面、枝ぶりは実測していない。",
+  "game_shader": "ksTree",
+  "properties": {
+    "ksAmbient": 0.3,
+    "ksDiffuse": 0.3,
+    "ksSpecular": 0.0,
+    "ksSpecularEXP": 1.0,
+    "ksEmissive": 0.0,
+    "ksAlphaRef": 0.3
+  },
+  "texture": "r04_trained_pine_2000_atlas.png",
+  "dds": "r04_trained_pine_2000_atlas.dds",
+  "card_counts": {
+    "Leaves_Crown": 1650
+  },
+  "triangles": 4728,
+  "bounds_m": [
+    [
+      -1.371675256408632,
+      -1.1043621301651,
+      -0.16067317128181458
+    ],
+    [
+      1.428324743591368,
+      1.1163992881774902,
+      1.7891628742218018
+    ]
+  ],
+  "dimensions_m": [
+    2.8,
+    2.2207614183425903,
+    1.9498360455036163
+  ],
+  "course_placement": false
+}

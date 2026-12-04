@@ -1,0 +1,143 @@
+{
+  "group": "sign",
+  "label": "三角形の標識裏面",
+  "ids": [
+    "R279"
+  ],
+  "details": "宅地壁前の白い柱と三角に見える明灰の板、背面に二つの取付金具。上端2.0 m。",
+  "limits": "斜めから見た板の下隅は不鮮明。表示内容は未確認。裏金具を−Y側に配置。",
+  "require": [
+    "Board",
+    "Post",
+    "Clamp"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_4100.png",
+  "photo_u": 0.628,
+  "view": "traffic",
+  "camera_yaw_deg": -40,
+  "slug": "sign_triangle_back",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_triangle_back.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.25,
+      -0.08299999684095383,
+      0.0
+    ],
+    [
+      0.25,
+      0.029999999329447746,
+      2.0
+    ]
+  ],
+  "dimensions_m": [
+    0.5,
+    0.11299999617040157,
+    2.0
+  ],
+  "r01": [
+    {
+      "id": "R279",
+      "種類": "案内板・道路標識",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "4100",
+      "高さ目安_m": "2",
+      "実物の説明": "宅地壁前の細柱に白っぽい三角形の板の裏面が見える。表示内容は不明",
+      "根拠": ".playwright-mcp/s1sv/sv_4100.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_4100.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_triangle_back_surface.png",
+      "dds": "r02_sign_triangle_back_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "40fa6c4f918fb3abd5d1dc1931c6c5eddf929a91a73edd2d2f28daf4ba945bd8"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 4100,
+    "pano_id": "z4fftihJ4lyiMBc4tFtI_g",
+    "date": "2025年7月",
+    "heading_deg": 346,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z4fftihJ4lyiMBc4tFtI_g&heading=346&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-18-50-153Z.yml",
+    "reference_only": true,
+    "photo_u": 0.628,
+    "rect_normalized": [
+      0.62,
+      0.34,
+      0.65,
+      0.65
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R279",
+      "file": ".playwright-mcp/s1sv/sv_4100.png",
+      "station_m": 4100,
+      "pano_id": "z4fftihJ4lyiMBc4tFtI_g",
+      "date": "2025年7月",
+      "heading_deg": 346,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z4fftihJ4lyiMBc4tFtI_g&heading=346&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-18-50-153Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

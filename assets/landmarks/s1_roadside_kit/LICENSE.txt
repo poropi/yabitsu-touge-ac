@@ -1,0 +1,5 @@
+S1 Roadside Kit — CC0 1.0 Universal
+本キットで自作したメッシュ、色・葉・金網の画像、材質および配置用コードは CC0 1.0 Universal で提供します。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Google ストリートビューの画像は比較資料であり、上記の対象外です。制作元および単体 KN5 に収録していません。

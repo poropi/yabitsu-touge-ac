@@ -1,0 +1,63 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_block_diagonal_screen_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_block_diagonal_screen_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "block_diagonal_screen",
+      "blend": "block_diagonal_screen.blend",
+      "npz": "block_diagonal_screen.npz",
+      "kn5": "block_diagonal_screen.kn5",
+      "parts": [
+        {
+          "object": "R02_block_diagonal_screen_matte",
+          "material": "R02_block_diagonal_screen_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -4.336808689942018e-19,
+          -0.2595541179180145,
+          -8.673617379884035e-19
+        ],
+        [
+          10.0,
+          0.15000000596046448,
+          2.0
+        ]
+      ],
+      "module_m": 10,
+      "triangles": 4276,
+      "reverse_triangles": 0,
+      "draw_nodes": 1,
+      "textures": {
+        "r02_block_diagonal_screen_surface.dds": {
+          "bytes": 43832,
+          "sha256": "30f1f29b4d4c5f2dd3af9e79e58c86ca3650e0430c3a85fa28fb871f244876fd",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

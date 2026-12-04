@@ -1,0 +1,50 @@
+{
+  "slug": "trained_pine_1500",
+  "label": "枝の見える仕立松",
+  "source": "trained_pine_1500.blend",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "origin": "地表・株元",
+  "length_axis": "+X",
+  "length": 0,
+  "license": "CC0-1.0",
+  "generator": "blender_scripts/r04_clipped_plants.py",
+  "atlas_generator": "blender_scripts/r04_clipped_atlas.py",
+  "ref": ".playwright-mcp/s1sv/sv_1500.png",
+  "details": "R117の高さ目安3.2 m。住宅側の曲がる幹と横枝、枝越しに見える空と壁を参照。",
+  "limits": "単写真からの推定形状。奥行き、背面、枝ぶりは実測していない。",
+  "game_shader": "ksTree",
+  "properties": {
+    "ksAmbient": 0.3,
+    "ksDiffuse": 0.3,
+    "ksSpecular": 0.0,
+    "ksSpecularEXP": 1.0,
+    "ksEmissive": 0.0,
+    "ksAlphaRef": 0.3
+  },
+  "texture": "r04_trained_pine_1500_atlas.png",
+  "dds": "r04_trained_pine_1500_atlas.dds",
+  "card_counts": {
+    "Leaves_Crown": 1500
+  },
+  "triangles": 5920,
+  "bounds_m": [
+    [
+      -2.0751612186431885,
+      -1.2459300756454468,
+      -0.10799191147089005
+    ],
+    [
+      2.013662338256836,
+      1.4628093242645264,
+      3.270890474319458
+    ]
+  ],
+  "dimensions_m": [
+    4.088823556900024,
+    2.708739399909973,
+    3.378882385790348
+  ],
+  "course_placement": false
+}

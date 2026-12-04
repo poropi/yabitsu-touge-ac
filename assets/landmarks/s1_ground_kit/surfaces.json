@@ -1,0 +1,421 @@
+{
+  "soil": {
+    "tile_m": 2.0,
+    "color": "textures/soil_color.png",
+    "normal": "textures/soil_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "秦野S1の畑の株下・空き地・竹林縁の採色を65/20/15で混合。スキャンの赤い色差を抑え、土塊の明暗と凹凸を保存。",
+    "sources": [
+      {
+        "id": "farm_soil",
+        "url": "https://polyhaven.com/a/farm_soil",
+        "provenance": "data/raw/free_assets/g02_polyhaven/farm_soil/source.json",
+        "license": "CC0-1.0"
+      }
+    ],
+    "grade_srgb": [
+      78,
+      68,
+      50
+    ],
+    "field_samples": "export/s1_ground/work/g02c/soil_samples.json"
+  },
+  "lawn": {
+    "tile_m": 2.51,
+    "color": "textures/lawn_color.png",
+    "normal": "textures/lawn_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "スキャンの色を調整。元の凹凸を使用。 草葉間と落葉の隙間に見える褐色の暗部を選び、共通土の色差を適用。",
+    "sources": [
+      {
+        "id": "grass_ground",
+        "url": "https://polyhaven.com/a/grass_ground",
+        "provenance": "data/raw/free_assets/g02_polyhaven/grass_ground/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "weeds": {
+    "tile_m": 2.0,
+    "color": "textures/weeds_color.png",
+    "normal": "textures/weeds_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "地表の2スキャンを不規則な斑で混合し、色と法線に同じマスクを使用。 草葉間と落葉の隙間に見える褐色の暗部を選び、共通土の色差を適用。",
+    "sources": [
+      {
+        "id": "sparse_grass",
+        "url": "https://polyhaven.com/a/sparse_grass",
+        "provenance": "data/raw/free_assets/g02_polyhaven/sparse_grass/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "withered_grass",
+        "url": "https://polyhaven.com/a/withered_grass",
+        "provenance": "data/raw/free_assets/g02_polyhaven/withered_grass/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "bamboo": {
+    "tile_m": 2.14,
+    "color": "textures/bamboo_color.png",
+    "normal": "textures/bamboo_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "竹林縁の影を参考に林床と土の彩度を下げ、細い竹の落葉780枚と中央脈を色・凹凸へ加筆。",
+    "sources": [
+      {
+        "id": "forest_floor",
+        "url": "https://polyhaven.com/a/forest_floor",
+        "provenance": "data/raw/free_assets/g02_polyhaven/forest_floor/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "farm_soil",
+        "url": "https://polyhaven.com/a/farm_soil",
+        "provenance": "data/raw/free_assets/g02_polyhaven/farm_soil/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "forest": {
+    "tile_m": 3.0,
+    "color": "textures/forest_color.png",
+    "normal": "textures/forest_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "地表の2スキャンを不規則な斑で混合し、色と法線に同じマスクを使用。 草葉間と落葉の隙間に見える褐色の暗部を選び、共通土の色差を適用。",
+    "sources": [
+      {
+        "id": "forest_leaves_03",
+        "url": "https://polyhaven.com/a/forest_leaves_03",
+        "provenance": "data/raw/free_assets/g02_polyhaven/forest_leaves_03/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "forest_leaves_02",
+        "url": "https://polyhaven.com/a/forest_leaves_02",
+        "provenance": "data/raw/free_assets/g02_polyhaven/forest_leaves_02/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "gravel": {
+    "tile_m": 2.0,
+    "color": "textures/gravel_color.png",
+    "normal": "textures/gravel_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "地表の2スキャンを不規則な斑で混合し、色と法線に同じマスクを使用。 砕石間の土の走査にだけ、現地の土と明るい石粉の中間色を適用。",
+    "sources": [
+      {
+        "id": "gravel_ground_01",
+        "url": "https://polyhaven.com/a/gravel_ground_01",
+        "provenance": "data/raw/free_assets/g02_polyhaven/gravel_ground_01/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "gravel_floor_03",
+        "url": "https://polyhaven.com/a/gravel_floor_03",
+        "provenance": "data/raw/free_assets/g02_polyhaven/gravel_floor_03/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "gravel_road",
+        "url": "https://polyhaven.com/a/gravel_road",
+        "provenance": "data/raw/free_assets/g02_polyhaven/gravel_road/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "asphalt": {
+    "tile_m": 2.0,
+    "color": "textures/asphalt_color.png",
+    "normal": "textures/asphalt_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "スキャンの色を調整。元の凹凸を使用。",
+    "sources": [
+      {
+        "id": "asphalt_05",
+        "url": "https://polyhaven.com/a/asphalt_05",
+        "provenance": "data/raw/free_assets/g02_polyhaven/asphalt_05/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "concrete": {
+    "tile_m": 2.5,
+    "color": "textures/concrete_color.png",
+    "normal": "textures/concrete_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "スキャンの色を調整。元の凹凸を使用。",
+    "sources": [
+      {
+        "id": "brushed_concrete",
+        "url": "https://polyhaven.com/a/brushed_concrete",
+        "provenance": "data/raw/free_assets/g02_polyhaven/brushed_concrete/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "pavers": {
+    "tile_m": 2.0,
+    "color": "textures/pavers_color.png",
+    "normal": "textures/pavers_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "スキャンの色を調整。元の凹凸を使用。",
+    "sources": [
+      {
+        "id": "concrete_pavers_02",
+        "url": "https://polyhaven.com/a/concrete_pavers_02",
+        "provenance": "data/raw/free_assets/g02_polyhaven/concrete_pavers_02/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "water": {
+    "tile_m": 2.0,
+    "color": "textures/water_color.png",
+    "normal": "textures/water_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "丸石の川底を暗いオリーブ色に調色。流れの向きに沿う自作波紋から水面法線を生成。",
+    "sources": [
+      {
+        "id": "dry_river_pebbles",
+        "url": "https://polyhaven.com/a/dry_river_pebbles",
+        "provenance": "data/raw/free_assets/g02_polyhaven/dry_river_pebbles/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "stone": {
+    "tile_m": 1.9,
+    "color": "textures/stone_color.png",
+    "normal": "textures/stone_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "スキャンの色を調整。元の凹凸を使用。",
+    "sources": [
+      {
+        "id": "japanese_stone_wall",
+        "url": "https://polyhaven.com/a/japanese_stone_wall",
+        "provenance": "data/raw/free_assets/g02_polyhaven/japanese_stone_wall/source.json",
+        "license": "CC0-1.0"
+      }
+    ]
+  },
+  "houselot_concrete": {
+    "tile_m": 12.0,
+    "color": "textures/houselot_concrete_color.png",
+    "normal": "textures/houselot_concrete_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "3×4 mを基準に目地を配置し、雨染みと車輪幅約1.46 mのタイヤ跡を重ねる。",
+    "sources": [
+      {
+        "id": "brushed_concrete",
+        "url": "https://polyhaven.com/a/brushed_concrete",
+        "provenance": "data/raw/free_assets/g02_polyhaven/brushed_concrete/source.json",
+        "license": "CC0-1.0"
+      }
+    ],
+    "color_dds": "textures/houselot_concrete_color.dds",
+    "normal_dds": "textures/houselot_concrete_normal.dds",
+    "placement": "houselot_rules.py",
+    "generator": "houselot_maps.py"
+  },
+  "houselot_asphalt": {
+    "tile_m": 12.0,
+    "color": "textures/houselot_asphalt_color.png",
+    "normal": "textures/houselot_asphalt_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "骨材の細部に雨むらと乗り入れ方向のタイヤ跡を重ねる。",
+    "sources": [
+      {
+        "id": "asphalt_05",
+        "url": "https://polyhaven.com/a/asphalt_05",
+        "provenance": "data/raw/free_assets/g02_polyhaven/asphalt_05/source.json",
+        "license": "CC0-1.0"
+      }
+    ],
+    "color_dds": "textures/houselot_asphalt_color.dds",
+    "normal_dds": "textures/houselot_asphalt_normal.dds",
+    "placement": "houselot_rules.py",
+    "generator": "houselot_maps.py"
+  },
+  "houselot_gravel": {
+    "tile_m": 12.0,
+    "color": "textures/houselot_gravel_color.png",
+    "normal": "textures/houselot_gravel_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "砕石を2方向から混ぜ、土間や庭に沿う帯の形状で配置する。",
+    "sources": [
+      {
+        "id": "gravel_ground_01",
+        "url": "https://polyhaven.com/a/gravel_ground_01",
+        "provenance": "data/raw/free_assets/g02_polyhaven/gravel_ground_01/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "gravel_floor_03",
+        "url": "https://polyhaven.com/a/gravel_floor_03",
+        "provenance": "data/raw/free_assets/g02_polyhaven/gravel_floor_03/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "gravel_road",
+        "url": "https://polyhaven.com/a/gravel_road",
+        "provenance": "data/raw/free_assets/g02_polyhaven/gravel_road/source.json",
+        "license": "CC0-1.0"
+      }
+    ],
+    "color_dds": "textures/houselot_gravel_color.dds",
+    "normal_dds": "textures/houselot_gravel_normal.dds",
+    "placement": "houselot_rules.py",
+    "generator": "houselot_maps.py"
+  },
+  "houselot_lawn": {
+    "tile_m": 12.0,
+    "color": "textures/houselot_lawn_color.png",
+    "normal": "textures/houselot_lawn_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "刈り向きの波長4 mと、約3〜8 mの乾いた芝・濃い芝のまとまりを加える。",
+    "sources": [
+      {
+        "id": "grass_ground",
+        "url": "https://polyhaven.com/a/grass_ground",
+        "provenance": "data/raw/free_assets/g02_polyhaven/grass_ground/source.json",
+        "license": "CC0-1.0"
+      }
+    ],
+    "color_dds": "textures/houselot_lawn_color.dds",
+    "normal_dds": "textures/houselot_lawn_normal.dds",
+    "placement": "houselot_rules.py",
+    "generator": "houselot_maps.py"
+  },
+  "houselot_soil": {
+    "tile_m": 12.0,
+    "color": "textures/houselot_soil_color.png",
+    "normal": "textures/houselot_soil_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "現地採色した黒褐色の土塊を2方向から混ぜ、花壇と裸地に使う。",
+    "sources": [
+      {
+        "id": "farm_soil",
+        "url": "https://polyhaven.com/a/farm_soil",
+        "provenance": "data/raw/free_assets/g02_polyhaven/farm_soil/source.json",
+        "license": "CC0-1.0"
+      }
+    ],
+    "grade_srgb": [
+      78,
+      68,
+      50
+    ],
+    "field_samples": "export/s1_ground/work/g02c/soil_samples.json",
+    "color_dds": "textures/houselot_soil_color.dds",
+    "normal_dds": "textures/houselot_soil_normal.dds",
+    "placement": "houselot_rules.py",
+    "generator": "houselot_maps.py"
+  },
+  "houselot_bank": {
+    "tile_m": 12.0,
+    "color": "textures/houselot_bank_color.png",
+    "normal": "textures/houselot_bank_normal.png",
+    "normal_space": "tangent, DirectX (-Y)",
+    "size": [
+      1024,
+      1024
+    ],
+    "process": "20°以上の盛土で舗装・砂利の予定面を置き換える。現地採色した黒土に、雑草・枯れ草のスキャンを群落ごとに重ね、色と法線を同じ範囲で切り替える。",
+    "sources": [
+      {
+        "id": "farm_soil",
+        "url": "https://polyhaven.com/a/farm_soil",
+        "provenance": "data/raw/free_assets/g02_polyhaven/farm_soil/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "sparse_grass",
+        "url": "https://polyhaven.com/a/sparse_grass",
+        "provenance": "data/raw/free_assets/g02_polyhaven/sparse_grass/source.json",
+        "license": "CC0-1.0"
+      },
+      {
+        "id": "withered_grass",
+        "url": "https://polyhaven.com/a/withered_grass",
+        "provenance": "data/raw/free_assets/g02_polyhaven/withered_grass/source.json",
+        "license": "CC0-1.0"
+      }
+    ],
+    "grade_srgb": [
+      78,
+      68,
+      50
+    ],
+    "field_samples": "export/s1_ground/work/g02c/soil_samples.json",
+    "color_dds": "textures/houselot_bank_color.dds",
+    "normal_dds": "textures/houselot_bank_normal.dds",
+    "placement": "houselot_rules.py",
+    "generator": "houselot_maps.py"
+  }
+}

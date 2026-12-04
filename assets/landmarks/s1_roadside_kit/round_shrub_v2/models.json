@@ -1,0 +1,65 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R04_round_shrub_v2": {
+      "shader": "ksTree",
+      "alpha_test": true,
+      "two_sided": false,
+      "properties": {
+        "ksAmbient": 0.3,
+        "ksDiffuse": 0.3,
+        "ksSpecular": 0.0,
+        "ksSpecularEXP": 1.0,
+        "ksEmissive": 0.0,
+        "ksAlphaRef": 0.3
+      },
+      "textures": {
+        "txDiffuse": "r04_round_shrub_v2_atlas.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "round_shrub_v2",
+      "blend": "round_shrub_v2.blend",
+      "npz": "round_shrub_v2.npz",
+      "kn5": "round_shrub_v2.kn5",
+      "parts": [
+        {
+          "object": "round_shrub_v2",
+          "material": "R04_round_shrub_v2",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -0.778449535369873,
+          -0.5449953079223633,
+          -0.19743064045906067
+        ],
+        [
+          0.6485182642936707,
+          0.545924723148346,
+          0.6775842308998108
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 1524,
+      "textures": {
+        "r04_round_shrub_v2_atlas.dds": {
+          "bytes": 1398256,
+          "sha256": "f96ecc6db27a3b3224651cd372488bcc5f57853d51963b481247dea29fa3ffe2",
+          "mip_levels": 11
+        }
+      },
+      "draw_nodes": 1,
+      "reverse_triangles": 0
+    }
+  ]
+}

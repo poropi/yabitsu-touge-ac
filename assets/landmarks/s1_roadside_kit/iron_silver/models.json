@@ -1,0 +1,68 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_iron_silver_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_iron_silver_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "iron_silver",
+      "blend": "iron_silver.blend",
+      "npz": "iron_silver.npz",
+      "kn5": "iron_silver.kn5",
+      "parts": [
+        {
+          "object": "R02_iron_silver_metal",
+          "material": "R02_iron_silver_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": [
+            [
+              0,
+              12
+            ]
+          ]
+        }
+      ],
+      "bounds_m": [
+        [
+          0.00299999862909317,
+          -0.030500000342726707,
+          0.0
+        ],
+        [
+          9.989999771118164,
+          0.030500000342726707,
+          1.0499999523162842
+        ]
+      ],
+      "module_m": 10,
+      "triangles": 960,
+      "reverse_triangles": 0,
+      "draw_nodes": 1,
+      "textures": {
+        "r02_iron_silver_surface.dds": {
+          "bytes": 2872,
+          "sha256": "c1205fce3ef67324933da3bb8b7bdc0027c54a044d6fcd59a4bdd601a5baa837",
+          "mip_levels": 7
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "label": "暗い基壇と透かしブロック",
+  "group": "block",
+  "ids": [
+    "R193"
+  ],
+  "length": 10,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_2600.png",
+  "details": "2600 m右。暗い連続基壇、灰色の横長ブロック、天端下の横向きにくびれた連続透かし。笠木無し。天端は塀と同幅の平らな押さえ。高さ1.70 m。",
+  "limits": "透かし端部の丸み、基壇の厚みと裏面は推定。",
+  "require": [
+    "Plinth",
+    "BlockCourse",
+    "Screen"
+  ],
+  "photo_u": 0.83,
+  "slug": "block_screen",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "block_screen.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.0,
+      -0.11749999970197678,
+      0.0
+    ],
+    [
+      10.0,
+      0.11749999970197678,
+      1.7000000476837158
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    0.23499999940395355,
+    1.7000000476837158
+  ],
+  "r01": [
+    {
+      "id": "R193",
+      "種類": "ブロック塀",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2600",
+      "高さ目安_m": "1.7",
+      "実物の説明": "暗い基壇の上に透かし穴のある灰色ブロックが続く",
+      "根拠": ".playwright-mcp/s1sv/sv_2600.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2600.png ／ 空撮・同側付近の敷地境界 s2630–2673（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232458/103477.jpg"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_block_screen_surface.png",
+      "dds": "r02_block_screen_surface.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 11064,
+      "sha256": "5c61b93d82897b21999875b1bc2b84a5456169a8eef906f11ec50b6cabb1b65f"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 2600,
+    "pano_id": "oI6xXKeAj1Bw7xr_-npKlA",
+    "date": "2025年7月",
+    "heading_deg": 353,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oI6xXKeAj1Bw7xr_-npKlA&heading=353&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-16-41-527Z.yml",
+    "reference_only": true,
+    "photo_u": 0.83,
+    "rect_normalized": [
+      0.57,
+      0.48,
+      0.99,
+      0.89
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R193",
+      "file": ".playwright-mcp/s1sv/sv_2600.png",
+      "station_m": 2600,
+      "pano_id": "oI6xXKeAj1Bw7xr_-npKlA",
+      "date": "2025年7月",
+      "heading_deg": 353,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oI6xXKeAj1Bw7xr_-npKlA&heading=353&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-16-41-527Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

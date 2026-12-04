@@ -1,0 +1,143 @@
+{
+  "group": "sign",
+  "label": "丸板の裏側と取付金具",
+  "ids": [
+    "R195"
+  ],
+  "details": "板上端2.5 m、白っぽい支柱と銀灰の折り返し、上下二段の金具を見せる。",
+  "limits": "表示面は未確認。比較時に裏金具が見える面を−Yとする。",
+  "require": [
+    "Board",
+    "Post",
+    "Clamp"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_2600.png",
+  "photo_u": 0.844,
+  "view": "traffic",
+  "camera_yaw_deg": -21,
+  "slug": "sign_round_back",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_round_back.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.26499998569488525,
+      -0.08299999684095383,
+      0.0
+    ],
+    [
+      0.26499998569488525,
+      0.03999999910593033,
+      2.5
+    ]
+  ],
+  "dimensions_m": [
+    0.5299999713897705,
+    0.12299999594688416,
+    2.5
+  ],
+  "r01": [
+    {
+      "id": "R195",
+      "種類": "案内板・道路標識",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2600",
+      "高さ目安_m": "2.5",
+      "実物の説明": "丸い板の裏面と細い白色支柱が塀の道路側に立つ。表示内容は不明",
+      "根拠": ".playwright-mcp/s1sv/sv_2600.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2600.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_round_back_surface.png",
+      "dds": "r02_sign_round_back_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "40fa6c4f918fb3abd5d1dc1931c6c5eddf929a91a73edd2d2f28daf4ba945bd8"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 2600,
+    "pano_id": "oI6xXKeAj1Bw7xr_-npKlA",
+    "date": "2025年7月",
+    "heading_deg": 353,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oI6xXKeAj1Bw7xr_-npKlA&heading=353&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-16-41-527Z.yml",
+    "reference_only": true,
+    "photo_u": 0.844,
+    "rect_normalized": [
+      0.81,
+      0.31,
+      0.87,
+      0.9
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R195",
+      "file": ".playwright-mcp/s1sv/sv_2600.png",
+      "station_m": 2600,
+      "pano_id": "oI6xXKeAj1Bw7xr_-npKlA",
+      "date": "2025年7月",
+      "heading_deg": 353,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oI6xXKeAj1Bw7xr_-npKlA&heading=353&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-16-41-527Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

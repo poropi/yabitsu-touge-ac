@@ -1,0 +1,174 @@
+{
+  "label": "白い仮囲い・縦の隙間",
+  "group": "hoarding",
+  "ids": [
+    "R022",
+    "R021"
+  ],
+  "length": 10,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_0200.png",
+  "details": "200 m右。白いパネルの間から奥の植生が見え、濃灰の段積み基礎は手前を連続する。10 m区間の中央に全パネル高の隙間を一か所設けた。",
+  "limits": "幅0.30 mは隣のパネルとの見掛け比からの推定。R022の写真に写る一か所で標準区間を置換する。",
+  "require": [
+    "Panel",
+    "FoundationBlock",
+    "RearRail",
+    "SlitJamb"
+  ],
+  "photo_u": 0.726,
+  "placement_override": {
+    "replaces": "hoarding_white",
+    "inventory_id": "R022",
+    "max_instances": 1,
+    "opening_x_m": [
+      4.85,
+      5.15
+    ],
+    "foundation_continuous": true
+  },
+  "slug": "hoarding_white_slit",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "hoarding_white_slit.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.0,
+      -0.16050000488758087,
+      0.0
+    ],
+    [
+      10.0,
+      0.14000000059604645,
+      3.0
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    0.3005000054836273,
+    3.0
+  ],
+  "r01": [
+    {
+      "id": "R022",
+      "種類": "白い高い壁（仮囲い）",
+      "side": "右",
+      "ゲームの状態": "違う",
+      "撮影地点_m": "200",
+      "高さ目安_m": "3",
+      "実物の説明": "カーブの外側に白いパネル。下に濃灰の基礎、パネル間に細い隙間",
+      "根拠": ".playwright-mcp/s1sv/sv_0200.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0200.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0250_f.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0250_b.png ／ 空撮・同側付近の樹冠帯 s201–240（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232460/103494.jpg"
+    },
+    {
+      "id": "R021",
+      "種類": "ブロック塀",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "200",
+      "高さ目安_m": "0.65",
+      "実物の説明": "仮囲いを支える黒ずんだ数段の基礎",
+      "根拠": ".playwright-mcp/s1sv/sv_0200.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0200.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_hoarding_white_slit_surface.png",
+      "dds": "r02_hoarding_white_slit_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "51cefe9975aaf68b3778f4157bab1a4600898097250b12c3a99425be0ce71b86"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 200,
+    "pano_id": "6vfkCLeE3F6gEUFlWfD11g",
+    "date": "2025年7月",
+    "heading_deg": 7,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vfkCLeE3F6gEUFlWfD11g&heading=7&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-13-18-299Z.yml",
+    "reference_only": true,
+    "photo_u": 0.726,
+    "rect_normalized": [
+      0.6617647058823529,
+      0.225130890052356,
+      0.9970588235294118,
+      0.581151832460733
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R022",
+      "file": ".playwright-mcp/s1sv/sv_0200.png",
+      "station_m": 200,
+      "pano_id": "6vfkCLeE3F6gEUFlWfD11g",
+      "date": "2025年7月",
+      "heading_deg": 7,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vfkCLeE3F6gEUFlWfD11g&heading=7&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-18-299Z.yml"
+    },
+    {
+      "id": "R021",
+      "file": ".playwright-mcp/s1sv/sv_0200.png",
+      "station_m": 200,
+      "pano_id": "6vfkCLeE3F6gEUFlWfD11g",
+      "date": "2025年7月",
+      "heading_deg": 7,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vfkCLeE3F6gEUFlWfD11g&heading=7&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-18-299Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

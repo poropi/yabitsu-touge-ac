@@ -1,0 +1,3365 @@
+{
+  "kit": "S1 G02",
+  "units": "metres",
+  "blender_axes": "Z up; X 0..16, Y -20..44; road at X < 0, Z = 0",
+  "placement": "standalone; no course coordinates",
+  "surface_catalog": "surfaces.json",
+  "grassfx": "grassfx_proposal.ini",
+  "texture_files": {
+    "asphalt_color.dds": {
+      "png": "textures/asphalt_color.png",
+      "dds": "textures/asphalt_color.dds",
+      "bytes": 699192,
+      "sha256": "64e7cf41d05efd5b49050dc99e2975c9f2b5f5a54ef2108b0d5768a51b89be47",
+      "mip_levels": 11
+    },
+    "asphalt_normal.dds": {
+      "png": "textures/asphalt_normal.png",
+      "dds": "textures/asphalt_normal.dds",
+      "bytes": 1398256,
+      "sha256": "6d7b9e7bb3ca357e2ad23d2f87a9798b8b6656c31c23f625cb5787ba6e381745",
+      "mip_levels": 11
+    },
+    "bamboo_edge_color.dds": {
+      "png": "textures/bamboo_edge_color.png",
+      "dds": "textures/bamboo_edge_color.dds",
+      "bytes": 5592560,
+      "sha256": "225229365c14961216e12d8618dd4b4aea2964f1779c87f8d6bd5ab8581e05e4",
+      "mip_levels": 12
+    },
+    "channel_masonry_color.dds": {
+      "png": "textures/channel_masonry_color.png",
+      "dds": "textures/channel_masonry_color.dds",
+      "bytes": 699192,
+      "sha256": "f7b18391083be6fa5cd39b84b3bf04e21f7e26b87fa80932db8e98d008b65b8b",
+      "mip_levels": 11
+    },
+    "channel_masonry_normal.dds": {
+      "png": "textures/channel_masonry_normal.png",
+      "dds": "textures/channel_masonry_normal.dds",
+      "bytes": 1398256,
+      "sha256": "f0e740ce1a4296d4fb5fd766d188778edfabb2d0a99d8f657ab99eb7d57004a0",
+      "mip_levels": 11
+    },
+    "channel_water_color.dds": {
+      "png": "textures/channel_water_color.png",
+      "dds": "textures/channel_water_color.dds",
+      "bytes": 349704,
+      "sha256": "e58b723a1ccffd656b257dade508d4530279cab11fea973eebf152a3d838bb81",
+      "mip_levels": 12
+    },
+    "channel_water_normal.dds": {
+      "png": "textures/channel_water_normal.png",
+      "dds": "textures/channel_water_normal.dds",
+      "bytes": 699280,
+      "sha256": "ad5af345285dec8f07e2e4d3cca0fae145974058a35870d2b1e2dc32d7f3b72f",
+      "mip_levels": 12
+    },
+    "foliage_color.dds": {
+      "png": "textures/foliage_color.png",
+      "dds": "textures/foliage_color.dds",
+      "bytes": 1398256,
+      "sha256": "1e53bc83b43922e383e7159d6bb01fa631a25037e01b07c84702d427175604a9",
+      "mip_levels": 11
+    },
+    "ground_maps.dds": {
+      "png": "textures/ground_maps.png",
+      "dds": "textures/ground_maps.dds",
+      "bytes": 152,
+      "sha256": "c93f9a6dc1347fc3418030414068d86c2eea5c7b2d6c33bd711459b11e7fc92f",
+      "mip_levels": 3
+    },
+    "houselot_asphalt_color.dds": {
+      "png": "textures/houselot_asphalt_color.png",
+      "dds": "textures/houselot_asphalt_color.dds",
+      "bytes": 699192,
+      "sha256": "8debbcfad4d8d9960bc5ca952dd2d8bffdc63a7c2542a852caac62ac89471132",
+      "mip_levels": 11
+    },
+    "houselot_asphalt_normal.dds": {
+      "png": "textures/houselot_asphalt_normal.png",
+      "dds": "textures/houselot_asphalt_normal.dds",
+      "bytes": 1398256,
+      "sha256": "cab019c0ba1965a42908fbb531285e408c0de1620644e37e05dfa40665b19a85",
+      "mip_levels": 11
+    },
+    "houselot_bank_color.dds": {
+      "png": "textures/houselot_bank_color.png",
+      "dds": "textures/houselot_bank_color.dds",
+      "bytes": 699192,
+      "sha256": "4073c802bd06a54c89a74ca1c708a880b22978e8a4921a9acb155576595467dd",
+      "mip_levels": 11
+    },
+    "houselot_bank_normal.dds": {
+      "png": "textures/houselot_bank_normal.png",
+      "dds": "textures/houselot_bank_normal.dds",
+      "bytes": 1398256,
+      "sha256": "c71a86201fa9b36ee710bc19da1bf07b91f6e0fb5ffeae4cacca6904fd0c4d99",
+      "mip_levels": 11
+    },
+    "houselot_concrete_color.dds": {
+      "png": "textures/houselot_concrete_color.png",
+      "dds": "textures/houselot_concrete_color.dds",
+      "bytes": 699192,
+      "sha256": "741666425e9cfee9641c5ddf8d20f14b3397516f1660da4187d659477f46f4f7",
+      "mip_levels": 11
+    },
+    "houselot_concrete_normal.dds": {
+      "png": "textures/houselot_concrete_normal.png",
+      "dds": "textures/houselot_concrete_normal.dds",
+      "bytes": 1398256,
+      "sha256": "ca639d06b72887feb0fe9d5713789caa6d16307ab868f03a21acc7e96317603c",
+      "mip_levels": 11
+    },
+    "houselot_foliage_color.dds": {
+      "png": "textures/houselot_foliage_color.png",
+      "dds": "textures/houselot_foliage_color.dds",
+      "bytes": 1398256,
+      "sha256": "aed4957cae5c426720380946dc48b830e87a34eaf17bc9cc2a997e201c9b647f",
+      "mip_levels": 11
+    },
+    "houselot_gravel_color.dds": {
+      "png": "textures/houselot_gravel_color.png",
+      "dds": "textures/houselot_gravel_color.dds",
+      "bytes": 699192,
+      "sha256": "00e6bdd085cb43b515bdf348647136e43924c5e3de358213359ebc94b613b78a",
+      "mip_levels": 11
+    },
+    "houselot_gravel_normal.dds": {
+      "png": "textures/houselot_gravel_normal.png",
+      "dds": "textures/houselot_gravel_normal.dds",
+      "bytes": 1398256,
+      "sha256": "e2001ab4921632d7cc9126ff964f46f478e91fadbb2294930c8e894fc63de984",
+      "mip_levels": 11
+    },
+    "houselot_lawn_color.dds": {
+      "png": "textures/houselot_lawn_color.png",
+      "dds": "textures/houselot_lawn_color.dds",
+      "bytes": 699192,
+      "sha256": "6fdc65bf77d8ecf3219f70dd087a8262d5fd0fc1deffa3a5868a9b8247914bb4",
+      "mip_levels": 11
+    },
+    "houselot_lawn_normal.dds": {
+      "png": "textures/houselot_lawn_normal.png",
+      "dds": "textures/houselot_lawn_normal.dds",
+      "bytes": 1398256,
+      "sha256": "6166f03b0d5b937fae0934f2d9a84b20b57aeff4563fc06427daeb30648fa7df",
+      "mip_levels": 11
+    },
+    "houselot_soil_color.dds": {
+      "png": "textures/houselot_soil_color.png",
+      "dds": "textures/houselot_soil_color.dds",
+      "bytes": 699192,
+      "sha256": "a0711a564df537d95b4786c3937e72c75f7b17909c810b94d78337bcac1c7f7a",
+      "mip_levels": 11
+    },
+    "houselot_soil_normal.dds": {
+      "png": "textures/houselot_soil_normal.png",
+      "dds": "textures/houselot_soil_normal.dds",
+      "bytes": 1398256,
+      "sha256": "a6576a36e6cef68de70b4c73608f0e536468faed72d0d8a505c19d3498db8f07",
+      "mip_levels": 11
+    },
+    "micro_01_color.dds": {
+      "png": "textures/micro_01_color.png",
+      "dds": "textures/micro_01_color.dds",
+      "bytes": 699208,
+      "sha256": "07d6893e373e8e15e1f6443fbb054201e7711d00daf75864d188d55bf7593a47",
+      "mip_levels": 12
+    },
+    "micro_01_normal.dds": {
+      "png": "textures/micro_01_normal.png",
+      "dds": "textures/micro_01_normal.dds",
+      "bytes": 1398288,
+      "sha256": "bcb618e83b014127403136b36062958c6889bde2c544e3286962e9aaa5410685",
+      "mip_levels": 12
+    },
+    "micro_02_color.dds": {
+      "png": "textures/micro_02_color.png",
+      "dds": "textures/micro_02_color.dds",
+      "bytes": 699208,
+      "sha256": "1c1739d1c8ac08fed1e3f26219fbcad58397f491ce679c3067685e55e653c4ca",
+      "mip_levels": 12
+    },
+    "micro_02_normal.dds": {
+      "png": "textures/micro_02_normal.png",
+      "dds": "textures/micro_02_normal.dds",
+      "bytes": 1398288,
+      "sha256": "ee5110f960d19ca1f06f00add078b978fb770e390ba55d1f4c634d5a74551c97",
+      "mip_levels": 12
+    },
+    "micro_03_color.dds": {
+      "png": "textures/micro_03_color.png",
+      "dds": "textures/micro_03_color.dds",
+      "bytes": 699208,
+      "sha256": "1c1739d1c8ac08fed1e3f26219fbcad58397f491ce679c3067685e55e653c4ca",
+      "mip_levels": 12
+    },
+    "micro_03_normal.dds": {
+      "png": "textures/micro_03_normal.png",
+      "dds": "textures/micro_03_normal.dds",
+      "bytes": 1398288,
+      "sha256": "ee5110f960d19ca1f06f00add078b978fb770e390ba55d1f4c634d5a74551c97",
+      "mip_levels": 12
+    },
+    "micro_04_color.dds": {
+      "png": "textures/micro_04_color.png",
+      "dds": "textures/micro_04_color.dds",
+      "bytes": 699208,
+      "sha256": "70a3e017f65a6ed81ebcdfec900c5e53f825ea34ed1b85aa762f50d29c2b5c33",
+      "mip_levels": 12
+    },
+    "micro_04_normal.dds": {
+      "png": "textures/micro_04_normal.png",
+      "dds": "textures/micro_04_normal.dds",
+      "bytes": 1398288,
+      "sha256": "eee62a99144d2619e0a8f3bb33190a849578c519ba873637e11e0c5b1eb95e0d",
+      "mip_levels": 12
+    },
+    "micro_05_color.dds": {
+      "png": "textures/micro_05_color.png",
+      "dds": "textures/micro_05_color.dds",
+      "bytes": 699208,
+      "sha256": "a3c9452ba69804d3594523291b667b7508185c8c7b0d3d2324244eaa119d739a",
+      "mip_levels": 12
+    },
+    "micro_05_normal.dds": {
+      "png": "textures/micro_05_normal.png",
+      "dds": "textures/micro_05_normal.dds",
+      "bytes": 1398288,
+      "sha256": "c2112f7e5ebfee3a127a4a379cb787e55382afe5bb90b88ea60b62f370cbd211",
+      "mip_levels": 12
+    },
+    "micro_06_color.dds": {
+      "png": "textures/micro_06_color.png",
+      "dds": "textures/micro_06_color.dds",
+      "bytes": 699208,
+      "sha256": "5c2d91340e1bef30af1efb74e75c1977f9299a5bc659f252632cdde5cea9cdee",
+      "mip_levels": 12
+    },
+    "micro_06_normal.dds": {
+      "png": "textures/micro_06_normal.png",
+      "dds": "textures/micro_06_normal.dds",
+      "bytes": 1398288,
+      "sha256": "5ca679725d65abbfe0d1f88efd8b23025595de5d17d05bc6a891c25a4e8e92a3",
+      "mip_levels": 12
+    },
+    "micro_07_color.dds": {
+      "png": "textures/micro_07_color.png",
+      "dds": "textures/micro_07_color.dds",
+      "bytes": 699208,
+      "sha256": "117724d94af1562cf34e3ac006873ad906c1184cb903c778c76c03dedacc023d",
+      "mip_levels": 12
+    },
+    "micro_07_normal.dds": {
+      "png": "textures/micro_07_normal.png",
+      "dds": "textures/micro_07_normal.dds",
+      "bytes": 1398288,
+      "sha256": "fa03e8584fb0f375bd2b73ba171dd8912f8dba79c89b35ece4b5672657785448",
+      "mip_levels": 12
+    },
+    "micro_08_color.dds": {
+      "png": "textures/micro_08_color.png",
+      "dds": "textures/micro_08_color.dds",
+      "bytes": 699208,
+      "sha256": "f50e8fd2b4ede45880fc0d72bd8c1fb4fb3eac90bb86702dbd3817c7de74ec91",
+      "mip_levels": 12
+    },
+    "micro_08_normal.dds": {
+      "png": "textures/micro_08_normal.png",
+      "dds": "textures/micro_08_normal.dds",
+      "bytes": 1398288,
+      "sha256": "b3cb078409908f27559b4093120281020fb2a04a2e521b2f3b07edff0d038e1e",
+      "mip_levels": 12
+    },
+    "micro_09_color.dds": {
+      "png": "textures/micro_09_color.png",
+      "dds": "textures/micro_09_color.dds",
+      "bytes": 699208,
+      "sha256": "ad222b38842337bfeaecdbd8809ba63e35f81feeb55f2c61cc0625ba8e6a1136",
+      "mip_levels": 12
+    },
+    "micro_09_normal.dds": {
+      "png": "textures/micro_09_normal.png",
+      "dds": "textures/micro_09_normal.dds",
+      "bytes": 1398288,
+      "sha256": "17db605d25a69ccacd92546adec1a15f7e04d6ee4fb20179c722b88ef3341f77",
+      "mip_levels": 12
+    },
+    "micro_10_color.dds": {
+      "png": "textures/micro_10_color.png",
+      "dds": "textures/micro_10_color.dds",
+      "bytes": 699208,
+      "sha256": "a3c9452ba69804d3594523291b667b7508185c8c7b0d3d2324244eaa119d739a",
+      "mip_levels": 12
+    },
+    "micro_10_normal.dds": {
+      "png": "textures/micro_10_normal.png",
+      "dds": "textures/micro_10_normal.dds",
+      "bytes": 1398288,
+      "sha256": "c2112f7e5ebfee3a127a4a379cb787e55382afe5bb90b88ea60b62f370cbd211",
+      "mip_levels": 12
+    },
+    "parcel_01_color.dds": {
+      "png": "textures/parcel_01_color.png",
+      "dds": "textures/parcel_01_color.dds",
+      "bytes": 5592560,
+      "sha256": "b612cb2afd84898370516e6867626afdc0e5a4bca4e39860df49fae811c8ab24",
+      "mip_levels": 12
+    },
+    "parcel_01_normal.dds": {
+      "png": "textures/parcel_01_normal.png",
+      "dds": "textures/parcel_01_normal.dds",
+      "bytes": 5592560,
+      "sha256": "d8e73ea95225775c6bdaa5f4a10b8b1d67b740d7c00cba3e0d517c4edd6473d4",
+      "mip_levels": 12
+    },
+    "parcel_02_color.dds": {
+      "png": "textures/parcel_02_color.png",
+      "dds": "textures/parcel_02_color.dds",
+      "bytes": 5592560,
+      "sha256": "ef843b16a0ae614efdbaabd52e577a64a87b114602497b3b6bd8a27607e3eb54",
+      "mip_levels": 12
+    },
+    "parcel_02_normal.dds": {
+      "png": "textures/parcel_02_normal.png",
+      "dds": "textures/parcel_02_normal.dds",
+      "bytes": 5592560,
+      "sha256": "3eacd095c0949dd0e4de36a51dbecacf35170cd7b7fedbe7adeb123ff66a7c9e",
+      "mip_levels": 12
+    },
+    "parcel_03_color.dds": {
+      "png": "textures/parcel_03_color.png",
+      "dds": "textures/parcel_03_color.dds",
+      "bytes": 5592560,
+      "sha256": "9c8c9ae9767e3989c05264d38f4b41c345065ff9458c9c61a305a360acb85268",
+      "mip_levels": 12
+    },
+    "parcel_03_normal.dds": {
+      "png": "textures/parcel_03_normal.png",
+      "dds": "textures/parcel_03_normal.dds",
+      "bytes": 5592560,
+      "sha256": "9829ff1df492a6adf733f4af3c193e9f6198d154d07fea1d4e2b84181c0503b9",
+      "mip_levels": 12
+    },
+    "parcel_04_color.dds": {
+      "png": "textures/parcel_04_color.png",
+      "dds": "textures/parcel_04_color.dds",
+      "bytes": 5592560,
+      "sha256": "42e83bd4aaaf718a88ef4ad64f73ad3e2b42217c04971d35580d6ba166854e38",
+      "mip_levels": 12
+    },
+    "parcel_04_normal.dds": {
+      "png": "textures/parcel_04_normal.png",
+      "dds": "textures/parcel_04_normal.dds",
+      "bytes": 5592560,
+      "sha256": "6609ff567cbef2479726f9b19944695761d96b8601dfbae30b746797a36524c5",
+      "mip_levels": 12
+    },
+    "parcel_05_color.dds": {
+      "png": "textures/parcel_05_color.png",
+      "dds": "textures/parcel_05_color.dds",
+      "bytes": 5592560,
+      "sha256": "da576f1480c9cd3f3ec1db6cd59578a5290c5869cddbbeed8eeec50f7c9f5cfd",
+      "mip_levels": 12
+    },
+    "parcel_05_normal.dds": {
+      "png": "textures/parcel_05_normal.png",
+      "dds": "textures/parcel_05_normal.dds",
+      "bytes": 5592560,
+      "sha256": "68a0fbbe48b50d3eff6a65f0e90bf779fd6e83adf1a8debbc115881fadc31150",
+      "mip_levels": 12
+    },
+    "parcel_06_color.dds": {
+      "png": "textures/parcel_06_color.png",
+      "dds": "textures/parcel_06_color.dds",
+      "bytes": 5592560,
+      "sha256": "d10f08589bc2dc60bb5c4f281005c5ac68ab1b59e53e415a6913397af35c1e6a",
+      "mip_levels": 12
+    },
+    "parcel_06_normal.dds": {
+      "png": "textures/parcel_06_normal.png",
+      "dds": "textures/parcel_06_normal.dds",
+      "bytes": 5592560,
+      "sha256": "7ce6d800eaedc3dd5cc7db630a25d9f58f294837ab9380233f5c726f6beb7ab5",
+      "mip_levels": 12
+    },
+    "parcel_07_color.dds": {
+      "png": "textures/parcel_07_color.png",
+      "dds": "textures/parcel_07_color.dds",
+      "bytes": 5592560,
+      "sha256": "930fac49de9d2a5a4a0f3c213bda004e9035de3c308df2d5c9f0875effb203d4",
+      "mip_levels": 12
+    },
+    "parcel_07_normal.dds": {
+      "png": "textures/parcel_07_normal.png",
+      "dds": "textures/parcel_07_normal.dds",
+      "bytes": 5592560,
+      "sha256": "5a5945d938d591e3bdfb55cae813676fe97060e2caf06dcfc3ba4134f4c3a47d",
+      "mip_levels": 12
+    },
+    "parcel_08_color.dds": {
+      "png": "textures/parcel_08_color.png",
+      "dds": "textures/parcel_08_color.dds",
+      "bytes": 5592560,
+      "sha256": "7836248ffd945867e77b2db38c5f66a328866c3af5d48e6a995ed5918560abbf",
+      "mip_levels": 12
+    },
+    "parcel_08_normal.dds": {
+      "png": "textures/parcel_08_normal.png",
+      "dds": "textures/parcel_08_normal.dds",
+      "bytes": 5592560,
+      "sha256": "c65b8efd51ed522ff134f2c8e494000e3e1311a51534280f0606fc3ea4744ffc",
+      "mip_levels": 12
+    },
+    "parcel_09_color.dds": {
+      "png": "textures/parcel_09_color.png",
+      "dds": "textures/parcel_09_color.dds",
+      "bytes": 5592560,
+      "sha256": "1654f5f030e668a4a7f21d36e6b04a56e4d56e57f45f66966c16b36066283f6c",
+      "mip_levels": 12
+    },
+    "parcel_09_normal.dds": {
+      "png": "textures/parcel_09_normal.png",
+      "dds": "textures/parcel_09_normal.dds",
+      "bytes": 5592560,
+      "sha256": "16df21e0c4475324adc8c790eea114045582211645cbe0cc6222474821b40a91",
+      "mip_levels": 12
+    },
+    "parcel_10_color.dds": {
+      "png": "textures/parcel_10_color.png",
+      "dds": "textures/parcel_10_color.dds",
+      "bytes": 5592560,
+      "sha256": "3d0f2e485544c3037b29f8314366a310c27613ad223f98dee6972c13aa679f00",
+      "mip_levels": 12
+    },
+    "parcel_10_normal.dds": {
+      "png": "textures/parcel_10_normal.png",
+      "dds": "textures/parcel_10_normal.dds",
+      "bytes": 5592560,
+      "sha256": "cbf5b042790419c6373f0b2c1052cd5141a89c029b8b32eb5f4b6d001791f9f0",
+      "mip_levels": 12
+    }
+  },
+  "models": [
+    {
+      "id": 1,
+      "title": "家・建物の敷地",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          700,
+          "L"
+        ],
+        [
+          2000,
+          "L"
+        ],
+        [
+          4100,
+          "L"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_01_surface": 512,
+        "G02_01_vegetation": 754
+      },
+      "materials": {
+        "G02_01_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_01_color.dds",
+            "txNormal": "textures/parcel_01_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_01_color.dds",
+            "txNormalDetail": "textures/micro_01_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_01_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/houselot_foliage_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            38.28,
+            0.0009636681600516171
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            11.75,
+            0.0011649893567710523
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            38.28,
+            0.0009636681600516171
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            11.75,
+            0.0011649893567710523
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            38.28,
+            0.0009636681600516171
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            11.75,
+            0.0011649893567710523
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            38.28,
+            0.0009636681600516171
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            41.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            11.75,
+            0.0011649893567710523
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_01.blend",
+      "g01_landcover_ids": [
+        1
+      ],
+      "kn5": "samples_kn5/sample_01.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 2020,
+      "mesh_nodes": 3,
+      "texture_count": 6,
+      "texture_bytes": 14681024,
+      "surface_source_ids": [
+        "asphalt_05",
+        "brushed_concrete",
+        "farm_soil",
+        "grass_ground",
+        "gravel_floor_03",
+        "gravel_ground_01",
+        "gravel_road"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_01_surface",
+          3.713
+        ],
+        "far_h12_v430": [
+          "G02_01_surface",
+          30.037
+        ],
+        "near_h12_v677": [
+          "G02_01_surface",
+          3.713
+        ],
+        "far_h12_v677": [
+          "G02_01_surface",
+          30.037
+        ],
+        "near_h24_v430": [
+          "G02_01_surface",
+          3.71
+        ],
+        "far_h24_v430": [
+          "G02_01_surface",
+          30.017
+        ],
+        "near_h24_v677": [
+          "G02_01_surface",
+          3.71
+        ],
+        "far_h24_v677": [
+          "G02_01_surface",
+          30.017
+        ]
+      },
+      "description": "建物の道側に土間と車庫を置き、側面と裏に砂利・芝庭・小さな花壇を分けた。庭の一部に低い植え込みを配置。",
+      "layout_rules": "houselot_rules.py",
+      "integration": {
+        "layout": "houselot_rules.build_layout",
+        "under_buildings": "houselot_rules.footprint_base",
+        "terrain_material": "houselot_rules.surface_on_grade",
+        "surfaces": {
+          "concrete": "houselot_concrete",
+          "asphalt": "houselot_asphalt",
+          "gravel": "houselot_gravel",
+          "lawn": "houselot_lawn",
+          "soil": "houselot_soil",
+          "bank": "houselot_bank"
+        },
+        "ground_shader": "ksPerPixelNM",
+        "foliage_texture": "textures/houselot_foliage_color.dds",
+        "foliage_sources": [
+          "../plants_std/roadside_hedges.png",
+          "textures/foliage_color.png"
+        ],
+        "grassfx_optional_lawn_material": "G02c_houselot_lawn"
+      }
+    },
+    {
+      "id": 2,
+      "title": "畑・家庭菜園",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          3100,
+          "R"
+        ],
+        [
+          1400,
+          "R"
+        ],
+        [
+          2900,
+          "R"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_02_surface": 9152,
+        "G02_02_vegetation": 6556
+      },
+      "materials": {
+        "G02_02_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_02_color.dds",
+            "txNormal": "textures/parcel_02_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_02_color.dds",
+            "txNormalDetail": "textures/micro_02_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/foliage_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.06841496858644515
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            0.29115536375176965
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.06841496858644515
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            0.29115536375176965
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.06841496858644515
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            0.29115536375176965
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.06841496858644515
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            0.29115536375176965
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_02.blend",
+      "g01_landcover_ids": [
+        4
+      ],
+      "kn5": "samples_kn5/sample_02.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 22264,
+      "mesh_nodes": 3,
+      "texture_count": 6,
+      "texture_bytes": 14681024,
+      "surface_source_ids": [
+        "farm_soil"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_02_vegetation",
+          3.122
+        ],
+        "far_h12_v430": [
+          "G02_02_vegetation",
+          21.559
+        ],
+        "near_h12_v677": [
+          "G02_02_vegetation",
+          3.122
+        ],
+        "far_h12_v677": [
+          "G02_02_vegetation",
+          21.559
+        ],
+        "near_h24_v430": [
+          "G02_02_vegetation",
+          3.166
+        ],
+        "far_h24_v430": [
+          "G02_02_surface",
+          33.471
+        ],
+        "near_h24_v677": [
+          "G02_02_vegetation",
+          3.166
+        ],
+        "far_h24_v677": [
+          "G02_02_surface",
+          33.471
+        ]
+      },
+      "description": "畝を0.90 m間隔、谷と山の高低差を約0.16 mで成形した。作物は畝の頂に置き、低い広葉の列、背の高い列、植え付けの途切れを作った。"
+    },
+    {
+      "id": 3,
+      "title": "田んぼ",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          2100,
+          "L"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_03_surface": 4200,
+        "G02_03_vegetation": 26804
+      },
+      "materials": {
+        "G02_03_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_03_color.dds",
+            "txNormal": "textures/parcel_03_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_03_color.dds",
+            "txNormalDetail": "textures/micro_03_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/foliage_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            13.229999999999999,
+            -0.15888008551963684
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -13.3,
+            0.21859937862292736
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            13.229999999999999,
+            -0.15888008551963684
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -13.3,
+            0.21859937862292736
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            13.229999999999999,
+            -0.15888008551963684
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -13.3,
+            0.21859937862292736
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            13.229999999999999,
+            -0.15888008551963684
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            15.949999809265137,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -13.3,
+            0.21859937862292736
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_03.blend",
+      "g01_landcover_ids": [
+        5
+      ],
+      "kn5": "samples_kn5/sample_03.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 57808,
+      "mesh_nodes": 3,
+      "texture_count": 6,
+      "texture_bytes": 14681024,
+      "surface_source_ids": [
+        "dry_river_pebbles",
+        "farm_soil",
+        "grass_ground"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_03_surface",
+          3.708
+        ],
+        "far_h12_v430": [
+          "G02_03_vegetation",
+          25.573
+        ],
+        "near_h12_v677": [
+          "G02_03_surface",
+          3.708
+        ],
+        "far_h12_v677": [
+          "G02_03_vegetation",
+          25.573
+        ],
+        "near_h24_v430": [
+          "G02_03_surface",
+          3.708
+        ],
+        "far_h24_v430": [
+          "G02_03_vegetation",
+          30.405
+        ],
+        "near_h24_v677": [
+          "G02_03_surface",
+          3.708
+        ],
+        "far_h24_v677": [
+          "G02_03_vegetation",
+          30.405
+        ]
+      },
+      "description": "0.34 m間隔の植え筋に夏の稲株を置いた。道路に沿うあぜ、横切るあぜ、低い田面をそれぞれ成形し、株間に湿った田土を出した。"
+    },
+    {
+      "id": 4,
+      "title": "刈った草地・土手",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          1400,
+          "L"
+        ],
+        [
+          500,
+          "L"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_04_surface": 1840,
+        "G02_04_vegetation": 638
+      },
+      "materials": {
+        "G02_04_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_04_color.dds",
+            "txNormal": "textures/parcel_04_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_04_color.dds",
+            "txNormalDetail": "textures/micro_04_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/foliage_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.24904517820033373
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            1.1302466087547967
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.24904517820033373
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            1.1302466087547967
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.24904517820033373
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            1.1302466087547967
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.24904517820033373
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            1.1302466087547967
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_04.blend",
+      "g01_landcover_ids": [
+        6
+      ],
+      "kn5": "samples_kn5/sample_04.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 3116,
+      "mesh_nodes": 3,
+      "texture_count": 6,
+      "texture_bytes": 14681024,
+      "surface_source_ids": [
+        "farm_soil",
+        "grass_ground"
+      ],
+      "grassfx_material": "G02_04_ground",
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_04_surface",
+          3.698
+        ],
+        "far_h12_v430": [
+          "G02_04_surface",
+          29.896
+        ],
+        "near_h12_v677": [
+          "G02_04_surface",
+          3.698
+        ],
+        "far_h12_v677": [
+          "G02_04_surface",
+          29.896
+        ],
+        "near_h24_v430": [
+          "G02_04_surface",
+          3.702
+        ],
+        "far_h24_v430": [
+          "G02_04_surface",
+          29.939
+        ],
+        "near_h24_v677": [
+          "G02_04_surface",
+          3.702
+        ],
+        "far_h24_v677": [
+          "G02_04_surface",
+          29.939
+        ]
+      },
+      "description": "緩い土手に刈り株を散らした。草地のスキャンを二方向から合成し、刈り跡を薄く残して、草の薄い部分に土を出した。"
+    },
+    {
+      "id": 5,
+      "title": "雑草の空き地・斜面",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          3800,
+          "L"
+        ],
+        [
+          3500,
+          "L"
+        ],
+        [
+          1400,
+          "L"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_05_surface": 1840,
+        "G02_05_vegetation": 38972
+      },
+      "materials": {
+        "G02_05_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_05_color.dds",
+            "txNormal": "textures/parcel_05_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_05_color.dds",
+            "txNormalDetail": "textures/micro_05_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/foliage_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.43604517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            2.041546608754796
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.43604517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            2.041546608754796
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.43604517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            2.041546608754796
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.43604517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            2.041546608754796
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_05.blend",
+      "g01_landcover_ids": [
+        7
+      ],
+      "kn5": "samples_kn5/sample_05.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 79784,
+      "mesh_nodes": 5,
+      "texture_count": 6,
+      "texture_bytes": 14681024,
+      "surface_source_ids": [
+        "farm_soil",
+        "grass_ground",
+        "sparse_grass",
+        "withered_grass"
+      ],
+      "grassfx_material": "G02_05_ground",
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_05_vegetation",
+          3.086
+        ],
+        "far_h12_v430": [
+          "G02_05_vegetation",
+          26.727
+        ],
+        "near_h12_v677": [
+          "G02_05_vegetation",
+          3.086
+        ],
+        "far_h12_v677": [
+          "G02_05_vegetation",
+          26.727
+        ],
+        "near_h24_v430": [
+          "G02_05_vegetation",
+          3.58
+        ],
+        "far_h24_v430": [
+          "G02_05_vegetation",
+          26.724
+        ],
+        "near_h24_v677": [
+          "G02_05_vegetation",
+          3.58
+        ],
+        "far_h24_v677": [
+          "G02_05_vegetation",
+          26.724
+        ]
+      },
+      "description": "緑の長草とクズ、枯れた茎を低草の続く部分に重ねた。高さ・密度の変わる群落の間に地肌がのぞく。土手の勾配は奥で緩くなる。"
+    },
+    {
+      "id": 6,
+      "title": "竹やぶ",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          400,
+          "L"
+        ],
+        [
+          1500,
+          "L"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_06_surface": 1472,
+        "G02_06_vegetation": 53354
+      },
+      "materials": {
+        "G02_06_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_06_color.dds",
+            "txNormal": "textures/parcel_06_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_06_color.dds",
+            "txNormalDetail": "textures/micro_06_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_06_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/bamboo_edge_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        },
+        "G02_bamboo_solids": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/bamboo_edge_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": false
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -2.25,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            0.95,
+            25.900000000000002,
+            0.32
+          ],
+          "horizontal_distance_m": 3.7215588131856783
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -3.25,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.1,
+            -0.1999999999999993,
+            0.28
+          ],
+          "horizontal_distance_m": 28.335887139809124
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -2.25,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            0.95,
+            25.900000000000002,
+            0.32
+          ],
+          "horizontal_distance_m": 3.7215588131856783
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -3.25,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.1,
+            -0.1999999999999993,
+            0.28
+          ],
+          "horizontal_distance_m": 28.335887139809124
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -2.25,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            0.95,
+            25.900000000000002,
+            0.32
+          ],
+          "horizontal_distance_m": 3.7215588131856783
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -3.25,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.1,
+            -0.1999999999999993,
+            0.28
+          ],
+          "horizontal_distance_m": 28.335887139809124
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -2.25,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            0.95,
+            25.900000000000002,
+            0.32
+          ],
+          "horizontal_distance_m": 3.7215588131856783
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -3.25,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.1,
+            -0.1999999999999993,
+            0.28
+          ],
+          "horizontal_distance_m": 28.335887139809124
+        }
+      ],
+      "source": "sample_06.blend",
+      "g01_landcover_ids": [
+        8
+      ],
+      "kn5": "samples_kn5/sample_06.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 98916,
+      "mesh_nodes": 8,
+      "texture_count": 6,
+      "texture_bytes": 18875328,
+      "surface_source_ids": [
+        "farm_soil",
+        "forest_floor"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_06_vegetation",
+          3.552
+        ],
+        "far_h12_v430": [
+          "G02_06_vegetation",
+          24.135
+        ],
+        "near_h12_v677": [
+          "G02_06_vegetation",
+          3.552
+        ],
+        "far_h12_v677": [
+          "G02_06_vegetation",
+          24.135
+        ],
+        "near_h24_v430": [
+          "G02_06_vegetation",
+          3.025
+        ],
+        "far_h24_v430": [
+          "G02_06_vegetation",
+          23.557
+        ],
+        "near_h24_v677": [
+          "G02_06_vegetation",
+          3.025
+        ],
+        "far_h24_v677": [
+          "G02_06_vegetation",
+          23.557
+        ]
+      },
+      "description": "道路に面した約3 mに節のある稈を寄せ、弓なりの側枝に小さな三角形の竹葉を重ねた。奥に稈と暗い笹を重ね、路肩まで這うつると下草の隙間に落ち葉がのぞく。"
+    },
+    {
+      "id": 7,
+      "title": "林・林床",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          3900,
+          "L"
+        ],
+        [
+          0,
+          "L"
+        ],
+        [
+          100,
+          "L"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_07_surface": 1472,
+        "G02_07_vegetation": 13224
+      },
+      "materials": {
+        "G02_07_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_07_color.dds",
+            "txNormal": "textures/parcel_07_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_07_color.dds",
+            "txNormalDetail": "textures/micro_07_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/foliage_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.18104517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -1.600000023841858,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.050000000000001,
+            -1.4499999999999993,
+            0.8130280418200732
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.18104517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -1.600000023841858,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.050000000000001,
+            -1.4499999999999993,
+            0.8130280418200732
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.18104517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -1.600000023841858,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.050000000000001,
+            -1.4499999999999993,
+            0.8130280418200732
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            0.18104517820033367
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -1.600000023841858,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.050000000000001,
+            -1.4499999999999993,
+            0.8130280418200732
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_07.blend",
+      "g01_landcover_ids": [
+        9
+      ],
+      "kn5": "samples_kn5/sample_07.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 27920,
+      "mesh_nodes": 3,
+      "texture_count": 6,
+      "texture_bytes": 14681024,
+      "surface_source_ids": [
+        "farm_soil",
+        "forest_leaves_02",
+        "forest_leaves_03"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_07_surface",
+          3.692
+        ],
+        "far_h12_v430": [
+          "G02_07_vegetation",
+          28.015
+        ],
+        "near_h12_v677": [
+          "G02_07_surface",
+          3.692
+        ],
+        "far_h12_v677": [
+          "G02_07_vegetation",
+          28.015
+        ],
+        "near_h24_v430": [
+          "G02_07_surface",
+          3.699
+        ],
+        "far_h24_v430": [
+          "G02_07_vegetation",
+          26.104
+        ],
+        "near_h24_v677": [
+          "G02_07_surface",
+          3.699
+        ],
+        "far_h24_v677": [
+          "G02_07_vegetation",
+          26.104
+        ]
+      },
+      "description": "広葉の落ち葉のスキャンを二種混ぜ、湿った土、シダ、つるのある場所を分けた。樹幹と木陰を加え、近くで林床を観察できる密度にした。"
+    },
+    {
+      "id": 8,
+      "title": "砂利・土の駐車場",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          1200,
+          "L"
+        ],
+        [
+          1800,
+          "R"
+        ],
+        [
+          2900,
+          "R"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_08_surface": 2408
+      },
+      "materials": {
+        "G02_08_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_08_color.dds",
+            "txNormal": "textures/parcel_08_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_08_color.dds",
+            "txNormalDetail": "textures/micro_08_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            -0.005102904298795402
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            -0.016281458220743745
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            -0.005102904298795402
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            -0.016281458220743745
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            -0.005102904298795402
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            -0.016281458220743745
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            25.080000000000002,
+            -0.005102904298795402
+          ],
+          "horizontal_distance_m": 3.7079374320503296
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            27.799999237060547,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            -1.4499999999999993,
+            -0.016281458220743745
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_08.blend",
+      "g01_landcover_ids": [
+        3
+      ],
+      "kn5": "samples_kn5/sample_08.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 2408,
+      "mesh_nodes": 1,
+      "texture_count": 5,
+      "texture_bytes": 13282768,
+      "surface_source_ids": [
+        "farm_soil",
+        "gravel_floor_03",
+        "gravel_ground_01",
+        "gravel_road"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_08_surface",
+          3.699
+        ],
+        "far_h12_v430": [
+          "G02_08_surface",
+          29.965
+        ],
+        "near_h12_v677": [
+          "G02_08_surface",
+          3.699
+        ],
+        "far_h12_v677": [
+          "G02_08_surface",
+          29.965
+        ],
+        "near_h24_v430": [
+          "G02_08_surface",
+          3.703
+        ],
+        "far_h24_v430": [
+          "G02_08_surface",
+          29.981
+        ],
+        "near_h24_v677": [
+          "G02_08_surface",
+          3.703
+        ],
+        "far_h24_v677": [
+          "G02_08_surface",
+          29.981
+        ]
+      },
+      "description": "砕石三種と現地の採色を反映した土を混ぜた。約1.48 m間隔の二条の轍が緩く曲がり、路盤に最大約3 cmのくぼみを作る。轍に沿って頂点を置いた。"
+    },
+    {
+      "id": 9,
+      "title": "舗装・石畳の広場",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          2100,
+          "R"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_09_surface": 128
+      },
+      "materials": {
+        "G02_09_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_09_color.dds",
+            "txNormal": "textures/parcel_09_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_09_color.dds",
+            "txNormalDetail": "textures/micro_09_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.002251344738489931
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            -0.0016913910307532092
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.002251344738489931
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            -0.0016913910307532092
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.002251344738489931
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            -0.0016913910307532092
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.7000000000000002,
+            -5.279999999999999,
+            -0.002251344738489931
+          ],
+          "horizontal_distance_m": 3.707937432050331
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            -8.0,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            5.83,
+            21.25,
+            -0.0016913910307532092
+          ],
+          "horizontal_distance_m": 29.99641645263647
+        }
+      ],
+      "source": "sample_09.blend",
+      "g01_landcover_ids": [
+        2
+      ],
+      "kn5": "samples_kn5/sample_09.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 128,
+      "mesh_nodes": 1,
+      "texture_count": 5,
+      "texture_bytes": 13282768,
+      "surface_source_ids": [
+        "asphalt_05",
+        "brushed_concrete",
+        "concrete_pavers_02"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_09_surface",
+          3.7
+        ],
+        "far_h12_v430": [
+          "G02_09_surface",
+          29.991
+        ],
+        "near_h12_v677": [
+          "G02_09_surface",
+          3.7
+        ],
+        "far_h12_v677": [
+          "G02_09_surface",
+          29.991
+        ],
+        "near_h24_v430": [
+          "G02_09_surface",
+          3.704
+        ],
+        "far_h24_v430": [
+          "G02_09_surface",
+          29.994
+        ],
+        "near_h24_v677": [
+          "G02_09_surface",
+          3.704
+        ],
+        "far_h24_v677": [
+          "G02_09_surface",
+          29.994
+        ]
+      },
+      "description": "歩道のコンクリートに継ぎ目を入れ、広場を矩形の石畳、乗り入れを補修跡のあるアスファルトとした。黄土色の誘導帯にはブロックの境と条状の凹凸を付けた。"
+    },
+    {
+      "id": 10,
+      "title": "石垣上の草木と水路",
+      "bounds_m": [
+        0,
+        16,
+        -20,
+        44
+      ],
+      "references": [
+        [
+          500,
+          "L"
+        ],
+        [
+          1300,
+          "L"
+        ],
+        [
+          3700,
+          "R"
+        ]
+      ],
+      "mesh_triangles": {
+        "G02_10_masonry_and_banks": 13257,
+        "G02_10_stream": 1280,
+        "G02_10_bank": 3400,
+        "G02_10_vegetation": 3910
+      },
+      "materials": {
+        "G02_channel_masonry": {
+          "shader": "ksPerPixelNM",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0
+          },
+          "textures": {
+            "txDiffuse": "textures/channel_masonry_color.dds",
+            "txNormal": "textures/channel_masonry_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_channel_water": {
+          "shader": "ksPerPixelNM",
+          "properties": {
+            "ksAmbient": 0.39,
+            "ksDiffuse": 0.55,
+            "ksSpecular": 0.55,
+            "ksSpecularEXP": 65.0
+          },
+          "textures": {
+            "txDiffuse": "textures/channel_water_color.dds",
+            "txNormal": "textures/channel_water_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_10_ground": {
+          "shader": "ksPerPixelMultiMap_NMDetail",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "useDetail": 1.0,
+            "detailUVMultiplier": 8.0,
+            "detailNormalBlend": 0.48,
+            "fresnelC": 0.0,
+            "fresnelEXP": 5.0,
+            "fresnelMaxLevel": 0.0
+          },
+          "textures": {
+            "txDiffuse": "textures/parcel_10_color.dds",
+            "txNormal": "textures/parcel_10_normal.dds",
+            "txMaps": "textures/ground_maps.dds",
+            "txDetail": "textures/micro_10_color.dds",
+            "txNormalDetail": "textures/micro_10_normal.dds"
+          },
+          "alpha_test": false,
+          "two_sided": false
+        },
+        "G02_foliage": {
+          "shader": "ksPerPixelAT",
+          "properties": {
+            "ksAmbient": 0.48,
+            "ksDiffuse": 0.62,
+            "ksSpecular": 0.025,
+            "ksSpecularEXP": 16.0,
+            "ksAlphaRef": 0.3
+          },
+          "textures": {
+            "txDiffuse": "textures/foliage_color.dds"
+          },
+          "alpha_test": true,
+          "two_sided": true
+        }
+      },
+      "cameras": [
+        {
+          "camera": "near_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.29,
+            23.48,
+            -0.235
+          ],
+          "horizontal_distance_m": 3.442455518957361
+        },
+        {
+          "camera": "far_h12_v430",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.36,
+            -3.0500000000000007,
+            -0.235
+          ],
+          "horizontal_distance_m": 29.331125106275756
+        },
+        {
+          "camera": "near_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.29,
+            23.48,
+            -0.235
+          ],
+          "horizontal_distance_m": 3.442455518957361
+        },
+        {
+          "camera": "far_h12_v677",
+          "height_m": 1.2,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            1.2000000476837158
+          ],
+          "aim_xyz": [
+            1.36,
+            -3.0500000000000007,
+            -0.235
+          ],
+          "horizontal_distance_m": 29.331125106275756
+        },
+        {
+          "camera": "near_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "near",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.29,
+            23.48,
+            -0.235
+          ],
+          "horizontal_distance_m": 3.442455518957361
+        },
+        {
+          "camera": "far_h24_v430",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 43.0,
+          "range": "far",
+          "width": 1152,
+          "height": 381,
+          "aspect": 3.025442749989669,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.36,
+            -3.0500000000000007,
+            -0.235
+          ],
+          "horizontal_distance_m": 29.331125106275756
+        },
+        {
+          "camera": "near_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "near",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.29,
+            23.48,
+            -0.235
+          ],
+          "horizontal_distance_m": 3.442455518957361
+        },
+        {
+          "camera": "far_h24_v677",
+          "height_m": 2.4,
+          "hfov_deg": 100.0,
+          "vfov_deg": 67.7,
+          "range": "far",
+          "width": 1152,
+          "height": 648,
+          "aspect": 1.7768639923207343,
+          "camera_xyz": [
+            -0.8199999928474426,
+            26.200000762939453,
+            2.4000000953674316
+          ],
+          "aim_xyz": [
+            1.36,
+            -3.0500000000000007,
+            -0.235
+          ],
+          "horizontal_distance_m": 29.331125106275756
+        }
+      ],
+      "source": "sample_10.blend",
+      "g01_landcover_ids": [
+        10,
+        11
+      ],
+      "kn5": "samples_kn5/sample_10.kn5",
+      "export_collection": "GAME",
+      "ac_triangles": 25757,
+      "mesh_nodes": 5,
+      "texture_count": 10,
+      "texture_bytes": 17827456,
+      "surface_source_ids": [
+        "brushed_concrete",
+        "dry_river_pebbles",
+        "farm_soil",
+        "rock_05",
+        "sparse_grass",
+        "withered_grass"
+      ],
+      "grassfx_material": null,
+      "center_ray_first_visible": {
+        "near_h12_v430": [
+          "G02_10_stream",
+          3.439
+        ],
+        "far_h12_v430": [
+          "G02_10_stream",
+          29.295
+        ],
+        "near_h12_v677": [
+          "G02_10_stream",
+          3.439
+        ],
+        "far_h12_v677": [
+          "G02_10_stream",
+          29.295
+        ],
+        "near_h24_v430": [
+          "G02_10_stream",
+          3.44
+        ],
+        "far_h24_v430": [
+          "G02_10_stream",
+          29.311
+        ],
+        "near_h24_v677": [
+          "G02_10_stream",
+          3.44
+        ],
+        "far_h24_v677": [
+          "G02_10_stream",
+          29.311
+        ]
+      },
+      "description": "自然石の幅・膨らみ・欠け方を変えて4段に積み、上に草とやぶを載せた。路肩の下約0.24 mに静止水面を置き、水際の砂利州、露石、波の法線を分けた。"
+    }
+  ],
+  "houselot_rules": "houselot_rules.py"
+}

@@ -1,0 +1,83 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_shed_red_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_shed_red_surface.dds"
+      }
+    },
+    "R02_shed_red_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_shed_red_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "shed_red",
+      "blend": "shed_red.blend",
+      "npz": "shed_red.npz",
+      "kn5": "shed_red.kn5",
+      "parts": [
+        {
+          "object": "R02_shed_red_matte",
+          "material": "R02_shed_red_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_shed_red_metal",
+          "material": "R02_shed_red_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -3.547276020050049,
+          -2.9649999141693115,
+          0.0
+        ],
+        [
+          3.547276020050049,
+          2.9649999141693115,
+          3.3970000743865967
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 3364,
+      "reverse_triangles": 0,
+      "draw_nodes": 2,
+      "textures": {
+        "r02_shed_red_surface.dds": {
+          "bytes": 43832,
+          "sha256": "3d06040596be6dbf77c95f35d6deeeb635bb59e2bd553c7844d461b7ff0cf07d",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

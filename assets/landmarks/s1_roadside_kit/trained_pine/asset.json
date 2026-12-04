@@ -1,0 +1,181 @@
+{
+  "label": "仕立松・段刈り",
+  "group": "pine",
+  "photo_u": 0.845,
+  "ids": [
+    "R071"
+  ],
+  "ref": ".playwright-mcp/s1sv/sv_0800.png",
+  "side": "右",
+  "length": 0,
+  "details": "800 m右の庭木。R01の高さ約3.2 mを基準に、正面の丸い天冠、水平に広がる下三段、段間の影と足元の幹を再現。葉先・根元を含む全高3.25 m、樹冠の全幅3.39 m、奥行き2.52 m。",
+  "limits": "写真右端に掛かった一株と奥の一株を参照。幹・枝の裏側、奥行き、針葉の実際の種は推定。下の植え込みや縁の外構は含まない。",
+  "require": [
+    "Crown",
+    "Needle",
+    "Stem"
+  ],
+  "slug": "trained_pine",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "trained_pine.blend",
+  "generator": "blender_scripts/r02_vegetation.py",
+  "bounds_m": [
+    [
+      -1.673309326171875,
+      -1.2398127317428589,
+      -0.016208263114094734
+    ],
+    [
+      1.7141432762145996,
+      1.2822909355163574,
+      3.2353951930999756
+    ]
+  ],
+  "dimensions_m": [
+    3.3874526023864746,
+    2.5221036672592163,
+    3.2516034562140703
+  ],
+  "r01": [
+    {
+      "id": "R071",
+      "種類": "庭木",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "800",
+      "高さ目安_m": "3.2",
+      "実物の説明": "庭の正面に丸い枝群を段々に切りそろえた複数の仕立て木。太い暗い横筋が通る",
+      "根拠": ".playwright-mcp/s1sv/sv_0800.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0800.png ／ 空撮・同側付近の敷地境界 s806–831（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232461/103490.jpg"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_trained_pine_surface.png",
+      "dds": "r02_trained_pine_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "a2d9deb80bdb3b23734afd1026562c9616cd0c5d0d654a16c94659e2aabc8f7c"
+    },
+    "spray_5": {
+      "png": "r02_trained_pine_spray_5.png",
+      "dds": "r02_trained_pine_spray_5.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 22000,
+      "sha256": "9ee92366529bc440c71509e1b365eebef902993746c27b106d05ce5f1cd27203"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 800,
+    "pano_id": "wqcqbuuXUN-aXmd-_f7R0g",
+    "date": "2025年7月",
+    "heading_deg": 332,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wqcqbuuXUN-aXmd-_f7R0g&heading=332&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-14-08-989Z.yml",
+    "reference_only": true,
+    "photo_u": 0.845,
+    "rect_normalized": [
+      0.7426470588235294,
+      0.28534031413612565,
+      0.9985294117647059,
+      0.5445026178010471
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R071",
+      "file": ".playwright-mcp/s1sv/sv_0800.png",
+      "station_m": 800,
+      "pano_id": "wqcqbuuXUN-aXmd-_f7R0g",
+      "date": "2025年7月",
+      "heading_deg": 332,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wqcqbuuXUN-aXmd-_f7R0g&heading=332&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-14-08-989Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

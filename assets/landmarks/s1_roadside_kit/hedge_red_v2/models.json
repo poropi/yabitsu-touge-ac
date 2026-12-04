@@ -1,0 +1,65 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R04_hedge_red_v2": {
+      "shader": "ksTree",
+      "alpha_test": true,
+      "two_sided": false,
+      "properties": {
+        "ksAmbient": 0.3,
+        "ksDiffuse": 0.3,
+        "ksSpecular": 0.0,
+        "ksSpecularEXP": 1.0,
+        "ksEmissive": 0.0,
+        "ksAlphaRef": 0.3
+      },
+      "textures": {
+        "txDiffuse": "r04_hedge_red_v2_atlas.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "hedge_red_v2",
+      "blend": "hedge_red_v2.blend",
+      "npz": "hedge_red_v2.npz",
+      "kn5": "hedge_red_v2.kn5",
+      "parts": [
+        {
+          "object": "hedge_red_v2",
+          "material": "R04_hedge_red_v2",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          0.0,
+          -1.0743931531906128,
+          -0.13000145554542542
+        ],
+        [
+          10.0,
+          1.1046463251113892,
+          2.0175952911376953
+        ]
+      ],
+      "module_m": 10,
+      "triangles": 4860,
+      "textures": {
+        "r04_hedge_red_v2_atlas.dds": {
+          "bytes": 1398256,
+          "sha256": "3462be9b34b4b87b058d61a8c8683df2e8895b19690e45964dcb8f80b669f28a",
+          "mip_levels": 11
+        }
+      },
+      "draw_nodes": 1,
+      "reverse_triangles": 0
+    }
+  ]
+}

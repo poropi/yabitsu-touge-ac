@@ -1,0 +1,172 @@
+{
+  "label": "白い縦格子柵",
+  "group": "iron",
+  "ids": [
+    "R227",
+    "R187"
+  ],
+  "length": 10,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_3200.png",
+  "details": "3200 m右の壁上の柵。角形の二本の横桟、その間の細い縦格子、パネル間の太い角支柱をモデル化。高さ1.05 m。",
+  "limits": "柱間隔と鋼材の厚みは推定。擁壁は配置先の既存壁を利用。",
+  "require": [
+    "IronPost",
+    "Picket",
+    "IronRail"
+  ],
+  "photo_u": 0.79,
+  "terminal_post": {
+    "source_prefix": "IronPost",
+    "pitch_m": 2.0,
+    "profile": "square",
+    "size_m": [
+      0.052,
+      0.061,
+      1.05
+    ],
+    "base_z_m": 0.0,
+    "source_center_x_m": 0.029,
+    "source_center_y_m": 0.0,
+    "end_center_inset_m": 0.026,
+    "add_at_run_end": true,
+    "add_at_opening_edge": true,
+    "add_at_internal_join": false
+  },
+  "slug": "iron_white",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "iron_white.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.00299999862909317,
+      -0.030500000342726707,
+      0.0
+    ],
+    [
+      9.989999771118164,
+      0.030500000342726707,
+      1.0499999523162842
+    ]
+  ],
+  "dimensions_m": [
+    9.986999772489071,
+    0.061000000685453415,
+    1.0499999523162842
+  ],
+  "r01": [
+    {
+      "id": "R227",
+      "種類": "鉄の柵",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "3200",
+      "高さ目安_m": "1",
+      "実物の説明": "道路側擁壁の天端に白い縦格子が連続する",
+      "根拠": ".playwright-mcp/s1sv/sv_3200.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_3200.png"
+    },
+    {
+      "id": "R187",
+      "種類": "鉄の柵",
+      "side": "左",
+      "ゲームの状態": "違う",
+      "撮影地点_m": "2500",
+      "高さ目安_m": "1",
+      "実物の説明": "歩道の外側に白い縦格子が続き、その向こうは開けている",
+      "根拠": ".playwright-mcp/s1sv/sv_2500.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2500.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_2550_f.png ／ 空撮・同側付近の植生境界 s2500–2535（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232458/103478.jpg"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_iron_white_surface.png",
+      "dds": "r02_iron_white_surface.dds",
+      "mips": [
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 2872,
+      "sha256": "d70f981bb93d746c17cd4998f312a3ce7345649cf663006ae8712d409745ecff"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 3200,
+    "pano_id": "38AomYpoyDB1r-aImNc6hQ",
+    "date": "2025年7月",
+    "heading_deg": 337,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=38AomYpoyDB1r-aImNc6hQ&heading=337&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-17-32-031Z.yml",
+    "reference_only": true,
+    "photo_u": 0.79,
+    "rect_normalized": [
+      0.58,
+      0.37,
+      0.99,
+      0.6
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R227",
+      "file": ".playwright-mcp/s1sv/sv_3200.png",
+      "station_m": 3200,
+      "pano_id": "38AomYpoyDB1r-aImNc6hQ",
+      "date": "2025年7月",
+      "heading_deg": 337,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=38AomYpoyDB1r-aImNc6hQ&heading=337&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-32-031Z.yml"
+    },
+    {
+      "id": "R187",
+      "file": ".playwright-mcp/s1sv/sv_2500.png",
+      "station_m": 2500,
+      "pano_id": "9lZH2Dj834_FQ_SXRaq4qA",
+      "date": "2013年7月",
+      "heading_deg": 3,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9lZH2Dj834_FQ_SXRaq4qA&heading=3&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-16-32-855Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

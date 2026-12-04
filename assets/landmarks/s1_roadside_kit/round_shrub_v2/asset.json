@@ -1,0 +1,50 @@
+{
+  "slug": "round_shrub_v2",
+  "label": "芝生の丸い刈り込み低木",
+  "source": "round_shrub_v2.blend",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "origin": "地表・株元",
+  "length_axis": "+X",
+  "length": 0,
+  "license": "CC0-1.0",
+  "generator": "blender_scripts/r04_clipped_plants.py",
+  "atlas_generator": "blender_scripts/r04_clipped_atlas.py",
+  "ref": ".playwright-mcp/s1sv/sv_2000.png",
+  "details": "800・2000 mのゲーム画面の芝生の小株。G02cの丸低木を置き換えるための代表寸法。",
+  "limits": "単写真からの推定形状。奥行き、背面、枝ぶりは実測していない。",
+  "game_shader": "ksTree",
+  "properties": {
+    "ksAmbient": 0.3,
+    "ksDiffuse": 0.3,
+    "ksSpecular": 0.0,
+    "ksSpecularEXP": 1.0,
+    "ksEmissive": 0.0,
+    "ksAlphaRef": 0.3
+  },
+  "texture": "r04_round_shrub_v2_atlas.png",
+  "dds": "r04_round_shrub_v2_atlas.dds",
+  "card_counts": {
+    "Leaves_Crown": 650
+  },
+  "triangles": 1524,
+  "bounds_m": [
+    [
+      -0.778449535369873,
+      -0.5449953079223633,
+      -0.19743064045906067
+    ],
+    [
+      0.6485182642936707,
+      0.545924723148346,
+      0.6775842308998108
+    ]
+  ],
+  "dimensions_m": [
+    1.4269677996635437,
+    1.0909200310707092,
+    0.8750148713588715
+  ],
+  "course_placement": false
+}

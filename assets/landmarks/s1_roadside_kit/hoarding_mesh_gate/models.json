@@ -1,0 +1,89 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_hoarding_mesh_gate_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_hoarding_mesh_gate_surface.dds"
+      }
+    },
+    "R02_hoarding_mesh_gate_wire_1": {
+      "shader": "ksPerPixelAT",
+      "two_sided": true,
+      "alpha_test": true,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10,
+        "ksAlphaRef": 0.38
+      },
+      "textures": {
+        "txDiffuse": "r02_hoarding_mesh_gate_wire_1.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "hoarding_mesh_gate",
+      "blend": "hoarding_mesh_gate.blend",
+      "npz": "hoarding_mesh_gate.npz",
+      "kn5": "hoarding_mesh_gate.kn5",
+      "parts": [
+        {
+          "object": "R02_hoarding_mesh_gate_metal",
+          "material": "R02_hoarding_mesh_gate_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_hoarding_mesh_gate_wire_1",
+          "material": "R02_hoarding_mesh_gate_wire_1",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          0.0010000020265579224,
+          -0.05049999803304672,
+          0.0
+        ],
+        [
+          3.999000072479248,
+          0.044999998062849045,
+          2.049999952316284
+        ]
+      ],
+      "module_m": 4,
+      "triangles": 348,
+      "reverse_triangles": 4,
+      "draw_nodes": 3,
+      "textures": {
+        "r02_hoarding_mesh_gate_surface.dds": {
+          "bytes": 2872,
+          "sha256": "0eee8001e48e2cad0abf00b64e0d5d670f0b63a4391cb2206b2b610da4fc2d74",
+          "mip_levels": 7
+        },
+        "r02_hoarding_mesh_gate_wire_1.dds": {
+          "bytes": 22000,
+          "sha256": "fa83eabe5ebe47301bfb670fa3b67d908a0dd9009c878cab37befdd80295e803",
+          "mip_levels": 8
+        }
+      }
+    }
+  ]
+}

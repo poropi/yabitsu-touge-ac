@@ -1,0 +1,782 @@
+{
+  "coordinate_system": "P11 audit / Blender XYZ, +Z up, metres. Apply rotation_z in radians then translate the locally scaled mesh. Existing hosts are retained.",
+  "source": "p11_audit.json, models.<audit_model>.accepted keyed by id",
+  "instances": [
+    {
+      "object": "P07_Kuzu_Spill_00",
+      "root": [
+        802.0469970703125,
+        -1325.2349155970983,
+        315.7627972591512
+      ],
+      "rotation_z": -0.4842126145042136,
+      "scale": [
+        0.94,
+        0.82,
+        0.90419
+      ],
+      "audit_model": "m03",
+      "approved_model": "m12",
+      "approved_individual": 7,
+      "id": "m03_g_bridge_tree",
+      "station_m": 115.737,
+      "lateral_m": -6.809,
+      "host_height_m": 6.458,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Hood_01",
+      "root": [
+        799.546160016741,
+        -1322.903041294643,
+        318.85672183225836
+      ],
+      "rotation_z": -0.46424939056453507,
+      "scale": [
+        1.04,
+        1.04,
+        1.22024
+      ],
+      "audit_model": "m12",
+      "approved_model": "m12",
+      "approved_individual": 2,
+      "id": "m08_bridge_tree_0",
+      "station_m": 118.82,
+      "lateral_m": -7.8,
+      "host_height_m": 8.628,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Spill_02",
+      "root": [
+        798.0609566824777,
+        -1320.7821393694196,
+        322.2976659478038
+      ],
+      "rotation_z": -0.45119150210391146,
+      "scale": [
+        1.06,
+        1.06,
+        1.46557
+      ],
+      "audit_model": "m12",
+      "approved_model": "m12",
+      "approved_individual": 1,
+      "id": "m08_bridge_tree_1",
+      "station_m": 120.924,
+      "lateral_m": -9.1,
+      "host_height_m": 10.363,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Spill_03",
+      "root": [
+        794.1717093331473,
+        -1319.8292585100446,
+        321.9938741888869
+      ],
+      "rotation_z": -0.4113446382765684,
+      "scale": [
+        1.06,
+        1.06,
+        1.34337
+      ],
+      "audit_model": "m12",
+      "approved_model": "m12",
+      "approved_individual": 1,
+      "id": "m08_bridge_tree_3",
+      "station_m": 124.702,
+      "lateral_m": -8.4,
+      "host_height_m": 10.566,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Spill_04",
+      "root": [
+        789.5170288085938,
+        -1317.1698346819196,
+        322.31140735166986
+      ],
+      "rotation_z": -0.4069790912340361,
+      "scale": [
+        0.93,
+        0.93,
+        1.11087
+      ],
+      "audit_model": "m12",
+      "approved_model": "m12",
+      "approved_individual": 3,
+      "id": "m08_bridge_tree_5",
+      "station_m": 130.001,
+      "lateral_m": -9.0,
+      "host_height_m": 8.737,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Spill_05",
+      "root": [
+        786.1862880161831,
+        -1314.5382428850446,
+        323.17515995820764
+      ],
+      "rotation_z": -0.4050234714615051,
+      "scale": [
+        0.85,
+        0.85,
+        0.82669
+      ],
+      "audit_model": "m12",
+      "approved_model": "m12",
+      "approved_individual": 5,
+      "id": "m08_bridge_tree_7",
+      "station_m": 134.099,
+      "lateral_m": -10.1,
+      "host_height_m": 6.502,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Spill_06",
+      "root": [
+        802.0179321289063,
+        -1315.0431396484375,
+        322.91274340605077
+      ],
+      "rotation_z": -0.4751780953477973,
+      "scale": [
+        1.29,
+        1.08,
+        1.27301
+      ],
+      "audit_model": "m01",
+      "approved_model": "m01",
+      "approved_individual": 0,
+      "id": "hk_m04_copse_4_-1_m04_bark:7",
+      "station_m": 119.835,
+      "lateral_m": -15.966,
+      "host_height_m": 9.093,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Hood_07",
+      "root": [
+        804.9395751953125,
+        -1309.342333984375,
+        324.51214276933445
+      ],
+      "rotation_z": -0.44917107613179086,
+      "scale": [
+        1.45,
+        1.2,
+        1.27638
+      ],
+      "audit_model": "m01",
+      "approved_model": "m01",
+      "approved_individual": 15,
+      "id": "hk_m04_copse_4_-1_m04_bark:12",
+      "station_m": 119.597,
+      "lateral_m": -22.368,
+      "host_height_m": 9.712,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Hood_08",
+      "root": [
+        797.9978393554687,
+        -1321.9031005859374,
+        321.45991472050696
+      ],
+      "rotation_z": -0.42716522704311144,
+      "scale": [
+        1.12,
+        0.95,
+        1.25353
+      ],
+      "audit_model": "m01",
+      "approved_model": "m01",
+      "approved_individual": 1,
+      "id": "hk_m04_copse_5_-1_m04_bark:0",
+      "station_m": 120.515,
+      "lateral_m": -8.054,
+      "host_height_m": 9.046,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Hood_09",
+      "root": [
+        797.4036865234375,
+        -1319.3360595703125,
+        322.7246623425485
+      ],
+      "rotation_z": -0.39219184969025966,
+      "scale": [
+        1.12,
+        0.95,
+        0.84991
+      ],
+      "audit_model": "m01",
+      "approved_model": "m01",
+      "approved_individual": 5,
+      "id": "hk_m04_copse_5_-1_m04_bark:4",
+      "station_m": 122.001,
+      "lateral_m": -10.15,
+      "host_height_m": 6.918,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Hood_10",
+      "root": [
+        794.2180053710938,
+        -1315.2883056640626,
+        322.82361674176565
+      ],
+      "rotation_z": -0.40480781481714967,
+      "scale": [
+        1.12,
+        0.95,
+        1.12614
+      ],
+      "audit_model": "m01",
+      "approved_model": "m01",
+      "approved_individual": 9,
+      "id": "hk_m04_copse_5_-1_m04_bark:9",
+      "station_m": 126.433,
+      "lateral_m": -12.587,
+      "host_height_m": 8.127,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Spill_11",
+      "root": [
+        801.9104352678571,
+        -1317.691685267857,
+        320.6434404393318
+      ],
+      "rotation_z": -0.4926952532805684,
+      "scale": [
+        1.25,
+        1.1,
+        1.13649
+      ],
+      "audit_model": "m17",
+      "approved_model": "m17",
+      "approved_individual": 0,
+      "id": "m11_central_broadleaf_2",
+      "station_m": 118.931,
+      "lateral_m": -13.521,
+      "host_height_m": 7.955,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Hood_12",
+      "root": [
+        803.6088518415179,
+        -1313.2178257533483,
+        322.41412906761536
+      ],
+      "rotation_z": -0.3841475677029389,
+      "scale": [
+        1.38,
+        1.2144,
+        1.55067
+      ],
+      "audit_model": "m17",
+      "approved_model": "m17",
+      "approved_individual": 0,
+      "id": "m11_central_broadleaf_3",
+      "station_m": 119.164,
+      "lateral_m": -18.293,
+      "host_height_m": 11.19,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Spill_13",
+      "root": [
+        809.99560546875,
+        -1308.0456717354912,
+        320.4680632905395
+      ],
+      "rotation_z": -0.4152137602135124,
+      "scale": [
+        1.46,
+        1.2848,
+        1.23869
+      ],
+      "audit_model": "m17",
+      "approved_model": "m17",
+      "approved_individual": 0,
+      "id": "m11_central_broadleaf_4",
+      "station_m": 116.256,
+      "lateral_m": -25.736,
+      "host_height_m": 8.758,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Hood_14",
+      "root": [
+        812.7165614536831,
+        -1306.0044642857142,
+        320.2634905178435
+      ],
+      "rotation_z": -0.3961695984397682,
+      "scale": [
+        1.41,
+        1.2408,
+        1.68964
+      ],
+      "audit_model": "m17",
+      "approved_model": "m17",
+      "approved_individual": 0,
+      "id": "m11_central_broadleaf_5",
+      "station_m": 115.0,
+      "lateral_m": -28.788,
+      "host_height_m": 12.582,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Spill_15",
+      "root": [
+        816.4569266183036,
+        -1302.6325857979912,
+        320.0212621112189
+      ],
+      "rotation_z": -0.5167797114538812,
+      "scale": [
+        1.46,
+        1.2848,
+        1.60331
+      ],
+      "audit_model": "m17",
+      "approved_model": "m17",
+      "approved_individual": 0,
+      "id": "m11_central_broadleaf_6",
+      "station_m": 113.622,
+      "lateral_m": -33.507,
+      "host_height_m": 11.452,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Hood_16",
+      "root": [
+        816.2695399693081,
+        -1300.5953543526787,
+        320.6253728126968
+      ],
+      "rotation_z": -0.4956528008611998,
+      "scale": [
+        1.34,
+        1.1792,
+        1.7215
+      ],
+      "audit_model": "m17",
+      "approved_model": "m17",
+      "approved_individual": 0,
+      "id": "m11_central_broadleaf_7",
+      "station_m": 114.525,
+      "lateral_m": -35.226,
+      "host_height_m": 13.694,
+      "form": "P07_Kuzu_Hood"
+    },
+    {
+      "object": "P07_Kuzu_Spill_17",
+      "root": [
+        817.4793265206473,
+        -1295.7801164899554,
+        319.9516217990502
+      ],
+      "rotation_z": -0.4455304556496573,
+      "scale": [
+        1.19,
+        1.0472,
+        1.31167
+      ],
+      "audit_model": "m17",
+      "approved_model": "m17",
+      "approved_individual": 0,
+      "id": "m11_central_broadleaf_8",
+      "station_m": 115.38,
+      "lateral_m": -40.06,
+      "host_height_m": 11.197,
+      "form": "P07_Kuzu_Spill"
+    },
+    {
+      "object": "P07_Kuzu_Fall_18",
+      "root": [
+        800.1851318359375,
+        -1325.0031005859375,
+        317.47334678517905
+      ],
+      "rotation_z": -0.44971340440197416,
+      "scale": [
+        0.66,
+        0.56,
+        0.96908
+      ],
+      "audit_model": "m13",
+      "approved_model": "m13",
+      "approved_individual": 33,
+      "id": "hk_m08_vine_stems_m04_bark:0",
+      "station_m": 117.395,
+      "lateral_m": -6.186,
+      "host_height_m": 7.066,
+      "form": "P07_Kuzu_Fall"
+    },
+    {
+      "object": "P07_Kuzu_Fall_19",
+      "root": [
+        797.0653076171875,
+        -1324.23525390625,
+        320.5206655771809
+      ],
+      "rotation_z": -0.42362188388644806,
+      "scale": [
+        0.66,
+        0.56,
+        1.05571
+      ],
+      "audit_model": "m13",
+      "approved_model": "m13",
+      "approved_individual": 35,
+      "id": "hk_m08_vine_stems_m04_bark:5",
+      "station_m": 120.394,
+      "lateral_m": -5.545,
+      "host_height_m": 7.698,
+      "form": "P07_Kuzu_Fall"
+    },
+    {
+      "object": "P07_Kuzu_Fall_20",
+      "root": [
+        794.1615234375,
+        -1323.1650390625,
+        321.1235237916563
+      ],
+      "rotation_z": -0.40970620907532873,
+      "scale": [
+        0.66,
+        0.56,
+        0.96651
+      ],
+      "audit_model": "m13",
+      "approved_model": "m13",
+      "approved_individual": 33,
+      "id": "hk_m08_vine_stems_m04_bark:10",
+      "station_m": 123.397,
+      "lateral_m": -5.338,
+      "host_height_m": 7.047,
+      "form": "P07_Kuzu_Fall"
+    },
+    {
+      "object": "P07_Kuzu_Fall_21",
+      "root": [
+        790.8457153320312,
+        -1321.6767333984376,
+        321.5288383736763
+      ],
+      "rotation_z": -0.4061995203709563,
+      "scale": [
+        0.66,
+        0.56,
+        0.8213
+      ],
+      "audit_model": "m13",
+      "approved_model": "m13",
+      "approved_individual": 33,
+      "id": "hk_m08_vine_stems_m04_bark:16",
+      "station_m": 127.0,
+      "lateral_m": -5.385,
+      "host_height_m": 5.989,
+      "form": "P07_Kuzu_Fall"
+    },
+    {
+      "object": "P07_Kuzu_Fall_22",
+      "root": [
+        787.5953369140625,
+        -1320.1194580078125,
+        322.10270025843704
+      ],
+      "rotation_z": -0.40628829608178263,
+      "scale": [
+        0.66,
+        0.56,
+        0.66795
+      ],
+      "audit_model": "m13",
+      "approved_model": "m13",
+      "approved_individual": 35,
+      "id": "hk_m08_vine_stems_m04_bark:22",
+      "station_m": 130.6,
+      "lateral_m": -5.531,
+      "host_height_m": 4.87,
+      "form": "P07_Kuzu_Fall"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        811.7829881265094,
+        -1332.6991750482582,
+        319.468
+      ],
+      "rotation_z": -2.2476058017571896,
+      "scale": [
+        0.8697920973622452,
+        0.7501824281371386,
+        1.1524374513872238
+      ],
+      "station_m": 103.9,
+      "lateral_m": -4.9,
+      "id": "grass_103.9_-4.9",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        812.1121497891965,
+        -1331.5051730106634,
+        319.263
+      ],
+      "rotation_z": -2.2375716850086675,
+      "scale": [
+        0.6698372088521964,
+        0.8299687699955733,
+        0.8677742554607161
+      ],
+      "station_m": 104.2,
+      "lateral_m": -6.1,
+      "id": "grass_104.2_-6.1",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        812.5681137723126,
+        -1330.49897358365,
+        319.085
+      ],
+      "rotation_z": -1.7272363010390699,
+      "scale": [
+        1.2533745328920793,
+        1.0456306476653698,
+        0.9150176736048407
+      ],
+      "station_m": 104.3,
+      "lateral_m": -7.2,
+      "id": "grass_104.3_-7.2",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        812.9420156443338,
+        -1329.2158955914138,
+        318.945
+      ],
+      "rotation_z": -2.4439514954062638,
+      "scale": [
+        0.9897783509631677,
+        1.2009520105428615,
+        0.9542988093163385
+      ],
+      "station_m": 104.6,
+      "lateral_m": -8.5,
+      "id": "grass_104.6_-8.5",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        810.9548040838374,
+        -1331.8818473473875,
+        319.105
+      ],
+      "rotation_z": -1.9532002768331869,
+      "scale": [
+        0.9319961165938963,
+        0.8264546785091196,
+        0.6684020116407375
+      ],
+      "station_m": 105,
+      "lateral_m": -5.2,
+      "id": "grass_105_-5.2",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        811.228874237513,
+        -1330.7736060153638,
+        318.507
+      ],
+      "rotation_z": -1.9141512612694924,
+      "scale": [
+        0.7042724991794349,
+        0.7501824281371386,
+        0.8900392634928661
+      ],
+      "station_m": 105.3,
+      "lateral_m": -6.3,
+      "id": "grass_105.3_-6.3",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        811.9174487284154,
+        -1329.5546453226102,
+        318.401
+      ],
+      "rotation_z": -2.4557157602035633,
+      "scale": [
+        0.9187629861207353,
+        0.931913024480996,
+        0.7101554046137326
+      ],
+      "station_m": 105.3,
+      "lateral_m": -7.7,
+      "id": "grass_105.3_-7.7",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        810.2117326891345,
+        -1331.118618463452,
+        318.216
+      ],
+      "rotation_z": -1.737198617536893,
+      "scale": [
+        1.0578991700271185,
+        0.9728792076398476,
+        0.834334188122713
+      ],
+      "station_m": 106,
+      "lateral_m": -5.5,
+      "id": "grass_106_-5.5",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        810.400113706951,
+        -1329.7348530755676,
+        317.845
+      ],
+      "rotation_z": -2.189216612978186,
+      "scale": [
+        0.6901481639117264,
+        0.8101260882182458,
+        1.057804433687512
+      ],
+      "station_m": 106.5,
+      "lateral_m": -6.8,
+      "id": "grass_106.5_-6.8",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        809.1097882838106,
+        -1330.161345520252,
+        317.219
+      ],
+      "rotation_z": -2.270128227688432,
+      "scale": [
+        1.4032100180000497,
+        1.181649467903901,
+        0.8604225149925497
+      ],
+      "station_m": 107.4,
+      "lateral_m": -5.8,
+      "id": "grass_107.4_-5.8",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        800.4524802057917,
+        -1326.1226559285776,
+        316.761
+      ],
+      "rotation_z": -1.6546145266572014,
+      "scale": [
+        0.6015227099156173,
+        0.7518389437659061,
+        0.9049778078709678
+      ],
+      "station_m": 116.7,
+      "lateral_m": -5.3,
+      "id": "grass_116.7_-5.3",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        800.154076653909,
+        -1325.3059260988982,
+        317.377
+      ],
+      "rotation_z": -2.359406061590148,
+      "scale": [
+        0.889877119737656,
+        0.7518389437659065,
+        0.8207283439834927
+      ],
+      "station_m": 117.3,
+      "lateral_m": -5.9,
+      "id": "grass_117.3_-5.9",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        799.1799592481223,
+        -1325.3875877392347,
+        318.003
+      ],
+      "rotation_z": -1.9351844076918194,
+      "scale": [
+        0.7654940820860752,
+        0.890998550755865,
+        1.0074339026885362
+      ],
+      "station_m": 118.1,
+      "lateral_m": -5.4,
+      "id": "grass_118.1_-5.4",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        799.1894935732402,
+        -1324.394864168719,
+        318.398
+      ],
+      "rotation_z": -1.8014457780741464,
+      "scale": [
+        0.8625153256615394,
+        0.8002163900328525,
+        1.1353934195257405
+      ],
+      "station_m": 118.5,
+      "lateral_m": -6.3,
+      "id": "grass_118.5_-6.3",
+      "support": "P11 ground"
+    },
+    {
+      "object": "P07_Susuki",
+      "root": [
+        798.2673377214587,
+        -1324.6216818073026,
+        319.148
+      ],
+      "rotation_z": -2.3932322266545163,
+      "scale": [
+        1.0662269989937307,
+        1.0701303523514092,
+        0.7579413803824844
+      ],
+      "station_m": 119.2,
+      "lateral_m": -5.7,
+      "id": "grass_119.2_-5.7",
+      "support": "P11 ground"
+    }
+  ]
+}

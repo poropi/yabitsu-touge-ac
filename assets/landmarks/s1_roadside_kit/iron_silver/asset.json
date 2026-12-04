@@ -1,0 +1,150 @@
+{
+  "label": "銀の縦格子柵",
+  "group": "iron",
+  "ids": [
+    "R205"
+  ],
+  "length": 10,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_2800.png",
+  "details": "2800 m右。斜め積み擁壁上に、細い銀色の縦格子と横桟が続く。高さ1.05 m。",
+  "limits": "断面形・柱間隔は推定。見本は壁上に載せる柵単体。",
+  "require": [
+    "IronPost",
+    "Picket",
+    "IronRail"
+  ],
+  "photo_u": 0.76,
+  "terminal_post": {
+    "source_prefix": "IronPost",
+    "pitch_m": 2.0,
+    "profile": "square",
+    "size_m": [
+      0.052,
+      0.061,
+      1.05
+    ],
+    "base_z_m": 0.0,
+    "source_center_x_m": 0.029,
+    "source_center_y_m": 0.0,
+    "end_center_inset_m": 0.026,
+    "add_at_run_end": true,
+    "add_at_opening_edge": true,
+    "add_at_internal_join": false
+  },
+  "slug": "iron_silver",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "iron_silver.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.00299999862909317,
+      -0.030500000342726707,
+      0.0
+    ],
+    [
+      9.989999771118164,
+      0.030500000342726707,
+      1.0499999523162842
+    ]
+  ],
+  "dimensions_m": [
+    9.986999772489071,
+    0.061000000685453415,
+    1.0499999523162842
+  ],
+  "r01": [
+    {
+      "id": "R205",
+      "種類": "鉄の柵",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2800",
+      "高さ目安_m": "1",
+      "実物の説明": "暗い擁壁の上端に銀色の縦格子柵",
+      "根拠": ".playwright-mcp/s1sv/sv_2800.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2800.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_2850_b.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_iron_silver_surface.png",
+      "dds": "r02_iron_silver_surface.dds",
+      "mips": [
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 2872,
+      "sha256": "c1205fce3ef67324933da3bb8b7bdc0027c54a044d6fcd59a4bdd601a5baa837"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 2800,
+    "pano_id": "SqxCNQ6GcMjTQiwbbZxSSw",
+    "date": "2025年7月",
+    "heading_deg": 348,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SqxCNQ6GcMjTQiwbbZxSSw&heading=348&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-16-58-376Z.yml",
+    "reference_only": true,
+    "photo_u": 0.76,
+    "rect_normalized": [
+      0.61,
+      0.2,
+      0.99,
+      0.45
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R205",
+      "file": ".playwright-mcp/s1sv/sv_2800.png",
+      "station_m": 2800,
+      "pano_id": "SqxCNQ6GcMjTQiwbbZxSSw",
+      "date": "2025年7月",
+      "heading_deg": 348,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SqxCNQ6GcMjTQiwbbZxSSw&heading=348&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-16-58-376Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

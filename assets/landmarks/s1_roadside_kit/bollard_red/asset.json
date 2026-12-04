@@ -1,0 +1,142 @@
+{
+  "group": "bollard",
+  "label": "焦茶の短柱・赤帯",
+  "ids": [
+    "R106"
+  ],
+  "details": "丸い頭部の下の赤い反射帯。高さ0.75 m、直径約0.10 m。",
+  "limits": "頂部の小穴と実径は未計測。",
+  "require": [
+    "Post",
+    "Reflector",
+    "Cap"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_1300.png",
+  "photo_u": 0.933,
+  "view": "road",
+  "slug": "bollard_red",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "bollard_red.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.05144999921321869,
+      -0.05144999921321869,
+      0.0
+    ],
+    [
+      0.05144999921321869,
+      0.05144999921321869,
+      0.75
+    ]
+  ],
+  "dimensions_m": [
+    0.10289999842643738,
+    0.10289999842643738,
+    0.75
+  ],
+  "r01": [
+    {
+      "id": "R106",
+      "種類": "車止め",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "1300",
+      "高さ目安_m": "0.75",
+      "実物の説明": "黒い棒の頂部に赤帯。歩道車道寄りに点在",
+      "根拠": ".playwright-mcp/s1sv/sv_1300.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_1300.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_bollard_red_surface.png",
+      "dds": "r02_bollard_red_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "7c715fd3db1765f04e8e74826092b45742248d57dfed89fd479ee66451df57b4"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 1300,
+    "pano_id": "bX-9PQ-yWfeHTMvmXcGRtw",
+    "date": "2025年7月",
+    "heading_deg": 341,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bX-9PQ-yWfeHTMvmXcGRtw&heading=341&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-14-50-891Z.yml",
+    "reference_only": true,
+    "photo_u": 0.933,
+    "rect_normalized": [
+      0.6014705882352941,
+      0.5157068062827225,
+      0.9544117647058824,
+      0.774869109947644
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R106",
+      "file": ".playwright-mcp/s1sv/sv_1300.png",
+      "station_m": 1300,
+      "pano_id": "bX-9PQ-yWfeHTMvmXcGRtw",
+      "date": "2025年7月",
+      "heading_deg": 341,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bX-9PQ-yWfeHTMvmXcGRtw&heading=341&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-14-50-891Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

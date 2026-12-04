@@ -1,0 +1,142 @@
+{
+  "group": "sign",
+  "label": "住宅前の緑色の箱形設備",
+  "ids": [
+    "R209"
+  ],
+  "details": "台帳は小型掲示板。拡大では白い壁付けケース・透明風防・緑の筐体と受話器状の部品が見える。箱幅0.58 m、高さ0.52 m。",
+  "limits": "公衆電話様の外観。機種・表示・取付高さは推定。配置時の壁面中心高は約1.35 m。",
+  "require": [
+    "Board",
+    "Case",
+    "Handset"
+  ],
+  "length": 0,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_2900.png",
+  "photo_u": 0.108,
+  "view": "road",
+  "slug": "sign_green_case",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_green_case.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.30000001192092896,
+      -0.1850000023841858,
+      0.0
+    ],
+    [
+      0.30000001192092896,
+      0.11499999463558197,
+      0.5199999809265137
+    ]
+  ],
+  "dimensions_m": [
+    0.6000000238418579,
+    0.29999999701976776,
+    0.5199999809265137
+  ],
+  "r01": [
+    {
+      "id": "R209",
+      "種類": "案内板・道路標識",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2900",
+      "高さ目安_m": "0.5",
+      "実物の説明": "家の正面に緑色の小型掲示板",
+      "根拠": ".playwright-mcp/s1sv/sv_2900.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2900.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_green_case_surface.png",
+      "dds": "r02_sign_green_case_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "d24109b76565d16d65a1c7cda43848602a300d86f23f13f7073c3f38d58b52b7"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 2900,
+    "pano_id": "rDShFyCveNRM7GS-CwTptA",
+    "date": "2025年7月",
+    "heading_deg": 325,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rDShFyCveNRM7GS-CwTptA&heading=325&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-17-06-875Z.yml",
+    "reference_only": true,
+    "photo_u": 0.108,
+    "rect_normalized": [
+      0.09,
+      0.47,
+      0.13,
+      0.54
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R209",
+      "file": ".playwright-mcp/s1sv/sv_2900.png",
+      "station_m": 2900,
+      "pano_id": "rDShFyCveNRM7GS-CwTptA",
+      "date": "2025年7月",
+      "heading_deg": 325,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rDShFyCveNRM7GS-CwTptA&heading=325&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-06-875Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

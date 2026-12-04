@@ -1,0 +1,51 @@
+{
+  "slug": "trained_pine_0800",
+  "label": "段刈りの大株と根元の低木",
+  "source": "trained_pine_0800.blend",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "origin": "地表・株元",
+  "length_axis": "+X",
+  "length": 0,
+  "license": "CC0-1.0",
+  "generator": "blender_scripts/r04_clipped_plants.py",
+  "atlas_generator": "blender_scripts/r04_clipped_atlas.py",
+  "ref": ".playwright-mcp/s1sv/sv_0800.png",
+  "details": "R071の高さ目安3.2 mと指定幅3.5〜4 m。写真右の大きい株。",
+  "limits": "単写真からの推定形状。奥行き、背面、枝ぶりは実測していない。",
+  "game_shader": "ksTree",
+  "properties": {
+    "ksAmbient": 0.3,
+    "ksDiffuse": 0.3,
+    "ksSpecular": 0.0,
+    "ksSpecularEXP": 1.0,
+    "ksEmissive": 0.0,
+    "ksAlphaRef": 0.3
+  },
+  "texture": "r04_trained_pine_0800_atlas.png",
+  "dds": "r04_trained_pine_0800_atlas.dds",
+  "card_counts": {
+    "Leaves_Crown": 1295,
+    "Leaves_Base": 585
+  },
+  "triangles": 5268,
+  "bounds_m": [
+    [
+      -1.8304702043533325,
+      -1.3503036499023438,
+      -0.20404985547065735
+    ],
+    [
+      1.957254409790039,
+      1.4061923027038574,
+      3.1931099891662598
+    ]
+  ],
+  "dimensions_m": [
+    3.7877246141433716,
+    2.756495952606201,
+    3.397159844636917
+  ],
+  "course_placement": false
+}

@@ -1,0 +1,83 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_sign_map_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_sign_map_surface.dds"
+      }
+    },
+    "R02_sign_map_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_sign_map_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "sign_map",
+      "blend": "sign_map.blend",
+      "npz": "sign_map.npz",
+      "kn5": "sign_map.kn5",
+      "parts": [
+        {
+          "object": "R02_sign_map_matte",
+          "material": "R02_sign_map_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_sign_map_metal",
+          "material": "R02_sign_map_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -1.559000015258789,
+          -0.0210999995470047,
+          0.0
+        ],
+        [
+          1.559000015258789,
+          0.11149999499320984,
+          1.7990000247955322
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 576,
+      "reverse_triangles": 0,
+      "draw_nodes": 2,
+      "textures": {
+        "r02_sign_map_surface.dds": {
+          "bytes": 43832,
+          "sha256": "660e083c07977f9fd9d17a711e61bdfa15b5fb55d43f68ebe617d64c70792b27",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

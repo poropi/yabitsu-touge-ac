@@ -1,0 +1,142 @@
+{
+  "group": "sign",
+  "label": "沿道の地図案内板",
+  "ids": [
+    "R124"
+  ],
+  "details": "二本脚の白い横長パネル、中央の青い帯見出しと淡青の地図、両脇の風景枠。幅3.10 m、高さ1.8 m。",
+  "limits": "地図の経路は意匠の近似。地名・見出し・個別写真の細部は判読できず省略。",
+  "require": [
+    "Board",
+    "Post",
+    "Map"
+  ],
+  "length": 0,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_1600.png",
+  "photo_u": 0.096,
+  "view": "road",
+  "slug": "sign_map",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_map.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -1.559000015258789,
+      -0.0210999995470047,
+      0.0
+    ],
+    [
+      1.559000015258789,
+      0.11149999499320984,
+      1.7990000247955322
+    ]
+  ],
+  "dimensions_m": [
+    3.118000030517578,
+    0.13259999454021454,
+    1.7990000247955322
+  ],
+  "r01": [
+    {
+      "id": "R124",
+      "種類": "案内板・道路標識",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "1600",
+      "高さ目安_m": "1.8",
+      "実物の説明": "住宅前の大きな地図案内板。左右に写真枠、中央に青い地図",
+      "根拠": ".playwright-mcp/s1sv/sv_1600.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_1600.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_map_surface.png",
+      "dds": "r02_sign_map_surface.dds",
+      "mips": [
+        [
+          256,
+          256
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 43832,
+      "sha256": "660e083c07977f9fd9d17a711e61bdfa15b5fb55d43f68ebe617d64c70792b27"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 1600,
+    "pano_id": "VDDoXnBuU9cmdD6ucj4ROg",
+    "date": "2025年7月",
+    "heading_deg": 3,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VDDoXnBuU9cmdD6ucj4ROg&heading=3&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-15-16-500Z.yml",
+    "reference_only": true,
+    "photo_u": 0.096,
+    "rect_normalized": [
+      0.01911764705882353,
+      0.4005235602094241,
+      0.18676470588235294,
+      0.5392670157068062
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R124",
+      "file": ".playwright-mcp/s1sv/sv_1600.png",
+      "station_m": 1600,
+      "pano_id": "VDDoXnBuU9cmdD6ucj4ROg",
+      "date": "2025年7月",
+      "heading_deg": 3,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VDDoXnBuU9cmdD6ucj4ROg&heading=3&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-15-16-500Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

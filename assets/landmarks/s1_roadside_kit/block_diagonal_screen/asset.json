@@ -1,0 +1,141 @@
+{
+  "label": "斜め石積みと弧形透かし塀",
+  "group": "block",
+  "ids": [
+    "R271"
+  ],
+  "length": 10,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_4000.png",
+  "details": "4000 m左。斜め格子の石積みと水平帯、上にブロック二段と薄い天端。上段の一部が透かしブロック。透かしのある箇所では斜交する二本の曲線と中央の小さな菱形が見える。",
+  "limits": "写真上で透かしが見えるのは間欠的。石の寸法や模様のピッチは推定。全高2.0 m。",
+  "require": [
+    "StoneFace",
+    "BlockCourse",
+    "ScreenArch"
+  ],
+  "photo_u": 0.13,
+  "slug": "block_diagonal_screen",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "block_diagonal_screen.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      -4.336808689942018e-19,
+      -0.2595541179180145,
+      -8.673617379884035e-19
+    ],
+    [
+      10.0,
+      0.15000000596046448,
+      2.0
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    0.409554123878479,
+    2.0
+  ],
+  "r01": [
+    {
+      "id": "R271",
+      "種類": "ブロック塀",
+      "side": "左",
+      "ゲームの状態": "違う",
+      "撮影地点_m": "4000",
+      "高さ目安_m": "2",
+      "実物の説明": "斜め石積みの上に灰色のブロック。天端付近には連続した透かし穴",
+      "根拠": ".playwright-mcp/s1sv/sv_4000.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_4000.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_block_diagonal_screen_surface.png",
+      "dds": "r02_block_diagonal_screen_surface.dds",
+      "mips": [
+        [
+          256,
+          256
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 43832,
+      "sha256": "30f1f29b4d4c5f2dd3af9e79e58c86ca3650e0430c3a85fa28fb871f244876fd"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 4000,
+    "pano_id": "7aspev-qchU6r-AjQJKGIw",
+    "date": "2025年7月",
+    "heading_deg": 335,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7aspev-qchU6r-AjQJKGIw&heading=335&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-18-41-243Z.yml",
+    "reference_only": true,
+    "photo_u": 0.13,
+    "rect_normalized": [
+      0.0,
+      0.27,
+      0.37,
+      0.77
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R271",
+      "file": ".playwright-mcp/s1sv/sv_4000.png",
+      "station_m": 4000,
+      "pano_id": "7aspev-qchU6r-AjQJKGIw",
+      "date": "2025年7月",
+      "heading_deg": 335,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7aspev-qchU6r-AjQJKGIw&heading=335&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-18-41-243Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

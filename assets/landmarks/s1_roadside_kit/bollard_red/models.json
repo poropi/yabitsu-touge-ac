@@ -1,0 +1,83 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_bollard_red_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_bollard_red_surface.dds"
+      }
+    },
+    "R02_bollard_red_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_bollard_red_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "bollard_red",
+      "blend": "bollard_red.blend",
+      "npz": "bollard_red.npz",
+      "kn5": "bollard_red.kn5",
+      "parts": [
+        {
+          "object": "R02_bollard_red_metal",
+          "material": "R02_bollard_red_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_bollard_red_matte",
+          "material": "R02_bollard_red_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -0.05144999921321869,
+          -0.05144999921321869,
+          0.0
+        ],
+        [
+          0.05144999921321869,
+          0.05144999921321869,
+          0.75
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 244,
+      "reverse_triangles": 0,
+      "draw_nodes": 2,
+      "textures": {
+        "r02_bollard_red_surface.dds": {
+          "bytes": 21992,
+          "sha256": "7c715fd3db1765f04e8e74826092b45742248d57dfed89fd479ee66451df57b4",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

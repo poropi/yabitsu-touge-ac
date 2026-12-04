@@ -1,0 +1,141 @@
+{
+  "group": "sign",
+  "label": "境界上の横長看板",
+  "ids": [
+    "R213"
+  ],
+  "details": "境界上に白地の横長面、青・赤の帯と緑の下端。面幅1.12 m、高さ0.65 m。",
+  "limits": "確実に読める「石」だけ採字。細字と右側の人物の個体情報は省略。配置時は境界上面に合わせる。",
+  "require": [
+    "Board",
+    "Ink"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_2900.png",
+  "photo_u": 0.619,
+  "view": "traffic",
+  "slug": "sign_boundary",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_boundary.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.5690000057220459,
+      -0.01899999938905239,
+      0.006000012159347534
+    ],
+    [
+      0.5690000057220459,
+      0.029999999329447746,
+      0.6740000247955322
+    ]
+  ],
+  "dimensions_m": [
+    1.1380000114440918,
+    0.04899999871850014,
+    0.6680000126361847
+  ],
+  "r01": [
+    {
+      "id": "R213",
+      "種類": "案内板・道路標識",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2900",
+      "高さ目安_m": "0.65",
+      "実物の説明": "白地に色文字の横長看板が境界基礎の上に立つ",
+      "根拠": ".playwright-mcp/s1sv/sv_2900.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2900.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_boundary_surface.png",
+      "dds": "r02_sign_boundary_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "1195d552e08640b47e69170a90c72376faca45d5399594d25d175473b22e955e"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 2900,
+    "pano_id": "rDShFyCveNRM7GS-CwTptA",
+    "date": "2025年7月",
+    "heading_deg": 325,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rDShFyCveNRM7GS-CwTptA&heading=325&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-17-06-875Z.yml",
+    "reference_only": true,
+    "photo_u": 0.619,
+    "rect_normalized": [
+      0.6,
+      0.46,
+      0.65,
+      0.51
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R213",
+      "file": ".playwright-mcp/s1sv/sv_2900.png",
+      "station_m": 2900,
+      "pano_id": "rDShFyCveNRM7GS-CwTptA",
+      "date": "2025年7月",
+      "heading_deg": 325,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rDShFyCveNRM7GS-CwTptA&heading=325&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-06-875Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

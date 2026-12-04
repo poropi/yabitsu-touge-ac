@@ -1,0 +1,217 @@
+{
+  "label": "緑の菱形金網・段積み基礎",
+  "group": "chainlink",
+  "ids": [
+    "R016",
+    "R014"
+  ],
+  "length": 10,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_0100.png",
+  "details": "100 m右。淡い青緑の丸支柱と上下の胴縁、透過する菱形金網。道路側の基礎は三段。基礎から網上端まで約1.12 m、地面からは1.78 m。",
+  "limits": "網目・線径・柱間隔は推定。掲示紙の文字は未判読。",
+  "require": [
+    "MeshPost",
+    "MeshRail",
+    "Diamond",
+    "FoundationBlock"
+  ],
+  "photo_u": 0.84,
+  "terminal_post": {
+    "source_prefix": "MeshPost",
+    "pitch_m": 2.0,
+    "profile": "round",
+    "size_m": [
+      0.044,
+      0.044,
+      1.13
+    ],
+    "base_z_m": 0.65,
+    "source_center_x_m": 0.023,
+    "source_center_y_m": 0.0,
+    "end_center_inset_m": 0.022,
+    "add_at_run_end": true,
+    "add_at_opening_edge": true,
+    "add_at_internal_join": false
+  },
+  "slug": "chainlink_green",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "chainlink_green.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.0,
+      -0.16050000488758087,
+      0.0
+    ],
+    [
+      10.0,
+      0.14000000059604645,
+      1.7799999713897705
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    0.3005000054836273,
+    1.7799999713897705
+  ],
+  "r01": [
+    {
+      "id": "R016",
+      "種類": "金網",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "100",
+      "高さ目安_m": "1.3",
+      "実物の説明": "白い壁の手前、緑色の支柱と菱形金網、掲示紙",
+      "根拠": ".playwright-mcp/s1sv/sv_0100.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0100.png ／ 空撮・同側付近の樹冠帯 s108–166（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232460/103495.jpg"
+    },
+    {
+      "id": "R014",
+      "種類": "ブロック塀",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "100",
+      "高さ目安_m": "0.7",
+      "実物の説明": "金網下に濃灰色のブロックの基礎が数段続く",
+      "根拠": ".playwright-mcp/s1sv/sv_0100.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0100.png ／ 空撮・同側付近の樹冠帯 s108–166（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232460/103495.jpg"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_chainlink_green_surface.png",
+      "dds": "r02_chainlink_green_surface.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 11064,
+      "sha256": "fe0d21952d6fc672bc968e56a30eb5fd8286a08e0b4bdf1c7ef78c5bdcd0346d"
+    },
+    "wire_1": {
+      "png": "r02_chainlink_green_wire_1.png",
+      "dds": "r02_chainlink_green_wire_1.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 22000,
+      "sha256": "fa83eabe5ebe47301bfb670fa3b67d908a0dd9009c878cab37befdd80295e803"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 100,
+    "pano_id": "6vXDaH_5QYODcImtwkJXhw",
+    "date": "2025年7月",
+    "heading_deg": 15,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vXDaH_5QYODcImtwkJXhw&heading=15&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-13-10-196Z.yml",
+    "reference_only": true,
+    "photo_u": 0.84,
+    "rect_normalized": [
+      0.5852941176470589,
+      0.4005235602094241,
+      0.9970588235294118,
+      0.5732984293193717
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R016",
+      "file": ".playwright-mcp/s1sv/sv_0100.png",
+      "station_m": 100,
+      "pano_id": "6vXDaH_5QYODcImtwkJXhw",
+      "date": "2025年7月",
+      "heading_deg": 15,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vXDaH_5QYODcImtwkJXhw&heading=15&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-10-196Z.yml"
+    },
+    {
+      "id": "R014",
+      "file": ".playwright-mcp/s1sv/sv_0100.png",
+      "station_m": 100,
+      "pano_id": "6vXDaH_5QYODcImtwkJXhw",
+      "date": "2025年7月",
+      "heading_deg": 15,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vXDaH_5QYODcImtwkJXhw&heading=15&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-10-196Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

@@ -1,0 +1,65 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R04_trained_pine_1500": {
+      "shader": "ksTree",
+      "alpha_test": true,
+      "two_sided": false,
+      "properties": {
+        "ksAmbient": 0.3,
+        "ksDiffuse": 0.3,
+        "ksSpecular": 0.0,
+        "ksSpecularEXP": 1.0,
+        "ksEmissive": 0.0,
+        "ksAlphaRef": 0.3
+      },
+      "textures": {
+        "txDiffuse": "r04_trained_pine_1500_atlas.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "trained_pine_1500",
+      "blend": "trained_pine_1500.blend",
+      "npz": "trained_pine_1500.npz",
+      "kn5": "trained_pine_1500.kn5",
+      "parts": [
+        {
+          "object": "trained_pine_1500",
+          "material": "R04_trained_pine_1500",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -2.0751612186431885,
+          -1.2459300756454468,
+          -0.10799191147089005
+        ],
+        [
+          2.013662338256836,
+          1.4628093242645264,
+          3.270890474319458
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 5920,
+      "textures": {
+        "r04_trained_pine_1500_atlas.dds": {
+          "bytes": 1398256,
+          "sha256": "8919a40ff56eb93581ad23d9efe0c66a585137a0f7d8ce8f5060bb5caddfcdd7",
+          "mip_levels": 11
+        }
+      },
+      "draw_nodes": 1,
+      "reverse_triangles": 0
+    }
+  ]
+}

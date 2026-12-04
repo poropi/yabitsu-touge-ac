@@ -1,0 +1,221 @@
+{
+  "label": "刈り込み生け垣・赤い新芽",
+  "group": "hedge",
+  "photo_u": 0.105,
+  "ids": [
+    "R217"
+  ],
+  "ref": ".playwright-mcp/s1sv/sv_3000.png",
+  "side": "左",
+  "length": 10,
+  "details": "R217の玄関前。台帳の高さ目安は2 m。樹冠芯は植栽面から最高1.85 m、幅1.96 m。新芽・根元を含む全高1.99 m、全幅2.28 m。丸まった肩、葉の下の複数の幹、天端から道路側上部にまとまる銅赤の新芽を再現。",
+  "limits": "樹種、背後の枝分かれ、個々の株間、季節ごとの新芽の量は推定。",
+  "require": [
+    "Crown",
+    "Leaf",
+    "Stem"
+  ],
+  "slug": "hedge_red",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "hedge_red.blend",
+  "generator": "blender_scripts/r02_vegetation.py",
+  "bounds_m": [
+    [
+      0.0008900743559934199,
+      -1.1638978719711304,
+      -0.012040309607982635
+    ],
+    [
+      9.995890617370605,
+      1.1156272888183594,
+      1.9774253368377686
+    ]
+  ],
+  "dimensions_m": [
+    9.995000543014612,
+    2.2795251607894897,
+    1.9894656464457512
+  ],
+  "r01": [
+    {
+      "id": "R217",
+      "種類": "生け垣",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "3000",
+      "高さ目安_m": "2",
+      "実物の説明": "玄関前に赤い新芽の混ざる角丸の大きな刈込み。足元の幹まで見える",
+      "根拠": ".playwright-mcp/s1sv/sv_3000.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_3000.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_hedge_red_surface.png",
+      "dds": "r02_hedge_red_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "21b001aa990f3a8c1a8d7b810485958ec7867f5fac705fec03e840e62edc1739"
+    },
+    "spray_7": {
+      "png": "r02_hedge_red_spray_7.png",
+      "dds": "r02_hedge_red_spray_7.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 22000,
+      "sha256": "9a36e8874f1aed51b80d563260038bbbca3243cf92d59c0fbaccf361cde1960e"
+    },
+    "spray_8": {
+      "png": "r02_hedge_red_spray_8.png",
+      "dds": "r02_hedge_red_spray_8.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 22000,
+      "sha256": "a7f0fce20b915050822e1ac25942fd527bc2a13ef1d3726c7acc63dd26d83053"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 3000,
+    "pano_id": "s8quSU1DLgITbeYDDaO1lA",
+    "date": "2025年7月",
+    "heading_deg": 335,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s8quSU1DLgITbeYDDaO1lA&heading=335&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-17-15-351Z.yml",
+    "reference_only": true,
+    "photo_u": 0.105,
+    "rect_normalized": [
+      0.03,
+      0.35,
+      0.21,
+      0.52
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R217",
+      "file": ".playwright-mcp/s1sv/sv_3000.png",
+      "station_m": 3000,
+      "pano_id": "s8quSU1DLgITbeYDDaO1lA",
+      "date": "2025年7月",
+      "heading_deg": 335,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s8quSU1DLgITbeYDDaO1lA&heading=335&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-15-351Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

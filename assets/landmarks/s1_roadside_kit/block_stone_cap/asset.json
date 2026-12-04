@@ -1,0 +1,141 @@
+{
+  "label": "暗い石積みと笠木付き二段塀",
+  "group": "block",
+  "ids": [
+    "R232"
+  ],
+  "length": 10,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_3300.png",
+  "details": "3300 m右。暗い粗い石積みと水平の帯、帯の上に横長ブロックを二段積む。笠木有り。二段目に薄く載り、縁が両側に張り出す。全高1.84 m。",
+  "limits": "道路の勾配で基壇の見付けが変わる。見本は水平。上端付近の暗部の奥行きは推定。出入口は区間の切れ目で配置する。",
+  "require": [
+    "StoneFace",
+    "BlockCourse",
+    "Coping"
+  ],
+  "photo_u": 0.82,
+  "slug": "block_stone_cap",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "block_stone_cap.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.0,
+      -0.2650740444660187,
+      0.0
+    ],
+    [
+      10.0,
+      0.15000000596046448,
+      1.840000033378601
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    0.41507405042648315,
+    1.840000033378601
+  ],
+  "r01": [
+    {
+      "id": "R232",
+      "種類": "ブロック塀",
+      "side": "右",
+      "ゲームの状態": "違う",
+      "撮影地点_m": "3300",
+      "高さ目安_m": "2",
+      "実物の説明": "暗い石積みの上に横長のブロックを積んだ二段構成、途中に出入口",
+      "根拠": ".playwright-mcp/s1sv/sv_3300.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_3300.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_block_stone_cap_surface.png",
+      "dds": "r02_block_stone_cap_surface.dds",
+      "mips": [
+        [
+          256,
+          256
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 43832,
+      "sha256": "3384722995ed8dbeb85fdd727c539cf1808ab9b69d88555a1641fd03429c475d"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 3300,
+    "pano_id": "gTWfSfCUDDLQjnk1x7wphw",
+    "date": "2025年7月",
+    "heading_deg": 345,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gTWfSfCUDDLQjnk1x7wphw&heading=345&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-17-40-835Z.yml",
+    "reference_only": true,
+    "photo_u": 0.82,
+    "rect_normalized": [
+      0.65,
+      0.2,
+      0.99,
+      0.94
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R232",
+      "file": ".playwright-mcp/s1sv/sv_3300.png",
+      "station_m": 3300,
+      "pano_id": "gTWfSfCUDDLQjnk1x7wphw",
+      "date": "2025年7月",
+      "heading_deg": 345,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gTWfSfCUDDLQjnk1x7wphw&heading=345&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-40-835Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

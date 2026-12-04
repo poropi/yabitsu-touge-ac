@@ -1,0 +1,63 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_gate_scissor_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_gate_scissor_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "gate_scissor",
+      "blend": "gate_scissor.blend",
+      "npz": "gate_scissor.npz",
+      "kn5": "gate_scissor.kn5",
+      "parts": [
+        {
+          "object": "R02_gate_scissor_metal",
+          "material": "R02_gate_scissor_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -1.5929999351501465,
+          -0.04349999874830246,
+          0.0
+        ],
+        [
+          1.5929999351501465,
+          0.04349999874830246,
+          1.149999976158142
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 1104,
+      "reverse_triangles": 0,
+      "draw_nodes": 1,
+      "textures": {
+        "r02_gate_scissor_surface.dds": {
+          "bytes": 21992,
+          "sha256": "4b1ac317dd3874a4d650e8dcbbb591f07df8d6c0d8f15442869f57df0dfbb508",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "group": "sign",
+  "label": "白い縦長の交通安全看板",
+  "ids": [
+    "R181"
+  ],
+  "details": "植栽の上に見える細長い白地と両脇の縁板。上端3.0 m、黒・赤の縦書き。",
+  "limits": "読める「交差点」「スピード落として」のみ自作字形で再現。下の文言、紋章の細部は省略。",
+  "require": [
+    "Board",
+    "Edge",
+    "Ink"
+  ],
+  "length": 0,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_2400.png",
+  "photo_u": 0.325,
+  "view": "traffic",
+  "slug": "sign_safety",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_safety.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.25349998474121094,
+      -0.0325000025331974,
+      0.0
+    ],
+    [
+      0.25349998474121094,
+      0.03849999979138374,
+      3.0
+    ]
+  ],
+  "dimensions_m": [
+    0.5069999694824219,
+    0.07100000232458115,
+    3.0
+  ],
+  "r01": [
+    {
+      "id": "R181",
+      "種類": "案内板・道路標識",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2400",
+      "高さ目安_m": "3",
+      "実物の説明": "植栽の前に白地の縦長看板",
+      "根拠": ".playwright-mcp/s1sv/sv_2400.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2400.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_safety_surface.png",
+      "dds": "r02_sign_safety_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "8db78e6f6dfb54e72ac8d3e4c0284c475ddc9ef70b72371c5a7e696e38f204ba"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 2400,
+    "pano_id": "mlXOyZqgDzCDlDdzMTbl_w",
+    "date": "2025年7月",
+    "heading_deg": 295,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mlXOyZqgDzCDlDdzMTbl_w&heading=295&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-16-24-206Z.yml",
+    "reference_only": true,
+    "photo_u": 0.325,
+    "rect_normalized": [
+      0.31,
+      0.31,
+      0.34,
+      0.46
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R181",
+      "file": ".playwright-mcp/s1sv/sv_2400.png",
+      "station_m": 2400,
+      "pano_id": "mlXOyZqgDzCDlDdzMTbl_w",
+      "date": "2025年7月",
+      "heading_deg": 295,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mlXOyZqgDzCDlDdzMTbl_w&heading=295&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-16-24-206Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

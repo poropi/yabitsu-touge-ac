@@ -1,0 +1,63 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_gate_entry_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_gate_entry_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "gate_entry",
+      "blend": "gate_entry.blend",
+      "npz": "gate_entry.npz",
+      "kn5": "gate_entry.kn5",
+      "parts": [
+        {
+          "object": "R02_gate_entry_matte",
+          "material": "R02_gate_entry_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -2.7249999046325684,
+          -0.42500001192092896,
+          0.0
+        ],
+        [
+          2.7249999046325684,
+          0.42500001192092896,
+          1.2714999914169312
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 336,
+      "reverse_triangles": 0,
+      "draw_nodes": 1,
+      "textures": {
+        "r02_gate_entry_surface.dds": {
+          "bytes": 11064,
+          "sha256": "fec29bbfc28ff2a8f01802a808e014f7efc1f0612ace82f9f7a6c5e638c0406d",
+          "mip_levels": 8
+        }
+      }
+    }
+  ]
+}

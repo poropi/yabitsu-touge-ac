@@ -1,0 +1,142 @@
+{
+  "group": "sign",
+  "label": "横断歩道の指示標識",
+  "ids": [
+    "R065"
+  ],
+  "details": "青い五角形に白い外枠、大小の歩行者と横断帯。板幅0.55 m、上端2.40 m。",
+  "limits": "ピクトグラムは写真の大人と子供の輪郭を線分で自作。支柱金具は推定。",
+  "require": [
+    "Board",
+    "Post",
+    "Icon"
+  ],
+  "length": 0,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_0700.png",
+  "photo_u": 0.39,
+  "view": "traffic",
+  "slug": "sign_crossing",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_crossing.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.2750000059604645,
+      -0.02800000086426735,
+      0.0
+    ],
+    [
+      0.2750000059604645,
+      0.07511407136917114,
+      2.4000000953674316
+    ]
+  ],
+  "dimensions_m": [
+    0.550000011920929,
+    0.10311407223343849,
+    2.4000000953674316
+  ],
+  "r01": [
+    {
+      "id": "R065",
+      "種類": "案内板・道路標識",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "700",
+      "高さ目安_m": "2.4",
+      "実物の説明": "横断歩道の青い三角標識。道路側の小支柱",
+      "根拠": ".playwright-mcp/s1sv/sv_0700.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0700.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_crossing_surface.png",
+      "dds": "r02_sign_crossing_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "40fa6c4f918fb3abd5d1dc1931c6c5eddf929a91a73edd2d2f28daf4ba945bd8"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 700,
+    "pano_id": "WnwaRALbpIU5azSIrBe-aA",
+    "date": "2025年7月",
+    "heading_deg": 333,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WnwaRALbpIU5azSIrBe-aA&heading=333&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-14-00-407Z.yml",
+    "reference_only": true,
+    "photo_u": 0.39,
+    "rect_normalized": [
+      0.36176470588235293,
+      0.4083769633507853,
+      0.4,
+      0.47643979057591623
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R065",
+      "file": ".playwright-mcp/s1sv/sv_0700.png",
+      "station_m": 700,
+      "pano_id": "WnwaRALbpIU5azSIrBe-aA",
+      "date": "2025年7月",
+      "heading_deg": 333,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WnwaRALbpIU5azSIrBe-aA&heading=333&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-14-00-407Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

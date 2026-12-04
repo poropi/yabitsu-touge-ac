@@ -1,0 +1,162 @@
+{
+  "label": "白い横桟柵",
+  "group": "iron",
+  "ids": [
+    "R027",
+    "R025"
+  ],
+  "length": 10,
+  "side": "左",
+  "ref": ".superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0250_b.png",
+  "details": "250 mの振り返り写真。歩道側で白い支柱と水平の丸桟三本が連続し、手前のガードレールと並行。高さ1 m。",
+  "limits": "道路際の別の防護柵は含まない。横桟の径と支柱ピッチは推定。",
+  "require": [
+    "IronPost",
+    "HorizontalTube"
+  ],
+  "photo_u": 0.72,
+  "main_ref": ".playwright-mcp/s1sv/sv_0200.png",
+  "terminal_post": {
+    "source_prefix": "IronPost",
+    "pitch_m": 2.0,
+    "profile": "round",
+    "size_m": [
+      0.058,
+      0.058,
+      1.0
+    ],
+    "base_z_m": 0.0,
+    "source_center_x_m": 0.029,
+    "source_center_y_m": 0.0,
+    "end_center_inset_m": 0.029,
+    "add_at_run_end": true,
+    "add_at_opening_edge": true,
+    "add_at_internal_join": false
+  },
+  "slug": "iron_white_rails",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "iron_white_rails.blend",
+  "generator": "blender_scripts/r02_walls.py",
+  "bounds_m": [
+    [
+      0.0,
+      -0.028999997302889824,
+      0.0
+    ],
+    [
+      10.0,
+      0.028999997302889824,
+      1.0
+    ]
+  ],
+  "dimensions_m": [
+    10.0,
+    0.05799999460577965,
+    1.0
+  ],
+  "r01": [
+    {
+      "id": "R027",
+      "種類": "鉄の柵",
+      "side": "左",
+      "ゲームの状態": "ある",
+      "撮影地点_m": "250",
+      "高さ目安_m": "1",
+      "実物の説明": "歩道の外側に、車道のレールより背の高い白い横桟の柵。",
+      "根拠": ".superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0250_b.png"
+    },
+    {
+      "id": "R025",
+      "種類": "鉄の柵",
+      "side": "左",
+      "ゲームの状態": "違う",
+      "撮影地点_m": "200",
+      "高さ目安_m": "1",
+      "実物の説明": "波形の奥から住宅前に平行な白い横桟が続く",
+      "根拠": ".playwright-mcp/s1sv/sv_0200.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0200.png ／ .superpowers/sdd/2026-10-17-yabitsu-s3/sv/s3_0250_b.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_iron_white_rails_surface.png",
+      "dds": "r02_iron_white_rails_surface.dds",
+      "mips": [
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 2872,
+      "sha256": "d70f981bb93d746c17cd4998f312a3ce7345649cf663006ae8712d409745ecff"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 250,
+    "pano_id": null,
+    "date": null,
+    "heading_deg": 246.2,
+    "pitch_deg": null,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.3817358,139.2366246&heading=246.2",
+    "snapshot": ".superpowers/sdd/2026-10-17-yabitsu-s3/sv_s3_points.json",
+    "note": "旧測点の撮影要求方位。実パノラマの年月・IDは未特定。",
+    "reference_only": true,
+    "photo_u": 0.72,
+    "rect_normalized": [
+      0.52,
+      0.48,
+      0.98,
+      0.87
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R025",
+      "file": ".playwright-mcp/s1sv/sv_0200.png",
+      "station_m": 200,
+      "pano_id": "6vfkCLeE3F6gEUFlWfD11g",
+      "date": "2025年7月",
+      "heading_deg": 7,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6vfkCLeE3F6gEUFlWfD11g&heading=7&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-18-299Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

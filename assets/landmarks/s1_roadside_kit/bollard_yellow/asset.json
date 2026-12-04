@@ -1,0 +1,182 @@
+{
+  "group": "bollard",
+  "label": "黒い短柱・黄帯",
+  "ids": [
+    "R074",
+    "R157",
+    "R210"
+  ],
+  "details": "単柱、黄色の反射帯1本、丸い頂部。R01の高さ0.75〜0.80 mに対し見本0.80 m。",
+  "limits": "設置間隔や本数は地点で異なる。",
+  "require": [
+    "Post",
+    "Reflector",
+    "Cap"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_0800.png",
+  "photo_u": 0.799,
+  "view": "road",
+  "slug": "bollard_yellow",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "bollard_yellow.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.05144999921321869,
+      -0.05144999921321869,
+      0.0
+    ],
+    [
+      0.05144999921321869,
+      0.05144999921321869,
+      0.800000011920929
+    ]
+  ],
+  "dimensions_m": [
+    0.10289999842643738,
+    0.10289999842643738,
+    0.800000011920929
+  ],
+  "r01": [
+    {
+      "id": "R074",
+      "種類": "車止め",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "800",
+      "高さ目安_m": "0.8",
+      "実物の説明": "歩道外縁に黒地で黄帯の細いボラード",
+      "根拠": ".playwright-mcp/s1sv/sv_0800.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0800.png ／ 空撮・同側付近の敷地境界 s806–831（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232461/103490.jpg"
+    },
+    {
+      "id": "R157",
+      "種類": "車止め",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2100",
+      "高さ目安_m": "0.8",
+      "実物の説明": "舗装広場側に黄帯の黒い車止めが数本立つ",
+      "根拠": ".playwright-mcp/s1sv/sv_2100.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2100.png"
+    },
+    {
+      "id": "R210",
+      "種類": "車止め",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "2900",
+      "高さ目安_m": "0.75",
+      "実物の説明": "宅地の開口部と路肩の間に黄帯の黒い短柱",
+      "根拠": ".playwright-mcp/s1sv/sv_2900.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_2900.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_bollard_yellow_surface.png",
+      "dds": "r02_bollard_yellow_surface.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 11064,
+      "sha256": "d90c18527bef22a2f73a2fb3901a7f9fc65e3e661e61bafcf23d5fe028d46d48"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 800,
+    "pano_id": "wqcqbuuXUN-aXmd-_f7R0g",
+    "date": "2025年7月",
+    "heading_deg": 332,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wqcqbuuXUN-aXmd-_f7R0g&heading=332&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-14-08-989Z.yml",
+    "reference_only": true,
+    "photo_u": 0.799,
+    "rect_normalized": [
+      0.5897058823529412,
+      0.5078534031413613,
+      0.8117647058823529,
+      0.6230366492146597
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R074",
+      "file": ".playwright-mcp/s1sv/sv_0800.png",
+      "station_m": 800,
+      "pano_id": "wqcqbuuXUN-aXmd-_f7R0g",
+      "date": "2025年7月",
+      "heading_deg": 332,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wqcqbuuXUN-aXmd-_f7R0g&heading=332&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-14-08-989Z.yml"
+    },
+    {
+      "id": "R157",
+      "file": ".playwright-mcp/s1sv/sv_2100.png",
+      "station_m": 2100,
+      "pano_id": "EaF5_-vuofPSK6PxZIiftg",
+      "date": "2025年7月",
+      "heading_deg": 342,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EaF5_-vuofPSK6PxZIiftg&heading=342&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-15-58-954Z.yml"
+    },
+    {
+      "id": "R210",
+      "file": ".playwright-mcp/s1sv/sv_2900.png",
+      "station_m": 2900,
+      "pano_id": "rDShFyCveNRM7GS-CwTptA",
+      "date": "2025年7月",
+      "heading_deg": 325,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rDShFyCveNRM7GS-CwTptA&heading=325&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-06-875Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

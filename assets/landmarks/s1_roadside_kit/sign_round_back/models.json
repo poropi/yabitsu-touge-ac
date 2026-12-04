@@ -1,0 +1,83 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_sign_round_back_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_sign_round_back_surface.dds"
+      }
+    },
+    "R02_sign_round_back_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_sign_round_back_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "sign_round_back",
+      "blend": "sign_round_back.blend",
+      "npz": "sign_round_back.npz",
+      "kn5": "sign_round_back.kn5",
+      "parts": [
+        {
+          "object": "R02_sign_round_back_metal",
+          "material": "R02_sign_round_back_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_sign_round_back_matte",
+          "material": "R02_sign_round_back_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -0.26499998569488525,
+          -0.08299999684095383,
+          0.0
+        ],
+        [
+          0.26499998569488525,
+          0.03999999910593033,
+          2.5
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 308,
+      "reverse_triangles": 0,
+      "draw_nodes": 2,
+      "textures": {
+        "r02_sign_round_back_surface.dds": {
+          "bytes": 21992,
+          "sha256": "40fa6c4f918fb3abd5d1dc1931c6c5eddf929a91a73edd2d2f28daf4ba945bd8",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

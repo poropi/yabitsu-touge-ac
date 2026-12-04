@@ -1,0 +1,141 @@
+{
+  "group": "gate",
+  "label": "レンガ門柱と濃色の門扉",
+  "ids": [
+    "R043"
+  ],
+  "details": "原寸1600 pxの右端640 pxを拡大し、向かって左の細柱と右のレンガ袖の間にある両扉（中心x約1213 px）を採形。中央の縦枠と把手、暗い横ルーバー。扉幅1.35 m、柱高1.24 m。",
+  "limits": "写真で切れている塀全長、鍵・表札は省略。レンガ寸法と戸の機構は推定。",
+  "require": [
+    "Gate",
+    "Pier"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_0400.png",
+  "photo_u": 0.758,
+  "view": "road",
+  "slug": "gate_brick",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "gate_brick.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -1.024999976158142,
+      -0.15649999678134918,
+      0.0
+    ],
+    [
+      2.884999990463257,
+      0.15649999678134918,
+      1.2400000095367432
+    ]
+  ],
+  "dimensions_m": [
+    3.909999966621399,
+    0.31299999356269836,
+    1.2400000095367432
+  ],
+  "r01": [
+    {
+      "id": "R043",
+      "種類": "門・門柱",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "400",
+      "高さ目安_m": "1.2",
+      "実物の説明": "レンガ調の柱の間に濃色の引き戸・縦格子が入る",
+      "根拠": ".playwright-mcp/s1sv/sv_0400.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0400.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_gate_brick_surface.png",
+      "dds": "r02_gate_brick_surface.dds",
+      "mips": [
+        [
+          256,
+          256
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 43832,
+      "sha256": "ed9043197959454822076b979f51be0ec63d92c919da0e7db364734c2a65a305"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 400,
+    "pano_id": "lML06UHNxCgx1hBPSbTzfQ",
+    "date": "2025年7月",
+    "heading_deg": 16,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lML06UHNxCgx1hBPSbTzfQ&heading=16&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-13-35-080Z.yml",
+    "reference_only": true,
+    "photo_u": 0.758,
+    "rect_normalized": [
+      0.72,
+      0.461,
+      0.936,
+      0.628
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R043",
+      "file": ".playwright-mcp/s1sv/sv_0400.png",
+      "station_m": 400,
+      "pano_id": "lML06UHNxCgx1hBPSbTzfQ",
+      "date": "2025年7月",
+      "heading_deg": 16,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lML06UHNxCgx1hBPSbTzfQ&heading=16&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-35-080Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

@@ -1,0 +1,138 @@
+{
+  "group": "bollard",
+  "label": "橙の柔軟ポール（既設の参照例）",
+  "ids": [
+    "R002"
+  ],
+  "details": "台帳で「ある」。既設と重ねず使用。足元は広がり、上端付近に銀色の細い反射帯3本。高さ0.80 m。",
+  "limits": "実径と台座ボルト位置は推定。",
+  "require": [
+    "Post",
+    "Reflector",
+    "Base"
+  ],
+  "length": 0,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_0000.png",
+  "photo_u": 0.221,
+  "view": "road",
+  "slug": "bollard_orange",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "bollard_orange.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.10360424965620041,
+      -0.10360424965620041,
+      0.0
+    ],
+    [
+      0.10360424965620041,
+      0.10360424965620041,
+      0.800000011920929
+    ]
+  ],
+  "dimensions_m": [
+    0.20720849931240082,
+    0.20720849931240082,
+    0.800000011920929
+  ],
+  "r01": [
+    {
+      "id": "R002",
+      "種類": "車止め",
+      "side": "左",
+      "ゲームの状態": "ある",
+      "撮影地点_m": "0",
+      "高さ目安_m": "0.8",
+      "実物の説明": "コンビニの駐車場境界に細い橙色のポールが間隔をあけて並ぶ",
+      "根拠": ".playwright-mcp/s1sv/sv_0000.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0000.png ／ assets/landmarks/nagoki_start_seven/asset.json（layout_m.bollards）"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_bollard_orange_surface.png",
+      "dds": "r02_bollard_orange_surface.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 11064,
+      "sha256": "d90c18527bef22a2f73a2fb3901a7f9fc65e3e661e61bafcf23d5fe028d46d48"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 0,
+    "pano_id": "Xh1Y5wm4-yUdQDFwjSLaBw",
+    "date": "2025年7月",
+    "heading_deg": 23,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xh1Y5wm4-yUdQDFwjSLaBw&heading=23&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-13-01-240Z.yml",
+    "reference_only": true,
+    "photo_u": 0.221,
+    "rect_normalized": [
+      0.21029411764705883,
+      0.5549738219895288,
+      0.4176470588235294,
+      0.8979057591623036
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R002",
+      "file": ".playwright-mcp/s1sv/sv_0000.png",
+      "station_m": 0,
+      "pano_id": "Xh1Y5wm4-yUdQDFwjSLaBw",
+      "date": "2025年7月",
+      "heading_deg": 23,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xh1Y5wm4-yUdQDFwjSLaBw&heading=23&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-01-240Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

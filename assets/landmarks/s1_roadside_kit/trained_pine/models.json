@@ -1,0 +1,89 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_trained_pine_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_trained_pine_surface.dds"
+      }
+    },
+    "R02_trained_pine_spray_5": {
+      "shader": "ksPerPixelAT",
+      "two_sided": true,
+      "alpha_test": true,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10,
+        "ksAlphaRef": 0.38
+      },
+      "textures": {
+        "txDiffuse": "r02_trained_pine_spray_5.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "trained_pine",
+      "blend": "trained_pine.blend",
+      "npz": "trained_pine.npz",
+      "kn5": "trained_pine.kn5",
+      "parts": [
+        {
+          "object": "R02_trained_pine_matte",
+          "material": "R02_trained_pine_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_trained_pine_spray_5",
+          "material": "R02_trained_pine_spray_5",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -1.673309326171875,
+          -1.2398127317428589,
+          -0.016208263114094734
+        ],
+        [
+          1.7141432762145996,
+          1.2822909355163574,
+          3.2353951930999756
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 2960,
+      "reverse_triangles": 680,
+      "draw_nodes": 3,
+      "textures": {
+        "r02_trained_pine_surface.dds": {
+          "bytes": 21992,
+          "sha256": "a2d9deb80bdb3b23734afd1026562c9616cd0c5d0d654a16c94659e2aabc8f7c",
+          "mip_levels": 9
+        },
+        "r02_trained_pine_spray_5.dds": {
+          "bytes": 22000,
+          "sha256": "9ee92366529bc440c71509e1b365eebef902993746c27b106d05ce5f1cd27203",
+          "mip_levels": 8
+        }
+      }
+    }
+  ]
+}

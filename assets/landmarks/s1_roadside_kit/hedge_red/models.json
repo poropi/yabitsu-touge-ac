@@ -1,0 +1,115 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_hedge_red_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_hedge_red_surface.dds"
+      }
+    },
+    "R02_hedge_red_spray_7": {
+      "shader": "ksPerPixelAT",
+      "two_sided": true,
+      "alpha_test": true,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10,
+        "ksAlphaRef": 0.38
+      },
+      "textures": {
+        "txDiffuse": "r02_hedge_red_spray_7.dds"
+      }
+    },
+    "R02_hedge_red_spray_8": {
+      "shader": "ksPerPixelAT",
+      "two_sided": true,
+      "alpha_test": true,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10,
+        "ksAlphaRef": 0.38
+      },
+      "textures": {
+        "txDiffuse": "r02_hedge_red_spray_8.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "hedge_red",
+      "blend": "hedge_red.blend",
+      "npz": "hedge_red.npz",
+      "kn5": "hedge_red.kn5",
+      "parts": [
+        {
+          "object": "R02_hedge_red_matte",
+          "material": "R02_hedge_red_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_hedge_red_spray_7",
+          "material": "R02_hedge_red_spray_7",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_hedge_red_spray_8",
+          "material": "R02_hedge_red_spray_8",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          0.0008900743559934199,
+          -1.1638978719711304,
+          -0.012040309607982635
+        ],
+        [
+          9.995890617370605,
+          1.1156272888183594,
+          1.9774253368377686
+        ]
+      ],
+      "module_m": 10,
+      "triangles": 4720,
+      "reverse_triangles": 1280,
+      "draw_nodes": 5,
+      "textures": {
+        "r02_hedge_red_surface.dds": {
+          "bytes": 21992,
+          "sha256": "21b001aa990f3a8c1a8d7b810485958ec7867f5fac705fec03e840e62edc1739",
+          "mip_levels": 9
+        },
+        "r02_hedge_red_spray_7.dds": {
+          "bytes": 22000,
+          "sha256": "9a36e8874f1aed51b80d563260038bbbca3243cf92d59c0fbaccf361cde1960e",
+          "mip_levels": 8
+        },
+        "r02_hedge_red_spray_8.dds": {
+          "bytes": 22000,
+          "sha256": "a7f0fce20b915050822e1ac25942fd527bc2a13ef1d3726c7acc63dd26d83053",
+          "mip_levels": 8
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "group": "bollard",
+  "label": "白い細柱と橙色の反射器",
+  "ids": [
+    "R223"
+  ],
+  "details": "砂利面の二本は別置き。一本の見本に薄いコンクリート台座、白い柱、橙の丸い反射面。高さ0.85 m。",
+  "limits": "台座の埋まりと個々の傾きは推定。",
+  "require": [
+    "Post",
+    "Reflector",
+    "Base"
+  ],
+  "length": 0,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_3100.png",
+  "photo_u": 0.232,
+  "view": "traffic",
+  "slug": "bollard_white",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "bollard_white.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.20999999344348907,
+      -0.09999999403953552,
+      0.0
+    ],
+    [
+      0.20999999344348907,
+      0.1599999964237213,
+      0.8510270714759827
+    ]
+  ],
+  "dimensions_m": [
+    0.41999998688697815,
+    0.25999999046325684,
+    0.8510270714759827
+  ],
+  "r01": [
+    {
+      "id": "R223",
+      "種類": "車止め",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "3100",
+      "高さ目安_m": "0.85",
+      "実物の説明": "砂利面に台座付き白い細柱が2本",
+      "根拠": ".playwright-mcp/s1sv/sv_3100.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_3100.png ／ 空撮・同側付近の樹冠帯 s3108–3148（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232457/103473.jpg"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_bollard_white_surface.png",
+      "dds": "r02_bollard_white_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "ad084e51ac7b7185633eceb7d428cfc30c22a1dd216bd750cf16117953367958"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 3100,
+    "pano_id": "ruxL21aRDfLbxl4AlW1zwQ",
+    "date": "2025年7月",
+    "heading_deg": 356,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ruxL21aRDfLbxl4AlW1zwQ&heading=356&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-17-23-506Z.yml",
+    "reference_only": true,
+    "photo_u": 0.232,
+    "rect_normalized": [
+      0.21,
+      0.51,
+      0.32,
+      0.62
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R223",
+      "file": ".playwright-mcp/s1sv/sv_3100.png",
+      "station_m": 3100,
+      "pano_id": "ruxL21aRDfLbxl4AlW1zwQ",
+      "date": "2025年7月",
+      "heading_deg": 356,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ruxL21aRDfLbxl4AlW1zwQ&heading=356&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-23-506Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

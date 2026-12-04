@@ -1,0 +1,83 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_bollard_orange_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_bollard_orange_surface.dds"
+      }
+    },
+    "R02_bollard_orange_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_bollard_orange_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "bollard_orange",
+      "blend": "bollard_orange.blend",
+      "npz": "bollard_orange.npz",
+      "kn5": "bollard_orange.kn5",
+      "parts": [
+        {
+          "object": "R02_bollard_orange_matte",
+          "material": "R02_bollard_orange_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_bollard_orange_metal",
+          "material": "R02_bollard_orange_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -0.10360424965620041,
+          -0.10360424965620041,
+          0.0
+        ],
+        [
+          0.10360424965620041,
+          0.10360424965620041,
+          0.800000011920929
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 340,
+      "reverse_triangles": 0,
+      "draw_nodes": 2,
+      "textures": {
+        "r02_bollard_orange_surface.dds": {
+          "bytes": 11064,
+          "sha256": "d90c18527bef22a2f73a2fb3901a7f9fc65e3e661e61bafcf23d5fe028d46d48",
+          "mip_levels": 8
+        }
+      }
+    }
+  ]
+}

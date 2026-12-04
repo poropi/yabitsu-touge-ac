@@ -1,0 +1,83 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_gate_brick_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_gate_brick_surface.dds"
+      }
+    },
+    "R02_gate_brick_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_gate_brick_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "gate_brick",
+      "blend": "gate_brick.blend",
+      "npz": "gate_brick.npz",
+      "kn5": "gate_brick.kn5",
+      "parts": [
+        {
+          "object": "R02_gate_brick_metal",
+          "material": "R02_gate_brick_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_gate_brick_matte",
+          "material": "R02_gate_brick_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -1.024999976158142,
+          -0.15649999678134918,
+          0.0
+        ],
+        [
+          2.884999990463257,
+          0.15649999678134918,
+          1.2400000095367432
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 3204,
+      "reverse_triangles": 0,
+      "draw_nodes": 2,
+      "textures": {
+        "r02_gate_brick_surface.dds": {
+          "bytes": 43832,
+          "sha256": "ed9043197959454822076b979f51be0ec63d92c919da0e7db364734c2a65a305",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

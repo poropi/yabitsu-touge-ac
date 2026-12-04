@@ -1,0 +1,143 @@
+{
+  "group": "sign",
+  "label": "最高速度40と駐車禁止",
+  "ids": [
+    "R267"
+  ],
+  "details": "白柱に赤縁の丸板二枚。上が青数字40、下が青地に赤い左上から右下への斜線。上端3.0 m、直径0.54 m。",
+  "limits": "書体、板径と間隔は写真からの推定。",
+  "require": [
+    "Board",
+    "Post",
+    "Digit",
+    "Slash"
+  ],
+  "length": 0,
+  "side": "左",
+  "ref": ".playwright-mcp/s1sv/sv_3900.png",
+  "photo_u": 0.255,
+  "view": "traffic",
+  "slug": "sign_40_parking",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_40_parking.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.27000001072883606,
+      -0.02199999988079071,
+      0.0
+    ],
+    [
+      0.27000001072883606,
+      0.07511407136917114,
+      3.0
+    ]
+  ],
+  "dimensions_m": [
+    0.5400000214576721,
+    0.09711407124996185,
+    3.0
+  ],
+  "r01": [
+    {
+      "id": "R267",
+      "種類": "案内板・道路標識",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "3900",
+      "高さ目安_m": "3",
+      "実物の説明": "一本の柱に40 km/hと駐車禁止の丸標識が上下に並ぶ",
+      "根拠": ".playwright-mcp/s1sv/sv_3900.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_3900.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_40_parking_surface.png",
+      "dds": "r02_sign_40_parking_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "40fa6c4f918fb3abd5d1dc1931c6c5eddf929a91a73edd2d2f28daf4ba945bd8"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 3900,
+    "pano_id": "-NwQB10NxDVzKz1PrI4RFw",
+    "date": "2025年7月",
+    "heading_deg": 335,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-NwQB10NxDVzKz1PrI4RFw&heading=335&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-18-32-494Z.yml",
+    "reference_only": true,
+    "photo_u": 0.255,
+    "rect_normalized": [
+      0.23,
+      0.27,
+      0.28,
+      0.65
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R267",
+      "file": ".playwright-mcp/s1sv/sv_3900.png",
+      "station_m": 3900,
+      "pano_id": "-NwQB10NxDVzKz1PrI4RFw",
+      "date": "2025年7月",
+      "heading_deg": 335,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-NwQB10NxDVzKz1PrI4RFw&heading=335&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-18-32-494Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

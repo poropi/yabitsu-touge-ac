@@ -1,0 +1,63 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_sign_crossing_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_sign_crossing_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "sign_crossing",
+      "blend": "sign_crossing.blend",
+      "npz": "sign_crossing.npz",
+      "kn5": "sign_crossing.kn5",
+      "parts": [
+        {
+          "object": "R02_sign_crossing_matte",
+          "material": "R02_sign_crossing_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -0.2750000059604645,
+          -0.02800000086426735,
+          0.0
+        ],
+        [
+          0.2750000059604645,
+          0.07511407136917114,
+          2.4000000953674316
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 460,
+      "reverse_triangles": 0,
+      "draw_nodes": 1,
+      "textures": {
+        "r02_sign_crossing_surface.dds": {
+          "bytes": 21992,
+          "sha256": "40fa6c4f918fb3abd5d1dc1931c6c5eddf929a91a73edd2d2f28daf4ba945bd8",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

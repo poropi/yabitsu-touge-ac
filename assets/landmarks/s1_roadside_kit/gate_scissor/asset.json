@@ -1,0 +1,142 @@
+{
+  "group": "gate",
+  "label": "金属の伸縮門扉",
+  "ids": [
+    "R135"
+  ],
+  "details": "両端の柱に茶灰色の交差桟が連なる。長さ3.2 m、高さ1.15 m、上下二段の菱形。",
+  "limits": "桟数と車輪間隔は推定。",
+  "require": [
+    "Gate",
+    "Lattice",
+    "Wheel"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_1700.png",
+  "photo_u": 0.633,
+  "view": "road",
+  "slug": "gate_scissor",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "gate_scissor.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -1.5929999351501465,
+      -0.04349999874830246,
+      0.0
+    ],
+    [
+      1.5929999351501465,
+      0.04349999874830246,
+      1.149999976158142
+    ]
+  ],
+  "dimensions_m": [
+    3.185999870300293,
+    0.08699999749660492,
+    1.149999976158142
+  ],
+  "r01": [
+    {
+      "id": "R135",
+      "種類": "門・門柱",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "1700",
+      "高さ目安_m": "1.15",
+      "実物の説明": "伸縮式の金属門扉。塀の切れ目に菱形格子が見える",
+      "根拠": ".playwright-mcp/s1sv/sv_1700.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_1700.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_gate_scissor_surface.png",
+      "dds": "r02_gate_scissor_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "4b1ac317dd3874a4d650e8dcbbb591f07df8d6c0d8f15442869f57df0dfbb508"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 1700,
+    "pano_id": "6KEjPhLs09qfu4tC8BS06g",
+    "date": "2025年7月",
+    "heading_deg": 4,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6KEjPhLs09qfu4tC8BS06g&heading=4&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-15-25-496Z.yml",
+    "reference_only": true,
+    "photo_u": 0.633,
+    "rect_normalized": [
+      0.586764705882353,
+      0.49476439790575916,
+      0.7044117647058824,
+      0.6230366492146597
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R135",
+      "file": ".playwright-mcp/s1sv/sv_1700.png",
+      "station_m": 1700,
+      "pano_id": "6KEjPhLs09qfu4tC8BS06g",
+      "date": "2025年7月",
+      "heading_deg": 4,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6KEjPhLs09qfu4tC8BS06g&heading=4&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-15-25-496Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

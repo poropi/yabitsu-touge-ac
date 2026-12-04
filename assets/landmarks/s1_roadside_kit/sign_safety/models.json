@@ -1,0 +1,83 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_sign_safety_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_sign_safety_surface.dds"
+      }
+    },
+    "R02_sign_safety_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_sign_safety_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "sign_safety",
+      "blend": "sign_safety.blend",
+      "npz": "sign_safety.npz",
+      "kn5": "sign_safety.kn5",
+      "parts": [
+        {
+          "object": "R02_sign_safety_matte",
+          "material": "R02_sign_safety_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_sign_safety_metal",
+          "material": "R02_sign_safety_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          -0.25349998474121094,
+          -0.0325000025331974,
+          0.0
+        ],
+        [
+          0.25349998474121094,
+          0.03849999979138374,
+          3.0
+        ]
+      ],
+      "module_m": 0,
+      "triangles": 1044,
+      "reverse_triangles": 0,
+      "draw_nodes": 2,
+      "textures": {
+        "r02_sign_safety_surface.dds": {
+          "bytes": 21992,
+          "sha256": "8db78e6f6dfb54e72ac8d3e4c0284c475ddc9ef70b72371c5a7e696e38f204ba",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

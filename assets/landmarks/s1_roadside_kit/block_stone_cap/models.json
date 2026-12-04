@@ -1,0 +1,63 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_block_stone_cap_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_block_stone_cap_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "block_stone_cap",
+      "blend": "block_stone_cap.blend",
+      "npz": "block_stone_cap.npz",
+      "kn5": "block_stone_cap.kn5",
+      "parts": [
+        {
+          "object": "R02_block_stone_cap_matte",
+          "material": "R02_block_stone_cap_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          0.0,
+          -0.2650740444660187,
+          0.0
+        ],
+        [
+          10.0,
+          0.15000000596046448,
+          1.840000033378601
+        ]
+      ],
+      "module_m": 10,
+      "triangles": 6420,
+      "reverse_triangles": 0,
+      "draw_nodes": 1,
+      "textures": {
+        "r02_block_stone_cap_surface.dds": {
+          "bytes": 43832,
+          "sha256": "3384722995ed8dbeb85fdd727c539cf1808ab9b69d88555a1641fd03429c475d",
+          "mip_levels": 9
+        }
+      }
+    }
+  ]
+}

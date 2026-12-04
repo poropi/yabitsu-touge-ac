@@ -1,0 +1,143 @@
+{
+  "group": "shed",
+  "label": "赤茶の縦張り小屋",
+  "ids": [
+    "R138"
+  ],
+  "details": "赤茶の縦張り壁、明灰の妻、暗い軒の出と端鼻、足元の低い基礎。棟高3.30 m、道路側の妻幅6.40 m、推定奥行5.10 m。",
+  "limits": "画面外に続く妻の端、反対面・背面・開口は不詳。見えない出入口を追加していない。",
+  "require": [
+    "Siding",
+    "Roof",
+    "Gable",
+    "Foundation"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_1800.png",
+  "photo_u": 0.913,
+  "view": "road",
+  "slug": "shed_red",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "shed_red.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -3.547276020050049,
+      -2.9649999141693115,
+      0.0
+    ],
+    [
+      3.547276020050049,
+      2.9649999141693115,
+      3.3970000743865967
+    ]
+  ],
+  "dimensions_m": [
+    7.094552040100098,
+    5.929999828338623,
+    3.3970000743865967
+  ],
+  "r01": [
+    {
+      "id": "R138",
+      "種類": "物置・小屋",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "1800",
+      "高さ目安_m": "3.3",
+      "実物の説明": "道路ぎわに平屋の赤茶色の縦張りの小屋。軒先と切妻が見える",
+      "根拠": ".playwright-mcp/s1sv/sv_1800.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_1800.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_shed_red_surface.png",
+      "dds": "r02_shed_red_surface.dds",
+      "mips": [
+        [
+          256,
+          256
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 43832,
+      "sha256": "3d06040596be6dbf77c95f35d6deeeb635bb59e2bd553c7844d461b7ff0cf07d"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 1800,
+    "pano_id": "Mdprn_dOr46SV6dnO-Cetg",
+    "date": "2025年7月",
+    "heading_deg": 23,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Mdprn_dOr46SV6dnO-Cetg&heading=23&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-15-33-697Z.yml",
+    "reference_only": true,
+    "photo_u": 0.913,
+    "rect_normalized": [
+      0.7338235294117647,
+      0.09947643979057591,
+      0.9985294117647059,
+      0.8141361256544503
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R138",
+      "file": ".playwright-mcp/s1sv/sv_1800.png",
+      "station_m": 1800,
+      "pano_id": "Mdprn_dOr46SV6dnO-Cetg",
+      "date": "2025年7月",
+      "heading_deg": 23,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Mdprn_dOr46SV6dnO-Cetg&heading=23&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-15-33-697Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

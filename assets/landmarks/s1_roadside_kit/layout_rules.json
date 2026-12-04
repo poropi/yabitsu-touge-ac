@@ -1,0 +1,1163 @@
+{
+  "frame": "Blender meters +X repeat, -Y road, +Z up",
+  "catalog": {
+    "hoarding_white": {
+      "label": "白い仮囲い・濃灰基礎",
+      "group": "hoarding",
+      "models": "hoarding_white/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R010",
+        "R022",
+        "R021"
+      ],
+      "missing_reference_candidates": [
+        "R010"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "hoarding_white_slit": {
+      "label": "白い仮囲い・縦の隙間",
+      "group": "hoarding",
+      "models": "hoarding_white_slit/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R022",
+        "R021"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": {
+        "replaces": "hoarding_white",
+        "inventory_id": "R022",
+        "max_instances": 1,
+        "opening_x_m": [
+          4.85,
+          5.15
+        ],
+        "foundation_continuous": true
+      },
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "hoarding_mesh_gate": {
+      "label": "仮囲いの金網門・挿入用",
+      "group": "hoarding",
+      "models": "hoarding_mesh_gate/models.json",
+      "unit_m": 4,
+      "evidence": [
+        "R010",
+        "R016"
+      ],
+      "missing_reference_candidates": [
+        "R010"
+      ],
+      "placement_override": null,
+      "terminal_post": {
+        "source_prefix": "GatePost",
+        "profile": "round",
+        "size_m": [
+          0.09,
+          0.09,
+          2.05
+        ],
+        "centers_x_m": [
+          0.046,
+          3.954
+        ],
+        "pitch_m": 3.908,
+        "base_z_m": 0.0,
+        "both_posts_in_model": true,
+        "add_at_run_end": false,
+        "add_at_opening_edge": false,
+        "add_at_internal_join": false
+      },
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "block_screen": {
+      "label": "暗い基壇と透かしブロック",
+      "group": "block",
+      "models": "block_screen/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R193"
+      ],
+      "missing_reference_candidates": [
+        "R193"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "block_stone_cap": {
+      "label": "暗い石積みと笠木付き二段塀",
+      "group": "block",
+      "models": "block_stone_cap/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R232"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "block_diagonal_screen": {
+      "label": "斜め石積みと弧形透かし塀",
+      "group": "block",
+      "models": "block_diagonal_screen/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R271"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "chainlink_green": {
+      "label": "緑の菱形金網・段積み基礎",
+      "group": "chainlink",
+      "models": "chainlink_green/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R016",
+        "R014"
+      ],
+      "missing_reference_candidates": [
+        "R016"
+      ],
+      "placement_override": null,
+      "terminal_post": {
+        "source_prefix": "MeshPost",
+        "pitch_m": 2.0,
+        "profile": "round",
+        "size_m": [
+          0.044,
+          0.044,
+          1.13
+        ],
+        "base_z_m": 0.65,
+        "source_center_x_m": 0.023,
+        "source_center_y_m": 0.0,
+        "end_center_inset_m": 0.022,
+        "add_at_run_end": true,
+        "add_at_opening_edge": true,
+        "add_at_internal_join": false
+      },
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "iron_white": {
+      "label": "白い縦格子柵",
+      "group": "iron",
+      "models": "iron_white/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R227",
+        "R187"
+      ],
+      "missing_reference_candidates": [
+        "R227"
+      ],
+      "placement_override": null,
+      "terminal_post": {
+        "source_prefix": "IronPost",
+        "pitch_m": 2.0,
+        "profile": "square",
+        "size_m": [
+          0.052,
+          0.061,
+          1.05
+        ],
+        "base_z_m": 0.0,
+        "source_center_x_m": 0.029,
+        "source_center_y_m": 0.0,
+        "end_center_inset_m": 0.026,
+        "add_at_run_end": true,
+        "add_at_opening_edge": true,
+        "add_at_internal_join": false
+      },
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "iron_silver": {
+      "label": "銀の縦格子柵",
+      "group": "iron",
+      "models": "iron_silver/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R205"
+      ],
+      "missing_reference_candidates": [
+        "R205"
+      ],
+      "placement_override": null,
+      "terminal_post": {
+        "source_prefix": "IronPost",
+        "pitch_m": 2.0,
+        "profile": "square",
+        "size_m": [
+          0.052,
+          0.061,
+          1.05
+        ],
+        "base_z_m": 0.0,
+        "source_center_x_m": 0.029,
+        "source_center_y_m": 0.0,
+        "end_center_inset_m": 0.026,
+        "add_at_run_end": true,
+        "add_at_opening_edge": true,
+        "add_at_internal_join": false
+      },
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "iron_white_rails": {
+      "label": "白い横桟柵",
+      "group": "iron",
+      "models": "iron_white_rails/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R027",
+        "R025"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": {
+        "source_prefix": "IronPost",
+        "pitch_m": 2.0,
+        "profile": "round",
+        "size_m": [
+          0.058,
+          0.058,
+          1.0
+        ],
+        "base_z_m": 0.0,
+        "source_center_x_m": 0.029,
+        "source_center_y_m": 0.0,
+        "end_center_inset_m": 0.029,
+        "add_at_run_end": true,
+        "add_at_opening_edge": true,
+        "add_at_internal_join": false
+      },
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "hedge_green": {
+      "label": "刈り込み生け垣・緑",
+      "group": "hedge",
+      "models": "hedge_green/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R031",
+        "R233"
+      ],
+      "missing_reference_candidates": [
+        "R031"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "hedge_red": {
+      "label": "刈り込み生け垣・赤い新芽",
+      "group": "hedge",
+      "models": "hedge_red/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R217"
+      ],
+      "missing_reference_candidates": [
+        "R217"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "gate_brick": {
+      "label": "レンガ門柱と濃色の門扉",
+      "group": "gate",
+      "models": "gate_brick/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R043"
+      ],
+      "missing_reference_candidates": [
+        "R043"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "gate_gray": {
+      "label": "灰色の二枚戸",
+      "group": "gate",
+      "models": "gate_gray/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R058"
+      ],
+      "missing_reference_candidates": [
+        "R058"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "gate_entry": {
+      "label": "開いた車庫入口の角門柱",
+      "group": "gate",
+      "models": "gate_entry/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R095"
+      ],
+      "missing_reference_candidates": [
+        "R095"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "gate_scissor": {
+      "label": "金属の伸縮門扉",
+      "group": "gate",
+      "models": "gate_scissor/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R135"
+      ],
+      "missing_reference_candidates": [
+        "R135"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "bollard_yellow": {
+      "label": "黒い短柱・黄帯",
+      "group": "bollard",
+      "models": "bollard_yellow/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R074",
+        "R157",
+        "R210"
+      ],
+      "missing_reference_candidates": [
+        "R074",
+        "R157",
+        "R210"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "bollard_red": {
+      "label": "焦茶の短柱・赤帯",
+      "group": "bollard",
+      "models": "bollard_red/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R106"
+      ],
+      "missing_reference_candidates": [
+        "R106"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "bollard_white": {
+      "label": "白い細柱と橙色の反射器",
+      "group": "bollard",
+      "models": "bollard_white/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R223"
+      ],
+      "missing_reference_candidates": [
+        "R223"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": 0
+    },
+    "bollard_orange": {
+      "label": "橙の柔軟ポール（既設の参照例）",
+      "group": "bollard",
+      "models": "bollard_orange/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R002"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "sign_crossing": {
+      "label": "横断歩道の指示標識",
+      "group": "sign",
+      "models": "sign_crossing/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R065"
+      ],
+      "missing_reference_candidates": [
+        "R065"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": 0
+    },
+    "sign_map": {
+      "label": "沿道の地図案内板",
+      "group": "sign",
+      "models": "sign_map/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R124"
+      ],
+      "missing_reference_candidates": [
+        "R124"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "sign_safety": {
+      "label": "白い縦長の交通安全看板",
+      "group": "sign",
+      "models": "sign_safety/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R181"
+      ],
+      "missing_reference_candidates": [
+        "R181"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": 0
+    },
+    "sign_round_back": {
+      "label": "丸板の裏側と取付金具",
+      "group": "sign",
+      "models": "sign_round_back/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R195"
+      ],
+      "missing_reference_candidates": [
+        "R195"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": -21
+    },
+    "sign_green_case": {
+      "label": "住宅前の緑色の箱形設備",
+      "group": "sign",
+      "models": "sign_green_case/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R209"
+      ],
+      "missing_reference_candidates": [
+        "R209"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "sign_boundary": {
+      "label": "境界上の横長看板",
+      "group": "sign",
+      "models": "sign_boundary/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R213"
+      ],
+      "missing_reference_candidates": [
+        "R213"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": 0
+    },
+    "sign_40_parking": {
+      "label": "最高速度40と駐車禁止",
+      "group": "sign",
+      "models": "sign_40_parking/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R267"
+      ],
+      "missing_reference_candidates": [
+        "R267"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": 0
+    },
+    "sign_green_white": {
+      "label": "擁壁際の白緑の小看板",
+      "group": "sign",
+      "models": "sign_green_white/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R272"
+      ],
+      "missing_reference_candidates": [
+        "R272"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": 0
+    },
+    "sign_triangle_back": {
+      "label": "三角形の標識裏面",
+      "group": "sign",
+      "models": "sign_triangle_back/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R279"
+      ],
+      "missing_reference_candidates": [
+        "R279"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "traffic",
+      "view_yaw_deg": -40
+    },
+    "trained_pine": {
+      "label": "仕立松・段刈り",
+      "group": "pine",
+      "models": "trained_pine/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R071"
+      ],
+      "missing_reference_candidates": [
+        "R071"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "shed_red": {
+      "label": "赤茶の縦張り小屋",
+      "group": "shed",
+      "models": "shed_red/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R138"
+      ],
+      "missing_reference_candidates": [
+        "R138"
+      ],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "trained_pine_0800": {
+      "label": "800 mの大きな段刈り",
+      "group": "pine",
+      "models": "trained_pine_0800/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R071"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "trained_pine_1500": {
+      "label": "1500 mの枝を見せる仕立て松",
+      "group": "pine",
+      "models": "trained_pine_1500/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R117"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "trained_pine_2000": {
+      "label": "2000 mの浅く段を刈った大株",
+      "group": "pine",
+      "models": "trained_pine_2000/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R153"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "hedge_green_v2": {
+      "label": "緑の刈込み生垣",
+      "group": "hedge",
+      "models": "hedge_green_v2/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R031",
+        "R054",
+        "R066",
+        "R094",
+        "R104",
+        "R141",
+        "R233",
+        "R235",
+        "R242",
+        "R252",
+        "R265",
+        "R282"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "hedge_red_v2": {
+      "label": "赤芽の刈込み生垣",
+      "group": "hedge",
+      "models": "hedge_red_v2/models.json",
+      "unit_m": 10,
+      "evidence": [
+        "R217"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    },
+    "round_shrub_v2": {
+      "label": "宅地の丸く刈った低木",
+      "group": "shrub",
+      "models": "round_shrub_v2/models.json",
+      "unit_m": null,
+      "evidence": [
+        "R051",
+        "R061"
+      ],
+      "missing_reference_candidates": [],
+      "placement_override": null,
+      "terminal_post": null,
+      "facing_comparison": "road",
+      "view_yaw_deg": 0
+    }
+  },
+  "candidate_note": "写真根拠と一致する無い行のみ。開口・重複・取付面は要照合。候補がない行は自動割当しない。",
+  "in_named_categories": [
+    {
+      "id": "R010",
+      "kind": "白い高い壁（仮囲い）",
+      "candidates": [
+        "hoarding_white",
+        "hoarding_mesh_gate"
+      ]
+    },
+    {
+      "id": "R138",
+      "kind": "物置・小屋",
+      "candidates": [
+        "shed_red"
+      ]
+    },
+    {
+      "id": "R193",
+      "kind": "ブロック塀",
+      "candidates": [
+        "block_screen"
+      ]
+    },
+    {
+      "id": "R071",
+      "kind": "庭木",
+      "candidates": [
+        "trained_pine"
+      ]
+    },
+    {
+      "id": "R163",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R200",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R150",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R117",
+      "kind": "庭木",
+      "candidates": []
+    },
+    {
+      "id": "R228",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R075",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R016",
+      "kind": "金網",
+      "candidates": [
+        "chainlink_green"
+      ]
+    },
+    {
+      "id": "R227",
+      "kind": "鉄の柵",
+      "candidates": [
+        "iron_white"
+      ]
+    },
+    {
+      "id": "R015",
+      "kind": "物置・小屋",
+      "candidates": []
+    },
+    {
+      "id": "R031",
+      "kind": "生け垣",
+      "candidates": [
+        "hedge_green"
+      ]
+    },
+    {
+      "id": "R115",
+      "kind": "鉄の柵",
+      "candidates": []
+    },
+    {
+      "id": "R056",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R098",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R179",
+      "kind": "鉄の柵",
+      "candidates": []
+    },
+    {
+      "id": "R074",
+      "kind": "車止め",
+      "candidates": [
+        "bollard_yellow"
+      ]
+    },
+    {
+      "id": "R087",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R106",
+      "kind": "車止め",
+      "candidates": [
+        "bollard_red"
+      ]
+    },
+    {
+      "id": "R216",
+      "kind": "鉄の柵",
+      "candidates": []
+    },
+    {
+      "id": "R095",
+      "kind": "門・門柱",
+      "candidates": [
+        "gate_entry"
+      ]
+    },
+    {
+      "id": "R278",
+      "kind": "鉄の柵",
+      "candidates": []
+    },
+    {
+      "id": "R140",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R217",
+      "kind": "生け垣",
+      "candidates": [
+        "hedge_red"
+      ]
+    },
+    {
+      "id": "R205",
+      "kind": "鉄の柵",
+      "candidates": [
+        "iron_silver"
+      ]
+    },
+    {
+      "id": "R206",
+      "kind": "鉄の柵",
+      "candidates": []
+    },
+    {
+      "id": "R043",
+      "kind": "門・門柱",
+      "candidates": [
+        "gate_brick"
+      ]
+    },
+    {
+      "id": "R051",
+      "kind": "庭木",
+      "candidates": []
+    },
+    {
+      "id": "R282",
+      "kind": "生け垣",
+      "candidates": []
+    },
+    {
+      "id": "R062",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R125",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R094",
+      "kind": "生け垣",
+      "candidates": []
+    },
+    {
+      "id": "R050",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R054",
+      "kind": "生け垣",
+      "candidates": []
+    },
+    {
+      "id": "R134",
+      "kind": "金網",
+      "candidates": []
+    },
+    {
+      "id": "R157",
+      "kind": "車止め",
+      "candidates": [
+        "bollard_yellow"
+      ]
+    },
+    {
+      "id": "R014",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R104",
+      "kind": "生け垣",
+      "candidates": []
+    },
+    {
+      "id": "R021",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R242",
+      "kind": "生け垣",
+      "candidates": []
+    },
+    {
+      "id": "R042",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R111",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R135",
+      "kind": "門・門柱",
+      "candidates": [
+        "gate_scissor"
+      ]
+    },
+    {
+      "id": "R151",
+      "kind": "鉄の柵",
+      "candidates": []
+    },
+    {
+      "id": "R223",
+      "kind": "車止め",
+      "candidates": [
+        "bollard_white"
+      ]
+    },
+    {
+      "id": "R153",
+      "kind": "庭木",
+      "candidates": []
+    },
+    {
+      "id": "R061",
+      "kind": "庭木",
+      "candidates": []
+    },
+    {
+      "id": "R065",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_crossing"
+      ]
+    },
+    {
+      "id": "R072",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R079",
+      "kind": "ブロック塀",
+      "candidates": []
+    },
+    {
+      "id": "R267",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_40_parking"
+      ]
+    },
+    {
+      "id": "R195",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_round_back"
+      ]
+    },
+    {
+      "id": "R124",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_map"
+      ]
+    },
+    {
+      "id": "R058",
+      "kind": "門・門柱",
+      "candidates": [
+        "gate_gray"
+      ]
+    },
+    {
+      "id": "R279",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_triangle_back"
+      ]
+    },
+    {
+      "id": "R210",
+      "kind": "車止め",
+      "candidates": [
+        "bollard_yellow"
+      ]
+    },
+    {
+      "id": "R272",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_green_white"
+      ]
+    },
+    {
+      "id": "R181",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_safety"
+      ]
+    },
+    {
+      "id": "R213",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_boundary"
+      ]
+    },
+    {
+      "id": "R209",
+      "kind": "案内板・道路標識",
+      "candidates": [
+        "sign_green_case"
+      ]
+    }
+  ],
+  "r04_sample_correspondence": {
+    "用途": "見本の対応。R01の生け垣を全件収録。既設・未確認も含む。",
+    "rows": {
+      "R031": {
+        "sample": "hedge_green_v2",
+        "existing": "hedge_green",
+        "placed_station_m": "302–327"
+      },
+      "R051": {
+        "sample": "round_shrub_v2",
+        "existing": "g02c_shrubs",
+        "placed_station_m": "526"
+      },
+      "R054": {
+        "sample": "hedge_green_v2",
+        "existing": "hedge_green",
+        "placed_station_m": "602–620.375"
+      },
+      "R061": {
+        "sample": "round_shrub_v2",
+        "existing": "g02c_shrubs",
+        "placed_station_m": "706"
+      },
+      "R066": {
+        "sample": "hedge_green_v2",
+        "existing": "R01 ある",
+        "placed_station_m": ""
+      },
+      "R071": {
+        "sample": "trained_pine_0800",
+        "existing": "trained_pine",
+        "placed_station_m": "805／816"
+      },
+      "R094": {
+        "sample": "hedge_green_v2",
+        "existing": "hedge_green",
+        "placed_station_m": "1101–1135"
+      },
+      "R104": {
+        "sample": "hedge_green_v2",
+        "existing": "hedge_green",
+        "placed_station_m": "1302–1309.125／1313.875–1321"
+      },
+      "R117": {
+        "sample": "trained_pine_1500",
+        "existing": "trained_pine",
+        "placed_station_m": "1515"
+      },
+      "R141": {
+        "sample": "hedge_green_v2",
+        "existing": "R01 違う",
+        "placed_station_m": ""
+      },
+      "R153": {
+        "sample": "trained_pine_2000",
+        "existing": "trained_pine",
+        "placed_station_m": "2009.3"
+      },
+      "R217": {
+        "sample": "hedge_red_v2",
+        "existing": "hedge_red",
+        "placed_station_m": "3003–3013"
+      },
+      "R233": {
+        "sample": "hedge_green_v2",
+        "existing": "R01 違う",
+        "placed_station_m": ""
+      },
+      "R235": {
+        "sample": "hedge_green_v2",
+        "existing": "R01 未確認",
+        "placed_station_m": ""
+      },
+      "R242": {
+        "sample": "hedge_green_v2",
+        "existing": "hedge_green",
+        "placed_station_m": "3501–3515"
+      },
+      "R252": {
+        "sample": "hedge_green_v2",
+        "existing": "R01 違う",
+        "placed_station_m": ""
+      },
+      "R265": {
+        "sample": "hedge_green_v2",
+        "existing": "R01 未確認",
+        "placed_station_m": ""
+      },
+      "R282": {
+        "sample": "hedge_green_v2",
+        "existing": "hedge_green",
+        "placed_station_m": "4204–4225"
+      }
+    },
+    "other_draw_parts": {
+      "yabitsu_main.kn5#G04_main_shrubs_*": {
+        "sample": "round_shrub_v2",
+        "scope": "正seedの刈り込み株。花壇の小株と同居する部品は株単位で区別。"
+      },
+      "個体別・その他の既設植栽": {
+        "inventory": "export/s1_roadside/work/r04_clipped_inventory.csv",
+        "scope": "個体・区間ごとの R04見本 列を参照。"
+      }
+    }
+  }
+}

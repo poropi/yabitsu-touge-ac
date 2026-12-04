@@ -1,0 +1,141 @@
+{
+  "group": "sign",
+  "label": "擁壁際の白緑の小看板",
+  "ids": [
+    "R272"
+  ],
+  "details": "草際に白地の小さな縦板、緑の裾と中央上部の青・緑・橙赤の図形。板高さ0.50 m。",
+  "limits": "表示内容と支柱の埋込みは不詳。配置の基準面は擁壁上の地面。",
+  "require": [
+    "Board",
+    "Mark"
+  ],
+  "length": 0,
+  "side": "右",
+  "ref": ".playwright-mcp/s1sv/sv_4000.png",
+  "photo_u": 0.6,
+  "view": "traffic",
+  "slug": "sign_green_white",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "設置面の中心",
+  "license": "CC0-1.0",
+  "source": "sign_green_white.blend",
+  "generator": "blender_scripts/r02_furniture.py",
+  "bounds_m": [
+    [
+      -0.20399999618530273,
+      -0.023499999195337296,
+      0.011000007390975952
+    ],
+    [
+      0.20399999618530273,
+      0.029999999329447746,
+      0.5290000438690186
+    ]
+  ],
+  "dimensions_m": [
+    0.40799999237060547,
+    0.05349999852478504,
+    0.5180000364780426
+  ],
+  "r01": [
+    {
+      "id": "R272",
+      "種類": "案内板・道路標識",
+      "side": "右",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "4000",
+      "高さ目安_m": "0.5",
+      "実物の説明": "擁壁の上端近くに白緑の小看板が1枚",
+      "根拠": ".playwright-mcp/s1sv/sv_4000.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_4000.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_sign_green_white_surface.png",
+      "dds": "r02_sign_green_white_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "40fa6c4f918fb3abd5d1dc1931c6c5eddf929a91a73edd2d2f28daf4ba945bd8"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 4000,
+    "pano_id": "7aspev-qchU6r-AjQJKGIw",
+    "date": "2025年7月",
+    "heading_deg": 335,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7aspev-qchU6r-AjQJKGIw&heading=335&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-18-41-243Z.yml",
+    "reference_only": true,
+    "photo_u": 0.6,
+    "rect_normalized": [
+      0.58,
+      0.41,
+      0.62,
+      0.47
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R272",
+      "file": ".playwright-mcp/s1sv/sv_4000.png",
+      "station_m": 4000,
+      "pano_id": "7aspev-qchU6r-AjQJKGIw",
+      "date": "2025年7月",
+      "heading_deg": 335,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7aspev-qchU6r-AjQJKGIw&heading=335&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-18-41-243Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}

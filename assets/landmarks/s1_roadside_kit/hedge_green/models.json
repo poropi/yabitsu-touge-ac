@@ -1,0 +1,89 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_hedge_green_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_hedge_green_surface.dds"
+      }
+    },
+    "R02_hedge_green_spray_5": {
+      "shader": "ksPerPixelAT",
+      "two_sided": true,
+      "alpha_test": true,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10,
+        "ksAlphaRef": 0.38
+      },
+      "textures": {
+        "txDiffuse": "r02_hedge_green_spray_5.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "hedge_green",
+      "blend": "hedge_green.blend",
+      "npz": "hedge_green.npz",
+      "kn5": "hedge_green.kn5",
+      "parts": [
+        {
+          "object": "R02_hedge_green_matte",
+          "material": "R02_hedge_green_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_hedge_green_spray_5",
+          "material": "R02_hedge_green_spray_5",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        }
+      ],
+      "bounds_m": [
+        [
+          0.0012665067333728075,
+          -0.9443625807762146,
+          -0.011840945109724998
+        ],
+        [
+          9.997965812683105,
+          0.8943377137184143,
+          1.5328409671783447
+        ]
+      ],
+      "module_m": 10,
+      "triangles": 5488,
+      "reverse_triangles": 1304,
+      "draw_nodes": 3,
+      "textures": {
+        "r02_hedge_green_surface.dds": {
+          "bytes": 21992,
+          "sha256": "441d4e20af928285734d70abb9ab83693abd1c34f91708763837afcd5cf05190",
+          "mip_levels": 9
+        },
+        "r02_hedge_green_spray_5.dds": {
+          "bytes": 22000,
+          "sha256": "9a36e8874f1aed51b80d563260038bbbca3243cf92d59c0fbaccf361cde1960e",
+          "mip_levels": 8
+        }
+      }
+    }
+  ]
+}

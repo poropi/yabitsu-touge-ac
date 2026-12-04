@@ -1,0 +1,191 @@
+{
+  "name": "plants_std",
+  "units": "metres",
+  "up": "+Z",
+  "origin": "M1は幹24本の平均XYと最も低い根元のZ。P02は種類ごとに根元の平均XYと最低Zを取る。各Blenderオブジェクトの原点は個体の根元。",
+  "source": "m01.blend",
+  "model_index": "export/models.json",
+  "textures": [
+    "broadleaf_summer.png",
+    "minoge_sprigs.png",
+    "satoyama_summer.png",
+    "roadside_hedges.png",
+    "near_satoyama.png"
+  ],
+  "default": "broadleaf_summer.png",
+  "dimensions": [
+    2048,
+    2048
+  ],
+  "model_count": 32,
+  "model_id": "m01",
+  "title": "蓑毛バス停の雑木林",
+  "source_group": {
+    "file": "yabitsu_minoge_m02.kn5",
+    "group": "m04_copse",
+    "materials": [
+      "m04_crown",
+      "m04_bark"
+    ],
+    "sample": "export/plants_std/ref/before_samples/m01.npz"
+  },
+  "layout": "broadleaf_summer は4列×4段。14区画は夏の広葉樹の枝葉を3方位から奥行き別に焼いたもの。右下2区画は樹皮。minoge_sprigs は低木・つる・長草・シダ・松・竹の枝葉と稈。",
+  "attribution": "Poly Haven の Tree Small 02。葉・枝・樹皮の写真素材と原木の形状を使用。CC0。",
+  "sources": [
+    "https://polyhaven.com/a/tree_small_02",
+    "https://polyhaven.com/license"
+  ],
+  "references": [
+    ".superpowers/sdd/2026-10-20-mountain-dress/sv/s2_0100_f.png",
+    ".superpowers/sdd/2026-10-20-mountain-dress/sv/s2_0150_b.png",
+    "assets/landmarks/trees_light/trees_light.png",
+    "export/plants_std/ref/q2.jpg"
+  ],
+  "shared_artwork": {
+    "baker": "source/bake.py",
+    "projector": "source/project.c",
+    "bough_geometry_uv": "source/boughs.json",
+    "model_generator": "source/model.py",
+    "blender_source_generator": "source/scene.py",
+    "comparison_generator": "source/compare.py",
+    "color_reference": "trees_lightの広葉樹タイルのRGB中央値とq2.jpg右上の既存林の明暗を参照。房の高さ、外周からの距離、日向きで明暗を焼き分ける。"
+  },
+  "material_settings": {
+    "alpha_ref": 0.3,
+    "two_sided": true,
+    "normals": "NPZのnormals_blenderに、幹の放射状法線と葉の房の外向き法線を格納。",
+    "blender_foliage": "葉の面を斜めから見るとアルファ判定を厳しくし、横向きの層を間引く。日向・日陰はアトラスにも焼き込み。"
+  },
+  "triangle_count_includes_backfaces": false,
+  "game_integration": false,
+  "limitations": "個体の樹種と現地の実寸は未確認。Blenderの葉材質は比較用。ゲーム内の光・縮小表示・負荷は未確認。",
+  "model_sources": {
+    "m01": "m01.blend",
+    "m02": "m02.blend",
+    "m03": "m03.blend",
+    "m08": "m08.blend",
+    "m10": "m10.blend",
+    "m12": "m12.blend",
+    "m13": "m13.blend",
+    "m16": "m16.blend",
+    "m17": "m17.blend",
+    "m18": "m18.blend",
+    "t02": "t02.blend",
+    "t05": "t05.blend",
+    "t06": "t06.blend",
+    "t07": "t07.blend",
+    "a03": "a03.blend",
+    "m05": "m05.blend",
+    "m06": "m06.blend",
+    "m07": "m07.blend",
+    "m09": "m09.blend",
+    "m11": "m11.blend",
+    "m14": "m14.blend",
+    "m19": "m19.blend",
+    "k01": "k01.blend",
+    "k02": "k02.blend",
+    "k04": "k04.blend",
+    "k05": "k05.blend",
+    "near_sugi_a": "near_sugi_a.blend",
+    "near_sugi_b": "near_sugi_b.blend",
+    "near_hinoki_a": "near_hinoki_a.blend",
+    "near_hinoki_b": "near_hinoki_b.blend",
+    "near_broadleaf_a": "near_broadleaf_a.blend",
+    "near_broadleaf_b": "near_broadleaf_b.blend"
+  },
+  "p02": {
+    "species_atlas": "minoge_sprigs.png",
+    "atlas_builder": "source/p02_atlas.py",
+    "samples": "source/p02_samples.py",
+    "geometry": [
+      "source/p02_model.py",
+      "source/p02_botany.py"
+    ],
+    "blender": "source/p02_scene.py",
+    "comparison": "source/p02_compare.py",
+    "material_binding": "export/models.json の各モデルの parts 内で face_start 以上、face_end 未満に texture を使う。"
+  },
+  "p03": {
+    "geometry": [
+      "source/p03_model.py",
+      "source/p03_hedges.py"
+    ],
+    "sample_builder": "source/p03_samples.py",
+    "atlas_builders": [
+      "source/p03_atlas.py",
+      "source/p03_hedge_atlas.py"
+    ],
+    "comparison": "source/p03_compare.py",
+    "overview": "source/p03_overview.py",
+    "models": [
+      "m18",
+      "m17",
+      "t02",
+      "t05",
+      "t06",
+      "t07",
+      "a03"
+    ],
+    "origin_note": "各モデルの sample_origin_blender を足すと元のコース座標（東、北、標高、m）。",
+    "collision_note": "A3 の各個体の role は collision / render フラグで判別する。collision=true は元の1WALL名・頂点・面順のまま非表示。"
+  },
+  "p04": {
+    "models": [
+      "t05",
+      "t06",
+      "m05",
+      "m06",
+      "m07",
+      "m09",
+      "m11",
+      "m14",
+      "m19",
+      "k01",
+      "k02",
+      "k04",
+      "k05"
+    ],
+    "g1_models": [
+      "near_sugi_a",
+      "near_sugi_b",
+      "near_hinoki_a",
+      "near_hinoki_b",
+      "near_broadleaf_a",
+      "near_broadleaf_b"
+    ],
+    "geometry": [
+      "source/p04_model.py",
+      "source/p04_banks.py",
+      "source/p04_kitahara.py"
+    ],
+    "g1_geometry": "source/p04_light.py",
+    "g1_atlas": "source/p04_conifer_atlas.py",
+    "g1_texture": "near_satoyama.png",
+    "g1_texture_sources": [
+      "assets/landmarks/trees_light/trees_light.png",
+      "export/forest/20261031_093533/extension/trees/sugi_a.zip",
+      "export/forest/20261031_093533/extension/trees/hinoki_a.zip",
+      "broadleaf_summer.png"
+    ],
+    "g1_face_counts": "樹皮と葉の裏面を含め、針葉樹各244・広葉樹各240。遠景のアトラス領域は元画像と同じ。",
+    "g1_origin": "元のモデルと同じ地表がZ=0。地下0.30 mを含む。",
+    "samples": "source/p04_samples.py",
+    "comparison": "source/p04_compare.py",
+    "overview": "source/p04_overview.py"
+  },
+  "p05": {
+    "models": [
+      "t05",
+      "k05",
+      "near_broadleaf_a",
+      "near_broadleaf_b"
+    ],
+    "geometry": [
+      "source/p05_groves.py",
+      "source/p05_light.py"
+    ],
+    "comparison": "source/p04_compare.py",
+    "overview": "source/p05_overview.py",
+    "textures_added": 0
+  }
+}

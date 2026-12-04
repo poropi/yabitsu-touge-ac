@@ -1,0 +1,114 @@
+{
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "axis_conversion": "KN5 (x,z,-y)",
+  "uv": "NPZ: Blender bottom-left; KN5: V inverted",
+  "mesh_format": "vN = x,y,z,nx,ny,nz,u,v ; fN = triangle indices",
+  "materials": {
+    "R02_chainlink_green_wire_1": {
+      "shader": "ksPerPixelAT",
+      "two_sided": true,
+      "alpha_test": true,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10,
+        "ksAlphaRef": 0.38
+      },
+      "textures": {
+        "txDiffuse": "r02_chainlink_green_wire_1.dds"
+      }
+    },
+    "R02_chainlink_green_matte": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.035,
+        "ksSpecularEXP": 10
+      },
+      "textures": {
+        "txDiffuse": "r02_chainlink_green_surface.dds"
+      }
+    },
+    "R02_chainlink_green_metal": {
+      "shader": "ksPerPixel",
+      "two_sided": false,
+      "alpha_test": false,
+      "properties": {
+        "ksAmbient": 0.5,
+        "ksDiffuse": 0.6,
+        "ksSpecular": 0.17,
+        "ksSpecularEXP": 24
+      },
+      "textures": {
+        "txDiffuse": "r02_chainlink_green_surface.dds"
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "chainlink_green",
+      "blend": "chainlink_green.blend",
+      "npz": "chainlink_green.npz",
+      "kn5": "chainlink_green.kn5",
+      "parts": [
+        {
+          "object": "R02_chainlink_green_wire_1",
+          "material": "R02_chainlink_green_wire_1",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_chainlink_green_matte",
+          "material": "R02_chainlink_green_matte",
+          "slot": 0,
+          "terminal_source_face_ranges": []
+        },
+        {
+          "object": "R02_chainlink_green_metal",
+          "material": "R02_chainlink_green_metal",
+          "slot": 0,
+          "terminal_source_face_ranges": [
+            [
+              0,
+              28
+            ]
+          ]
+        }
+      ],
+      "bounds_m": [
+        [
+          0.0,
+          -0.16050000488758087,
+          0.0
+        ],
+        [
+          10.0,
+          0.14000000059604645,
+          1.7799999713897705
+        ]
+      ],
+      "module_m": 10,
+      "triangles": 1064,
+      "reverse_triangles": 2,
+      "draw_nodes": 4,
+      "textures": {
+        "r02_chainlink_green_wire_1.dds": {
+          "bytes": 22000,
+          "sha256": "fa83eabe5ebe47301bfb670fa3b67d908a0dd9009c878cab37befdd80295e803",
+          "mip_levels": 8
+        },
+        "r02_chainlink_green_surface.dds": {
+          "bytes": 11064,
+          "sha256": "fe0d21952d6fc672bc968e56a30eb5fd8286a08e0b4bdf1c7ef78c5bdcd0346d",
+          "mip_levels": 8
+        }
+      }
+    }
+  ]
+}

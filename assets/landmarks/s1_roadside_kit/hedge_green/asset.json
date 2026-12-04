@@ -1,0 +1,203 @@
+{
+  "label": "刈り込み生け垣・緑",
+  "group": "hedge",
+  "photo_u": 0.235,
+  "ids": [
+    "R031",
+    "R233"
+  ],
+  "ref": ".playwright-mcp/s1sv/sv_0300.png",
+  "side": "左",
+  "length": 10,
+  "details": "R031の石積み上の低い連続植栽。台帳の高さ目安は1.3 m。樹冠芯は植栽面から最高1.40 m、幅1.50 m。枝葉・根元を含む全高1.54 m、全幅1.84 m。刈込面には株ごとの膨らみと細かい飛び葉を残した。R233は石積み上で高さと葉色が変わる例。",
+  "limits": "奥行き・樹種・本数は推定。R233の約2 mの高さは設置時の調整対象。基準の足元は植栽地の天端。石積みは別部材。",
+  "require": [
+    "Crown",
+    "Leaf",
+    "Stem"
+  ],
+  "slug": "hedge_green",
+  "units": "m",
+  "up": "+Z",
+  "front": "-Y",
+  "length_axis": "+X",
+  "origin": "区間始点の地面",
+  "license": "CC0-1.0",
+  "source": "hedge_green.blend",
+  "generator": "blender_scripts/r02_vegetation.py",
+  "bounds_m": [
+    [
+      0.0012665067333728075,
+      -0.9443625807762146,
+      -0.011840945109724998
+    ],
+    [
+      9.997965812683105,
+      0.8943377137184143,
+      1.5328409671783447
+    ]
+  ],
+  "dimensions_m": [
+    9.996699305949733,
+    1.838700294494629,
+    1.5446819122880697
+  ],
+  "r01": [
+    {
+      "id": "R031",
+      "種類": "生け垣",
+      "side": "左",
+      "ゲームの状態": "無い",
+      "撮影地点_m": "300",
+      "高さ目安_m": "1.3",
+      "実物の説明": "角の石積みに沿って刈りそろえられた密な緑の面。曲がり角まで続く",
+      "根拠": ".playwright-mcp/s1sv/sv_0300.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_0300.png ／ 空撮・同側付近の樹冠帯 s312–344（同一物かは未確定） data/raw/gsi/seamlessphoto/18/232461/103494.jpg"
+    },
+    {
+      "id": "R233",
+      "種類": "生け垣",
+      "side": "左",
+      "ゲームの状態": "違う",
+      "撮影地点_m": "3300",
+      "高さ目安_m": "2",
+      "実物の説明": "粗い石積みの上に高さや葉色の異なる生垣が密に連なる",
+      "根拠": ".playwright-mcp/s1sv/sv_3300.png ＋ export/s1_ground/integrate/game_g04/g04after/cap_g03_3300.png"
+    }
+  ],
+  "textures": {
+    "surface": {
+      "png": "r02_hedge_green_surface.png",
+      "dds": "r02_hedge_green_surface.dds",
+      "mips": [
+        [
+          256,
+          128
+        ],
+        [
+          128,
+          64
+        ],
+        [
+          64,
+          32
+        ],
+        [
+          32,
+          16
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 21992,
+      "sha256": "441d4e20af928285734d70abb9ab83693abd1c34f91708763837afcd5cf05190"
+    },
+    "spray_5": {
+      "png": "r02_hedge_green_spray_5.png",
+      "dds": "r02_hedge_green_spray_5.dds",
+      "mips": [
+        [
+          128,
+          128
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "bytes": 22000,
+      "sha256": "9a36e8874f1aed51b80d563260038bbbca3243cf92d59c0fbaccf361cde1960e"
+    }
+  },
+  "course_placement": false,
+  "comparison_source": {
+    "station_m": 300,
+    "pano_id": "_Yg0t_9UzTKWB-DwcPuKFg",
+    "date": "2025年7月",
+    "heading_deg": 53,
+    "pitch_deg": 0,
+    "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_Yg0t_9UzTKWB-DwcPuKFg&heading=53&pitch=0&fov=100",
+    "snapshot": ".playwright-mcp/page-2026-11-27T05-13-26-749Z.yml",
+    "reference_only": true,
+    "photo_u": 0.235,
+    "rect_normalized": [
+      0.0058823529411764705,
+      0.3586387434554974,
+      0.37941176470588234,
+      0.5261780104712042
+    ]
+  },
+  "other_photo_evidence": [
+    {
+      "id": "R031",
+      "file": ".playwright-mcp/s1sv/sv_0300.png",
+      "station_m": 300,
+      "pano_id": "_Yg0t_9UzTKWB-DwcPuKFg",
+      "date": "2025年7月",
+      "heading_deg": 53,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_Yg0t_9UzTKWB-DwcPuKFg&heading=53&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-13-26-749Z.yml"
+    },
+    {
+      "id": "R233",
+      "file": ".playwright-mcp/s1sv/sv_3300.png",
+      "station_m": 3300,
+      "pano_id": "gTWfSfCUDDLQjnk1x7wphw",
+      "date": "2025年7月",
+      "heading_deg": 345,
+      "pitch_deg": 0,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gTWfSfCUDDLQjnk1x7wphw&heading=345&pitch=0&fov=100",
+      "snapshot": ".playwright-mcp/page-2026-11-27T05-17-40-835Z.yml"
+    }
+  ],
+  "game_export": {
+    "models": "models.json",
+    "space": "local",
+    "course_placement": false,
+    "kn5_reread": true,
+    "dds_all_mips_decoded": true
+  },
+  "comparison_alignment": "写真に見える対象の左右位置と道路方向に合わせた単体の再構成。絶対設置位置・裏面方位・実写カメラ高は未測定。"
+}
