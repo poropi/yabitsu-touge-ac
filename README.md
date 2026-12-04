@@ -115,11 +115,32 @@ v0.0.5 からの主な変更：
 
 必要なもの：Python 3.12 以上と [uv](https://docs.astral.sh/uv/)、Blender 5.2、Assetto Corsa。
 
+### 配布版のコース（v0.0.6）を作る
+
+コースは、前の版に手直しを重ねて作ってきました。手直しの一部は、リポジトリに入れていない作業途中のファイルから作っています。そのため、配布版は「v0.0.5 の完成した部品」に「軽くするプログラム」をかけて作ります。v0.0.6 はこの手順で作りました。
+
+1. [v0.0.5 のリリース](https://github.com/poropi/yabitsu-touge-ac/releases/tag/v0.0.5) から `yabitsu-touge-ac-v0.0.5-part1.zip` と `-part2.zip` を落とし、同じフォルダ（下の例では `v005`）に展開します。
+2. 次を順に流します。`out4` が配布版のコースです。
+
+```sh
+uv sync
+uv run python -m scripts.slim_track   v005/content/tracks/yabitsu out1   # 描かれない部品・使われない画像を除く
+uv run python -m scripts.shrink_track out1 out2 --passes color           # 色の画像を圧縮（DXT1／DXT5）
+uv run python -m scripts.shrink_track out2 out3 --passes normal          # 凹凸用の画像を圧縮
+uv run python -m scripts.shrink_track out3 out4 --passes ai              # AI の線の近傍の表を小さく
+```
+
+軽くした結果は [docs/course_size_survey_20261204.md](docs/course_size_survey_20261204.md) にあります（6.2GB → 2.8GB、見た目は変えない範囲）。
+
+### 地図のデータから組み立て直す（改造したい人向け）
+
+作者が使った元のデータ（`data/raw/` と `data/processed/`）は、[v0.0.6 のリリース](https://github.com/poropi/yabitsu-touge-ac/releases/tag/v0.0.6) に `yabitsu-touge-ac-data-1.zip`〜`-4.zip` として置いています。4 つともリポジトリのフォルダで展開すると、`data/raw/` と `data/processed/` ができます。地図・標高を取り直す場合は、展開せずに `track_01_fetch` から流します。
+
 ```sh
 uv sync
 uv run pytest -q                                   # テスト
 
-uv run python -m scripts.track_01_fetch            # 地図（OSM）・標高（地理院）を取る
+uv run python -m scripts.track_01_fetch            # 地図（OSM）・標高（地理院）を取る（元のデータを展開したときは不要）
 uv run python -m scripts.track_02_profile          # 道の高さ
 uv run python -m scripts.track_04_section          # 道の断面・町・土台
 uv run python -m scripts.track_05_textures         # 絵
@@ -134,16 +155,7 @@ uv run python -m scripts.track_08_acfiles          # レイアウト・コース
 
 夜間照明・雨・環境音・紅葉と、既存KN5を保持した仕上げの生成手順は [docs/environment.md](docs/environment.md) にあります。
 
-配布版には、まだ上の手順に入れていない手直しが入っています（v0.0.4 の山の路面の明るさ・遠くの山の絵・草を生やす範囲・擁壁に埋まる下草を除く処理、v0.0.5 の木と生け垣の作り直し・S1 の地面と道ぎわ・ヤビツ峠のまわりの山肌）。そのため、いまのソースから組み立てても、配布版とまったく同じにはなりません。次の版で手順に入れる予定です。
-
-v0.0.6 から、正式版は組み立てたコースを最後に軽くしています（6.2GB → 2.8GB、見た目は変えない範囲。調べた結果は [docs/course_size_survey_20261204.md](docs/course_size_survey_20261204.md)）。
-
-```sh
-uv run python -m scripts.slim_track   <コース> <出力1>                          # 描かれない部品・使われない画像を除く
-uv run python -m scripts.shrink_track <出力1> <出力2> --passes color          # 色の画像を圧縮（DXT1／DXT5）
-uv run python -m scripts.shrink_track <出力2> <出力3> --passes normal         # 凹凸用の画像を圧縮
-uv run python -m scripts.shrink_track <出力3> <出力4> --passes ai             # AI の線の近傍の表を小さく
-```
+この組み立て直しの手順だけでは、配布版と同じコースにはなりません。配布版には、上の手順に入っていない手直しが入っているからです（v0.0.4 の山の路面の明るさ・遠くの山の絵・草を生やす範囲・擁壁に埋まる下草を除く処理、v0.0.5 の木と生け垣の作り直し・S1 の地面と道ぎわ・ヤビツ峠のまわりの山肌）。それらのプログラム（`scripts/`・`yabitsu/`・`blender_scripts/`・`assets/`）もリポジトリに入れていますが、一部は作業途中のファイルを読むため、そのままでは流せません。
 
 ## データの出典
 
