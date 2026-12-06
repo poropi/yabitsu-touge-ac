@@ -372,38 +372,129 @@ def gate():
             g.box(x,2.56*s,3.51+.075*(x/3.55)**4,.064,.53,.075,'wood')
     g.finish()
 
-    g=Geometry(ob,'仁王門・反りのある鉄板葺の入母屋')
-    def panel(x,y0,ratio):
-        # Two lower roofs and a gablet. Metal seams follow the concave pitch.
-        height=(3.65,3.85,4.76,5.88,6.95)
-        depth=(2.97,2.30,1.48,.76,.09)
-        widths=(4.66,4.01,3.39,3.43,3.44)
-        return (x*widths[ratio],y0*depth[ratio],height[ratio]+(.31 if ratio<=2 else .09)*abs(x)**5)
-    for s in (-1,1):
+    gate_roof(ob)
+
+
+def gate_roof(ob):
+    g = Geometry(ob, '仁王門・反りのある鉄板葺の入母屋')
+    heights = (3.65, 3.85, 4.76, 5.88, 6.95)
+    depths = (2.97, 2.30, 1.48, .76, .09)
+    widths = (4.66, 4.01, 3.39, 3.43, 3.44)
+
+    def front(t, sign, row):
+        rise = (.31 if row <= 2 else .09) * abs(t) ** 5
+        return Vector((t * widths[row], sign * depths[row], heights[row] + rise))
+
+    def end(side, t, row):
+        return Vector((side * widths[row], t * depths[row], heights[row] + .31 * abs(t) ** 5))
+
+    def face(points, material, outward):
+        polygon = list(range(len(points)))
+        if (points[1] - points[0]).cross(points[2] - points[0]).dot(Vector(outward)) < 0:
+            polygon.reverse()
+        g.faces(points, [polygon], material)
+
+    def beam(a, b, width, thickness, material, tip_material=None):
+        run = (b - a).normalized()
+        lateral = Vector((-run.y, run.x, 0)).normalized() * (width / 2)
+        down = Vector((0, 0, -thickness))
+        rings = [[p - lateral, p + lateral, p + lateral + down, p - lateral + down] for p in (a, b)]
+        # 上面は木張りの軒裏に、奥の木口は既存の桁に納まる。
+        for i in (1, 2, 3):
+            j = (i + 1) % 4
+            strip = [rings[0][i], rings[0][j], rings[1][j], rings[1][i]]
+            center = sum(strip, Vector()) / 4
+            face(strip, material, center - (a + b + down) / 2)
+        face(rings[0], tip_material or material, -run)
+
+    # 連続した軒先、木張りの軒裏、軒先へ延びる角断面の垂木。
+    # 棟の真下では軒裏の高さは低く、四隅は鉄板屋根の反りと一緒に上がる。
+    def eave(outer, inner, axis, pieces, rafters):
+        lip = Vector((0, 0, -.16))
+        for k in range(pieces):
+            t, u = -1 + 2 * k / pieces, -1 + 2 * (k + 1) / pieces
+            a, b = outer(t), outer(u)
+            face([a, b, b + lip, a + lip], 'edge', axis)
+            face([a + lip, b + lip, inner(u), inner(t)], 'wood', (0, 0, -1))
+        for k in range(1, rafters):
+            t = -1 + 2 * k / rafters
+            a = outer(t) + lip - Vector(axis) * .043
+            b = inner(t)
+            beam(a, b, .070, .085, 'wood', 'light')
+
+    for sign in (-1, 1):
         for row in range(4):
-            for i in range(20):
-                a=-1+.1*i;b=a+.1
-                vs=[panel(a,s,row),panel(b,s,row),panel(b,s,row+1),panel(a,s,row+1)]
-                g.faces(vs,[(0,1,2,3) if s<0 else (3,2,1,0)],'roof')
-            for r in range(-10,11):
-                a=panel(r/10,s,row);b=panel(r/10,s,row+1)
-                vs=[(c[0]+dx,c[1],c[2]+dz) for c in (a,b) for dx,dz in [(-.026,.005),(0,.046),(.026,.005)]]
-                g.faces(vs,[(0,3,4,1),(1,4,5,2)],'edge')
-        eaves=[panel(-1+.1*i,s,0) for i in range(21)]
-        for a,b in zip(eaves,eaves[1:]):
-            g.faces([a,b,(b[0],b[1],b[2]-.105),(a[0],a[1],a[2]-.105)],[(0,1,2,3)],'edge')
-    for side in (-1,1):
-        for sign in (-1,1):
-            A=panel(side,sign,0);B=panel(side,sign,1);C=panel(side,sign,2);D=panel(side,sign,4)
-            g.faces([A,B,C,(side*3.39,0,4.87),(side*4.66,0,3.92)],[(0,1,3,4),(1,2,3)],'roof')
-            g.faces([C,D,(side*3.40,0,4.40)],[(0,1,2)],'board')
-            g.pipe(C,D,.068,.058,'trim',6)
-        for i in (-1,0,1):
-            g.box(side*(3.45+.026*i),0,6.94+i*.079,.22,.31-.027*i,.12,'wood')
-    g.box(0,0,6.93,7.16,.25,.13,'dark');g.box(0,0,7.05,7.19,.18,.12,'roof')
-    for x in (-1.12,1.12):
-        g.pipe((x,-.139,6.975),(x,-.157,6.975),.060,.055,'lichen',11)
-    g.finish()
+            for i in range(16):
+                a, b = -1 + i / 8, -1 + (i + 1) / 8
+                points = [front(a, sign, row), front(b, sign, row),
+                          front(b, sign, row + 1), front(a, sign, row + 1)]
+                face(points, 'roof', (0, 0, 1))
+            for i in range(-10, 11):
+                a, b = front(i / 10, sign, row), front(i / 10, sign, row + 1)
+                # 立ちはぜは片勾配の細い折り返し。下端を屋根にのみこませる。
+                left, right = Vector((-.020, 0, .001)), Vector((.020, 0, .027))
+                face([a + left, a + right, b + right, b + left], 'edge', (0, 0, 1))
+        eave(lambda t: front(t, sign, 0),
+             lambda t: Vector((3.55 * t, sign * 2.41, 3.53 + .060 * abs(t) ** 4)),
+             (0, sign, 0), 16, 36)
+
+    for side in (-1, 1):
+        # 妻側の寄棟部分。左右の隅棟から中央まで屋根・軒先を張る。
+        for row in range(2):
+            for i in range(12):
+                a, b = -1 + i / 6, -1 + (i + 1) / 6
+                face([end(side, a, row), end(side, b, row),
+                      end(side, b, row + 1), end(side, a, row + 1)], 'roof', (0, 0, 1))
+        eave(lambda t: end(side, t, 0),
+             lambda t: Vector((side * 3.55, t * 2.41, 3.53 + .060 * abs(t) ** 4)),
+             (side, 0, 0), 12, 24)
+        for sign in (-1, 1):
+            beam(front(side, sign, 0) + Vector((-.025 * side, -.025 * sign, -.156)),
+                 Vector((3.55 * side, 2.41 * sign, 3.59)), .15, .13, 'wood', 'light')
+            for row in (0, 1):
+                a, b = front(side, sign, row), front(side, sign, row + 1)
+                # 隅棟板金の左右の裾は屋根に接し、中央だけ立ち上がる。
+                axis = (b - a).normalized()
+                span = Vector((-axis.y, axis.x, 0)).normalized() * .044
+                crest = Vector((0, 0, .055))
+                face([a - span, a + crest, b + crest, b - span], 'edge', (0, 0, 1))
+                face([a + crest, a + span, b + span, b + crest], 'edge', (0, 0, 1))
+
+            # 写真の三角の妻は破風で縁取り、妻壁と束はその内側に納める。
+            border = [front(side, sign, i) for i in (2, 3, 4)]
+            border.append(Vector((side * widths[4], 0, 7.04)))
+            inset = Vector((-.22 * side, 0, 0))
+            for a, b in zip(border, border[1:]):
+                fall = Vector((0, 0, -.14))
+                face([a, b, b + fall, a + fall], 'trim', (side, 0, 0))
+                face([a + fall, b + fall, b + fall + inset, a + fall + inset], 'board', (0, 0, -1))
+                face([a, b, b + inset, a + inset], 'roof', (0, 0, 1))
+
+            # 妻板の上端は破風の裏と同じ折れ線を通る。端から見上げても空が透けない。
+            stops = sorted({depths[2] * i / 6 for i in range(7)} | {depths[3], depths[4]})
+            wall = []
+            for y in stops:
+                bottom = end(side, sign * y / depths[2], 2)
+                segment = next((a, b) for a, b in zip(border, border[1:])
+                               if abs(b.y) - 1e-6 <= y <= abs(a.y) + 1e-6)
+                a, b = segment
+                top = a.lerp(b, (sign * y - a.y) / (b.y - a.y))
+                wall.append((bottom, bottom + inset, top + inset))
+            for (a, c, u), (b, d, v) in zip(wall, wall[1:]):
+                face([a, b, d, c], 'edge', (0, 0, 1))
+                if (u - c).length > .001:
+                    face([c, d, u], 'dark', (side, 0, 0))
+                if (v - d).length > .001:
+                    face([d, v, u], 'dark', (side, 0, 0))
+        g.box(side * (widths[2] - .18), 0, 4.92, .10, 2.43, .13, 'wood')
+        g.box(side * (widths[2] - .18), 0, 5.04, .11, .135, 1.75, 'wood')
+        for i in (-1, 0, 1):
+            g.box(side * (3.45 + .026 * i), 0, 6.94 + i * .079, .22, .31 - .027 * i, .12, 'wood')
+    g.box(0, 0, 6.93, 7.16, .25, .13, 'dark')
+    g.box(0, 0, 7.05, 7.19, .18, .12, 'roof')
+    for x in (-1.12, 1.12):
+        g.pipe((x, -.139, 6.975), (x, -.157, 6.975), .060, .055, 'lichen', 11)
+    return g.finish()
 
 
 def temple_stones():

@@ -64,14 +64,14 @@
   "counts": {
     "groups": 38,
     "mesh_objects": 111,
-    "faces": 14783,
-    "triangles": 28979,
+    "faces": 15307,
+    "triangles": 29959,
     "triangles_by_group": {
       "折り返し場と停留所": 9892,
       "神奈中の路線バス": 4180,
       "東の石垣・記念像・石仏": 9167,
       "蓑毛橋": 384,
-      "大日堂と宝蓮寺の入口": 5356
+      "大日堂と宝蓮寺の入口": 6336
     },
     "budget": 30000,
     "packed_images": 32
