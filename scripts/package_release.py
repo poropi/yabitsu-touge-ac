@@ -1,11 +1,13 @@
-"""配布用の zip（Assetto Corsa の MOD）を export/release/ に作る。
+"""配布用の 7z（Assetto Corsa の MOD）を export/release/ に作る。
 入っているコース（config.TRACK_DIR）をそのまま content/tracks/yabitsu/ の形で入れ、どのレイアウトの ui_track.json にも
-version と author を書く（入っているコースのファイルは変えない）。zip のいちばん上に説明書 README.txt。
+version と author を書く（入っているコースのファイルは変えない）。7z のいちばん上に説明書 README.txt。
 使い方: uv run python -m scripts.package_release 0.0.4 [コースのフォルダ]"""
 import hashlib
 import json
 import sys
-import zipfile
+import os
+import subprocess
+import tempfile
 from pathlib import Path
 
 from yabitsu import config
@@ -20,9 +22,10 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
 公開されている地図・標高データをもとに再現したコースです。
 
 ■ 入れ方
-  ・Content Manager：この zip をそのまま Content Manager の画面に落とすと入ります。
-  ・手で入れる：zip の中の content フォルダを、Assetto Corsa のフォルダ
+  ・このファイルは 7z 形式です。新しい Windows 11 はそのまま開けます。開けないときは、無料の 7-Zip（https://www.7-zip.org/）で開いてください。
+  ・手で入れる（おすすめ）：7z の中の content フォルダを、Assetto Corsa のフォルダ
     （例：C:\\Program Files (x86)\\Steam\\steamapps\\common\\assettocorsa）に上書きでコピーします。
+  ・Content Manager の画面に 7z を落として入るかは、このコースではまだ確かめていません。
   ・前の版から更新するときは、content/tracks/yabitsu を消してから入れると、古いファイルが残りません。
   ・コース選択で「ヤビツ峠」を選び、レイアウトを選んでください。
 
@@ -35,10 +38,10 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
     5120×1440 の全画面・DLSS なしで、全線の決まった 17 か所で止めて測って、平均 約 67 FPS・最低 約 50 FPS。
     DLSS Balanced（0.58）では、最初の 6km を走って平均 約 76 FPS・最低 約 61 FPS。
     （どれも v0.0.4 で測った値です。v0.0.5 では S1 とヤビツ峠のまわりで 2〜5 FPS 下がることを確かめました。全線は測り直していません。
-     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません）
+     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません。v0.0.7 では測っていません）
     全線を走り通しての測定はまだしていません。
     これより弱い PC では、解像度・影・ワールドの細かさを下げてください。
-  ・ディスク：展開後 約 2.8GB。
+  ・ディスク：展開後 約 5.2GB。
 
 ■ 確かめたときの AC の設定
   ・画面：5120×1440 全画面、垂直同期 なし、アンチエイリアス 4x、異方性フィルタ 16x
@@ -51,13 +54,18 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   全線（名古木→宮ヶ瀬北原）の上り・下り。
   どれも A 地点から B 地点まで走るコース（point to point）です。
 
-■ v0.0.5 からの変更
-  ・見た目を変えずに容量を減らした：展開後 約 6.5GB → 約 2.8GB、zip は 2 つで 約 2.4GB → 1 つで 約 1.4GB
-    （色と凹凸の画像を圧縮、描かれない古い部品と使われない画像を除き、AI の走行線の近くの点の表を小さくした。
-     全線 72 か所の運転席の画面を前後で並べて、見た目が変わらないことを確かめた）
-  ・zip を 1 つに戻した
+■ v0.0.6 からの変更
+  ・川と沢を作り直した（ヤビツ峠の先から宮ヶ瀬湖の手前まで、合わせて約 18km）：地形の測量に合わせた川筋、淵・瀬・小さな滝・堰堤、川原の砂利と大岩、岸の草木。水が流れて見える（CSP が必要）
+  ・宮ヶ瀬湖の水面と岸
+  ・ヤビツ峠の売店のまわり、浅間神社（7.3km）、門戸口（13.8km）、札掛（17.7〜18.0km）、寺山富士見橋（26km）のまわりを、測量と写真を見て作り込んだ
+  ・13.35km のトイレの先の林道と、札掛の入口の林道に、車で入れるようにした
+  ・道の位置・高さと道ぎわの地面・草木を、神奈川県の航空レーザ測量の点群に合わせて直した
+  ・道ぎわの標識・看板・電柱・擁壁を、実物に合わせて足した・直した。宮ヶ瀬北原の信号が動く
+  ・宙に浮いた木を直した。山や森の陰で見えない部品は描かないようにした
 
 ■ わかっていること（v{version}）
+  ・重さ（FPS）は、この版ではまだ測っていません。川と作り込みで物が増えたので、v0.0.6 より重くなることがあります
+  ・川の一部で、水の端が角ばって見える（13.90km の門戸口の合流など）
   ・S2 324m 付近の丸い模様の舗装が白いまま
   ・S5 7899m 付近で、電線が運転席の高さを通る
   ・S5 10149m 付近の欄干の陰影がおかしい
@@ -68,11 +76,12 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   ・S1 の擁壁の一部（17 か所）が、実物の石積みと違う模様のまま
   ・S5 の宮ヶ瀬北原から 約 2.4km の所で、AI の車が道から落ちることがある
   ・S4 の看板 1 枚（s4_polesign_6）は、板と柱が重なっていて文字が見えないことがある
-  ・菜の花台・ヤビツ峠の駐車の車は、作った PC の AC の車を使っているため、この zip には入っていません（車は表示されません）。
-  ・分かれ道は工事中の柵でふさいであります（柵の向こうは走れません）。
+  ・菜の花台・ヤビツ峠の駐車の車は、作った PC の AC の車を使っているため、この 7z には入っていません（車は表示されません）。
+  ・上に書いた 2 つの林道のほかの分かれ道は、工事中の柵でふさいであります（柵の向こうは走れません）。
 
 ■ 出典
   ・国土地理院：標高タイル・シームレス空中写真・基盤地図情報（ベクトルタイル）を加工して作成
+  ・神奈川県：航空レーザ測量の点群（データ提供：神奈川県環境農政局緑政部森林再生課、CC BY 4.0、加工して作成）
   ・© OpenStreetMap contributors（ODbL https://opendatacommons.org/licenses/odbl/）
   ・建物の輪郭の一部：Overture Maps Foundation（ODbL）
   ・森の木の写真素材：Poly Haven（CC0）、壁・屋根の写真素材：ambientCG（CC0）
@@ -90,7 +99,7 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   使うときは、次のことだけ守ってください。
     ・作者（{author}）とリポジトリの URL を表示する
     ・販売しない・有料で配布しない
-    ・上の出典の表示を、改造版・再配布でも残す（地図データは ODbL、見物客の人物は MIT に従います）
+    ・上の出典の表示を、改造版・再配布でも残す（地図データは ODbL、測量の点群は CC BY 4.0、見物客の人物は MIT に従います）
 
 ■ 作った人
   {author}  https://github.com/poropi/yabitsu-touge-ac
@@ -103,42 +112,48 @@ Requires Custom Shaders Patch (tested with CSP 0.3.0-preview619; Pure 2.57 weath
 Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: about 67 FPS average, 50 FPS minimum
 (17 fixed spots along the route). With DLSS Balanced: about 76 FPS average, 61 FPS minimum over the first 6 km.
 (Measured on v0.0.4; v0.0.5 is 2-5 FPS slower around S1 and Yabitsu Pass. Not re-measured over the whole route.
-v0.0.6 reduces the size from about 6.5 GB to 2.8 GB with no visible change and no FPS loss at 72 spots.)
-Install: drop the zip into Content Manager, or copy the "content" folder into your assettocorsa folder
-(delete content/tracks/yabitsu first when updating). About 2.8 GB unpacked.
-Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), (c) OpenStreetMap contributors (ODbL),
+v0.0.7 adds rebuilt rivers and roadside scenery and has not been measured; it may be slower than v0.0.6.)
+Install: open the 7z (recent Windows 11, or the free 7-Zip) and copy the "content" folder into your assettocorsa folder
+(delete content/tracks/yabitsu first when updating). About 5.2 GB unpacked.
+Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), Kanagawa Prefecture airborne LiDAR (CC BY 4.0, modified), (c) OpenStreetMap contributors (ODbL),
 Overture Maps Foundation buildings (ODbL), Poly Haven and ambientCG textures (CC0), Freesound recordings by cartoonrob and tomasloos (CC0).
 Spectators at Nanohanadai: Microsoft Rocketbox Avatar Library (MIT, Copyright (c) 2020 Microsoft, see LICENSE-Rocketbox.txt).
 Not affiliated with Google, GSI, OpenStreetMap, Overture Maps or Kunos Simulazioni.
 License: feel free to use this course and its data - drive it, modify it, build it into your own tracks or mods, share it,
 use it for research - no need to ask. The author ({author}) does NOT waive copyright or the license (this is not public domain
 or CC0): it is licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Credit {author} and this
-repository, do not sell it or distribute it for a fee, and keep the credits above (map data ODbL, spectators MIT).
+repository, do not sell it or distribute it for a fee, and keep the credits above (map data ODbL, LiDAR CC BY 4.0, spectators MIT).
 """
 ROCKETBOX_LICENSE = config.PROJECT_ROOT / "assets" / "free" / "rocketbox" / "LICENSE.md"   # 見物客の人物（MIT）：表示を同梱する
 
 
+SEVEN_ZIP = Path(os.environ.get("SEVEN_ZIP", r"C:\Program Files\7-Zip\7z.exe"))
+
+
 def package(track_dir, out_dir, version, author=AUTHOR):
-    """コースを 1 つの zip（いちばん上に README.txt と LICENSE-Rocketbox.txt）にする。戻り値は zip のパス。"""
+    """コースを 1 つの 7z（いちばん上に README.txt と LICENSE-Rocketbox.txt）にする。戻り値は 7z のパス。"""
     track_dir, out_dir = Path(track_dir), Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    base = f"content/tracks/{TRACK_NAME}"
-    readme = README.format(version=version, author=author).replace("\n", "\r\n").encode("utf-8-sig")
-    path = out_dir / f"yabitsu-touge-ac-v{version}.zip"
-    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
-        z.writestr("README.txt", readme)
-        z.writestr("LICENSE-Rocketbox.txt", ROCKETBOX_LICENSE.read_text(encoding="utf-8").replace("\n", "\r\n"))
+    path = out_dir / f"yabitsu-touge-ac-v{version}.7z"
+    path.unlink(missing_ok=True)   # 7z は、あるファイルに足してしまうため
+    with tempfile.TemporaryDirectory(dir=out_dir) as tmp:   # 入れる形に並べる。大きいファイルは写さずハードリンク
+        top = Path(tmp)
+        (top / "README.txt").write_bytes(README.format(version=version, author=author).replace("\n", "\r\n").encode("utf-8-sig"))
+        (top / "LICENSE-Rocketbox.txt").write_bytes(ROCKETBOX_LICENSE.read_text(encoding="utf-8").replace("\n", "\r\n").encode("utf-8"))
         for p in sorted(track_dir.rglob("*")):
             rel = p.relative_to(track_dir).as_posix()
             if not p.is_file() or p.name == ".DS_Store" or any(k in rel for k in EXCLUDE):
                 continue
-            arc = f"{base}/{rel}"
-            if p.name == "ui_track.json":   # 入っているコースは変えず、zip の中だけ version と author を書く
+            q = top / "content" / "tracks" / TRACK_NAME / rel
+            q.parent.mkdir(parents=True, exist_ok=True)
+            if p.name == "ui_track.json":   # 入っているコースは変えず、7z の中だけ version と author を書く
                 d = json.loads(p.read_text(encoding="utf-8"))
                 d["version"] = version; d["author"] = author
-                z.writestr(arc, json.dumps(d, ensure_ascii=False, indent=2).encode("utf-8"))
+                q.write_bytes(json.dumps(d, ensure_ascii=False, indent=2).encode("utf-8"))
             else:
-                z.write(p, arc)
+                os.link(p, q)
+        subprocess.run([str(SEVEN_ZIP), "a", "-t7z", "-m0=lzma2", "-mx=7", "-md=128m", "-mmt=16", "-ms=on", "-bso0", "-bsp0",
+                        str(path.resolve()), "README.txt", "LICENSE-Rocketbox.txt", "content"], cwd=top, check=True)
     return path
 
 
@@ -148,7 +163,8 @@ def main():
     p = package(src, config.PROJECT_ROOT / "export" / "release", version)
     h = hashlib.sha256(p.read_bytes()).hexdigest()
     print(f"{p}  {p.stat().st_size / 1e6:.0f} MB  sha256 {h}")
-    assert p.stat().st_size < 2 * 1024**3, "GitHub のリリースは 1 ファイル 2GiB 未満"
+    if p.stat().st_size >= 2 * 1024**3:
+        print("注意：2GiB 以上なので、GitHub のリリースには置けません")
 
 
 if __name__ == "__main__":

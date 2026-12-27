@@ -1,12 +1,19 @@
 import json
-import zipfile
+import subprocess
 
 from scripts import package_release as pr
 
 
+def _open(path):
+    """7z を隣のフォルダに展開して、フォルダを返す"""
+    out = path.with_suffix("")
+    subprocess.run([str(pr.SEVEN_ZIP), "x", str(path), f"-o{out}", "-y", "-bso0", "-bsp0"], check=True)
+    return out
+
+
 def _names(path):
-    with zipfile.ZipFile(path) as f:
-        return f.namelist()
+    out = _open(path)
+    return [p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()]
 
 
 def _fake_track(root):
@@ -16,21 +23,20 @@ def _fake_track(root):
     (root / "models_s1_up.ini").write_text("[MODEL_0]\nFILE=yabitsu_main.kn5\n", encoding="utf-8")
 
 
-def test_release_zip_has_the_ac_folder_layout_and_versioned_ui(tmp_path):
-    """MOD の zip：1 つで content/tracks/yabitsu/ の形。どのレイアウトの ui_track.json にも version と author。説明書はいちばん上"""
+def test_release_7z_has_the_ac_folder_layout_and_versioned_ui(tmp_path):
+    """MOD の 7z：1 つで content/tracks/yabitsu/ の形。どのレイアウトの ui_track.json にも version と author。説明書はいちばん上"""
     track = tmp_path / "yabitsu"; _fake_track(track)
     (track / "yabitsu_trees_light.kn5").write_bytes(b"kn5")
     path = pr.package(track, tmp_path / "out", "0.0.1", author="poropi")
-    assert path.name == "yabitsu-touge-ac-v0.0.1.zip"
-    with zipfile.ZipFile(path) as f:
-        names = f.namelist()
-        ui = json.loads(f.read("content/tracks/yabitsu/ui/s1_up/ui_track.json").decode("utf-8"))
-        readme = f.read("README.txt").decode("utf-8-sig")
-        rocketbox = f.read("LICENSE-Rocketbox.txt").decode("utf-8")
+    assert path.name == "yabitsu-touge-ac-v0.0.1.7z"
+    names, top = _names(path), path.with_suffix("")
+    ui = json.loads((top / "content/tracks/yabitsu/ui/s1_up/ui_track.json").read_text(encoding="utf-8"))
+    readme = (top / "README.txt").read_text(encoding="utf-8-sig")
+    rocketbox = (top / "LICENSE-Rocketbox.txt").read_text(encoding="utf-8")
     assert {"content/tracks/yabitsu/models_s1_up.ini", "content/tracks/yabitsu/yabitsu_main.kn5",
             "content/tracks/yabitsu/yabitsu_trees_light.kn5"} <= set(names)
     assert ui["version"] == "0.0.1" and ui["author"] == "poropi" and ui["name"] == "ヤビツ峠 S1"
-    assert "CC BY-NC 4.0" in readme and "Rocketbox" in readme and "part2" not in readme   # ライセンス・同梱の人物（MIT）・zip は 1 つ
+    assert "CC BY-NC 4.0" in readme and "Rocketbox" in readme and "part2" not in readme   # ライセンス・同梱の人物（MIT）・7z は 1 つ
     assert "Copyright (c) 2020 Microsoft" in rocketbox and "MIT License" in rocketbox
     assert json.loads((track / "ui" / "s1_up" / "ui_track.json").read_text(encoding="utf-8")).get("version") is None   # 入っているコースは変えない
 
@@ -51,7 +57,6 @@ def test_release_excludes_codex_test(tmp_path):
 def test_release_excludes_copied_parked_cars(tmp_path):
     """菜の花台の駐車車両は、組み込んだ PC の AC の車のコピー（extension/parked_cars）なので配布しない。Lua は配布する。"""
     from scripts import package_release
-    import zipfile
     track = tmp_path / "yabitsu"
     for rel in ("yabitsu_main.kn5", "extension/parked_cars.lua", "extension/parked_cars/ks_toyota_gt86/toyota_gt86.kn5"):
         p = track / rel
