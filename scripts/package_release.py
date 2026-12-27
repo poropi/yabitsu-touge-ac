@@ -38,7 +38,7 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
     5120×1440 の全画面・DLSS なしで、全線の決まった 17 か所で止めて測って、平均 約 67 FPS・最低 約 50 FPS。
     DLSS Balanced（0.58）では、最初の 6km を走って平均 約 76 FPS・最低 約 61 FPS。
     （どれも v0.0.4 で測った値です。v0.0.5 では S1 とヤビツ峠のまわりで 2〜5 FPS 下がることを確かめました。全線は測り直していません。
-     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません。v0.0.7 では測っていません）
+     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません。v0.0.7 と v0.0.8 では測っていません）
     全線を走り通しての測定はまだしていません。
     これより弱い PC では、解像度・影・ワールドの細かさを下げてください。
   ・ディスク：展開後 約 5.2GB。
@@ -54,7 +54,10 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   全線（名古木→宮ヶ瀬北原）の上り・下り。
   どれも A 地点から B 地点まで走るコース（point to point）です。
 
-■ v0.0.6 からの変更
+■ v0.0.7 からの変更
+  ・菜の花台（8.4km 付近）の展望台のまわりを作り直した：歩道 2 本・広場・草地・ベンチ・木の杭・桜・谷側のススキ。歩道のガタガタを無くし、地面と展望台の高さを測量に合わせた
+
+■ v0.0.7 で変わったこと（v0.0.6 から）
   ・川と沢を作り直した（ヤビツ峠の先から宮ヶ瀬湖の手前まで、合わせて約 18km）：地形の測量に合わせた川筋、淵・瀬・小さな滝・堰堤、川原の砂利と大岩、岸の草木。水が流れて見える（CSP が必要）
   ・宮ヶ瀬湖の水面と岸
   ・ヤビツ峠の売店のまわり、浅間神社（7.3km）、門戸口（13.8km）、札掛（17.7〜18.0km）、寺山富士見橋（26km）のまわりを、測量と写真を見て作り込んだ
@@ -64,6 +67,7 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   ・宙に浮いた木を直した。山や森の陰で見えない部品は描かないようにした
 
 ■ わかっていること（v{version}）
+  ・この版で作り直した菜の花台は、Viewer の画面と形の検査で確かめました。ゲームで走っての確かめは、まだしていません
   ・重さ（FPS）は、この版ではまだ測っていません。川と作り込みで物が増えたので、v0.0.6 より重くなることがあります
   ・川の一部で、水の端が角ばって見える（13.90km の門戸口の合流など）
   ・S2 324m 付近の丸い模様の舗装が白いまま
@@ -112,7 +116,8 @@ Requires Custom Shaders Patch (tested with CSP 0.3.0-preview619; Pure 2.57 weath
 Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: about 67 FPS average, 50 FPS minimum
 (17 fixed spots along the route). With DLSS Balanced: about 76 FPS average, 61 FPS minimum over the first 6 km.
 (Measured on v0.0.4; v0.0.5 is 2-5 FPS slower around S1 and Yabitsu Pass. Not re-measured over the whole route.
-v0.0.7 adds rebuilt rivers and roadside scenery and has not been measured; it may be slower than v0.0.6.)
+v0.0.7 adds rebuilt rivers and roadside scenery and has not been measured; it may be slower than v0.0.6.
+v0.0.8 rebuilds the Nanohanadai viewpoint area (paths, plaza, benches, cherry trees); not measured and not yet test-driven in the game.)
 Install: open the 7z (recent Windows 11, or the free 7-Zip) and copy the "content" folder into your assettocorsa folder
 (delete content/tracks/yabitsu first when updating). About 5.2 GB unpacked.
 Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), Kanagawa Prefecture airborne LiDAR (CC BY 4.0, modified), (c) OpenStreetMap contributors (ODbL),
