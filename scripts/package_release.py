@@ -21,6 +21,15 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
 神奈川県の県道70号（秦野清川線）、名古木からヤビツ峠を越えて宮ヶ瀬北原までの約 29.9km を、
 公開されている地図・標高データをもとに再現したコースです。
 
+！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
+　　　　　　　　　　　　警　　　告
+　ゲームの時刻を、午前 0 時〜午前 3 時には「絶対に」設定しないでください。
+　これを破った場合、あなたの身の保証はできません。
+
+　それでも、どうしてもやりたい場合は、周りの照明を必ずすべて消し、
+　真っ暗な状態でプレイすることを推奨します。
+！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
+
 ■ 入れ方
   ・このファイルは 7z 形式です。新しい Windows 11 はそのまま開けます。開けないときは、無料の 7-Zip（https://www.7-zip.org/）で開いてください。
   ・手で入れる（おすすめ）：7z の中の content フォルダを、Assetto Corsa のフォルダ
@@ -38,7 +47,7 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
     5120×1440 の全画面・DLSS なしで、全線の決まった 17 か所で止めて測って、平均 約 67 FPS・最低 約 50 FPS。
     DLSS Balanced（0.58）では、最初の 6km を走って平均 約 76 FPS・最低 約 61 FPS。
     （どれも v0.0.4 で測った値です。v0.0.5 では S1 とヤビツ峠のまわりで 2〜5 FPS 下がることを確かめました。全線は測り直していません。
-     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません。v0.0.7〜v0.0.10 では測っていません）
+     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません。v0.0.7〜v0.0.11 では測っていません）
     全線を走り通しての測定はまだしていません。
     これより弱い PC では、解像度・影・ワールドの細かさを下げてください。
   ・ディスク：展開後 約 5.6GB。
@@ -54,7 +63,10 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   全線（名古木→宮ヶ瀬北原）の上り・下り。
   どれも A 地点から B 地点まで走るコース（point to point）です。
 
-■ v0.0.9 からの変更（番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
+■ v0.0.10 からの変更
+  ・夜の外灯：道ぞいの外灯 113 本を、夜にすべて光らせるようにした。このうち 20 本は、実際にあるのにコースに無かった物で、新しく足した
+
+■ v0.0.10 で変わったこと（v0.0.9 から。番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
   ・5.5km 付近のカーブ：実物に無い低い壁を外し、埋まっていたガードレールが見えるようにした。裏は草木の斜面にした（issue #11）
   ・菜の花台から見える秦野の町を作った：建物 約 6.2 万棟（位置と形は地図のとおり。高さと色は推定）。夜は約 5.7 万個の明かりで夜景になる（issue #12）
   ・菜の花台のトイレから駐車場の入口まで：無かった木・低木・草を植えた（issue #13）
@@ -80,7 +92,7 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   ・宙に浮いた木を直した。山や森の陰で見えない部品は描かないようにした
 
 ■ わかっていること（v{version}）
-  ・この版（v0.0.10）と v0.0.9 で直した所、v0.0.8 で作り直した菜の花台は、Viewer の画面と形の検査で確かめました。ゲームで走っての確かめは、まだしていません。夜景の明るさも、ゲームではまだ確かめていません
+  ・v0.0.9〜v0.0.10 で直した所、v0.0.8 で作り直した菜の花台は、Viewer の画面と形の検査で確かめました。ゲームで走っての確かめは、まだしていません。夜景の明るさも、ゲームではまだ確かめていません
   ・重さ（FPS）は、この版ではまだ測っていません。川・作り込み・秦野の町で物が増えたので、v0.0.6 より重くなることがあります
   ・川の一部で、水の端が角ばって見える（13.90km の門戸口の合流など）
   ・S2 324m 付近の丸い模様の舗装が白いまま
@@ -125,6 +137,8 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
 Yabitsu Touge for Assetto Corsa  v{version}
 Route 70 (Hadano-Kiyokawa line), Kanagawa, Japan: Nagoki - Yabitsu Pass - Miyagase-Kitahara, about 29.9 km,
 built from public map and elevation data. 12 point-to-point layouts.
+*** WARNING *** NEVER set the in-game time between 0:00 and 3:00 AM. If you do, your safety cannot be guaranteed.
+If you absolutely must, turn off every light around you and play in complete darkness.
 Requires Custom Shaders Patch (tested with CSP 0.3.0-preview619; Pure 2.57 weather tested, optional).
 Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: about 67 FPS average, 50 FPS minimum
 (17 fixed spots along the route). With DLSS Balanced: about 76 FPS average, 61 FPS minimum over the first 6 km.
@@ -132,7 +146,8 @@ Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: abou
 v0.0.7 adds rebuilt rivers and roadside scenery and has not been measured; it may be slower than v0.0.6.
 v0.0.8 rebuilds the Nanohanadai viewpoint area (paths, plaza, benches, cherry trees); not measured and not yet test-driven in the game.
 v0.0.9 fixes issues #5-#10: see-through bridge underside (4.4 km), walking trail (5.9 km), slopes and walls (6.85-6.96 km), gated side road (8.06 km); not measured and not yet test-driven.
-v0.0.10 fixes issues #11-#14: guardrail and slope (5.5 km), Hadano city view with night lights from Nanohanadai, trees and the rest shelter around Nanohanadai (8.5 km); not measured and not yet test-driven.)
+v0.0.10 fixes issues #11-#14: guardrail and slope (5.5 km), Hadano city view with night lights from Nanohanadai, trees and the rest shelter around Nanohanadai (8.5 km); not measured and not yet test-driven.
+v0.0.11 lights all 113 street lamps at night, 20 of them newly added from a survey of the real road.)
 Install: open the 7z (recent Windows 11, or the free 7-Zip) and copy the "content" folder into your assettocorsa folder
 (delete content/tracks/yabitsu first when updating). About 5.6 GB unpacked.
 Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), Kanagawa Prefecture airborne LiDAR (CC BY 4.0, modified), (c) OpenStreetMap contributors (ODbL),
