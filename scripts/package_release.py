@@ -38,10 +38,10 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
     5120×1440 の全画面・DLSS なしで、全線の決まった 17 か所で止めて測って、平均 約 67 FPS・最低 約 50 FPS。
     DLSS Balanced（0.58）では、最初の 6km を走って平均 約 76 FPS・最低 約 61 FPS。
     （どれも v0.0.4 で測った値です。v0.0.5 では S1 とヤビツ峠のまわりで 2〜5 FPS 下がることを確かめました。全線は測り直していません。
-     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません。v0.0.7〜v0.0.9 では測っていません）
+     v0.0.6 で容量を減らした前後を全線の同じ 72 か所で比べ、FPS は下がっていません。v0.0.7〜v0.0.10 では測っていません）
     全線を走り通しての測定はまだしていません。
     これより弱い PC では、解像度・影・ワールドの細かさを下げてください。
-  ・ディスク：展開後 約 5.4GB。
+  ・ディスク：展開後 約 5.6GB。
 
 ■ 確かめたときの AC の設定
   ・画面：5120×1440 全画面、垂直同期 なし、アンチエイリアス 4x、異方性フィルタ 16x
@@ -54,7 +54,13 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   全線（名古木→宮ヶ瀬北原）の上り・下り。
   どれも A 地点から B 地点まで走るコース（point to point）です。
 
-■ v0.0.8 からの変更（番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
+■ v0.0.9 からの変更（番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
+  ・5.5km 付近のカーブ：実物に無い低い壁を外し、埋まっていたガードレールが見えるようにした。裏は草木の斜面にした（issue #11）
+  ・菜の花台から見える秦野の町を作った：建物 約 6.2 万棟（位置と形は地図のとおり。高さと色は推定）。夜は約 5.7 万個の明かりで夜景になる（issue #12）
+  ・菜の花台のトイレから駐車場の入口まで：無かった木・低木・草を植えた（issue #13）
+  ・菜の花台の手前のカーブの島：石の階段を作り、休憩所を作り直した（奥の柱の数は推定）。向かいの階段を銀色の手すりとブロック積みの壁に替えた（issue #14）
+
+■ v0.0.9 で変わったこと（v0.0.8 から。番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
   ・4.4km 付近の橋：下から見上げたときに、道路と斜面が透けて見える所をふさいだ（issue #5・#6）
   ・5.9km 付近の山道：灰色の板をやめ、人が歩ける土の山道に作り直した。測量で見つけた続きの道も合わせて約 6.6km（丸太の段・道しるべは推定）（issue #7）
   ・6.85km 付近：宙に浮いた壁を無くして草木の斜面にし、白線の折れと擁壁の色を直した（issue #8）
@@ -74,8 +80,8 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   ・宙に浮いた木を直した。山や森の陰で見えない部品は描かないようにした
 
 ■ わかっていること（v{version}）
-  ・この版（v0.0.9）で直した所と、v0.0.8 で作り直した菜の花台は、Viewer の画面と形の検査で確かめました。ゲームで走っての確かめは、まだしていません
-  ・重さ（FPS）は、この版ではまだ測っていません。川と作り込みで物が増えたので、v0.0.6 より重くなることがあります
+  ・この版（v0.0.10）と v0.0.9 で直した所、v0.0.8 で作り直した菜の花台は、Viewer の画面と形の検査で確かめました。ゲームで走っての確かめは、まだしていません。夜景の明るさも、ゲームではまだ確かめていません
+  ・重さ（FPS）は、この版ではまだ測っていません。川・作り込み・秦野の町で物が増えたので、v0.0.6 より重くなることがあります
   ・川の一部で、水の端が角ばって見える（13.90km の門戸口の合流など）
   ・S2 324m 付近の丸い模様の舗装が白いまま
   ・S5 7899m 付近で、電線が運転席の高さを通る
@@ -125,9 +131,10 @@ Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: abou
 (Measured on v0.0.4; v0.0.5 is 2-5 FPS slower around S1 and Yabitsu Pass. Not re-measured over the whole route.
 v0.0.7 adds rebuilt rivers and roadside scenery and has not been measured; it may be slower than v0.0.6.
 v0.0.8 rebuilds the Nanohanadai viewpoint area (paths, plaza, benches, cherry trees); not measured and not yet test-driven in the game.
-v0.0.9 fixes issues #5-#10: see-through bridge underside (4.4 km), walking trail (5.9 km), slopes and walls (6.85-6.96 km), gated side road (8.06 km); not measured and not yet test-driven.)
+v0.0.9 fixes issues #5-#10: see-through bridge underside (4.4 km), walking trail (5.9 km), slopes and walls (6.85-6.96 km), gated side road (8.06 km); not measured and not yet test-driven.
+v0.0.10 fixes issues #11-#14: guardrail and slope (5.5 km), Hadano city view with night lights from Nanohanadai, trees and the rest shelter around Nanohanadai (8.5 km); not measured and not yet test-driven.)
 Install: open the 7z (recent Windows 11, or the free 7-Zip) and copy the "content" folder into your assettocorsa folder
-(delete content/tracks/yabitsu first when updating). About 5.4 GB unpacked.
+(delete content/tracks/yabitsu first when updating). About 5.6 GB unpacked.
 Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), Kanagawa Prefecture airborne LiDAR (CC BY 4.0, modified), (c) OpenStreetMap contributors (ODbL),
 Overture Maps Foundation buildings (ODbL), Poly Haven and ambientCG textures (CC0), Freesound recordings by cartoonrob and tomasloos (CC0).
 Spectators at Nanohanadai: Microsoft Rocketbox Avatar Library (MIT, Copyright (c) 2020 Microsoft, see LICENSE-Rocketbox.txt).
