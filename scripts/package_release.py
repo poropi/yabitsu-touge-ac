@@ -41,7 +41,7 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
      そのあとは v0.0.13 で 27〜29.9km だけ測って、中央の値 71〜74 FPS・最低 59〜61 FPS でした（AI の車 1 台。画面の設定は v0.0.4 のときと同じではありません））
     全線を走り通しての測定はまだしていません。
     これより弱い PC では、解像度・影・ワールドの細かさを下げてください。
-  ・ディスク：展開後 約 5.7GB。7z を開くとき、メモリーの空きが 約 1.5GB 要ります。
+  ・ディスク：展開後 約 6.1GB。7z を開くとき、メモリーの空きが 約 1.5GB 要ります。
 
 ■ 確かめたときの AC の設定
   ・画面：5120×1440 全画面、垂直同期 なし、アンチエイリアス 4x、異方性フィルタ 16x
@@ -54,18 +54,18 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   全線（名古木→宮ヶ瀬北原）の上り・下り。
   どれも A 地点から B 地点まで走るコース（point to point）です。
 
-■ v0.0.13 からの変更（番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
-  ・4.3km から終点まで、道の両側を作り直した：石積み・コンクリートの壁、岩肌、斜面、道ばたの地面。公開されている測量データの形に合わせ、汚れ・コケ・つる・草・茂みを足した。道路の幅と路面は変えていない。キャンプ場など、先に細かく作った場所は元のまま
-  ・ガードレール・柵・網・木・看板の足もとを、新しい地面と壁に合わせた。茶色くさびて見えたガードレールは、汚れた白にした
-  ・15 号橋と廃道（27.5km 付近の脇道）：県道の門、橋、つづら折り、河原、14 号橋、いちばん奥の広場までを作った。14 号橋の橋脚と手すり、15 号橋の下がわは資料が無く、推定（issue #27）
-  ・宮ヶ瀬霊園のまわり（28.7km 付近）：霊園の入口・園内の道・墓の区画・休憩所・駐車場と、県道の向かいの脇道、赤い橋の下の谷を作った。墓の数・石碑・建物の細かい所は推定（issue #28）
+■ v0.0.14 からの変更
+  ・名古木から 4.3km までの町並みを作り直した：家 約 2,000 軒、駐車の車 約 350 台、庭・塀・生け垣・電柱。家の位置・大きさ・屋根の形は、公開されている建物の輪郭と測量データに合わせた。本線の道路の幅と路面は変えていない
+  ・同じ範囲の脇道を作り直した：住宅街の道と敷地を 1 枚の地面にして、車で入れるようにした。脇道の先は行き止まりの所がある
+  ・立入禁止のバリケードと「工事中 通行止め」の看板を、町も峠も全部外した。脇道の入口をふさいでいた見えない壁も外した。林道などの門は、閉まったまま残している
   前の版の変更点：https://github.com/poropi/yabitsu-touge-ac/releases
 
 ■ わかっていること（v{version}）
-  ・新しい側面・橋・霊園は、昼の画面で確かめました。夜と雨では、まだ確かめていません
-  ・4.3km より手前の町の部分は、側面の作り直しに入っていません
+  ・新しい町並みと脇道は、昼の画面と形の検査で確かめました。夜と雨では、まだ確かめていません。ゲームで全部の脇道を走っての確認もしていません
+  ・家の色・窓の位置・庭の様子は、写真で分からない家では推定です。車は特定の車種ではありません
+  ・v0.0.14 で作った側面・橋・霊園は、昼の画面で確かめました。夜と雨では、まだ確かめていません
   ・v0.0.13 で作り直した路面も、夜と雨では、まだ確かめていません
-  ・重さ（FPS）は、v0.0.14 では測っていません。道の両側の形と草が増えたので、v0.0.13 より重くなることがあります
+  ・重さ（FPS）は、v0.0.15 では測っていません。家と車が増えたので、名古木から 4.3km までは v0.0.14 より重くなることがあります
   ・縁石のある 27.6km 付近では、AI の車が縁石のすぐ近く（約 10cm）を通ります
   ・v0.0.9 からあとに作った所の多くは、Viewer の画面と形の検査で確かめました。夜景の明るさと、夜に観光客がいなくなるかは、ゲームではまだ確かめていません
   ・川の一部で、水の端が角ばって見える（13.90km の門戸口の合流など）
@@ -78,7 +78,7 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   ・S1 の擁壁の一部（17 か所）が、実物の石積みと違う模様のまま
   ・S4 の看板 1 枚（s4_polesign_6）は、板と柱が重なっていて文字が見えないことがある
   ・菜の花台・ヤビツ峠の駐車の車は、作った PC の AC の車を使っているため、この 7z には入っていません（車は表示されません）。
-  ・13.35km のトイレの先の林道と、札掛の入口の林道のほかの分かれ道は、工事中の柵や門でふさいであります（柵の向こうは走れません）。
+  ・分かれ道の一部は、門が閉まっていて先へ進めません。バリケードの無くなった脇道にも、短い所で終わる物があります
 
 ■ 出典
   ・国土地理院：標高タイル・シームレス空中写真・基盤地図情報（ベクトルタイル）を加工して作成
@@ -113,11 +113,11 @@ Requires Custom Shaders Patch (tested with CSP 0.3.0-preview619; Pure 2.57 weath
 Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: about 67 FPS average, 50 FPS minimum
 (17 fixed spots along the route). With DLSS Balanced: about 76 FPS average, 61 FPS minimum over the first 6 km.
 (Measured on v0.0.4.
-v0.0.14 rebuilds both sides of the road from 4.3 km to the end (walls, rock faces, slopes, verges; road width and surface unchanged),
-and adds Bridge 15 with the old road behind it (issue #27) and the Miyagase cemetery area (issue #28). Frame rate not measured on v0.0.14;
-v0.0.13 at 27-29.9 km: median 71-74 FPS, minimum 59-61 FPS. The new sides are not yet checked at night or in rain.)
+v0.0.15 rebuilds the town from Nagoki to 4.3 km (about 2,000 houses, about 350 parked cars, gardens and walls) and its side streets, which you can now drive into,
+and removes all "road closed" barricades on the whole course (forest road gates stay closed). Main road width and surface unchanged. Frame rate not measured on v0.0.15;
+v0.0.13 at 27-29.9 km: median 71-74 FPS, minimum 59-61 FPS. The new town is not yet checked at night or in rain.)
 Install: open the 7z (recent Windows 11, or the free 7-Zip) and copy the "content" folder into your assettocorsa folder
-(delete content/tracks/yabitsu first when updating). About 5.7 GB unpacked; unpacking needs about 1.5 GB of free memory.
+(delete content/tracks/yabitsu first when updating). About 6.1 GB unpacked; unpacking needs about 1.5 GB of free memory.
 Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), Kanagawa Prefecture airborne LiDAR (CC BY 4.0, modified), (c) OpenStreetMap contributors (ODbL),
 Overture Maps Foundation buildings (ODbL), Poly Haven and ambientCG textures (CC0), Freesound recordings by cartoonrob and tomasloos (CC0).
 Visitors at Nanohanadai: original figures. Up to v0.0.12 they were from the Microsoft Rocketbox Avatar Library (MIT, Copyright (c) 2020 Microsoft, see LICENSE-Rocketbox.txt).
