@@ -38,10 +38,10 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
     5120×1440 の全画面・DLSS なしで、全線の決まった 17 か所で止めて測って、平均 約 67 FPS・最低 約 50 FPS。
     DLSS Balanced（0.58）では、最初の 6km を走って平均 約 76 FPS・最低 約 61 FPS。
     （どちらも v0.0.4 で測った値です。
-     v0.0.13 では 27〜29.9km だけ測って、中央の値 71〜74 FPS・最低 59〜61 FPS でした（AI の車 1 台。画面の設定は v0.0.4 のときと同じではありません））
+     そのあとは v0.0.13 で 27〜29.9km だけ測って、中央の値 71〜74 FPS・最低 59〜61 FPS でした（AI の車 1 台。画面の設定は v0.0.4 のときと同じではありません））
     全線を走り通しての測定はまだしていません。
     これより弱い PC では、解像度・影・ワールドの細かさを下げてください。
-  ・ディスク：展開後 約 5.5GB。7z を開くとき、メモリーの空きが 約 1.5GB 要ります。
+  ・ディスク：展開後 約 5.7GB。7z を開くとき、メモリーの空きが 約 1.5GB 要ります。
 
 ■ 確かめたときの AC の設定
   ・画面：5120×1440 全画面、垂直同期 なし、アンチエイリアス 4x、異方性フィルタ 16x
@@ -54,27 +54,20 @@ README = """ヤビツ峠（Yabitsu Touge）for Assetto Corsa  v{version}
   全線（名古木→宮ヶ瀬北原）の上り・下り。
   どれも A 地点から B 地点まで走るコース（point to point）です。
 
-■ v0.0.12 からの変更（番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
-  ・道路の幅を、全線で実際の道に合わせた。壁・ガードレール・歩道も、新しい道の縁に合わせて動かした。道の通る位置は変えていない（issue #22）
-  ・路面を全線で作り直した：舗装・ひび・継ぎ目・側溝・白線とオレンジの線（issue #26）
-  ・27.2〜27.8km のまん中の縁石（山形のブロック）を作った。乗り上げると車が振動する
-  ・AI の車の走る線を、新しい道の幅と縁石に合わせて作り直した
-  ・キャンプ場を 3 か所作った：唐沢（25.5km 付近）、BOSCO（14.8km 付近）、一ノ瀬（25.9km 付近）。建物の細かい寸法や、机・テントの位置は推定（issue #16・#17・#18・#19）
-  ・名古木のコンビニ：夜は店内の照明がつき、看板も光るようにした（issue #20）
-  ・菜の花台の駐車場：何も無い所で車が当たる不具合を直した（issue #21）
-  ・ヤビツ峠の階段の下（11.8km 付近）：2 つに割れていた舗装を 1 枚につなげ、縁石・ベンチ・バス停を直した（issue #15）
-  ・菜の花台のトイレの前：白い壁・スロープ・手すりを作り直した（issue #23）
-  ・菜の花台の観光客：アニメ調の 16 人に替えた。夜はいなくなる（issue #24）
-  ・山道：灰色の板だった所などを、土と落ち葉の道に直した。合わせて約 13.5km（issue #25）
-  ・ダウンロードを小さくした（前の版は 約 1.92GB）。見た目は変えていない
+■ v0.0.13 からの変更（番号は https://github.com/poropi/yabitsu-touge-ac/issues/ の issue）
+  ・4.3km から終点まで、道の両側を作り直した：石積み・コンクリートの壁、岩肌、斜面、道ばたの地面。公開されている測量データの形に合わせ、汚れ・コケ・つる・草・茂みを足した。道路の幅と路面は変えていない。キャンプ場など、先に細かく作った場所は元のまま
+  ・ガードレール・柵・網・木・看板の足もとを、新しい地面と壁に合わせた。茶色くさびて見えたガードレールは、汚れた白にした
+  ・15 号橋と廃道（27.5km 付近の脇道）：県道の門、橋、つづら折り、河原、14 号橋、いちばん奥の広場までを作った。14 号橋の橋脚と手すり、15 号橋の下がわは資料が無く、推定（issue #27）
+  ・宮ヶ瀬霊園のまわり（28.7km 付近）：霊園の入口・園内の道・墓の区画・休憩所・駐車場と、県道の向かいの脇道、赤い橋の下の谷を作った。墓の数・石碑・建物の細かい所は推定（issue #28）
   前の版の変更点：https://github.com/poropi/yabitsu-touge-ac/releases
 
 ■ わかっていること（v{version}）
-  ・新しい路面は、昼の画面で確かめました。夜と雨では、まだ確かめていません
-  ・新しい路面をゲームで走って確かめたのは、27〜29.9km が中心です。全線を通した走行は、まだしていません（道の幅を直したあと、路面を作り直す前に、AI の車 1 台が全線の上りと下りを走り切っています）
+  ・新しい側面・橋・霊園は、昼の画面で確かめました。夜と雨では、まだ確かめていません
+  ・4.3km より手前の町の部分は、側面の作り直しに入っていません
+  ・v0.0.13 で作り直した路面も、夜と雨では、まだ確かめていません
+  ・重さ（FPS）は、v0.0.14 では測っていません。道の両側の形と草が増えたので、v0.0.13 より重くなることがあります
   ・縁石のある 27.6km 付近では、AI の車が縁石のすぐ近く（約 10cm）を通ります
   ・v0.0.9 からあとに作った所の多くは、Viewer の画面と形の検査で確かめました。夜景の明るさと、夜に観光客がいなくなるかは、ゲームではまだ確かめていません
-  ・重さ（FPS）は、27〜29.9km だけ測りました（5120×1440、GeForce RTX 5070、AI の車 1 台で、中央の値 71〜74 FPS・最低 59〜61 FPS）。全線では測っていません。場所によっては、これより重くなることがあります
   ・川の一部で、水の端が角ばって見える（13.90km の門戸口の合流など）
   ・S5 7899m 付近で、電線が運転席の高さを通る
   ・S5 10149m 付近の欄干の陰影がおかしい
@@ -120,10 +113,11 @@ Requires Custom Shaders Patch (tested with CSP 0.3.0-preview619; Pure 2.57 weath
 Tested PC: i7-14700K / RTX 5070 / 64 GB, 5120x1440 fullscreen without DLSS: about 67 FPS average, 50 FPS minimum
 (17 fixed spots along the route). With DLSS Balanced: about 76 FPS average, 61 FPS minimum over the first 6 km.
 (Measured on v0.0.4.
-v0.0.13 matches the road width to the real road, rebuilds the road surface over the whole route, adds the centre kerb blocks (27.2-27.8 km), new AI lines, three camp sites
-and other fixes (issues #15-#26), and is a smaller download. Measured only at 27-29.9 km: median 71-74 FPS, minimum 59-61 FPS. The new surface is not yet checked at night or in rain.)
+v0.0.14 rebuilds both sides of the road from 4.3 km to the end (walls, rock faces, slopes, verges; road width and surface unchanged),
+and adds Bridge 15 with the old road behind it (issue #27) and the Miyagase cemetery area (issue #28). Frame rate not measured on v0.0.14;
+v0.0.13 at 27-29.9 km: median 71-74 FPS, minimum 59-61 FPS. The new sides are not yet checked at night or in rain.)
 Install: open the 7z (recent Windows 11, or the free 7-Zip) and copy the "content" folder into your assettocorsa folder
-(delete content/tracks/yabitsu first when updating). About 5.5 GB unpacked; unpacking needs about 1.5 GB of free memory.
+(delete content/tracks/yabitsu first when updating). About 5.7 GB unpacked; unpacking needs about 1.5 GB of free memory.
 Credits: GSI Japan (elevation tiles, seamless aerial photos, basic map vector tiles), Kanagawa Prefecture airborne LiDAR (CC BY 4.0, modified), (c) OpenStreetMap contributors (ODbL),
 Overture Maps Foundation buildings (ODbL), Poly Haven and ambientCG textures (CC0), Freesound recordings by cartoonrob and tomasloos (CC0).
 Visitors at Nanohanadai: original figures. Up to v0.0.12 they were from the Microsoft Rocketbox Avatar Library (MIT, Copyright (c) 2020 Microsoft, see LICENSE-Rocketbox.txt).
